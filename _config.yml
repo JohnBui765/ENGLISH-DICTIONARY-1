@@ -1,0 +1,11 @@
+# GitHub Pages: these stay in the repository but are not published on the website.
+exclude:
+  - README.md
+  - CLAUDE.md
+  - package.json
+  - package-lock.json
+  - docs/
+  - data-src/
+  - node_modules/
+  - tests/
+  - tools/

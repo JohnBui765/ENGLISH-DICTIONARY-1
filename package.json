@@ -1,0 +1,17 @@
+{
+  "name": "english-dictionary-1",
+  "private": true,
+  "type": "module",
+  "description": "Learner's English dictionary PWA (no build step). Tools and tests only; the app itself has no dependencies.",
+  "scripts": {
+    "test": "node --test \"tests/unit/*.test.js\"",
+    "smoke": "node tests/smoke/app.mjs",
+    "data": "python3 -I tools/build-data.py && node tools/update-sw.mjs",
+    "check": "node tools/update-sw.mjs --check"
+  },
+  "devDependencies": {
+    "fake-indexeddb": "^6.0.0",
+    "jsdom": "^26.0.0"
+  },
+  "license": "UNLICENSED"
+}

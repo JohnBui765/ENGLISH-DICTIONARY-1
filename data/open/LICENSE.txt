@@ -1,0 +1,11 @@
+Files in this folder (data/open/) are under the Creative Commons Attribution-ShareAlike 4.0
+International licence: https://creativecommons.org/licenses/by-sa/4.0/
+
+levels-c1c2.json
+  Source: Octanove Vocabulary Profile C1/C2, version 1.0, Open Language Profiles
+  (https://github.com/openlanguageprofiles/olp-en-cefrj).
+  Changes: turned into JSON; headwords with several spellings split into a headword and its
+  alternatives; rows already in the CEFR-J list left out; one part of speech typo ("vern")
+  read as "verb".
+
+The rest of this repository is not under this licence (see LICENSE at the top).
