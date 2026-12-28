@@ -1,0 +1,79 @@
+{
+ "keep-v": [],
+ "kick-v": [
+  "sense 1: defining words above A2: foot",
+  "sense 2: defining words above A2: feet"
+ ],
+ "kill-v": [],
+ "know-v": [],
+ "laugh-v": [],
+ "learn-v": [],
+ "leave-v": [],
+ "let-v": [],
+ "like-v": [],
+ "listen-v": [],
+ "live-v": [],
+ "look-v": [],
+ "love-v": [],
+ "make-v": [],
+ "mean-v": [],
+ "meet-v": [],
+ "miss-v": [],
+ "note-v": [],
+ "open-v": [
+  "sense 4: defining words above A2: app"
+ ],
+ "paint-v": [],
+ "pay-v": [
+  "sense 3: defining words above A2: amount"
+ ],
+ "phone-v": [],
+ "pick-v": [],
+ "play-v": [],
+ "practice-v": [
+  "sense 3: defining words above A2: religion"
+ ],
+ "pray-v": [
+  "sense 1: defining words above A2: god"
+ ],
+ "push-v": [],
+ "put-v": [],
+ "rain-v": [],
+ "read-v": [],
+ "remember-v": [],
+ "repeat-v": [],
+ "ride-v": [],
+ "ring-v": [],
+ "run-v": [
+  "sense 1: defining words above A2: feet",
+  "sense 4: defining words above A2: app"
+ ],
+ "save-v": [],
+ "say-v": [],
+ "see-v": [],
+ "sell-v": [],
+ "set-v": [],
+ "share-v": [],
+ "show-v": [],
+ "sing-v": [],
+ "sit-v": [],
+ "sleep-v": [],
+ "solve-v": [],
+ "speak-v": [],
+ "spend-v": [],
+ "start-v": [],
+ "stay-v": [],
+ "step-v": [
+  "sense 1: defining words above A2: foot",
+  "sense 2: defining words above A2: foot"
+ ],
+ "stop-v": [],
+ "study-v": [],
+ "swim-v": [],
+ "take-v": [],
+ "talk-v": [],
+ "teach-v": [],
+ "tell-v": [],
+ "thank-v": [],
+ "think-v": []
+}

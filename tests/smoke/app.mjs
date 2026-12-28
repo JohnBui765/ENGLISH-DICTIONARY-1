@@ -114,7 +114,12 @@ assert.match(text(), /atmospheric conditions/);
 assert.match(text(), /ˈweðə/);
 ok('weather now shows its basic entry with IPA');
 location.hash = '#/w/the';
-await until(() => $('h1.hw')?.textContent === 'the', 'grammar word');
+await until(() => $('h1.hw')?.textContent === 'the', 'A1 learner entry');
+assert.match(text(), /Learner entry written for this dictionary/);
+assert.match(text(), /a\/an or the\?/);
+ok('the A1 grammar word the shows its learner entry and grammar box');
+location.hash = '#/w/although';
+await until(() => $('h1.hw')?.textContent === 'although', 'grammar word');
 assert.match(text(), /no basic definition/);
 ok('a grammar word without a WordNet sense says so');
 

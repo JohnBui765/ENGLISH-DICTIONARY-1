@@ -1,0 +1,46 @@
+{
+ "twenty-number": [],
+ "two-number": [],
+ "under-prep": [],
+ "until-prep": [],
+ "up-prep": [],
+ "us-pron": [
+  "sense 1: definition uses the word itself: used",
+  "sense 2: definition uses the word itself: used"
+ ],
+ "was-beverb": [
+  "sense 1: definition uses the word itself: be"
+ ],
+ "we-pron": [
+  "sense 1: definition uses the word itself: used",
+  "sense 2: defining words above A2: general",
+  "sense 3: definition uses the word itself: used"
+ ],
+ "welcome-interjection": [],
+ "were-beverb": [
+  "sense 1: definition uses the word itself: be",
+  "sense 3: definition uses the word itself: was"
+ ],
+ "what-det": [],
+ "what-pron": [],
+ "when-conj": [],
+ "where-conj": [],
+ "which-det": [],
+ "which-pron": [
+  "sense 3: defining words above A2: comma"
+ ],
+ "who-pron": [
+  "sense 4: defining words above A2: comma"
+ ],
+ "whose-det": [],
+ "whose-pron": [],
+ "will-modalauxiliary": [],
+ "with-prep": [],
+ "would-modalauxiliary": [
+  "sense 4: definition uses the word itself: will"
+ ],
+ "you-pron": [],
+ "your-det": [],
+ "yours-pron": [],
+ "yourself-pron": []
+}

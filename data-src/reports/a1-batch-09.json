@@ -1,0 +1,96 @@
+{
+ "travel-v": [],
+ "turn-v": [],
+ "use-v": [
+  "sense 2: defining words above A2: amount"
+ ],
+ "visit-v": [],
+ "wait-v": [],
+ "walk-v": [
+  "sense 1: defining words above A2: foot",
+  "sense 2: defining words above A2: foot"
+ ],
+ "want-v": [],
+ "wash-v": [],
+ "watch-v": [],
+ "wear-v": [
+  "US IPA differs from Open English WordNet (/weə(r)/)"
+ ],
+ "welcome-v": [],
+ "win-v": [
+  "sense 1: defining words above A2: race",
+  "sense 2: defining words above A2: prize"
+ ],
+ "work-v": [],
+ "write-v": [],
+ "action-n": [],
+ "activity-n": [],
+ "actor-n": [],
+ "address-n": [],
+ "afternoon-n": [],
+ "age-n": [],
+ "airplane-n": [
+  "US IPA differs from Open English WordNet (/ˈeərˌpleɪ̯n/)",
+  "sense 1: defining words above A2: wings"
+ ],
+ "airport-n": [],
+ "album-n": [],
+ "animal-n": [],
+ "answer-n": [],
+ "apple-n": [
+  "sense 1: defining words above A2: skin"
+ ],
+ "april-n": [
+  "sense 1: defining words above A2: fourth"
+ ],
+ "apron-n": [],
+ "arm-n": [],
+ "art-n": [],
+ "article-n": [
+  "UK IPA differs from Open English WordNet (/ˈɑːtɪkəl/)",
+  "US IPA differs from Open English WordNet (/ˈɑrtɪkəl/)"
+ ],
+ "august-n": [
+  "sense 1: defining words above A2: eighth"
+ ],
+ "aunt-n": [],
+ "autumn-n": [],
+ "baby-n": [],
+ "back-n": [],
+ "bag-n": [],
+ "ball-n": [],
+ "banana-n": [
+  "sense 1: defining words above A2: skin"
+ ],
+ "band-n": [],
+ "bank-n": [],
+ "bar-n": [],
+ "baseball-n": [],
+ "basketball-n": [],
+ "bat-n": [
+  "sense 2: defining words above A2: wings"
+ ],
+ "bath-n": [],
+ "bathroom-n": [],
+ "beach-n": [
+  "sense 1: defining words above A2: sand"
+ ],
+ "bean-n": [],
+ "bear-n": [],
+ "bed-n": [],
+ "bedroom-n": [],
+ "bee-n": [],
+ "beef-n": [],
+ "bell-n": [],
+ "bicycle-n": [],
+ "bike-n": [
+  "sense 2: defining words above A2: motorbike"
+ ],
+ "bird-n": [
+  "sense 1: defining words above A2: wings"
+ ],
+ "birth-n": [],
+ "birthday-n": [
+  "sense 1: defining words above A2: born"
+ ]
+}
