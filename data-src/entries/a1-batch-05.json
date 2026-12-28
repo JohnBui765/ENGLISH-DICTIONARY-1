@@ -1,0 +1,3076 @@
+[
+ {
+  "id": "sixteen-number",
+  "hw": "sixteen",
+  "pos": "number",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˌsɪksˈtiːn",
+   "us": "ˌsɪksˈtiːn"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the number 16",
+    "pat": [
+     "sixteen + plural noun",
+     "sixteen of …"
+    ],
+    "ex": [
+     "Our English class has sixteen students this term.",
+     "The supermarket near us is open sixteen hours a day.",
+     "Sixteen of the players are under twenty-one."
+    ],
+    "col": []
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "16 years old",
+    "pat": [
+     "be sixteen",
+     "at sixteen",
+     "a sixteen-year-old"
+    ],
+    "ex": [
+     "My cousin is sixteen and wants to be a doctor.",
+     "He started working in a café at sixteen.",
+     "The course is open to sixteen-year-olds and above."
+    ],
+    "col": []
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "sixteenth",
+    "pos": "number"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "sixteen or sixty?",
+    "text": "Sixteen has a long 'ee' sound and the stress at the end: six-TEEN. Sixty has the stress at the start: SIX-ty. When someone says a price or a number to you, listen for the long 'ee'."
+   }
+  ],
+  "mistake": {
+   "bad": "She is a sixteen years old girl.",
+   "good": "She is a sixteen-year-old girl.",
+   "why": "before a noun, join the words with - and use year, not years"
+  },
+  "batch": 105,
+  "rev": 2
+ },
+ {
+  "id": "sixty-number",
+  "hw": "sixty",
+  "pos": "number",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈsɪksti",
+   "us": "ˈsɪksti"
+  },
+  "forms": [
+   "sixties"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the number 60",
+    "pat": [
+     "sixty + plural noun",
+     "sixty per cent"
+    ],
+    "ex": [
+     "There are sixty minutes in an hour.",
+     "The bus from Hanoi to Ha Long holds about sixty people.",
+     "Sixty per cent of the town's water comes from the river."
+    ],
+    "col": []
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "60 years old",
+    "pat": [
+     "be sixty",
+     "at sixty"
+    ],
+    "ex": [
+     "My father turns sixty next month.",
+     "She learned to swim at sixty and loves it."
+    ],
+    "col": []
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "in your sixties",
+    "label": "",
+    "en": "between the ages of 60 and 69",
+    "ex": [
+     "Many of the volunteers are in their sixties."
+    ]
+   },
+   {
+    "idiom": "the sixties",
+    "label": "",
+    "en": "the years from 1960 to 1969",
+    "ex": [
+     "This song was very popular in the sixties."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "sixtieth",
+    "pos": "number"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "The meeting lasted sixty minute.",
+   "good": "The meeting lasted sixty minutes.",
+   "why": "after a number bigger than one, the noun is plural"
+  },
+  "batch": 105,
+  "rev": 2
+ },
+ {
+  "id": "so-conj",
+  "hw": "so",
+  "pos": "conjunction",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "səʊ",
+   "us": "soʊ"
+  },
+  "forms": [],
+  "note": "see also so (adverb): so tired, so much",
+  "senses": [
+   {
+    "sp": "result",
+    "gram": [],
+    "en": "used to say what happens because of the thing you have just said",
+    "pat": [
+     "…, so …",
+     "and so …"
+    ],
+    "ex": [
+     "It was raining, so we stayed at home and watched a film.",
+     "The shop was closed, so I bought bread at the market.",
+     "I'd studied hard, so the test felt quite easy."
+    ],
+    "col": [
+     "so we",
+     "so I",
+     "and so"
+    ]
+   },
+   {
+    "sp": "purpose",
+    "gram": [],
+    "en": "used to give the reason why somebody does something, by saying what they want as a result",
+    "pat": [
+     "so (that) …",
+     "so (that) somebody can/could …"
+    ],
+    "ex": [
+     "Speak louder so everyone at the back can hear you.",
+     "I left early so that I wouldn't miss the train.",
+     "She saves a little money every week so she can travel in the summer."
+    ],
+    "col": [
+     "so that",
+     "so (that) you can",
+     "so (that) nobody"
+    ]
+   },
+   {
+    "sp": "starting a question",
+    "gram": [
+     "spoken"
+    ],
+    "en": "used at the start of a sentence to begin talking about something, to ask a question or to check what somebody means",
+    "pat": [
+     "So, …?",
+     "So + statement?"
+    ],
+    "ex": [
+     "So, how was your trip to Da Nang?",
+     "So you're leaving tomorrow morning?",
+     "So, what do you want to do this weekend?"
+    ],
+    "col": [
+     "so, what",
+     "so, how",
+     "so you"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "so what?",
+    "label": "informal",
+    "en": "used in a rude or strong way to say that something does not matter to you",
+    "ex": [
+     "'Everyone else is going.' 'So what? I'm not.'"
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "so or because?",
+    "text": "Because gives the reason; so gives the result. Use one of them, not both, to join two parts of a sentence.",
+    "right": [
+     "I was tired, so I went to bed.",
+     "I went to bed because I was tired."
+    ],
+    "wrong": [
+     "Because I was tired, so I went to bed."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Because the traffic was bad, so I was late.",
+   "good": "The traffic was bad, so I was late.",
+   "why": "don't use because and so together in one sentence"
+  },
+  "batch": 105,
+  "rev": 2
+ },
+ {
+  "id": "some-det",
+  "hw": "some",
+  "pos": "determiner",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "səm, sʌm",
+   "us": "səm, sʌm"
+  },
+  "forms": [],
+  "note": "usually said səm; said sʌm when it means 'not all' or 'a person or thing I don't know'",
+  "senses": [
+   {
+    "sp": "an amount",
+    "gram": [],
+    "en": "used before a noun to talk about a number of people or things, or a part of a food, drink etc., when you do not say exactly how many or how much",
+    "pat": [
+     "some + plural noun",
+     "some + uncountable noun"
+    ],
+    "ex": [
+     "I need to buy some eggs and some milk.",
+     "There are some good restaurants near the station.",
+     "Can you give me some advice about my essay?"
+    ],
+    "col": [
+     "some money",
+     "some time",
+     "some help",
+     "some friends"
+    ]
+   },
+   {
+    "sp": "offers and requests",
+    "gram": [],
+    "en": "used in questions when you offer food, drink etc. or ask for it, and you expect the answer yes",
+    "pat": [
+     "Would you like some …?",
+     "Can I have some …?"
+    ],
+    "ex": [
+     "Would you like some more tea?",
+     "Can I have some water, please?",
+     "Could you lend me some paper for the exam?"
+    ],
+    "col": [
+     "would you like some",
+     "can I have some"
+    ]
+   },
+   {
+    "sp": "not all",
+    "gram": [],
+    "en": "used to talk about part of a group of people or things, but not all of them",
+    "pat": [
+     "some + plural noun …, others/other …"
+    ],
+    "ex": [
+     "Some people love durian, but others can't stand the smell.",
+     "Some shops close on Sundays, but most stay open.",
+     "Some parts of the film were really funny."
+    ],
+    "col": [
+     "some people",
+     "some students",
+     "some parts"
+    ],
+    "opp": [
+     "all"
+    ]
+   },
+   {
+    "sp": "not known",
+    "gram": [],
+    "en": "used with a singular noun to talk about a person or thing when you do not know or do not say which one",
+    "pat": [
+     "some + singular noun",
+     "some … or other"
+    ],
+    "ex": [
+     "Some man from the bank called while you were out.",
+     "She's staying in some hotel near the beach.",
+     "I read about it in some magazine at the dentist's."
+    ],
+    "col": [
+     "some man",
+     "some kind of",
+     "some … or other"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "someone",
+    "pos": "pronoun"
+   },
+   {
+    "w": "somebody",
+    "pos": "pronoun"
+   },
+   {
+    "w": "something",
+    "pos": "pronoun"
+   },
+   {
+    "w": "somewhere",
+    "pos": "adverb"
+   },
+   {
+    "w": "sometimes",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "some or any?",
+    "text": "Use some in positive sentences and in offers and requests. Use any in negative sentences and in most other questions.",
+    "right": [
+     "I've got some ideas.",
+     "Would you like some soup?",
+     "I haven't got any ideas."
+    ],
+    "wrong": [
+     "I haven't got some ideas."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Can I have some informations about the course?",
+   "good": "Can I have some information about the course?",
+   "why": "information cannot be counted, so it has no -s"
+  },
+  "batch": 105,
+  "rev": 2
+ },
+ {
+  "id": "some-pron",
+  "hw": "some",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "sʌm",
+   "us": "sʌm"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "an amount",
+    "gram": [],
+    "en": "a number of people or things, or a part of a food, drink etc., when it is clear what you are talking about",
+    "pat": [
+     "some (+ verb)",
+     "have/want/need some"
+    ],
+    "ex": [
+     "We've run out of rice – can you buy some on your way home?",
+     "If you need pens, there are some in the top drawer.",
+     "This cake is lovely. Do you want some?"
+    ],
+    "col": [
+     "want some",
+     "need some",
+     "have some"
+    ]
+   },
+   {
+    "sp": "part of a group",
+    "gram": [],
+    "en": "part of a group of people or things, but not all of them",
+    "pat": [
+     "some of + the/my/these… + noun",
+     "some of us/you/them"
+    ],
+    "ex": [
+     "Some of my classmates live in the university dormitory.",
+     "I've read some of her books, but not all.",
+     "Some of us are taking the night bus to Hue."
+    ],
+    "col": [
+     "some of them",
+     "some of us",
+     "some of the"
+    ],
+    "opp": [
+     "all",
+     "none"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "some",
+    "pos": "determiner"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "some or some of?",
+    "text": "Use some + noun when you are talking in general: some students. Use some of + the/my/these… + noun, or some of + us/them, when you mean part of a group that you know.",
+    "right": [
+     "Some students walk to school.",
+     "Some of the students in my class walk to school."
+    ],
+    "wrong": [
+     "Some the students in my class walk to school."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Some my friends are coming to the party.",
+   "good": "Some of my friends are coming to the party.",
+   "why": "before my, the, these etc., use some of"
+  },
+  "batch": 105,
+  "rev": 2
+ },
+ {
+  "id": "someone-pron",
+  "hw": "someone",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈsʌmwʌn",
+   "us": "ˈsʌmwʌn"
+  },
+  "forms": [],
+  "note": "someone and somebody mean the same; someone is more usual in writing",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "a person, when you do not know or do not say who it is",
+    "pat": [
+     "someone + singular verb",
+     "someone + adjective",
+     "someone else",
+     "someone to do something",
+     "someone who …"
+    ],
+    "ex": [
+     "Someone has left a bag on the bus.",
+     "I need someone to help me move this table.",
+     "Is there someone else we can ask?",
+     "She's looking for someone who speaks Japanese."
+    ],
+    "col": [
+     "someone else",
+     "someone new",
+     "someone special",
+     "ask someone"
+    ],
+    "syn": [
+     "somebody"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "somebody",
+    "pos": "pronoun"
+   },
+   {
+    "w": "some",
+    "pos": "determiner"
+   },
+   {
+    "w": "something",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "someone or anyone?",
+    "text": "Use someone in positive sentences and in offers and requests. Use anyone in negative sentences and in most other questions.",
+    "right": [
+     "Someone called you.",
+     "I didn't see anyone.",
+     "Did anyone call?"
+    ],
+    "wrong": [
+     "I didn't see someone."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Someone have taken my umbrella.",
+   "good": "Someone has taken my umbrella.",
+   "why": "someone takes a singular verb: has, is, was"
+  },
+  "batch": 105,
+  "rev": 2
+ },
+ {
+  "id": "something-pron",
+  "hw": "something",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈsʌmθɪŋ",
+   "us": "ˈsʌmθɪŋ"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "a thing",
+    "gram": [],
+    "en": "a thing, an idea or an event, when you do not know or do not say what it is",
+    "pat": [
+     "something + singular verb",
+     "something + adjective",
+     "something to do",
+     "something else"
+    ],
+    "ex": [
+     "There's something in my shoe.",
+     "I'd like something cold to drink, please.",
+     "Something strange happened at work today.",
+     "Let's do something else this weekend."
+    ],
+    "col": [
+     "something else",
+     "something new",
+     "something to eat",
+     "say something",
+     "do something"
+    ]
+   },
+   {
+    "sp": "not exact",
+    "gram": [
+     "spoken"
+    ],
+    "en": "used when you do not remember the right word, number or name, or when you are not sure about it",
+    "pat": [
+     "… or something",
+     "number + something"
+    ],
+    "ex": [
+     "His name is Tuan or something like that.",
+     "She must be thirty-something now.",
+     "Let's meet for a coffee or something after class."
+    ],
+    "col": [
+     "or something",
+     "or something like that"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "something like",
+    "label": "",
+    "en": "about; a little more or a little less than",
+    "ex": [
+     "The new bridge cost something like ten million dollars."
+    ]
+   },
+   {
+    "idiom": "be something",
+    "label": "informal",
+    "en": "used to say that a small thing is still good or useful",
+    "ex": [
+     "It's only a small pay rise, but it's something."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "some",
+    "pos": "determiner"
+   },
+   {
+    "w": "someone",
+    "pos": "pronoun"
+   },
+   {
+    "w": "somebody",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "something + adjective",
+    "text": "Put the adjective after something, not before it. You can then add to + verb.",
+    "right": [
+     "something interesting",
+     "something hot to eat"
+    ],
+    "wrong": [
+     "interesting something",
+     "hot something to eat"
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I want to read interesting something.",
+   "good": "I want to read something interesting.",
+   "why": "the adjective comes after something"
+  },
+  "batch": 105,
+  "rev": 2
+ },
+ {
+  "id": "ten-number",
+  "hw": "ten",
+  "pos": "number",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ten",
+   "us": "ten"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the number 10",
+    "pat": [
+     "ten + plural noun",
+     "ten of …"
+    ],
+    "ex": [
+     "I usually work ten hours a day.",
+     "Ten of us shared a minibus to the airport.",
+     "The school is about ten kilometres from my house."
+    ],
+    "col": []
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "10 years old, or 10 o'clock",
+    "pat": [
+     "be ten",
+     "at ten"
+    ],
+    "ex": [
+     "My daughter is ten and loves reading.",
+     "The museum doesn't open until ten."
+    ],
+    "col": []
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "tens of …",
+    "label": "",
+    "en": "a very large number of",
+    "ex": [
+     "Tens of thousands of people watched the fireworks at Tet."
+    ]
+   },
+   {
+    "idiom": "ten to one",
+    "label": "informal",
+    "en": "used to say that something is very likely",
+    "ex": [
+     "Ten to one he'll forget his keys again."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "tenth",
+    "pos": "number"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "The station is ten minutes walk from here.",
+   "good": "The station is a ten-minute walk from here.",
+   "why": "before a noun, say a ten-minute walk, with - and minute (no -s)"
+  },
+  "batch": 105,
+  "rev": 2
+ },
+ {
+  "id": "than-conj",
+  "hw": "than",
+  "pos": "conjunction",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ðən, ðæn",
+   "us": "ðən, ðæn"
+  },
+  "forms": [],
+  "note": "see also than (preposition): taller than me",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used after words like bigger, better or more to join the two things, people or times that you are comparing",
+    "pat": [
+     "comparative + than + clause",
+     "more/less … than …"
+    ],
+    "ex": [
+     "The exam was easier than I expected.",
+     "She speaks English better than she writes it.",
+     "The city is much busier than it was ten years ago.",
+     "It cost more than we could pay."
+    ],
+    "col": [
+     "better than",
+     "more than",
+     "easier than I thought",
+     "than ever"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "rather than",
+    "label": "",
+    "en": "instead of",
+    "ex": [
+     "Let's walk rather than take a taxi."
+    ]
+   },
+   {
+    "idiom": "other than",
+    "label": "",
+    "en": "except",
+    "ex": [
+     "Other than a small cut, he wasn't hurt."
+    ]
+   },
+   {
+    "idiom": "no sooner … than …",
+    "label": "formal",
+    "en": "used to say that one thing happens just after another",
+    "ex": [
+     "No sooner had we sat down than the lights went out."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "than or then?",
+    "text": "Than is used to compare: bigger than, more than. Then means 'at that time' or 'next': We had lunch, then we went for a walk."
+   }
+  ],
+  "mistake": {
+   "bad": "The film was better that I expected.",
+   "good": "The film was better than I expected.",
+   "why": "after better, more, easier etc., use than"
+  },
+  "batch": 105,
+  "rev": 2
+ },
+ {
+  "id": "than-prep",
+  "hw": "than",
+  "pos": "preposition",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ðən, ðæn",
+   "us": "ðən, ðæn"
+  },
+  "forms": [],
+  "note": "in everyday speech, use me, him, her etc. after than; I/he/she + verb is more formal: taller than me / taller than I am",
+  "senses": [
+   {
+    "sp": "comparing",
+    "gram": [],
+    "en": "used after words like older, faster or more, before a noun or a word like me or him, to show who or what you are comparing with",
+    "pat": [
+     "comparative + than + noun/pronoun"
+    ],
+    "ex": [
+     "My brother is two years older than me.",
+     "Trains are often faster than planes on short trips.",
+     "Nobody works harder than Linh."
+    ],
+    "col": [
+     "older than",
+     "better than",
+     "faster than",
+     "harder than"
+    ]
+   },
+   {
+    "sp": "with numbers",
+    "gram": [],
+    "en": "used after more, less or fewer with a number, a price or a time",
+    "pat": [
+     "more/less/fewer than + number"
+    ],
+    "ex": [
+     "More than fifty people came to the meeting.",
+     "The flight costs less than two million dong.",
+     "We waited for more than an hour."
+    ],
+    "col": [
+     "more than",
+     "less than",
+     "fewer than"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "than me or than I am?",
+    "text": "Both are correct. Than me is usual in speech. Than I am is a little more formal. Than I alone sounds very formal.",
+    "right": [
+     "She's taller than me.",
+     "She's taller than I am."
+    ],
+    "wrong": [
+     "She's more taller than me."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "My phone is cheaper then yours.",
+   "good": "My phone is cheaper than yours.",
+   "why": "use than, not then, to compare"
+  },
+  "batch": 105,
+  "rev": 2
+ },
+ {
+  "id": "that-conj",
+  "hw": "that",
+  "pos": "conjunction",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ðət, ðæt",
+   "us": "ðət, ðæt"
+  },
+  "forms": [],
+  "note": "in speech and informal writing, that is often left out: I think (that) you're right",
+  "senses": [
+   {
+    "sp": "after verbs",
+    "gram": [],
+    "en": "used after verbs such as say, think, know or hope to start the part of the sentence telling you what somebody says, thinks or knows",
+    "pat": [
+     "say/think/know/hope (that) …",
+     "tell somebody (that) …"
+    ],
+    "ex": [
+     "She said that she'd be a little late.",
+     "I think that you're right.",
+     "Did you know that Hoi An is a World Heritage site?",
+     "He told me that he'd lost his job."
+    ],
+    "col": [
+     "say that",
+     "think that",
+     "know that",
+     "hope that",
+     "tell somebody that"
+    ]
+   },
+   {
+    "sp": "after adjectives",
+    "gram": [],
+    "en": "used after adjectives such as sure, happy or sorry to start the part of the sentence giving the reason or the feeling",
+    "pat": [
+     "be sure/glad/sorry (that) …",
+     "It's + adjective + that …"
+    ],
+    "ex": [
+     "I'm sure that we've met before.",
+     "We're so glad that you could come.",
+     "It's a pity that the weather was bad."
+    ],
+    "col": [
+     "sure that",
+     "glad that",
+     "sorry that",
+     "it's a pity that"
+    ]
+   },
+   {
+    "sp": "result",
+    "gram": [],
+    "en": "used after so or such to show the result of something",
+    "pat": [
+     "so + adjective/adverb + that …",
+     "such (a) + noun + that …"
+    ],
+    "ex": [
+     "It was so hot that we stayed inside all afternoon.",
+     "The book was such fun that I finished it in a day.",
+     "He spoke so quickly that nobody understood him."
+    ],
+    "col": [
+     "so … that",
+     "such … that"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "leaving out that",
+    "text": "After common verbs like say, think and know, you can leave out that, especially in speech. In formal writing, it is more usual to keep it.",
+    "right": [
+     "I knew she was tired.",
+     "I knew that she was tired."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "He said me that he was busy.",
+   "good": "He told me that he was busy.",
+   "why": "say something; tell somebody something"
+  },
+  "batch": 105,
+  "rev": 2
+ },
+ {
+  "id": "that-det",
+  "hw": "that",
+  "pos": "determiner",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ðæt",
+   "us": "ðæt"
+  },
+  "forms": [
+   "those"
+  ],
+  "note": "plural: those",
+  "senses": [
+   {
+    "sp": "not near",
+    "gram": [],
+    "en": "used before a noun to talk about a person or thing which is not near you, or not near the person you are talking to",
+    "pat": [
+     "that + singular noun",
+     "that + uncountable noun",
+     "that … over there"
+    ],
+    "ex": [
+     "Who's that girl over there?",
+     "Can you pass me that box on the shelf?",
+     "That coffee smells really good."
+    ],
+    "col": [
+     "that one",
+     "that man",
+     "that house",
+     "that … over there"
+    ],
+    "opp": [
+     "this"
+    ]
+   },
+   {
+    "sp": "already known",
+    "gram": [],
+    "en": "used to talk about a person or thing which you have already talked about, or which both people know",
+    "pat": [
+     "that + noun"
+    ],
+    "ex": [
+     "Do you remember that hotel in Da Nang?",
+     "That idea of yours was great.",
+     "I can't stop thinking about that film."
+    ],
+    "col": [
+     "that idea",
+     "that problem",
+     "that time"
+    ]
+   },
+   {
+    "sp": "past time",
+    "gram": [],
+    "en": "used to talk about a time in the past",
+    "pat": [
+     "that + day/week/year…",
+     "at that time"
+    ],
+    "ex": [
+     "I was very busy that week.",
+     "We didn't have phones at that time.",
+     "That evening, the whole family ate together."
+    ],
+    "col": [
+     "that day",
+     "that night",
+     "that year",
+     "at that time"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "those",
+    "pos": "determiner"
+   },
+   {
+    "w": "this",
+    "pos": "determiner"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "this or that?",
+    "text": "Use this for a person or thing near you, and that for one further away. With time, this is for now or soon (this week) and that is for the past (that week). The plurals are these and those."
+   }
+  ],
+  "mistake": {
+   "bad": "Can you pass me that cups?",
+   "good": "Can you pass me those cups?",
+   "why": "use those, not that, with a plural noun"
+  },
+  "batch": 105,
+  "rev": 2
+ },
+ {
+  "id": "that-pron",
+  "hw": "that",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ðæt, ðət",
+   "us": "ðæt, ðət"
+  },
+  "forms": [],
+  "note": "said ðæt in the first two senses; usually ðət in the third (the phone that I bought)",
+  "senses": [
+   {
+    "sp": "thing not near",
+    "gram": [],
+    "en": "used to talk about a person or thing which is not near you, or to ask or say who somebody is",
+    "pat": [
+     "that + verb",
+     "Is that …?",
+     "Who's that?",
+     "What's that?"
+    ],
+    "ex": [
+     "What's that on the floor?",
+     "Who's that in the photo with you?",
+     "Is that your car outside?"
+    ],
+    "col": [
+     "what's that",
+     "who's that",
+     "is that"
+    ],
+    "opp": [
+     "this"
+    ]
+   },
+   {
+    "sp": "what was said",
+    "gram": [],
+    "en": "used to talk about what somebody has just said or done",
+    "pat": [
+     "That's + adjective/noun",
+     "That's why/what/how …"
+    ],
+    "ex": [
+     "'I passed my driving test!' 'That's great news!'",
+     "That's why I moved to the city.",
+     "Thanks, that's very kind of you."
+    ],
+    "col": [
+     "that's right",
+     "that's true",
+     "that's why",
+     "that's a good idea"
+    ]
+   },
+   {
+    "sp": "which/who",
+    "gram": [],
+    "en": "used instead of which or who, to start the part of a sentence telling you which person or thing you mean",
+    "pat": [
+     "noun + that + verb",
+     "noun + that + subject + verb"
+    ],
+    "ex": [
+     "The phone that I bought last week has stopped working.",
+     "Is this the bus that goes to the airport?",
+     "She's the teacher that helped me most."
+    ],
+    "col": [
+     "the one that",
+     "something that",
+     "the only … that"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "that's it",
+    "label": "spoken",
+    "en": "used to say that something is finished or that something is correct",
+    "ex": [
+     "That's it – the last box is in the car.",
+     "Turn the key to the left. Yes, that's it."
+    ]
+   },
+   {
+    "idiom": "that's all",
+    "label": "spoken",
+    "en": "used to say that there is nothing more",
+    "ex": [
+     "I just wanted to say thank you, that's all."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "those",
+    "pos": "pronoun"
+   },
+   {
+    "w": "this",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "that, who or which?",
+    "text": "To say which person you mean, use who or that. To say which thing you mean, use which or that. That is the most common in speech. After a comma, use who or which, not that.",
+    "right": [
+     "the man who/that helped me",
+     "the book which/that I read",
+     "My sister, who lives in Hue, is a nurse."
+    ],
+    "wrong": [
+     "My sister, that lives in Hue, is a nurse."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "This is the man which helped me.",
+   "good": "This is the man who helped me.",
+   "why": "use who or that for people, not which"
+  },
+  "batch": 105,
+  "rev": 2
+ },
+ {
+  "id": "the-det",
+  "hw": "the",
+  "pos": "determiner",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ðə, ði, ðiː",
+   "us": "ðə, ði, ðiː"
+  },
+  "forms": [],
+  "note": "said ðə before a consonant sound (the book), ði before a vowel sound (the apple), and ðiː when you say it strongly",
+  "senses": [
+   {
+    "sp": "known one",
+    "gram": [],
+    "en": "used before a noun when your listener knows which one you mean, because it is clear or because you have talked about it before",
+    "pat": [
+     "the + noun",
+     "a … the …"
+    ],
+    "ex": [
+     "Can you close the door, please?",
+     "I bought a shirt and a jacket. The jacket was half price.",
+     "Where are the keys? I left them on the table.",
+     "How was the party last night?"
+    ],
+    "col": [
+     "the door",
+     "the end",
+     "the rest",
+     "the same"
+    ]
+   },
+   {
+    "sp": "only one",
+    "gram": [],
+    "en": "used before a noun when only one of it exists, or when there is only one in a place you are talking about",
+    "pat": [
+     "the + noun"
+    ],
+    "ex": [
+     "The sun was very strong at the beach.",
+     "I read the news on the internet every morning.",
+     "Excuse me, where's the station?"
+    ],
+    "col": [
+     "the sun",
+     "the moon",
+     "the internet",
+     "the world",
+     "the government"
+    ]
+   },
+   {
+    "sp": "best, first",
+    "gram": [],
+    "en": "used before words like best, most, first or last",
+    "pat": [
+     "the + superlative",
+     "the first/second/last …"
+    ],
+    "ex": [
+     "This is the best pho in the city.",
+     "Mount Fansipan is the highest mountain in Vietnam.",
+     "We live on the third floor."
+    ],
+    "col": [
+     "the best",
+     "the most",
+     "the first",
+     "the last",
+     "the only"
+    ]
+   },
+   {
+    "sp": "names",
+    "gram": [],
+    "en": "used before names of rivers, seas, groups of islands, groups of mountains and some countries",
+    "pat": [
+     "the + name"
+    ],
+    "ex": [
+     "The Mekong flows through six countries.",
+     "My uncle lives in the United States.",
+     "Have you ever swum in the Pacific?"
+    ],
+    "col": [
+     "the Mekong",
+     "the UK",
+     "the Netherlands",
+     "the Alps"
+    ]
+   },
+   {
+    "sp": "time",
+    "gram": [],
+    "en": "used with morning, afternoon and evening, with groups of ten years, and with dates",
+    "pat": [
+     "in the morning/afternoon/evening",
+     "the + 1990s",
+     "the + number + of + month"
+    ],
+    "ex": [
+     "I always study in the morning.",
+     "My parents grew up in the 1980s.",
+     "The concert is on the fifth of May."
+    ],
+    "col": [
+     "in the morning",
+     "in the evening",
+     "the weekend",
+     "the 1990s"
+    ]
+   },
+   {
+    "sp": "groups and kinds",
+    "gram": [],
+    "en": "used before an adjective to mean all people of one kind, or before a singular noun to talk about every animal, plant or machine of one kind",
+    "pat": [
+     "the + adjective",
+     "the + singular noun"
+    ],
+    "ex": [
+     "The government is building more homes for the poor.",
+     "The tiger is now in danger in many countries.",
+     "Who invented the telephone?"
+    ],
+    "col": [
+     "the young",
+     "the old",
+     "the rich",
+     "the poor"
+    ]
+   },
+   {
+    "sp": "instruments",
+    "gram": [],
+    "en": "used before names of musical instruments when you talk about playing them",
+    "pat": [
+     "play the + instrument"
+    ],
+    "ex": [
+     "My son is learning to play the piano.",
+     "She plays the guitar in a small band."
+    ],
+    "col": [
+     "play the piano",
+     "play the guitar",
+     "play the violin"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "the more …, the more …",
+    "label": "",
+    "en": "used to say that when one thing grows or changes, another thing grows or changes too",
+    "ex": [
+     "The more you practise, the easier it gets."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "a/an or the?",
+    "text": "Use a or an when you talk about a thing for the first time, or about any one of many. Use the when the listener knows which one you mean. Use no article with plural or uncountable nouns when you talk about things in general.",
+    "right": [
+     "I saw a dog. The dog was very big.",
+     "I love music.",
+     "Cats sleep a lot."
+    ],
+    "wrong": [
+     "I love the music.",
+     "The cats sleep a lot."
+    ]
+   },
+   {
+    "type": "grammar",
+    "title": "places with and without the",
+    "text": "Say go to school, go to work, go to bed, be in hospital (BrE) when you mean the usual reason for being there. Use the for the building itself: I went to the school to meet the teacher.",
+    "right": [
+     "My son goes to school by bike.",
+     "I went to the school to pick him up."
+    ],
+    "wrong": [
+     "My son goes to the school by bike every day."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "The life in a big city is very busy.",
+   "good": "Life in a big city is very busy.",
+   "why": "don't use the with an uncountable noun when you talk about it in general"
+  },
+  "batch": 105,
+  "rev": 2
+ },
+ {
+  "id": "their-det",
+  "hw": "their",
+  "pos": "determiner",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ðeə",
+   "us": "ðer"
+  },
+  "forms": [],
+  "note": "see also theirs and they",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used to show that something belongs to, or has to do with, people, animals or things that have already been talked about",
+    "pat": [
+     "their + noun",
+     "their own + noun"
+    ],
+    "ex": [
+     "My grandparents sold their house and moved to Da Lat.",
+     "The students handed in their homework on time.",
+     "Birds were building their nests in the roof.",
+     "The twins each have their own room now."
+    ],
+    "col": [
+     "their own",
+     "their family",
+     "their children",
+     "their home"
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used instead of his or her when you do not know or do not say if the person is a man or a woman",
+    "pat": [
+     "everyone/someone/anybody… + their + noun",
+     "a person … their …"
+    ],
+    "ex": [
+     "Everyone should bring their own lunch on the trip.",
+     "If a customer loses their ticket, they must pay again.",
+     "Somebody has left their coat on the chair."
+    ],
+    "col": [
+     "their own",
+     "their name"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "they",
+    "pos": "pronoun"
+   },
+   {
+    "w": "them",
+    "pos": "pronoun"
+   },
+   {
+    "w": "theirs",
+    "pos": "pronoun"
+   },
+   {
+    "w": "themselves",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "their, there or they're?",
+    "text": "These sound the same. Their shows that something belongs to them (their car). There is for a place or with be (over there; There is a park). They're is the short form of they are (They're late)."
+   }
+  ],
+  "mistake": {
+   "bad": "There house is near the river.",
+   "good": "Their house is near the river.",
+   "why": "use their to show that something belongs to them"
+  },
+  "batch": 105,
+  "rev": 2
+ },
+ {
+  "id": "them-pron",
+  "hw": "them",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ðəm, ðem",
+   "us": "ðəm, ðem"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used after a verb or after a word like with, for or to, to mean people, animals or things that have already been talked about",
+    "pat": [
+     "verb + them",
+     "preposition + them",
+     "both/all/some of them"
+    ],
+    "ex": [
+     "I called my parents and told them the good news.",
+     "Where are my glasses? I can't find them anywhere.",
+     "We've got two cats and I feed them every morning.",
+     "Some of them work at the hospital."
+    ],
+    "col": [
+     "all of them",
+     "both of them",
+     "some of them",
+     "tell them",
+     "give them"
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used instead of him or her when you do not know or do not say if the person is a man or a woman",
+    "pat": [
+     "somebody/anyone… + them"
+    ],
+    "ex": [
+     "If anyone calls, tell them I'll be back at three.",
+     "A customer phoned while you were out, so I asked them to call back later."
+    ],
+    "col": [
+     "tell them",
+     "ask them"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "they",
+    "pos": "pronoun"
+   },
+   {
+    "w": "their",
+    "pos": "determiner"
+   },
+   {
+    "w": "themselves",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "they or them?",
+    "text": "Use they before a verb, as the subject: They live in Hanoi. Use them after a verb or a preposition: I visited them. I went with them.",
+    "right": [
+     "They invited us.",
+     "We invited them."
+    ],
+    "wrong": [
+     "We invited they."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I met they at the station.",
+   "good": "I met them at the station.",
+   "why": "after a verb, use them, not they"
+  },
+  "batch": 105,
+  "rev": 2
+ },
+ {
+  "id": "these-det",
+  "hw": "these",
+  "pos": "determiner",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ðiːz",
+   "us": "ðiːz"
+  },
+  "forms": [],
+  "note": "plural of this",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used before a plural noun to talk about people or things that are near you",
+    "pat": [
+     "these + plural noun",
+     "these … here"
+    ],
+    "ex": [
+     "These shoes are too small for me.",
+     "Are these seats free?",
+     "Try these noodles – they're delicious."
+    ],
+    "col": [
+     "these ones",
+     "these seats",
+     "these two"
+    ],
+    "opp": [
+     "those"
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used before a plural noun to talk about people or things that you have just talked about or are going to talk about",
+    "pat": [
+     "these + plural noun"
+    ],
+    "ex": [
+     "These problems won't go away by themselves.",
+     "You'll need these three things: a pen, a ruler and a calculator.",
+     "I hope these changes will help the students."
+    ],
+    "col": [
+     "these problems",
+     "these changes",
+     "these questions"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "these days",
+    "label": "",
+    "en": "now, compared with the past",
+    "ex": [
+     "Everybody pays by phone these days."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "this",
+    "pos": "determiner"
+   },
+   {
+    "w": "those",
+    "pos": "determiner"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "this, these, that, those",
+    "text": "Near you: this + singular noun, these + plural noun. Further away: that + singular noun, those + plural noun.",
+    "right": [
+     "this book, these books",
+     "that car, those cars"
+    ],
+    "wrong": [
+     "this books",
+     "these book"
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "This trousers are too long.",
+   "good": "These trousers are too long.",
+   "why": "trousers is plural, so use these"
+  },
+  "batch": 105,
+  "rev": 2
+ },
+ {
+  "id": "these-pron",
+  "hw": "these",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ðiːz",
+   "us": "ðiːz"
+  },
+  "forms": [],
+  "note": "plural of this",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used to talk about people or things that are near you, or to introduce people",
+    "pat": [
+     "These are …",
+     "Are these …?"
+    ],
+    "ex": [
+     "These are my children, Nam and Mai.",
+     "Are these yours, or are they Linh's?",
+     "These are much cheaper than the ones online."
+    ],
+    "col": [
+     "these are",
+     "are these"
+    ],
+    "opp": [
+     "those"
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used to talk about things that you have just talked about or are going to talk about",
+    "pat": [
+     "These are …",
+     "these + verb"
+    ],
+    "ex": [
+     "These are the main reasons for the traffic jams.",
+     "Fresh fruit, cheap street food and the sea – these are the things I miss most."
+    ],
+    "col": [
+     "these are the reasons"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "this",
+    "pos": "pronoun"
+   },
+   {
+    "w": "those",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "These is my friends from university.",
+   "good": "These are my friends from university.",
+   "why": "these takes a plural verb: are, were"
+  },
+  "batch": 105,
+  "rev": 2
+ },
+ {
+  "id": "they-pron",
+  "hw": "they",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ðeɪ",
+   "us": "ðeɪ"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "people or things",
+    "gram": [],
+    "en": "used as the subject of a verb, to mean people, animals or things that have already been talked about",
+    "pat": [
+     "they + verb"
+    ],
+    "ex": [
+     "My parents are retired. They live in a village near Hue.",
+     "I love these trainers – they're so comfortable.",
+     "Where are the children? Are they still asleep?"
+    ],
+    "col": [
+     "they say",
+     "they live",
+     "they're"
+    ]
+   },
+   {
+    "sp": "one person",
+    "gram": [],
+    "en": "used instead of he or she when you do not know or do not say if the person is a man or a woman",
+    "pat": [
+     "somebody/everyone/a person… + they"
+    ],
+    "ex": [
+     "Someone called, but they didn't leave a message.",
+     "If a student is late, they must sign in at the office.",
+     "Ask anyone and they'll tell you the same thing."
+    ],
+    "col": [
+     "if anyone …, they",
+     "someone …, they"
+    ]
+   },
+   {
+    "sp": "people in general",
+    "gram": [
+     "informal"
+    ],
+    "en": "used to talk about most people, or about people in power such as the government or a company",
+    "pat": [
+     "they say (that) …",
+     "they + verb"
+    ],
+    "ex": [
+     "They say it's going to rain all week.",
+     "They're building a new metro line in the city centre.",
+     "They've put up the price of petrol again."
+    ],
+    "col": [
+     "they say",
+     "they're building"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "them",
+    "pos": "pronoun"
+   },
+   {
+    "w": "their",
+    "pos": "determiner"
+   },
+   {
+    "w": "theirs",
+    "pos": "pronoun"
+   },
+   {
+    "w": "themselves",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "they're, their or there?",
+    "text": "They're is the short form of they are (They're tired). Their shows that something belongs to them (their bags). There is for a place or with be (There's a bank on the corner)."
+   }
+  ],
+  "mistake": {
+   "bad": "My parents they live in Hue.",
+   "good": "My parents live in Hue.",
+   "why": "don't use they after a noun that is already the subject"
+  },
+  "batch": 105,
+  "rev": 2
+ },
+ {
+  "id": "thirteen-number",
+  "hw": "thirteen",
+  "pos": "number",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˌθɜːˈtiːn",
+   "us": "ˌθɜːrˈtiːn"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the number 13",
+    "pat": [
+     "thirteen + plural noun",
+     "thirteen of …"
+    ],
+    "ex": [
+     "There are thirteen girls and twelve boys in the class.",
+     "The hotel has thirteen floors.",
+     "Thirteen of the runners finished in under three hours."
+    ],
+    "col": []
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "13 years old",
+    "pat": [
+     "be thirteen",
+     "at thirteen"
+    ],
+    "ex": [
+     "My nephew is thirteen and plays football every day.",
+     "She moved to Ho Chi Minh City at thirteen."
+    ],
+    "col": []
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "thirteenth",
+    "pos": "number"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "thirteen or thirty?",
+    "text": "Thirteen has a long 'ee' sound and the stress at the end: thir-TEEN. Thirty has the stress at the start: THIR-ty. Listen for the long 'ee' when someone says a price or a time."
+   }
+  ],
+  "mistake": {
+   "bad": "My birthday is on the thirteen of June.",
+   "good": "My birthday is on the thirteenth of June.",
+   "why": "for dates, use thirteenth, not thirteen"
+  },
+  "batch": 105,
+  "rev": 2
+ },
+ {
+  "id": "thirty-number",
+  "hw": "thirty",
+  "pos": "number",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈθɜːti",
+   "us": "ˈθɜːrti"
+  },
+  "forms": [
+   "thirties"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "number",
+    "gram": [],
+    "en": "the number 30",
+    "pat": [
+     "thirty + plural noun",
+     "thirty per cent"
+    ],
+    "ex": [
+     "It's about thirty degrees in Hanoi today.",
+     "The course lasts thirty weeks.",
+     "Thirty per cent of the workers use public transport."
+    ],
+    "col": []
+   },
+   {
+    "sp": "age",
+    "gram": [],
+    "en": "30 years old",
+    "pat": [
+     "be thirty",
+     "at thirty"
+    ],
+    "ex": [
+     "My sister turned thirty last week.",
+     "He opened his own restaurant at thirty."
+    ],
+    "col": []
+   },
+   {
+    "sp": "time",
+    "gram": [],
+    "en": "used in times to mean 30 minutes after the hour",
+    "pat": [
+     "hour + thirty"
+    ],
+    "ex": [
+     "The film starts at seven thirty.",
+     "My first class is at eight thirty."
+    ],
+    "col": [
+     "seven thirty",
+     "eight thirty"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "in your thirties",
+    "label": "",
+    "en": "between the ages of 30 and 39",
+    "ex": [
+     "Most of the people in my office are in their thirties."
+    ]
+   },
+   {
+    "idiom": "the thirties",
+    "label": "",
+    "en": "the years from 1930 to 1939",
+    "ex": [
+     "This building dates from the thirties."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "thirtieth",
+    "pos": "number"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "Thirty percents of the students live nearby.",
+   "good": "Thirty per cent of the students live nearby.",
+   "why": "per cent has no -s; it is often written percent in American English"
+  },
+  "batch": 105,
+  "rev": 2
+ },
+ {
+  "id": "this-det",
+  "hw": "this",
+  "pos": "determiner",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ðɪs",
+   "us": "ðɪs"
+  },
+  "forms": [
+   "these"
+  ],
+  "note": "plural: these",
+  "senses": [
+   {
+    "sp": "near",
+    "gram": [],
+    "en": "used before a noun to talk about a person or thing which is near you",
+    "pat": [
+     "this + singular noun",
+     "this + uncountable noun",
+     "this … here"
+    ],
+    "ex": [
+     "This bag is really heavy.",
+     "Is this seat taken?",
+     "This coffee is too sweet for me."
+    ],
+    "col": [
+     "this one",
+     "this way",
+     "this place"
+    ],
+    "opp": [
+     "that"
+    ]
+   },
+   {
+    "sp": "now or soon",
+    "gram": [],
+    "en": "used with words for time to mean the present one, or the next one",
+    "pat": [
+     "this + morning/week/year…",
+     "this + day of the week"
+    ],
+    "ex": [
+     "I'm very busy this week.",
+     "What are you doing this Saturday?",
+     "It's been really hot this summer."
+    ],
+    "col": [
+     "this morning",
+     "this evening",
+     "this week",
+     "this year",
+     "this time"
+    ]
+   },
+   {
+    "sp": "just said",
+    "gram": [],
+    "en": "used to talk about a person or thing which you have just talked about or are going to talk about",
+    "pat": [
+     "this + noun"
+    ],
+    "ex": [
+     "This problem is not new.",
+     "I'll never forget this trip.",
+     "Listen to this story – you won't believe it."
+    ],
+    "col": [
+     "this problem",
+     "this question",
+     "this idea"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "these",
+    "pos": "determiner"
+   },
+   {
+    "w": "that",
+    "pos": "determiner"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "this morning, not in this morning",
+    "text": "Don't use in, on or at before this + a time word.",
+    "right": [
+     "I'll call you this afternoon.",
+     "See you this Friday."
+    ],
+    "wrong": [
+     "I'll call you in this afternoon.",
+     "See you on this Friday."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I'll see you in this Friday.",
+   "good": "I'll see you this Friday.",
+   "why": "no preposition before this + a time word"
+  },
+  "batch": 105,
+  "rev": 2
+ },
+ {
+  "id": "this-pron",
+  "hw": "this",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ðɪs",
+   "us": "ðɪs"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "near",
+    "gram": [],
+    "en": "used to talk about a person or thing which is near you",
+    "pat": [
+     "This is …",
+     "What's this?",
+     "Is this …?"
+    ],
+    "ex": [
+     "This is my favourite book.",
+     "What's this? It looks like a key.",
+     "Is this the way to the station?"
+    ],
+    "col": [
+     "what's this",
+     "is this"
+    ],
+    "opp": [
+     "that"
+    ]
+   },
+   {
+    "sp": "introducing",
+    "gram": [],
+    "en": "used to say who a person is when you introduce them, or who you are on the phone",
+    "pat": [
+     "This is + name/person",
+     "Hello, this is …"
+    ],
+    "ex": [
+     "Mum, this is my friend Mai.",
+     "Hello, this is Minh from the travel office.",
+     "This is my colleague, Mr Long."
+    ],
+    "col": [
+     "this is",
+     "this is my"
+    ]
+   },
+   {
+    "sp": "idea or event",
+    "gram": [],
+    "en": "used to talk about an event or idea which has just happened or been said, or which you are going to say",
+    "pat": [
+     "This is + wh-…",
+     "Listen to this",
+     "Look at this"
+    ],
+    "ex": [
+     "This is what I wanted to tell you.",
+     "Listen to this: the concert is free!",
+     "This is why I love living by the sea."
+    ],
+    "col": [
+     "this is what",
+     "this is why",
+     "listen to this",
+     "look at this"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "this and that",
+    "label": "informal",
+    "en": "different things that are not important",
+    "ex": [
+     "'What did you talk about?' 'Oh, this and that.'"
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "these",
+    "pos": "pronoun"
+   },
+   {
+    "w": "that",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "Mum, she is my friend Mai.",
+   "good": "Mum, this is my friend Mai.",
+   "why": "use this is when you introduce somebody"
+  },
+  "batch": 105,
+  "rev": 2
+ },
+ {
+  "id": "those-det",
+  "hw": "those",
+  "pos": "determiner",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ðəʊz",
+   "us": "ðoʊz"
+  },
+  "forms": [],
+  "note": "plural of that",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used before a plural noun to talk about people or things which are not near you",
+    "pat": [
+     "those + plural noun",
+     "those … over there"
+    ],
+    "ex": [
+     "Can you see those mountains in the distance?",
+     "Who are those people outside the gate?",
+     "Those apples look better than these."
+    ],
+    "col": [
+     "those ones",
+     "those people",
+     "those … over there"
+    ],
+    "opp": [
+     "these"
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used before a plural noun to talk about people or things which you have already talked about or which both people know, or about a time in the past",
+    "pat": [
+     "those + plural noun",
+     "in those days"
+    ],
+    "ex": [
+     "Do you still have those photos from our trip to Hoi An?",
+     "Those first years in Hanoi were the happiest of my life.",
+     "Those shoes you bought last week – are they comfortable?"
+    ],
+    "col": [
+     "those days",
+     "those photos",
+     "those times"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "in those days",
+    "label": "",
+    "en": "at a time in the past",
+    "ex": [
+     "In those days, very few families had a car."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "that",
+    "pos": "determiner"
+   },
+   {
+    "w": "these",
+    "pos": "determiner"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "Look at that birds on the roof!",
+   "good": "Look at those birds on the roof!",
+   "why": "use those, not that, with a plural noun"
+  },
+  "batch": 105,
+  "rev": 2
+ },
+ {
+  "id": "those-pron",
+  "hw": "those",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ðəʊz",
+   "us": "ðoʊz"
+  },
+  "forms": [],
+  "note": "plural of that",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used to talk about people or things which are not near you, or which you have already talked about",
+    "pat": [
+     "Those are …",
+     "Are those …?"
+    ],
+    "ex": [
+     "Those are my cousins from Can Tho.",
+     "Are those your keys on the table?",
+     "These biscuits are nice, but those were even better."
+    ],
+    "col": [
+     "those are",
+     "are those"
+    ],
+    "opp": [
+     "these"
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used to mean 'the people who …' or 'the ones with …'",
+    "pat": [
+     "those who …",
+     "those + -ing/-ed…",
+     "those of you who …"
+    ],
+    "ex": [
+     "Those who finish early can leave the room.",
+     "Those of you who want tea, please raise your hand.",
+     "The prize goes to those with the highest scores."
+    ],
+    "col": [
+     "those who",
+     "those of you",
+     "those with"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "that",
+    "pos": "pronoun"
+   },
+   {
+    "w": "these",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "Those who wants a ticket should come early.",
+   "good": "Those who want a ticket should come early.",
+   "why": "those is plural, so the verb after who is plural too"
+  },
+  "batch": 105,
+  "rev": 2
+ },
+ {
+  "id": "three-number",
+  "hw": "three",
+  "pos": "number",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "θriː",
+   "us": "θriː"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the number 3",
+    "pat": [
+     "three + plural noun",
+     "three of …"
+    ],
+    "ex": [
+     "We stayed in Da Nang for three nights.",
+     "Three of my friends are studying in Australia.",
+     "The recipe needs three eggs and a cup of flour."
+    ],
+    "col": []
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "3 years old, or 3 o'clock",
+    "pat": [
+     "be three",
+     "at three"
+    ],
+    "ex": [
+     "Their little boy is only three.",
+     "The meeting finished at three."
+    ],
+    "col": []
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "two's company, three's a crowd",
+    "label": "",
+    "en": "used to say that two people, especially a couple, want to be alone and do not want a third person with them",
+    "ex": [
+     "I won't come to the cinema with you two – two's company, three's a crowd."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "third",
+    "pos": "number"
+   },
+   {
+    "w": "thirteen",
+    "pos": "number"
+   },
+   {
+    "w": "thirty",
+    "pos": "number"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I go to the gym three time a week.",
+   "good": "I go to the gym three times a week.",
+   "why": "after a number, use times when you say how often"
+  },
+  "batch": 105,
+  "rev": 2
+ },
+ {
+  "id": "through-prep",
+  "hw": "through",
+  "pos": "preposition",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "θruː",
+   "us": "θruː"
+  },
+  "forms": [],
+  "note": "see also through (adverb): Let me through, please.",
+  "senses": [
+   {
+    "sp": "one side to the other",
+    "gram": [],
+    "en": "from one side or end of something to the other side or end",
+    "pat": [
+     "through + place",
+     "walk/drive/go through …"
+    ],
+    "ex": [
+     "We walked through the park to get to the museum.",
+     "The train goes through a long tunnel.",
+     "The Red River flows through Hanoi."
+    ],
+    "col": [
+     "walk through",
+     "drive through",
+     "go through",
+     "pass through"
+    ]
+   },
+   {
+    "sp": "window/opening",
+    "gram": [],
+    "en": "used to say that you see, hear or come in using a window, a door or an opening",
+    "pat": [
+     "look/see through …",
+     "come in through …"
+    ],
+    "ex": [
+     "I looked through the window and saw the rain.",
+     "The cat came in through the kitchen door.",
+     "Sunlight shone through the curtains."
+    ],
+    "col": [
+     "look through",
+     "see through",
+     "through the window"
+    ]
+   },
+   {
+    "sp": "time",
+    "gram": [],
+    "en": "from the start to the end of a period of time",
+    "pat": [
+     "through + the night/day/year",
+     "all through …"
+    ],
+    "ex": [
+     "The baby slept through the night for the first time.",
+     "It rained all through the holiday.",
+     "Shops stay open through Tet in the city centre."
+    ],
+    "col": [
+     "through the night",
+     "all through",
+     "halfway through"
+    ]
+   },
+   {
+    "sp": "by means of",
+    "gram": [],
+    "en": "because of somebody or something, or using somebody or something to help you",
+    "pat": [
+     "through + person/thing"
+    ],
+    "ex": [
+     "I found this job through a friend.",
+     "She learned English mainly through films and songs.",
+     "We booked the tour through a travel agent."
+    ],
+    "col": [
+     "through a friend",
+     "through the internet",
+     "through hard work"
+    ]
+   },
+   {
+    "sp": "finishing",
+    "gram": [],
+    "en": "past a stage, a test or a problem, or from the start to the end of it",
+    "pat": [
+     "go/get through + something"
+    ],
+    "ex": [
+     "You have to go through security before boarding.",
+     "Did you get through the first round of interviews?",
+     "It took me two weeks to get through the whole book."
+    ],
+    "col": [
+     "get through",
+     "go through",
+     "through security"
+    ]
+   },
+   {
+    "sp": "until",
+    "gram": [
+     "AmE"
+    ],
+    "en": "from the first day to the last day of a group of days or months, including the last one",
+    "pat": [
+     "day/month + through + day/month"
+    ],
+    "ex": [
+     "The office is open Monday through Friday.",
+     "The show runs June through August."
+    ],
+    "col": [
+     "Monday through Friday"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "throughout",
+    "pos": "preposition"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "through or across?",
+    "text": "Use through for going inside something from one end to the other: through a forest, through a crowd, through a tunnel. Use across for going over a flat surface from one side to the other: across a road, across a bridge, across a field."
+   },
+   {
+    "type": "british-american",
+    "title": "Monday to Friday / Monday through Friday",
+    "text": "In British English, say Monday to Friday or from Monday to Friday. In American English, Monday through Friday is common and makes clear that Friday is included."
+   }
+  ],
+  "mistake": {
+   "bad": "We pushed across the crowd to the exit.",
+   "good": "We pushed through the crowd to the exit.",
+   "why": "use through when you go inside a group or space, not over it"
+  },
+  "batch": 105,
+  "rev": 2
+ },
+ {
+  "id": "to-infinitiveto",
+  "hw": "to",
+  "pos": "infinitive-to",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "tə, tu, tuː",
+   "us": "tə, tu, tuː"
+  },
+  "forms": [],
+  "note": "said tə before a consonant sound, tu before a vowel sound and tuː when strong or at the end of a sentence; see also to (preposition)",
+  "senses": [
+   {
+    "sp": "after verbs",
+    "gram": [],
+    "en": "used before the base form of a verb, after verbs such as want, need, decide or try",
+    "pat": [
+     "verb + to do something",
+     "verb + somebody + to do something"
+    ],
+    "ex": [
+     "I want to go home early today.",
+     "We decided to take the train to Da Lat.",
+     "My parents asked me to call them every week.",
+     "She's learning to drive."
+    ],
+    "col": [
+     "want to",
+     "need to",
+     "try to",
+     "decide to",
+     "would like to"
+    ]
+   },
+   {
+    "sp": "purpose",
+    "gram": [],
+    "en": "used before a verb when you give the reason why somebody does something",
+    "pat": [
+     "verb + to do something",
+     "in order to do something"
+    ],
+    "ex": [
+     "I went to the market to buy some fruit.",
+     "He's saving money to buy a motorbike.",
+     "Press this button to turn on the lights."
+    ],
+    "col": [
+     "in order to",
+     "to buy",
+     "to get",
+     "to help"
+    ]
+   },
+   {
+    "sp": "after adjectives",
+    "gram": [],
+    "en": "used after adjectives such as easy, happy or important, before a verb",
+    "pat": [
+     "be + adjective + to do something",
+     "It's + adjective + to do something"
+    ],
+    "ex": [
+     "English spelling is hard to learn.",
+     "I'm happy to help you with your homework.",
+     "It's important to drink plenty of water."
+    ],
+    "col": [
+     "happy to",
+     "easy to",
+     "hard to",
+     "it's important to",
+     "ready to"
+    ]
+   },
+   {
+    "sp": "after nouns",
+    "gram": [],
+    "en": "used after nouns and words like something or nothing, before a verb, saying what the person or thing is for",
+    "pat": [
+     "noun + to do",
+     "something/nothing + to do"
+    ],
+    "ex": [
+     "Would you like something to eat?",
+     "It's time to go to bed.",
+     "I've got a lot of work to do this weekend."
+    ],
+    "col": [
+     "time to",
+     "something to eat",
+     "nothing to do",
+     "a chance to",
+     "a way to"
+    ]
+   },
+   {
+    "sp": "after wh- words",
+    "gram": [],
+    "en": "used after words like how, what or where, before a verb, when you talk about what somebody should do",
+    "pat": [
+     "know/learn + how/what/where + to do something"
+    ],
+    "ex": [
+     "I don't know what to say.",
+     "Can you show me how to use this app?",
+     "We couldn't decide where to go for dinner."
+    ],
+    "col": [
+     "how to",
+     "what to",
+     "where to",
+     "when to"
+    ]
+   },
+   {
+    "sp": "instead of a verb",
+    "gram": [],
+    "en": "used alone, without the verb after it, when the verb has already been said",
+    "pat": [
+     "… to."
+    ],
+    "ex": [
+     "I didn't want to go, but I had to.",
+     "'Are you coming with us?' 'I'd love to.'",
+     "You can borrow my bike if you need to."
+    ],
+    "col": [
+     "have to",
+     "would love to",
+     "want to",
+     "need to"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "to",
+    "pos": "preposition"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "to do or doing?",
+    "text": "Some verbs take to + verb: want, need, decide, hope, plan, would like. Others take -ing: enjoy, finish, mind, keep. Learn each verb with the pattern that goes with it.",
+    "right": [
+     "I hope to see you soon.",
+     "I enjoy cooking."
+    ],
+    "wrong": [
+     "I hope seeing you soon.",
+     "I enjoy to cook."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I came here for learning English.",
+   "good": "I came here to learn English.",
+   "why": "use to + verb, not for + -ing, to say why you do something"
+  },
+  "batch": 105,
+  "rev": 2
+ },
+ {
+  "id": "to-prep",
+  "hw": "to",
+  "pos": "preposition",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "tə, tu, tuː",
+   "us": "tə, tu, tuː"
+  },
+  "forms": [],
+  "note": "said tə before a consonant sound, tu before a vowel sound and tuː when strong; see also to (infinitive)",
+  "senses": [
+   {
+    "sp": "direction",
+    "gram": [],
+    "en": "used before a place, person or thing, showing where somebody or something goes",
+    "pat": [
+     "go/come/travel + to + place",
+     "the way/road + to …"
+    ],
+    "ex": [
+     "Are you going to the party tonight?",
+     "We're flying to Bangkok next month.",
+     "Is this the road to Hoi An?",
+     "Turn to page twenty, please."
+    ],
+    "col": [
+     "go to",
+     "walk to",
+     "the way to",
+     "on the way to"
+    ],
+    "opp": [
+     "from"
+    ]
+   },
+   {
+    "sp": "receiving",
+    "gram": [],
+    "en": "used before the person or thing that gets something, or the person who hears or reads what you say",
+    "pat": [
+     "give/send/show + something + to somebody",
+     "talk/listen/write + to somebody"
+    ],
+    "ex": [
+     "Please give this letter to your teacher.",
+     "I sent the photos to my aunt in Canada.",
+     "Can I talk to you for a minute?"
+    ],
+    "col": [
+     "give to",
+     "send to",
+     "talk to",
+     "listen to",
+     "write to"
+    ]
+   },
+   {
+    "sp": "from … to …",
+    "gram": [],
+    "en": "used for showing where a time, a list of numbers or a journey ends, or how many minutes there are before the hour",
+    "pat": [
+     "from … to …",
+     "up to + number",
+     "number + to + hour"
+    ],
+    "ex": [
+     "The shop is open from nine to six.",
+     "The course takes up to fifty students.",
+     "It's ten to eight – we'll be late!",
+     "The bus from Hanoi to Ha Long takes about three hours."
+    ],
+    "col": [
+     "from … to",
+     "up to",
+     "ten to",
+     "quarter to"
+    ]
+   },
+   {
+    "sp": "change",
+    "gram": [],
+    "en": "used for showing what something changes into, or what happens as a result",
+    "pat": [
+     "change/turn + to + something",
+     "to + somebody's surprise/joy"
+    ],
+    "ex": [
+     "The traffic lights changed to green.",
+     "The temperature rose to forty degrees.",
+     "To my surprise, she said yes."
+    ],
+    "col": [
+     "change to",
+     "rise to",
+     "to my surprise"
+    ]
+   },
+   {
+    "sp": "connected with",
+    "gram": [],
+    "en": "used for showing what something belongs with or is used for, or what it is fixed on",
+    "pat": [
+     "the key/answer/door + to …",
+     "fix something to something"
+    ],
+    "ex": [
+     "Have you seen the key to the back door?",
+     "What's the answer to question five?",
+     "We fixed the shelf to the wall."
+    ],
+    "col": [
+     "the key to",
+     "the answer to",
+     "the door to",
+     "fix something to"
+    ]
+   },
+   {
+    "sp": "comparing",
+    "gram": [],
+    "en": "used for comparing two things, or for giving the points in a game",
+    "pat": [
+     "prefer A to B",
+     "number + to + number"
+    ],
+    "ex": [
+     "I prefer tea to coffee.",
+     "Vietnam won the match three to one.",
+     "Compared to last year, prices are much higher."
+    ],
+    "col": [
+     "prefer … to",
+     "compared to",
+     "two to one"
+    ]
+   },
+   {
+    "sp": "opinion",
+    "gram": [],
+    "en": "used for showing whose opinion or feeling you are talking about",
+    "pat": [
+     "to me/him/her…",
+     "be important/kind/new + to somebody"
+    ],
+    "ex": [
+     "To me, the first song was the best.",
+     "Family is very important to my parents.",
+     "The teacher was very kind to us."
+    ],
+    "col": [
+     "to me",
+     "important to",
+     "kind to",
+     "new to"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "to",
+    "pos": "infinitive-to"
+   },
+   {
+    "w": "towards",
+    "pos": "preposition"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "go home, not go to home",
+    "text": "Use go to + a place: go to school, go to the bank, go to Hanoi. But don't use to before home, here, there, abroad or downtown.",
+    "right": [
+     "I went home early.",
+     "Come here, please.",
+     "She's never been abroad."
+    ],
+    "wrong": [
+     "I went to home early.",
+     "Come to here, please."
+    ]
+   },
+   {
+    "type": "grammar",
+    "title": "telling the time with to",
+    "text": "Use to for minutes before the hour, and past for minutes after it. Ten to six means 5.50; ten past six means 6.10.",
+    "right": [
+     "It's quarter to nine.",
+     "It's twenty past four."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I went to home after class.",
+   "good": "I went home after class.",
+   "why": "don't use to before home"
+  },
+  "batch": 105,
+  "rev": 2
+ },
+ {
+  "id": "twelve-number",
+  "hw": "twelve",
+  "pos": "number",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "twelv",
+   "us": "twelv"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the number 12",
+    "pat": [
+     "twelve + plural noun",
+     "twelve of …"
+    ],
+    "ex": [
+     "There are twelve months in a year.",
+     "We need twelve chairs for the meeting.",
+     "Twelve of the team are local players."
+    ],
+    "col": []
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "12 years old, or 12 o'clock",
+    "pat": [
+     "be twelve",
+     "at twelve",
+     "twelve o'clock"
+    ],
+    "ex": [
+     "My niece is twelve and wants a phone.",
+     "We usually have lunch at twelve.",
+     "The fireworks start at twelve o'clock on New Year's Eve."
+    ],
+    "col": []
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "twelfth",
+    "pos": "number"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "twelve and a dozen",
+    "text": "A dozen means twelve, and is often used for eggs and some other things that people sell in groups: a dozen eggs, two dozen roses. Don't say a dozen of eggs.",
+    "right": [
+     "I bought a dozen eggs."
+    ],
+    "wrong": [
+     "I bought a dozen of eggs."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "It's my brother's twelveth birthday today.",
+   "good": "It's my brother's twelfth birthday today.",
+   "why": "the ordinal is spelled twelfth: v changes to f"
+  },
+  "batch": 105,
+  "rev": 2
+ }
+]

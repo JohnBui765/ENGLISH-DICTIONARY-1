@@ -1,0 +1,861 @@
+[
+{
+"id": "tv-n",
+"hw": "TV",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an electronic device that receives television signals and displays them on a screen"
+],
+"ipa": {}
+},
+{
+"id": "type-n",
+"hw": "type",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a subdivision of a particular kind of thing",
+"a person of a specified kind (usually with many eccentricities)",
+"(biology) the taxonomic group whose characteristics are used to define the next higher taxon",
+"printed characters",
+"all of the tokens of the same symbol"
+],
+"ipa": {}
+},
+{
+"id": "umbrella-n",
+"hw": "umbrella",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a lightweight handheld collapsible canopy",
+"a formation of military planes maintained over ground operations or targets",
+"having the function of uniting a group of similar things"
+],
+"ipa": {}
+},
+{
+"id": "uncle-n",
+"hw": "uncle",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the brother of your father or mother; the husband of your aunt",
+"a source of help and advice and encouragement"
+],
+"ipa": {}
+},
+{
+"id": "underline-n",
+"hw": "underline",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a line drawn underneath (especially under written matter)"
+],
+"ipa": {
+"us": "ˈʌndərˌlaɪn",
+"uk": "ˈʌndəˌlaɪn"
+}
+},
+{
+"id": "vacation-n",
+"hw": "vacation",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"leisure time away from work devoted to rest or pleasure",
+"the act of making something legally void"
+],
+"ipa": {
+"uk": "vəˈkeɪʃ(ə)n",
+"us": "veɪˈkeɪʃən"
+}
+},
+{
+"id": "vase-n",
+"hw": "vase",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an open jar of glass or porcelain used as an ornament or to hold flowers"
+],
+"ipa": {
+"uk": "vɑːz",
+"us": "veɪs"
+}
+},
+{
+"id": "vegetable-n",
+"hw": "vegetable",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"edible seeds or roots or stems or leaves or bulbs or tubers or nonsweet fruits of any of numerous herbaceous plant",
+"any of various herbaceous plants cultivated for an edible part such as the fruit or the root of the beet or the leaf of spinach or the seeds of bean plants or the flower buds of broccoli or cauliflower"
+],
+"ipa": {
+"uk": "ˈved͡ʒtəbəl",
+"us": "ˈved͡ʒətəbəl"
+}
+},
+{
+"id": "video-n",
+"hw": "video",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the visible part of a television transmission",
+"a recording of both the visual and audible components (especially one containing a recording of a movie or television program)",
+"(computer science) the appearance of text and graphics on a video display",
+"broadcasting visual images of stationary or moving objects"
+],
+"ipa": {
+"uk": "ˈvɪdiəʊ",
+"us": "ˈvɪdiˌoʊ"
+}
+},
+{
+"id": "visit-n",
+"hw": "visit",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the act of going to see some person or place or thing for a short time",
+"a meeting arranged by the visitor to see someone (such as a doctor or lawyer) for treatment or advice",
+"the act of visiting in an official capacity (as for an inspection)",
+"the act of going to see some person in a professional capacity",
+"a temporary stay (e.g., as a guest)"
+],
+"ipa": {}
+},
+{
+"id": "volleyball-n",
+"hw": "volleyball",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a game in which two teams hit an inflated ball over a high net using their hands",
+"an inflated ball used in playing volleyball"
+],
+"ipa": {}
+},
+{
+"id": "vote-n",
+"hw": "vote",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a choice that is made by counting the number of people in favor of each alternative",
+"the opinion of a group as determined by voting",
+"a legal right guaranteed by the 15th amendment to the US Constitution; guaranteed to women by the 19th amendment",
+"a body of voters who have the same interests",
+"the total number of voters who participated"
+],
+"ipa": {
+"uk": "vəʊt",
+"us": "voʊt"
+}
+},
+{
+"id": "waiter-n",
+"hw": "waiter",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a person whose occupation is to serve at table (as in a restaurant)",
+"a person who waits or awaits"
+],
+"ipa": {
+"uk": "ˈweɪtə",
+"us": "ˈweɪtər"
+}
+},
+{
+"id": "waitress-n",
+"hw": "waitress",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a woman waiter"
+],
+"ipa": {}
+},
+{
+"id": "wake-n",
+"hw": "wake",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the consequences of an event (especially a catastrophic event)",
+"the wave that spreads behind a boat as it moves forward",
+"a vigil held over a corpse the night before burial"
+],
+"ipa": {}
+},
+{
+"id": "walk-n",
+"hw": "walk",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the act of traveling by foot",
+"(baseball) an advance to first base by a batter who receives four balls",
+"manner of walking",
+"the act of walking somewhere",
+"a path set aside for walking"
+],
+"ipa": {}
+},
+{
+"id": "wall-n",
+"hw": "wall",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an architectural partition with a height and length greater than its thickness; used to divide or enclose an area or to support another structure",
+"anything that suggests a wall in structure or function or effect",
+"(anatomy) a layer (a lining or membrane) that encloses a structure",
+"a difficult or awkward situation",
+"a vertical (or almost vertical) smooth rock face (as of a cave or mountain)"
+],
+"ipa": {}
+},
+{
+"id": "war-n",
+"hw": "war",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the waging of armed conflict against an enemy",
+"a legal state created by a declaration of war and ended by official declaration during which the international rules of war apply",
+"an active struggle between competing entities",
+"a concerted campaign to end something that is injurious"
+],
+"ipa": {
+"uk": "wɔː",
+"us": "wɔr"
+}
+},
+{
+"id": "wash-n",
+"hw": "wash",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a thin coat of water-base paint",
+"the work of cleansing (usually with soap and water)",
+"the dry bed of an intermittent stream (as at the bottom of a canyon)",
+"the erosive process of washing away soil or gravel by water (as from a roadway)",
+"the flow of air that is driven backwards by an aircraft propeller"
+],
+"ipa": {
+"uk": "wɒʃ",
+"us": "wɔʃ"
+}
+},
+{
+"id": "watch-n",
+"hw": "watch",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a small portable timepiece",
+"a period of time (4 or 2 hours) during which some of a ship's crew are on duty",
+"a purposeful surveillance to guard or observe",
+"the period during which someone (especially a guard) is on duty",
+"a person employed to keep watch for some anticipated event"
+],
+"ipa": {}
+},
+{
+"id": "water-n",
+"hw": "water",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"binary compound that occurs at room temperature as a clear colorless odorless tasteless liquid; freezes into ice below 0 degrees centigrade and boils above 100 degrees centigrade; widely used as a solvent",
+"the part of the earth's surface covered with water (such as a river or lake or ocean)",
+"once thought to be one of four elements composing the universe (Empedocles), associated with the humour phlegm",
+"a facility that provides a source of water",
+"liquid excretory product"
+],
+"ipa": {}
+},
+{
+"id": "way-n",
+"hw": "way",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"how something is done or how it happens",
+"to have the ability to produce a particular effect or achieve an end",
+"a line leading to a place or point",
+"the condition of things generally",
+"a course of conduct"
+],
+"ipa": {}
+},
+{
+"id": "weather-n",
+"hw": "weather",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the atmospheric conditions that comprise the state of the atmosphere in terms of temperature and wind and clouds and precipitation"
+],
+"ipa": {
+"uk": "ˈweðə",
+"us": "ˈweðər"
+}
+},
+{
+"id": "wednesday-n",
+"hw": "Wednesday",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the fourth day of the week; the third working day"
+],
+"ipa": {
+"uk": "ˈwenzdeɪ",
+"us": "ˈwenzdeɪ"
+}
+},
+{
+"id": "week-n",
+"hw": "week",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"any period of seven consecutive days",
+"hours or days of work in a calendar week",
+"a period of seven consecutive days (usually reckoned to be from Sunday to Saturday, or from Monday to Sunday)"
+],
+"ipa": {
+"us": "wik"
+}
+},
+{
+"id": "weekend-n",
+"hw": "weekend",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a time period usually extending from Friday night through Sunday; more loosely defined as any period of successive days including one and only one Sunday"
+],
+"ipa": {
+"uk": "wiːˈkend",
+"us": "ˈwiˌkend"
+}
+},
+{
+"id": "wheel-n",
+"hw": "wheel",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a simple machine consisting of a circular frame with spokes (or a solid disc) that can rotate on a shaft or axle (as in vehicles or other machines)",
+"a handwheel that is used for steering",
+"forces that provide energy and direction",
+"a circular helm to control the rudder of a vessel",
+"game equipment consisting of a wheel with slots that is used for gambling; the wheel rotates horizontally and players bet on which slot the roulette ball will stop in"
+],
+"ipa": {
+"uk": "ʍiːl",
+"us": "ʍil"
+}
+},
+{
+"id": "white-n",
+"hw": "white",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the quality or state of the achromatic color of greatest lightness (bearing the least resemblance to black)",
+"the white part of an egg; the nutritive and protective gelatinous substance surrounding the yolk consisting mainly of albumin dissolved in water",
+"(board games) the lighter pieces",
+"(usually in the plural) trousers made of flannel or gabardine or tweed or white cloth"
+],
+"ipa": {}
+},
+{
+"id": "wife-n",
+"hw": "wife",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a married woman; a man's partner in marriage"
+],
+"ipa": {}
+},
+{
+"id": "wind-n",
+"hw": "wind",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "window-n",
+"hw": "window",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a framework of wood or metal that contains a glass windowpane and is built into a wall or roof to admit light or air",
+"a transparent opening in a vehicle that allow vision out of the sides or back; usually is capable of being opened",
+"a transparent panel (as of an envelope) inserted in an otherwise opaque material",
+"an opening that resembles a window in appearance or function",
+"the time period that is considered best for starting or finishing something"
+],
+"ipa": {
+"uk": "ˈwɪndəʊ",
+"us": "ˈwɪndoʊ"
+}
+},
+{
+"id": "winter-n",
+"hw": "winter",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the coldest season of the year; in the Northern Hemisphere it extends from the winter solstice to the vernal equinox"
+],
+"ipa": {
+"uk": "ˈwɪntə",
+"us": "ˈwɪntər"
+}
+},
+{
+"id": "wish-n",
+"hw": "wish",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a specific feeling of desire",
+"an expression of some desire or inclination",
+"(usually plural) a polite expression of desire for someone's welfare",
+"the particular preference that you have"
+],
+"ipa": {}
+},
+{
+"id": "woman-n",
+"hw": "woman",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an adult female person (as opposed to a man)",
+"a female person who plays a significant role (wife or mistress or girlfriend) in the life of a particular man",
+"women as a class",
+"a woman who serves in the armed forces; a member of a military force"
+],
+"ipa": {}
+},
+{
+"id": "word-n",
+"hw": "word",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a unit of language that native speakers can identify",
+"a brief statement",
+"information about recent and important events",
+"a verbal command for action",
+"an exchange of views on some topic"
+],
+"ipa": {}
+},
+{
+"id": "work-n",
+"hw": "work",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"activity directed toward making or doing something",
+"a product produced or accomplished through the effort or activity or agency of a person or thing",
+"the occupation for which you are paid",
+"applying the mind to learning and understanding a subject (especially by reading)",
+"(physics) a manifestation of energy; the transfer of energy from one physical system to another expressed as the product of a force and the distance through which it moves a body in the direction of that force"
+],
+"ipa": {}
+},
+{
+"id": "worker-n",
+"hw": "worker",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a person who works at a specific occupation",
+"a member of the working class (not necessarily employed)",
+"sterile member of a colony of social insects that forages for food and cares for the larvae",
+"a person who acts and gets things done"
+],
+"ipa": {
+"uk": "ˈwɜːkə",
+"us": "ˈwɜːrkər"
+}
+},
+{
+"id": "world-n",
+"hw": "world",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"everything that exists anywhere",
+"people in general; especially a distinctive group of people with some shared interest",
+"all of your experiences that determine how things appear to you",
+"people in general considered as a whole",
+"a part of the earth that can be considered separately"
+],
+"ipa": {
+"uk": "wɜːld",
+"us": "wɜːrld"
+}
+},
+{
+"id": "worry-n",
+"hw": "worry",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"something or someone that causes anxiety; a source of unhappiness",
+"a strong feeling of anxiety"
+],
+"ipa": {
+"us": "ˈwʌri"
+}
+},
+{
+"id": "writer-n",
+"hw": "writer",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"writes (books or stories or articles or the like) professionally (for pay)",
+"a person who is able to write and has written something"
+],
+"ipa": {
+"uk": "ˈraɪtə",
+"us": "ˈraɪtər"
+}
+},
+{
+"id": "yard-n",
+"hw": "yard",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a unit of length equal to 3 feet; defined as 91.44 centimeters; originally taken to be the average length of a stride",
+"the enclosed land around a house or other building",
+"a tract of land enclosed for particular activities (sometimes paved and usually associated with buildings)",
+"the cardinal number that is the product of 10 and 100",
+"a unit of volume (as for sand or gravel)"
+],
+"ipa": {}
+},
+{
+"id": "year-n",
+"hw": "year",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a period of time containing 365 (or 366) days",
+"a period of time occupying a regular part of a calendar year that is used for some particular activity",
+"the period of time that it takes for a planet (as, e.g., Earth or Mars) to make a complete revolution around the sun",
+"a body of students who graduate together"
+],
+"ipa": {
+"uk": "jɪə",
+"us": "jɪr"
+}
+},
+{
+"id": "yellow-n",
+"hw": "yellow",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"yellow color or pigment; the chromatic color resembling the hue of sunflowers or ripe lemons"
+],
+"ipa": {
+"uk": "ˈjeləʊ",
+"us": "ˈjeloʊ"
+}
+},
+{
+"id": "yogurt-n",
+"hw": "yogurt",
+"pos": "noun",
+"cefr": "A1",
+"alts": [
+"yoghurt"
+],
+"wordnet": [
+"a custard-like food made from curdled milk"
+],
+"ipa": {
+"uk": "ˈjɒɡət",
+"us": "ˈjoʊɡərt"
+}
+},
+{
+"id": "zoo-n",
+"hw": "zoo",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the facility where wild animals are housed for exhibition"
+],
+"ipa": {}
+},
+{
+"id": "afraid-adj",
+"hw": "afraid",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"filled with fear or apprehension",
+"filled with regret or concern; used often to soften an unpleasant statement",
+"feeling worry or concern or insecurity",
+"having feelings of aversion or unwillingness"
+],
+"ipa": {}
+},
+{
+"id": "all-right-adj",
+"hw": "all right",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"being satisfactory or in satisfactory condition"
+],
+"ipa": {}
+},
+{
+"id": "angry-adj",
+"hw": "angry",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"feeling or showing anger",
+"(of the elements) as if showing violent anger",
+"severely inflamed and painful"
+],
+"ipa": {}
+},
+{
+"id": "awake-adj",
+"hw": "awake",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"not in a state of sleep; completely conscious",
+"mentally perceptive and responsive"
+],
+"ipa": {}
+},
+{
+"id": "bad-adj",
+"hw": "bad",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"having undesirable or negative qualities",
+"serious or severe",
+"feeling physical discomfort or pain (‘tough’ is occasionally used colloquially for ‘bad’)",
+"(of foodstuffs) not in an edible or usable condition",
+"feeling or expressing regret or sorrow or a sense of loss over something done or undone"
+],
+"ipa": {}
+},
+{
+"id": "beautiful-adj",
+"hw": "beautiful",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"delighting the senses or exciting intellectual or emotional admiration",
+"(of weather) highly enjoyable"
+],
+"ipa": {}
+},
+{
+"id": "best-adj",
+"hw": "best",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"(superlative of ‘good’) having the most positive qualities",
+"(comparative and superlative of ‘well’) wiser or more advantageous and hence advisable"
+],
+"ipa": {}
+},
+{
+"id": "better-adj",
+"hw": "better",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"(comparative of ‘good’) superior to another (of the same class or set or kind) in excellence or quality or desirability or suitability; more highly skilled than another",
+"(comparative of ‘good’) changed for the better in health or fitness",
+"(comparative and superlative of ‘well’) wiser or more advantageous and hence advisable",
+"more than half"
+],
+"ipa": {}
+},
+{
+"id": "big-adj",
+"hw": "big",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"above average in size or number or quantity or magnitude or extent",
+"significant",
+"serious or severe",
+"loud and firm",
+"conspicuous in position or importance"
+],
+"ipa": {}
+},
+{
+"id": "black-adj",
+"hw": "black",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"being of the achromatic color of maximum darkness; having little or no hue owing to absorption of almost all incident light",
+"of or belonging to a racial group especially of sub-Saharan African origin",
+"marked by anger or resentment or hostility",
+"offering little or no hope",
+"stemming from evil characteristics or forces; wicked or dishonorable"
+],
+"ipa": {}
+},
+{
+"id": "blank-adj",
+"hw": "blank",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"(of a surface) not written or printed on",
+"without comprehension",
+"not charged with a bullet",
+"complete and absolute"
+],
+"ipa": {}
+},
+{
+"id": "blue-adj",
+"hw": "blue",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"of the color intermediate between green and violet; having a color similar to that of a clear unclouded sky",
+"used to signify the Union forces in the American Civil War (who wore blue uniforms)",
+"filled with melancholy and despondency",
+"characterized by profanity or cursing",
+"suggestive of sexual impropriety"
+],
+"ipa": {}
+},
+{
+"id": "boring-adj",
+"hw": "boring",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"so lacking in interest as to cause mental weariness"
+],
+"ipa": {}
+},
+{
+"id": "bright-adj",
+"hw": "bright",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"emitting or reflecting light readily or in large amounts",
+"having strong or striking color",
+"characterized by quickness and ease in learning",
+"having lots of light either natural or artificial",
+"made smooth and bright by or as if by rubbing; reflecting a sheen or glow"
+],
+"ipa": {}
+},
+{
+"id": "broken-adj",
+"hw": "broken",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"physically and forcibly separated into pieces or cracked or split",
+"not continuous in space, time, or sequence or varying abruptly",
+"subdued or brought low in condition or status",
+"(especially of promises or contracts) having been violated or disregarded",
+"tamed or trained to obey"
+],
+"ipa": {}
+}
+]

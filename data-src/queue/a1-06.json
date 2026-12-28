@@ -1,0 +1,236 @@
+[
+{
+"id": "twenty-number",
+"hw": "twenty",
+"pos": "number",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "two-number",
+"hw": "two",
+"pos": "number",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "under-prep",
+"hw": "under",
+"pos": "preposition",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "until-prep",
+"hw": "until",
+"pos": "preposition",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "up-prep",
+"hw": "up",
+"pos": "preposition",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "us-pron",
+"hw": "us",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "was-beverb",
+"hw": "was",
+"pos": "be-verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "we-pron",
+"hw": "we",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "welcome-interjection",
+"hw": "welcome",
+"pos": "interjection",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "were-beverb",
+"hw": "were",
+"pos": "be-verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "what-det",
+"hw": "what",
+"pos": "determiner",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "what-pron",
+"hw": "what",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "when-conj",
+"hw": "when",
+"pos": "conjunction",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "where-conj",
+"hw": "where",
+"pos": "conjunction",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "which-det",
+"hw": "which",
+"pos": "determiner",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "which-pron",
+"hw": "which",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "who-pron",
+"hw": "who",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "whose-det",
+"hw": "whose",
+"pos": "determiner",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "whose-pron",
+"hw": "whose",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "will-modalauxiliary",
+"hw": "will",
+"pos": "modal auxiliary",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "with-prep",
+"hw": "with",
+"pos": "preposition",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "would-modalauxiliary",
+"hw": "would",
+"pos": "modal auxiliary",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "you-pron",
+"hw": "you",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "your-det",
+"hw": "your",
+"pos": "determiner",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "yours-pron",
+"hw": "yours",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "yourself-pron",
+"hw": "yourself",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+}
+]

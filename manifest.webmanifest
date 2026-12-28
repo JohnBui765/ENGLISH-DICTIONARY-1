@@ -2,7 +2,7 @@
   "id": "/ENGLISH-DICTIONARY-1/",
   "name": "English Dictionary",
   "short_name": "Dictionary",
-  "description": "A learner's English dictionary with Vietnamese meanings. Works offline.",
+  "description": "A learner's English dictionary for A1–C2 students. Works offline.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

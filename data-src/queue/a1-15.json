@@ -1,0 +1,886 @@
+[
+{
+"id": "mommy-n",
+"hw": "mommy",
+"pos": "noun",
+"cefr": "A1",
+"alts": [
+"mommie"
+],
+"wordnet": [
+"informal terms for a mother"
+],
+"ipa": {}
+},
+{
+"id": "monday-n",
+"hw": "Monday",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the second day of the week; the first working day"
+],
+"ipa": {}
+},
+{
+"id": "money-n",
+"hw": "money",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the most common medium of exchange; functions as legal tender",
+"wealth reckoned in terms of money",
+"the official currency issued by a government or national bank"
+],
+"ipa": {
+"uk": "ˈmʌni",
+"us": "ˈmʌni"
+}
+},
+{
+"id": "monkey-n",
+"hw": "monkey",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"any of various long-tailed primates (excluding the prosimians)",
+"one who is playfully mischievous"
+],
+"ipa": {}
+},
+{
+"id": "month-n",
+"hw": "month",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"one of the twelve divisions of the calendar year",
+"a time unit of approximately 30 days"
+],
+"ipa": {
+"uk": "mʌnθ",
+"us": "mʌnθ"
+}
+},
+{
+"id": "moon-n",
+"hw": "moon",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"any object resembling a moon",
+"the period between successive new moons (29.531 days)",
+"any natural satellite of a planet"
+],
+"ipa": {
+"uk": "muːn",
+"us": "mun"
+}
+},
+{
+"id": "morning-n",
+"hw": "morning",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the time period between dawn and noon",
+"a conventional expression of greeting or farewell, used to wish someone a good morning",
+"the first light of day",
+"the earliest period"
+],
+"ipa": {
+"uk": "ˈmɔːnɪŋ",
+"us": "ˈmɔrnɪŋ"
+}
+},
+{
+"id": "mother-n",
+"hw": "mother",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a woman who has given birth to a child (also used as a term of address to your mother)",
+"a stringy slimy substance consisting of yeast cells and bacteria; forms during fermentation and is added to cider or wine to produce vinegar",
+"a term of address for an elderly woman",
+"a term of address for a mother superior",
+"a condition that is the inspiration for an activity or situation"
+],
+"ipa": {}
+},
+{
+"id": "mountain-n",
+"hw": "mountain",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a land mass that projects well above its surroundings; higher than a hill",
+"(often followed by ‘of’) a large number or amount or extent"
+],
+"ipa": {
+"uk": "ˈmaʊntɪn",
+"us": "ˈmaʊntən"
+}
+},
+{
+"id": "mouse-n",
+"hw": "mouse",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"any of numerous small rodents typically resembling diminutive rats having pointed snouts and small ears on elongated bodies with slender usually hairless tails",
+"a swollen bruise caused by a blow to the eye",
+"person who is quiet or timid",
+"a hand-operated electronic device that controls the coordinates of a cursor on your computer screen as you move it around on a pad; on the bottom of the device is a ball that rolls on the surface of the pad"
+],
+"ipa": {
+"uk": "maʊs",
+"us": "maʊs"
+}
+},
+{
+"id": "mouth-n",
+"hw": "mouth",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the opening through which food is taken in and vocalizations emerge",
+"the externally visible part of the oral cavity on the face and the system of organs surrounding the opening",
+"an opening that resembles a mouth (as of a cave or a gorge)",
+"the point where a stream issues into a larger body of water",
+"a person conceived as a consumer of food"
+],
+"ipa": {}
+},
+{
+"id": "move-n",
+"hw": "move",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the act of deciding to do something",
+"the act of changing your residence or place of business",
+"a change of position that does not entail a change of location",
+"the act of changing location from one place to another",
+"(game) a player's turn to take some action permitted by the rules of the game"
+],
+"ipa": {}
+},
+{
+"id": "movie-n",
+"hw": "movie",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a form of entertainment that enacts a story by sound and a sequence of images giving the illusion of continuous movement"
+],
+"ipa": {}
+},
+{
+"id": "mr.-n",
+"hw": "Mr.",
+"pos": "noun",
+"cefr": "A1",
+"alts": [
+"Mr"
+],
+"wordnet": [
+"a form of address for a man"
+],
+"ipa": {}
+},
+{
+"id": "mrs.-n",
+"hw": "Mrs.",
+"pos": "noun",
+"cefr": "A1",
+"alts": [
+"Mrs"
+],
+"wordnet": [
+"a form of address for a married woman"
+],
+"ipa": {}
+},
+{
+"id": "mum-n",
+"hw": "mum",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a perennial flowering plant native to China",
+"informal terms for a mother",
+"secrecy"
+],
+"ipa": {}
+},
+{
+"id": "music-n",
+"hw": "music",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an artistic form of auditory communication incorporating instrumental or vocal tones in a structured and continuous manner",
+"any agreeable (pleasing and harmonious) sounds",
+"musical activity (singing or whistling etc.)",
+"(music) the sounds produced by singers or musical instruments (or reproductions of such sounds)",
+"punishment for one's actions"
+],
+"ipa": {
+"uk": "ˈmjuːzɪk",
+"us": "ˈmjuzɪk"
+}
+},
+{
+"id": "musician-n",
+"hw": "musician",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"someone who plays a music as a profession",
+"artist who composes or conducts music as a profession"
+],
+"ipa": {}
+},
+{
+"id": "name-n",
+"hw": "name",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a language unit by which a person or thing is known",
+"a person's reputation",
+"family based on male descent",
+"a well-known or notable person",
+"by the sanction or authority of"
+],
+"ipa": {}
+},
+{
+"id": "nationality-n",
+"hw": "nationality",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"people having common origins or traditions and often comprising a nation",
+"the status of belonging to a particular nation by birth or naturalization"
+],
+"ipa": {}
+},
+{
+"id": "neck-n",
+"hw": "neck",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the part of an organism (human or animal) that connects the head to the rest of the body",
+"a narrow elongated projecting strip of land",
+"a cut of meat from the neck of an animal",
+"a narrow part of an artifact that resembles a neck in position or form",
+"an opening in a garment for the neck of the wearer; a part of the garment near the wearer's neck"
+],
+"ipa": {}
+},
+{
+"id": "neighbor-n",
+"hw": "neighbor",
+"pos": "noun",
+"cefr": "A1",
+"alts": [
+"neighbour"
+],
+"wordnet": [
+"a person who lives (or is located) near another",
+"a nearby object of the same kind"
+],
+"ipa": {}
+},
+{
+"id": "news-n",
+"hw": "news",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"information about recent and important events",
+"information reported in a newspaper or news magazine",
+"a program devoted to current events, often using interviews and commentary",
+"informal information of any kind that is not previously known to someone",
+"the quality of being sufficiently interesting to be reported in news bulletins"
+],
+"ipa": {}
+},
+{
+"id": "newspaper-n",
+"hw": "newspaper",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a daily or weekly publication on folded sheets; contains news and articles and advertisements",
+"a business firm that publishes newspapers",
+"the physical object that is the product of a newspaper publisher",
+"cheap paper made from wood pulp and used for printing newspapers"
+],
+"ipa": {
+"uk": "ˈnjuːsˌpeɪpə",
+"us": "ˈn(j)uzˌpeɪpər"
+}
+},
+{
+"id": "night-n",
+"hw": "night",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the time after sunset and before sunrise while it is dark outside",
+"a period of ignorance or backwardness or gloom",
+"the period spent sleeping",
+"the dark part of the diurnal cycle considered a time unit",
+"darkness"
+],
+"ipa": {}
+},
+{
+"id": "noise-n",
+"hw": "noise",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"sound of any kind (especially unintelligible or dissonant sound)",
+"the auditory experience of sound that lacks musical quality; sound that is a disagreeable auditory experience",
+"electrical or acoustic activity that can disturb communication",
+"a loud outcry of protest or complaint",
+"incomprehensibility resulting from irrelevant information or meaningless facts or remarks"
+],
+"ipa": {}
+},
+{
+"id": "nose-n",
+"hw": "nose",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the organ of smell and entrance to the respiratory tract; the prominent part of the face of man or other mammals",
+"a front that resembles a human nose (especially the front of an aircraft)",
+"the front or forward projection of a tool or weapon",
+"a small distance",
+"a symbol of inquisitiveness"
+],
+"ipa": {
+"uk": "nəʊz",
+"us": "noʊz"
+}
+},
+{
+"id": "note-n",
+"hw": "note",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a brief written record",
+"a short personal letter",
+"a notation representing the pitch and duration of a musical sound",
+"a tone of voice that shows what the speaker is feeling",
+"a characteristic emotional quality"
+],
+"ipa": {}
+},
+{
+"id": "notebook-n",
+"hw": "notebook",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a book with blank pages for recording notes or memoranda",
+"a small compact portable computer"
+],
+"ipa": {
+"uk": "ˈnəʊtˌbʊk",
+"us": "ˈnoʊtˌbʊk"
+}
+},
+{
+"id": "november-n",
+"hw": "November",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the month following October and preceding December"
+],
+"ipa": {
+"uk": "nəʊˈvembə",
+"us": "noʊˈvembər"
+}
+},
+{
+"id": "number-n",
+"hw": "number",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the property possessed by a sum or total or indefinite quantity of units or individuals",
+"a concept of quantity involving zero and units",
+"a short performance that is part of a longer program",
+"the number is used in calling a particular telephone",
+"a symbol used to represent a number"
+],
+"ipa": {}
+},
+{
+"id": "nurse-n",
+"hw": "nurse",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"one skilled in caring for young children or the sick (usually under the supervision of a physician)",
+"a woman who is the custodian of children"
+],
+"ipa": {
+"uk": "nɜːs",
+"us": "nɜːrs"
+}
+},
+{
+"id": "october-n",
+"hw": "October",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the month following September and preceding November"
+],
+"ipa": {
+"uk": "ɒkˈtəʊbə",
+"us": "ɑkˈtoʊbər"
+}
+},
+{
+"id": "office-n",
+"hw": "office",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"place of business where professional or clerical duties are performed",
+"an administrative unit of government",
+"the actions and activities assigned to or required or expected of a person or group",
+"(of a government or government official) holding an office means being in power",
+"professional or clerical workers in an office"
+],
+"ipa": {
+"uk": "ˈɒfɪs",
+"us": "ˈɔfɪs"
+}
+},
+{
+"id": "officer-n",
+"hw": "officer",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"any person in the armed services who holds a position of authority or command",
+"someone who is appointed or elected to an office and who holds a position of trust",
+"a member of a police force",
+"a person authorized to serve in a position of authority on a vessel"
+],
+"ipa": {
+"uk": "ˈɒfɪsə",
+"us": "ˈɔfɪsər"
+}
+},
+{
+"id": "olympics-n",
+"hw": "Olympics",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the modern revival of the ancient games held once every 4 years in a selected country"
+],
+"ipa": {}
+},
+{
+"id": "opera-n",
+"hw": "opera",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a drama set to music; consists of singing with orchestral accompaniment and an orchestral overture and interludes",
+"a building where musical dramas are performed"
+],
+"ipa": {}
+},
+{
+"id": "orange-n",
+"hw": "orange",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"round yellow to orange fruit of any of several citrus trees",
+"orange color or pigment; any of a range of colors between red and yellow",
+"any citrus tree bearing oranges",
+"any pigment producing the orange color"
+],
+"ipa": {
+"uk": "ˈɒrɨn(d)ʒ",
+"us": "ˈɑrɪ̈nd͡ʒ"
+}
+},
+{
+"id": "order-n",
+"hw": "order",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"(often plural) a command given by a superior (e.g., a military or law enforcement officer) that must be obeyed",
+"a degree in a continuum of size or quantity",
+"established customary state (especially of society)",
+"logical or comprehensible arrangement of separate elements",
+"a condition of regular or proper arrangement"
+],
+"ipa": {
+"uk": "ˈɔːdə",
+"us": "ˈɔrdər"
+}
+},
+{
+"id": "owner-n",
+"hw": "owner",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"(law) someone who owns (is legal possessor of) a business",
+"a person who owns something"
+],
+"ipa": {
+"us": "ˈoʊnər",
+"uk": "ˈəʊnə"
+}
+},
+{
+"id": "page-n",
+"hw": "page",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"one side of one leaf (of a book or magazine or newspaper or letter etc.) or the written or pictorial matter it contains",
+"a boy who is employed to run errands",
+"a youthful attendant at official functions or ceremonies such as legislative functions and weddings",
+"in medieval times a youth acting as a knight's attendant as the first stage in training for knighthood"
+],
+"ipa": {}
+},
+{
+"id": "paint-n",
+"hw": "paint",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a substance used as a coating to protect or decorate a surface (especially a mixture of pigment suspended in a liquid); dries to form a hard coating",
+"(basketball) a space (including the foul line) in front of the basket at each end of a basketball court; usually painted a different color from the rest of the court",
+"makeup consisting of a pink or red powder applied to the cheeks"
+],
+"ipa": {}
+},
+{
+"id": "painting-n",
+"hw": "painting",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"graphic art consisting of an artistic composition made by applying paints to a surface",
+"creating a picture with paints",
+"the act of applying paint to a surface",
+"the occupation of a house painter"
+],
+"ipa": {}
+},
+{
+"id": "pair-n",
+"hw": "pair",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a set of two similar things considered as a unit",
+"two items of the same kind",
+"two people considered as a unit",
+"a poker hand with 2 cards of the same value"
+],
+"ipa": {}
+},
+{
+"id": "palace-n",
+"hw": "palace",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a large and stately mansion",
+"the governing group of a kingdom",
+"a large ornate exhibition hall",
+"official residence of an exalted person (as a sovereign)"
+],
+"ipa": {}
+},
+{
+"id": "pants-n",
+"hw": "pants",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"(used in the plural) underpants worn by women"
+],
+"ipa": {}
+},
+{
+"id": "paper-n",
+"hw": "paper",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a material made of cellulose pulp derived mainly from wood or rags or certain grasses",
+"an essay (especially one written as an assignment)",
+"a daily or weekly publication on folded sheets; contains news and articles and advertisements",
+"a medium for written communication",
+"a scholarly article describing the results of observations or stating hypotheses"
+],
+"ipa": {
+"uk": "ˈpeɪpə",
+"us": "ˈpeɪpər"
+}
+},
+{
+"id": "paragraph-n",
+"hw": "paragraph",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"one of several distinct subdivisions of a text intended to separate ideas; the beginning is usually marked by a new indented line"
+],
+"ipa": {
+"us": "ˈperəɡræf",
+"uk": "ˈpærəɡrɑːf"
+}
+},
+{
+"id": "pardon-n",
+"hw": "pardon",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the act of excusing a mistake or offense",
+"a warrant granting release from punishment for an offense",
+"the formal act of liberating someone"
+],
+"ipa": {
+"uk": "ˈpɑːdən",
+"us": "ˈpɑrdn"
+}
+},
+{
+"id": "parent-n",
+"hw": "parent",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a father or mother; one who begets or one who gives birth to or nurtures and raises a child; a relative who plays the role of guardian",
+"an organism (plant or animal) from which younger ones are obtained"
+],
+"ipa": {
+"us": "ˈpeərənt",
+"uk": "ˈpeərənt"
+}
+},
+{
+"id": "park-n",
+"hw": "park",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a large area of land preserved in its natural state as public property",
+"a piece of open land for recreational use in an urban area",
+"a facility in which ball games are played (especially baseball games)",
+"a lot where cars are parked",
+"a gear position that acts as a parking brake"
+],
+"ipa": {}
+},
+{
+"id": "partner-n",
+"hw": "partner",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a person's partner in marriage",
+"an associate in an activity or endeavor or sphere of common interest",
+"a person who is a member of a partnership"
+],
+"ipa": {
+"uk": "ˈpɑːtnə(r)",
+"us": "ˈpɑrtnər"
+}
+},
+{
+"id": "party-n",
+"hw": "party",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an organization to gain political power",
+"a gathering of people for pleasure",
+"a band of people associated temporarily in some activity",
+"an occasion on which people can assemble for social interaction and entertainment",
+"a person involved in legal proceedings"
+],
+"ipa": {}
+},
+{
+"id": "pay-n",
+"hw": "pay",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"something that remunerates"
+],
+"ipa": {}
+},
+{
+"id": "peace-n",
+"hw": "peace",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the state prevailing during the absence of war",
+"harmonious relations; freedom from disputes",
+"the absence of mental stress or anxiety",
+"the general security of public places",
+"a treaty to cease hostilities"
+],
+"ipa": {}
+},
+{
+"id": "pen-n",
+"hw": "pen",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a writing implement with a point from which ink flows",
+"an enclosure for confining livestock",
+"a portable enclosure in which babies may be left to play",
+"a correctional institution for those convicted of major crimes",
+"female swan"
+],
+"ipa": {}
+},
+{
+"id": "pencil-n",
+"hw": "pencil",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a thin cylindrical pointed writing implement; a rod of marking substance encased in wood",
+"graphite (or a similar substance) used in such a way as to be a medium of communication",
+"a figure formed by a set of straight lines or light rays meeting at a point",
+"a cosmetic in a long thin stick; designed to be applied to a particular part of the face"
+],
+"ipa": {}
+},
+{
+"id": "people-n",
+"hw": "people",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"(plural) any group of human beings (men or women or children) collectively",
+"the body of citizens of a state or country",
+"members of a family line",
+"the common people generally"
+],
+"ipa": {
+"uk": "ˈpiːpəl",
+"us": "ˈpipəl"
+}
+},
+{
+"id": "period-n",
+"hw": "period",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an amount of time",
+"the interval taken to complete one cycle of a regularly repeating phenomenon",
+"(ice hockey) one of three divisions into which play is divided in hockey games",
+"a unit of geological time during which a system of rocks formed",
+"the end or completion of something"
+],
+"ipa": {
+"uk": "ˈpɪərɪəd",
+"us": "ˈpɪrɪəd"
+}
+},
+{
+"id": "person-n",
+"hw": "person",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an individual with personhood; a being characterized by consciousness, agency, and moral or legal standing",
+"a human body (usually including the clothing)",
+"a grammatical category used in the classification of pronouns, possessive determiners, and verb forms according to whether they indicate the speaker, the addressee, or a third party"
+],
+"ipa": {
+"uk": "ˈpɜːsən",
+"us": "ˈpɜːrsən"
+}
+}
+]

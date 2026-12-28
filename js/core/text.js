@@ -56,3 +56,9 @@ export function levenshtein(a, b, max = Infinity) {
   }
   return prev[b.length];
 }
+
+// The id an entry has in the data: "afford-v", "air-force-n", "modal-auxiliary" -> "modalauxiliary".
+const ID_CODE = { verb: 'v', noun: 'n', adjective: 'adj', adverb: 'adv', preposition: 'prep', conjunction: 'conj', pronoun: 'pron', determiner: 'det' };
+export function entryId(hw, pos) {
+  return String(hw).toLowerCase().replace(/\s+/g, '-') + '-' + (ID_CODE[pos] || String(pos).replace(/[^\p{L}\p{N}_]+/gu, ''));
+}

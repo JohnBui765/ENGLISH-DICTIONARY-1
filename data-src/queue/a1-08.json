@@ -1,0 +1,888 @@
+[
+{
+"id": "keep-v",
+"hw": "keep",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"cause to continue in a certain state, position, or activity",
+"continue a certain state, condition, or activity",
+"retain possession of",
+"stop (someone or something) from doing something or being in a certain state",
+"conform one's action or practice to"
+],
+"ipa": {}
+},
+{
+"id": "kick-v",
+"hw": "kick",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"drive or propel with the foot",
+"thrash about or strike out with the feet",
+"strike with the foot",
+"kick a leg up",
+"spring back, as from a forceful thrust"
+],
+"ipa": {}
+},
+{
+"id": "kill-v",
+"hw": "kill",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"cause to die; put to death, usually intentionally or knowingly",
+"thwart the passage of",
+"end or extinguish by forceful means",
+"be fatal",
+"be the source of great pain for"
+],
+"ipa": {}
+},
+{
+"id": "know-v",
+"hw": "know",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"be cognizant or aware of a fact or a specific piece of information; possess knowledge or information about",
+"know how to do or perform something",
+"be familiar or acquainted with a person or an object",
+"have firsthand knowledge of states, situations, emotions, or sensations",
+"accept (someone) to be what is claimed or accept their power and authority"
+],
+"ipa": {
+"uk": "nəʊ",
+"us": "noʊ"
+}
+},
+{
+"id": "laugh-v",
+"hw": "laugh",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"produce laughter"
+],
+"ipa": {
+"uk": "lɑːf",
+"us": "læf"
+}
+},
+{
+"id": "learn-v",
+"hw": "learn",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"gain knowledge or skills",
+"get to know or become aware of, usually accidentally",
+"commit to memory; learn by heart",
+"be a student of a certain subject",
+"impart skills or knowledge to"
+],
+"ipa": {}
+},
+{
+"id": "leave-v",
+"hw": "leave",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"go away from a place",
+"go and leave behind, either intentionally or by neglect or forgetfulness",
+"act or be so as to become in a specified state",
+"leave unchanged or undisturbed or refrain from taking",
+"move out of or depart from"
+],
+"ipa": {}
+},
+{
+"id": "let-v",
+"hw": "let",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"make it possible through a specific action or lack of action for something to happen",
+"actively cause something to happen",
+"consent to, give permission; permit",
+"cause to move; cause to be in a certain position or condition",
+"leave unchanged"
+],
+"ipa": {}
+},
+{
+"id": "like-v",
+"hw": "like",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"to hope, desire, or prefer; to make or express a wish",
+"find enjoyable or agreeable",
+"be fond of",
+"feel about or towards; consider, evaluate, or regard",
+"want to have"
+],
+"ipa": {}
+},
+{
+"id": "listen-v",
+"hw": "listen",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"hear with intention",
+"listen and pay attention",
+"pay close attention to; give heed to"
+],
+"ipa": {}
+},
+{
+"id": "live-v",
+"hw": "live",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"be an inhabitant of or reside in",
+"lead a certain kind of life; live in a certain style",
+"continue to live and avoid dying",
+"support oneself",
+"have life, be alive"
+],
+"ipa": {}
+},
+{
+"id": "look-v",
+"hw": "look",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"perceive with attention; direct one's gaze towards; look",
+"give a certain impression of being something or having a certain aspect",
+"to physically appear a certain way to another individual or group",
+"search or seek",
+"be oriented in a certain direction, often with respect to another reference point; be opposite to"
+],
+"ipa": {}
+},
+{
+"id": "love-v",
+"hw": "love",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"have a great affection or liking for",
+"get pleasure from",
+"be enamored or in love with",
+"have sexual intercourse with"
+],
+"ipa": {}
+},
+{
+"id": "make-v",
+"hw": "make",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"engage in",
+"give certain properties to something",
+"make or cause to be or to become",
+"cause to do; cause to act in a specified manner",
+"give rise to; cause to happen or occur, not always intentionally"
+],
+"ipa": {}
+},
+{
+"id": "mean-v",
+"hw": "mean",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"mean or intend to express or convey",
+"have as a logical consequence",
+"denote or connote",
+"have in mind as a purpose",
+"have a specified degree of importance"
+],
+"ipa": {}
+},
+{
+"id": "meet-v",
+"hw": "meet",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"come together",
+"get together socially or for a specific purpose",
+"be adjacent or come together",
+"fill, satisfy or meet a want or need or condition or restriction",
+"collect in one place"
+],
+"ipa": {}
+},
+{
+"id": "miss-v",
+"hw": "miss",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"fail to perceive or to catch with the senses or the mind",
+"feel or suffer from the lack of",
+"fail to attend an event or activity",
+"leave undone or leave out",
+"fail to reach or get to"
+],
+"ipa": {}
+},
+{
+"id": "note-v",
+"hw": "note",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"make mention of",
+"notice or perceive",
+"observe with care or pay close attention to",
+"make a written note of"
+],
+"ipa": {}
+},
+{
+"id": "open-v",
+"hw": "open",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"cause to open or to become open",
+"start to operate or function or cause to start operating or functioning",
+"become open",
+"begin or set in action, of meetings, speeches, recitals, etc.",
+"spread out or open from a closed or folded state"
+],
+"ipa": {}
+},
+{
+"id": "paint-v",
+"hw": "paint",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"make a painting",
+"apply paint to; coat with paint",
+"make a painting of",
+"apply a liquid to; e.g., paint the gutters with linseed oil"
+],
+"ipa": {}
+},
+{
+"id": "pay-v",
+"hw": "pay",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"give money, usually in exchange for goods or services",
+"convey, as of a compliment, regards, attention, etc.; bestow",
+"cancel or discharge a debt",
+"bring in",
+"do or give something to somebody in return"
+],
+"ipa": {}
+},
+{
+"id": "phone-v",
+"hw": "phone",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"get or try to get into communication (with someone) by telephone"
+],
+"ipa": {}
+},
+{
+"id": "pick-v",
+"hw": "pick",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"select carefully from a group",
+"look for and gather",
+"harass with constant criticism",
+"provoke",
+"remove in small bits"
+],
+"ipa": {}
+},
+{
+"id": "play-v",
+"hw": "play",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"participate in games or sport",
+"act or have an effect in a specified way or with a specific effect or outcome",
+"play on an instrument",
+"play a role or part",
+"be at play; be engaged in playful activity; amuse oneself in a way characteristic of children"
+],
+"ipa": {}
+},
+{
+"id": "practice-v",
+"hw": "practice",
+"pos": "verb",
+"cefr": "A1",
+"alts": [
+"practise"
+],
+"wordnet": [
+"carry out or practice; as of jobs and professions",
+"learn by repetition",
+"engage in a rehearsal (of)",
+"avail oneself to",
+"engage in or perform"
+],
+"ipa": {}
+},
+{
+"id": "pray-v",
+"hw": "pray",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"address a deity, a prophet, a saint or an object of worship; say a prayer",
+"call upon in supplication; entreat"
+],
+"ipa": {}
+},
+{
+"id": "push-v",
+"hw": "push",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"move with force",
+"press, drive, or impel (someone) to action or completion of an action",
+"make publicity for; try to sell (a product)",
+"strive and make an effort to reach a goal",
+"press against forcefully without moving"
+],
+"ipa": {}
+},
+{
+"id": "put-v",
+"hw": "put",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"put into a certain place or abstract location",
+"cause to be in a certain state; cause to be in a certain relation",
+"formulate in a particular style or language",
+"attribute or give",
+"make an investment"
+],
+"ipa": {}
+},
+{
+"id": "rain-v",
+"hw": "rain",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"precipitate as rain"
+],
+"ipa": {}
+},
+{
+"id": "read-v",
+"hw": "read",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"interpret something that is written or printed",
+"have or contain a certain wording or form",
+"look at, interpret, and say out loud something that is written or printed",
+"obtain data from magnetic tapes or other digital sources",
+"interpret the significance of, as of palms, tea leaves, intestines, the sky; also of human behavior"
+],
+"ipa": {}
+},
+{
+"id": "remember-v",
+"hw": "remember",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"recall knowledge from memory; have a recollection",
+"keep in mind for attention or consideration",
+"recapture the past; indulge in memories",
+"show appreciation to",
+"mention favorably, as in prayer"
+],
+"ipa": {
+"us": "rɪˈmembər",
+"uk": "rɪˈmembə"
+}
+},
+{
+"id": "repeat-v",
+"hw": "repeat",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"to say, state, or perform again",
+"make or do or perform again",
+"happen or occur again",
+"to say again or imitate",
+"do over"
+],
+"ipa": {}
+},
+{
+"id": "ride-v",
+"hw": "ride",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"sit and travel on the back of animal, usually while controlling its motions",
+"be carried or travel on or in a vehicle",
+"continue undisturbed and without interference",
+"move like a floating object",
+"harass with persistent criticism or carping"
+],
+"ipa": {}
+},
+{
+"id": "ring-v",
+"hw": "ring",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"sound loudly and sonorously",
+"ring or echo with sound",
+"make (bells) ring, often for the purposes of musical edification",
+"get or try to get into communication (with someone) by telephone",
+"extend on all sides of simultaneously; encircle"
+],
+"ipa": {}
+},
+{
+"id": "run-v",
+"hw": "run",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"move fast by using one's feet, with one foot off the ground at any given time",
+"flee; take to one's heels; cut and run",
+"stretch out over a distance, space, time, or scope; run or extend between two points or beyond a certain point",
+"direct or control; projects, businesses, etc.",
+"have a particular form"
+],
+"ipa": {}
+},
+{
+"id": "save-v",
+"hw": "save",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"save from ruin, destruction, or harm",
+"to keep up and reserve for personal or special use",
+"bring into safety",
+"spend less; buy at a reduced price",
+"accumulate money for future use"
+],
+"ipa": {}
+},
+{
+"id": "say-v",
+"hw": "say",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"express in words",
+"report or maintain",
+"express a supposition",
+"have or contain a certain wording or form",
+"give instructions to or direct somebody to do something with authority"
+],
+"ipa": {}
+},
+{
+"id": "see-v",
+"hw": "see",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"perceive by sight or have the power to perceive by sight",
+"perceive (an idea or situation) mentally",
+"perceive or be contemporaneous with",
+"imagine; conceive of; see in one's mind",
+"deem to be"
+],
+"ipa": {}
+},
+{
+"id": "sell-v",
+"hw": "sell",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"exchange or deliver for money or its equivalent",
+"be sold at a certain price or in a certain way",
+"persuade somebody to accept something",
+"do business; offer for sale as for one's livelihood",
+"give up for a price or reward"
+],
+"ipa": {}
+},
+{
+"id": "set-v",
+"hw": "set",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"put into a certain place or abstract location",
+"fix conclusively or authoritatively",
+"decide upon or fix definitely",
+"establish as the highest level or best performance",
+"put into a certain state; cause to be in a certain state"
+],
+"ipa": {}
+},
+{
+"id": "share-v",
+"hw": "share",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"have in common",
+"use jointly or in common",
+"have, give, or receive a share of",
+"give out as one's portion or share",
+"communicate"
+],
+"ipa": {}
+},
+{
+"id": "show-v",
+"hw": "show",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"give an exhibition of to an interested audience",
+"establish the validity of something, as by an example, explanation or experiment",
+"provide evidence for",
+"make visible or noticeable",
+"show in, or as in, a picture"
+],
+"ipa": {
+"uk": "ʃəʊ",
+"us": "ʃoʊ"
+}
+},
+{
+"id": "sing-v",
+"hw": "sing",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"deliver by singing",
+"produce tones with the voice",
+"to make melodious sounds",
+"make a whining, ringing, or whistling sound",
+"divulge confidential information or secrets"
+],
+"ipa": {}
+},
+{
+"id": "sit-v",
+"hw": "sit",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"be in a position in which one's upper body is largely upright and supported by one's backside",
+"be around, often idly or without specific purpose",
+"take a seat",
+"be in session",
+"assume a posture as for artistic purposes"
+],
+"ipa": {}
+},
+{
+"id": "sleep-v",
+"hw": "sleep",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"be asleep",
+"be able to accommodate for sleeping"
+],
+"ipa": {}
+},
+{
+"id": "solve-v",
+"hw": "solve",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"find the solution to (a problem or question) or understand the meaning of",
+"find the solution",
+"settle, as of a debt"
+],
+"ipa": {
+"uk": "sɒlv",
+"us": "sɑlv"
+}
+},
+{
+"id": "speak-v",
+"hw": "speak",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"express in speech",
+"exchange thoughts; talk with",
+"use language",
+"give a speech to",
+"make a characteristic or natural sound"
+],
+"ipa": {
+"uk": "spiːk",
+"us": "spik"
+}
+},
+{
+"id": "spend-v",
+"hw": "spend",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"use up a period of time in a specific way",
+"pay out",
+"spend completely"
+],
+"ipa": {}
+},
+{
+"id": "start-v",
+"hw": "start",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"take the first step or steps in carrying out an action",
+"set in motion, cause to start",
+"depart for someplace",
+"have a beginning, in a temporal, spatial, or evaluative sense",
+"bring into being"
+],
+"ipa": {}
+},
+{
+"id": "stay-v",
+"hw": "stay",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"stay the same; remain in a certain state",
+"be in a certain place and not leave",
+"dwell",
+"continue in a place, position, or situation",
+"stop or halt"
+],
+"ipa": {}
+},
+{
+"id": "step-v",
+"hw": "step",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"shift or move by taking a step",
+"put down or press the foot, place the foot",
+"cause (a computer) to execute a single command",
+"treat badly",
+"furnish with steps"
+],
+"ipa": {}
+},
+{
+"id": "stop-v",
+"hw": "stop",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"come to a halt, stop moving",
+"put an end to a state or an activity",
+"stop from happening or developing",
+"interrupt a trip",
+"cause to end"
+],
+"ipa": {}
+},
+{
+"id": "study-v",
+"hw": "study",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"consider in detail and subject to an analysis in order to discover essential features or meaning",
+"be a student; follow a course of study; be enrolled at an institute of learning",
+"give careful consideration to",
+"be a student of a certain subject",
+"learn by reading books"
+],
+"ipa": {}
+},
+{
+"id": "swim-v",
+"hw": "swim",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"travel through water",
+"be afloat either on or below a liquid surface and not sink to the bottom",
+"be dizzy or giddy",
+"be covered with or submerged in a liquid",
+"move as if gliding through water"
+],
+"ipa": {}
+},
+{
+"id": "take-v",
+"hw": "take",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"carry out",
+"require (time or space)",
+"take somebody somewhere",
+"get into one's hands, take physically",
+"take on a certain form, attribute, or aspect"
+],
+"ipa": {}
+},
+{
+"id": "talk-v",
+"hw": "talk",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"exchange thoughts; talk with",
+"express in speech",
+"use language",
+"reveal information",
+"divulge confidential information or secrets"
+],
+"ipa": {}
+},
+{
+"id": "teach-v",
+"hw": "teach",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"impart skills or knowledge to",
+"accustom gradually to some action or attitude"
+],
+"ipa": {}
+},
+{
+"id": "tell-v",
+"hw": "tell",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"express in words",
+"let something be known",
+"narrate or give a detailed account of",
+"give instructions to or direct somebody to do something with authority",
+"discern or comprehend"
+],
+"ipa": {}
+},
+{
+"id": "thank-v",
+"hw": "thank",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"express gratitude or show appreciation to"
+],
+"ipa": {}
+},
+{
+"id": "think-v",
+"hw": "think",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"judge or regard; look upon; judge",
+"expect, believe, or suppose",
+"use or exercise the mind or one's power of reason in order to make inferences, decisions, or arrive at a solution or judgments",
+"recall knowledge from memory; have a recollection",
+"imagine or visualize"
+],
+"ipa": {}
+}
+]

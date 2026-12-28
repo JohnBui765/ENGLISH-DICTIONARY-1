@@ -25,7 +25,7 @@ export async function render(root) {
     list.append(h('div', { class: 'row' },
       h('button', { type: 'button', class: 'row-main plain', onClick: () => go(`#/w/${encodeURIComponent(entry.hw.toLowerCase())}/${encodeURIComponent(entry.pos)}`) },
         h('span', { class: 'row-word' }, entry.hw, h('span', { class: 'row-pos' }, ` ${posShort(entry.pos)}`)),
-        h('span', { class: 'row-note' }, senses.map((i) => entry.senses[i]?.vi).filter(Boolean).join(' · '))),
+        h('span', { class: 'row-note' }, senses.map((i) => entry.senses[i]?.sp || entry.senses[i]?.en).filter(Boolean).join(' · '))),
       h('button', { type: 'button', class: 'link small', 'aria-label': `Remove ${entry.hw}`, onClick: async (e) => { await store.unsave(entry.id); e.target.closest('.row').remove(); } }, 'Remove')));
   }
   root.append(list);

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { normalize, stripAccents, searchKey, levenshtein } from '../../js/core/text.js';
+import { normalize, stripAccents, searchKey, levenshtein, entryId } from '../../js/core/text.js';
 import { lemmaCandidates } from '../../js/core/forms.js';
 import { buildIndex, search } from '../../js/core/search.js';
 import { toVocabStudio } from '../../js/core/export.js';
@@ -37,8 +37,9 @@ const rows = [
   { hw: 'study', pos: 'verb', level: 'A1' }, { hw: 'climate', pos: 'noun', level: 'B1' },
 ];
 const slim = [
-  { id: 'afford-v', hw: 'afford', pos: 'verb', cefr: 'B1', forms: ['affords', 'afforded', 'affording'], phrases: [{ phrase: 'can ill afford (to do) something' }], senses: [{ vi: 'có đủ tiền hoặc thời gian để mua hoặc làm việc gì' }] },
-  { id: 'climate-n', hw: 'climate', pos: 'noun', cefr: 'B1', forms: ['climates'], phrases: [{ phrase: 'climate change' }], senses: [{ vi: 'khí hậu' }, { vi: 'bầu không khí, tình hình chung' }] },
+  { id: 'afford-v', hw: 'afford', pos: 'verb', cefr: 'B1', forms: ['affords', 'afforded', 'affording'], phrases: [{ phrase: 'can ill afford (to do) something' }] },
+  { id: 'climate-n', hw: 'climate', pos: 'noun', cefr: 'B1', forms: ['climates'], phrases: [{ phrase: 'climate change' }] },
+  { id: 'charge-v', hw: 'charge', pos: 'verb', cefr: 'B1', forms: ['charges', 'charged', 'charging'], idioms: [], phrasal: [{ pv: 'charge up' }] },
 ];
 const idx = buildIndex(rows, slim);
 
@@ -61,10 +62,15 @@ test('search: exact, forms, prefix, phrase, alternatives', () => {
   assert.equal(search(idx, 'AM')[0].head.hw, 'a.m.');
 });
 
-test('search: Vietnamese with and without accents', () => {
-  assert.equal(search(idx, 'khí hậu')[0].head.hw, 'climate');
-  assert.equal(search(idx, 'du tien', { lang: 'vi' })[0].head.hw, 'afford');
-  assert.equal(search(idx, 'đủ tiền')[0].head.hw, 'afford');
+test('search: idioms and phrasal verbs from full entries', () => {
+  assert.ok(search(idx, 'climate change').some((r) => r.head.hw === 'climate' && r.via === 'phrase'));
+  assert.ok(search(idx, 'charge up').some((r) => r.head.hw === 'charge' && r.via === 'phrase'));
+});
+
+test('entry ids match the data', () => {
+  assert.equal(entryId('afford', 'verb'), 'afford-v');
+  assert.equal(entryId('air force', 'noun'), 'air-force-n');
+  assert.equal(entryId('can', 'modal auxiliary'), 'can-modalauxiliary');
 });
 
 test('search: did you mean', () => {
@@ -80,9 +86,11 @@ test('search: level filter', () => {
 
 test('export to Vocab Studio one-line format', () => {
   const entry = { hw: 'afford', pos: 'verb', ipa: { uk: 'əˈfɔːd' }, senses: [
-    { vi: 'có đủ tiền', ex: [{ en: 'We can’t afford a car.' }] }, { vi: 'không thể để xảy ra', ex: [] }] };
+    { en: 'to have enough money', ex: ['We can’t afford a car.'] }, { en: 'to be able to risk something', ex: [] }] };
   const one = toVocabStudio([{ entry, senses: [0] }]);
-  assert.equal(one, '1. afford (v) /əˈfɔːd/ : có đủ tiền\nExample: We can’t afford a car.\n');
+  assert.equal(one, '1. afford (v) /əˈfɔːd/ : to have enough money\nExample: We can’t afford a car.\n');
   const both = toVocabStudio([{ entry, senses: [0, 1] }]);
-  assert.match(both, /^1\. afford \(v\) \/əˈfɔːd\/ : i\) có đủ tiền\. ii\) không thể để xảy ra\./);
+  assert.match(both, /^1\. afford \(v\) \/əˈfɔːd\/ : i\) to have enough money\. ii\) to be able to risk something\./);
+  const two = toVocabStudio([{ entry: { ...entry, ipa: { uk: 'əbˈzɔːb, əbˈsɔːb' } }, senses: [0] }]);
+  assert.match(two, /\/əbˈzɔːb\/ :/);
 });

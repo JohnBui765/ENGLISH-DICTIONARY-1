@@ -1,6 +1,7 @@
 # English Dictionary (ENGLISH-DICTIONARY-1) — notes for whoever works on this
 
-Learner's dictionary PWA for Two's Vietnamese students (A2–C1, IELTS). iPhone first; plain ES
+Learner's dictionary PWA for Two's students (A2–C1, IELTS). English only: no Vietnamese anywhere
+(Two's decision, 28 Dec 2026). iPhone first; plain ES
 modules, no build step, no runtime dependencies. Served by GitHub Pages at
 https://johnbui765.github.io/ENGLISH-DICTIONARY-1/ — an origin shared with Two's other apps.
 
@@ -25,12 +26,15 @@ js/screens/ search.js entry.js saved.js settings.js
 data/index.json            CEFR-J rows [hw, pos, level, alts?] (precached)
 data/open/levels-c1c2.json Octanove rows, CC BY-SA 4.0 — keep separate, keep its licence
 data/manifest.json         packs: id, file, count, bytes, sha256, version, words [[id, hw, pos]]
-data/packs/<level>.json    entries (NOT precached; the app stores them in IndexedDB)
+data/packs/<level>.json    learner entries (NOT precached; the app stores them in IndexedDB)
+data/open/basic/<lv>.json  basic entries from Open English WordNet, CC BY 4.0, ids "basic:<id>" (NOT precached)
 data-src/lists/            the two source CSVs
 data-src/entries/*.json    written entries, one file per batch (b1-batch-00.json = style sample)
 data-src/reports/          check results per batch
+data-src/basic/            basic entries built by tools/build-basic.py from Open English WordNet
 docs/STYLE.md              entry format and writing rules; add Two's corrections here
-tools/build-data.py        data-src -> data/
+tools/build-data.py        data-src -> data/ (learner packs, basic packs, manifest)
+tools/build-basic.py       Open English WordNet yaml -> data-src/basic/ (needs PyYAML)
 tools/check-entries.py     automatic checks per batch
 tools/review-pdf.py        phone-sized PDF review sheet (reportlab + FreeSans)
 tools/update-sw.mjs        service-worker version and precache list
@@ -45,7 +49,10 @@ tests/smoke/app.mjs        npm run smoke (jsdom + fake-indexeddb; npm install fi
 4. Apply Two's corrections to the batch and to docs/STYLE.md.
 5. `npm run data && npm test`
 
+## Batch order (see dictionary-plan/oald10-comparison.md in the project files)
+A1 first (grammar words with no basic entry first), then A2, B1, B2, C1, C2; ~200 entries a batch.
+
 ## Licences
 Entries are written fresh: no wording from Oxford, Longman, Cambridge, Macmillan, Collins,
 Merriam-Webster or Wiktionary. Facts (IPA, forms) may be checked against Wiktionary. Anything taken
-from a CC BY-SA source goes in data/open/ with credit.
+from an open source goes in data/open/ with its own licence and credit (data/open/LICENSE.txt).

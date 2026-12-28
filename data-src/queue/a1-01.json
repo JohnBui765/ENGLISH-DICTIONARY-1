@@ -1,0 +1,272 @@
+[
+{
+"id": "'m-beverb",
+"hw": "'m",
+"pos": "be-verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "'re-beverb",
+"hw": "'re",
+"pos": "be-verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "'s-beverb",
+"hw": "'s",
+"pos": "be-verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "a-det",
+"hw": "a",
+"pos": "determiner",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "about-prep",
+"hw": "about",
+"pos": "preposition",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "above-prep",
+"hw": "above",
+"pos": "preposition",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "after-prep",
+"hw": "after",
+"pos": "preposition",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "all-det",
+"hw": "all",
+"pos": "determiner",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "all-pron",
+"hw": "all",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "am-beverb",
+"hw": "am",
+"pos": "be-verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "an-det",
+"hw": "an",
+"pos": "determiner",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "and-conj",
+"hw": "and",
+"pos": "conjunction",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "another-det",
+"hw": "another",
+"pos": "determiner",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "any-det",
+"hw": "any",
+"pos": "determiner",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "any-pron",
+"hw": "any",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "anybody-pron",
+"hw": "anybody",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "anyone-pron",
+"hw": "anyone",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "anything-pron",
+"hw": "anything",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "are-beverb",
+"hw": "are",
+"pos": "be-verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "around-prep",
+"hw": "around",
+"pos": "preposition",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "as-prep",
+"hw": "as",
+"pos": "preposition",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "at-prep",
+"hw": "at",
+"pos": "preposition",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "be-beverb",
+"hw": "be",
+"pos": "be-verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "because-conj",
+"hw": "because",
+"pos": "conjunction",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "before-prep",
+"hw": "before",
+"pos": "preposition",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "behind-prep",
+"hw": "behind",
+"pos": "preposition",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "below-prep",
+"hw": "below",
+"pos": "preposition",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "beside-prep",
+"hw": "beside",
+"pos": "preposition",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "between-prep",
+"hw": "between",
+"pos": "preposition",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "both-det",
+"hw": "both",
+"pos": "determiner",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+}
+]

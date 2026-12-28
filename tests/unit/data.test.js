@@ -27,7 +27,8 @@ test('service worker only touches its own caches', () => {
   const list = sw.match(/const PRECACHE = \[([\s\S]*?)\];/)[1].match(/'([^']+)'/g).map((s) => s.slice(1, -1));
   assert.ok(list.length > 10);
   for (const f of list) if (f !== './') assert.ok(existsSync(join(root, f)), `precache file missing: ${f}`);
-  assert.ok(!list.some((f) => f.startsWith('data/packs/')), 'packs must not be precached');
+  for (const p of json('data/manifest.json').packs) assert.ok(!list.includes(p.file), `pack precached: ${p.file}`);
+  assert.match(sw, /path\.startsWith\('data\/open\/basic\/'\)/);
 });
 
 test('data manifest matches the packs byte for byte', () => {
@@ -43,30 +44,45 @@ test('data manifest matches the packs byte for byte', () => {
   }
 });
 
-test('every entry has Vietnamese on every sense and its headword in every example', () => {
+test('learner entries are complete and English only', () => {
   const m = json('data/manifest.json');
-  for (const p of m.packs) {
+  for (const p of m.packs.filter((x) => x.kind === 'learner')) {
+    const text = read(p.file);
+    assert.doesNotMatch(text, /"vi"\s*:/, 'no Vietnamese fields');
     for (const e of json(p.file).entries) {
       assert.ok(e.ipa?.uk && e.ipa?.us, `${e.id} IPA`);
       assert.ok(e.senses.length >= 1, e.id);
       for (const s of e.senses) {
-        assert.ok(s.en && s.vi, `${e.id} sense text`);
-        for (const x of s.ex) assert.ok(x.vi, `${e.id} example vi`);
+        assert.ok(s.en, `${e.id} definition`);
+        assert.ok(s.ex.length >= 2 && s.ex.every((x) => typeof x === 'string'), `${e.id} examples`);
+        if (e.senses.length >= 3) assert.ok(s.sp, `${e.id} signpost`);
       }
     }
   }
+});
+
+test('basic packs cover every word on the lists, under their own ids', () => {
+  const m = json('data/manifest.json');
+  const basic = m.packs.filter((x) => x.kind === 'basic');
+  assert.equal(basic.length, 6);
+  const learner = new Set(m.packs.filter((x) => x.kind === 'learner').flatMap((p) => p.words.map((w) => w[0])));
+  let n = 0;
+  for (const p of basic) for (const e of json(p.file).entries) { assert.ok(e.id.startsWith('basic:')); assert.ok(!learner.has(e.id.slice(6))); n++; }
+  assert.ok(n + learner.size >= 9700, `${n} basic + ${learner.size} learner`);
+  const weather = json('data/open/basic/a1.json').entries.find((e) => e.id === 'basic:weather-n');
+  assert.ok(weather.senses[0].en.length > 10);
 });
 
 test('the real index finds the sample words and their forms', () => {
   const rows = [...json('data/index.json').rows, ...json('data/open/levels-c1c2.json').rows]
     .map(([hw, pos, level, alts]) => ({ hw, pos, level, alts }));
   assert.ok(rows.length > 9000);
-  const entries = json('data/packs/b1.json').entries;
+  const entries = json('data/packs/b1.json').entries.map((e) => ({ ...e, phrases: [...e.idioms.map((x) => ({ phrase: x.idiom })), ...e.phrasal.map((x) => ({ phrase: x.pv }))] }));
   const idx = buildIndex(rows, entries);
   assert.ok(idx.heads.size > 8000);
   assert.equal(search(idx, 'afforded')[0].head.hw, 'afford');
   assert.equal(search(idx, 'charging')[0].head.hw, 'charge');
   assert.equal(search(idx, 'relied')[0].head.hw, 'rely');
-  assert.equal(search(idx, 'khí hậu')[0].head.hw, 'climate');
+  assert.ok(search(idx, 'charge up').some((r) => r.head.hw === 'charge'));
   assert.equal(search(idx, 'abondon')[0].head.hw, 'abandon');
 });

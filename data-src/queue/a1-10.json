@@ -1,0 +1,859 @@
+[
+{
+"id": "biscuit-n",
+"hw": "biscuit",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"small round bread leavened with baking-powder or soda",
+"any of various small flat sweet cakes"
+],
+"ipa": {}
+},
+{
+"id": "black-n",
+"hw": "black",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the quality or state of the achromatic color of least lightness (bearing the least resemblance to white)",
+"total absence of light",
+"(board games) the darker pieces",
+"black clothing (worn as a sign of mourning)"
+],
+"ipa": {}
+},
+{
+"id": "block-n",
+"hw": "block",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a solid piece of something (usually having flat rectangular sides)",
+"a rectangular area in a city surrounded by streets and usually containing several buildings",
+"a three-dimensional shape with six square or rectangular sides",
+"a number or quantity of related things dealt with as a unit",
+"housing in a large building that is divided into separate units"
+],
+"ipa": {}
+},
+{
+"id": "blue-n",
+"hw": "blue",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"blue color or pigment; resembling the color of the clear sky in the daytime",
+"blue clothing",
+"any organization or party whose uniforms or badges are blue",
+"the sky as viewed during daylight",
+"used to whiten laundry or hair or give it a bluish tinge"
+],
+"ipa": {}
+},
+{
+"id": "board-n",
+"hw": "board",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a committee having supervisory powers",
+"a stout length of sawn timber; made in a wide variety of sizes and used for many purposes",
+"a flat piece of material designed for a special purpose",
+"food or meals in general",
+"a vertical surface on which information can be displayed to public view"
+],
+"ipa": {}
+},
+{
+"id": "boat-n",
+"hw": "boat",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a small vessel for travel on water",
+"a dish (often boat-shaped) for serving gravy or sauce"
+],
+"ipa": {
+"uk": "bəʊt",
+"us": "boʊt"
+}
+},
+{
+"id": "body-n",
+"hw": "body",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the entire physical structure of an organism (an animal, plant, or human being)",
+"a group of persons associated by some common tie or occupation and regarded as an entity",
+"a natural object consisting of a dead animal or person",
+"an individual 3-dimensional object that has mass and that is distinguishable from other objects",
+"the body excluding the head and neck and limbs"
+],
+"ipa": {
+"uk": "ˈbɒdi",
+"us": "ˈbɑdi"
+}
+},
+{
+"id": "bone-n",
+"hw": "bone",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"rigid connective tissue that makes up the skeleton of vertebrates",
+"the porous calcified substance from which bones are made",
+"a shade of white the color of bleached bones"
+],
+"ipa": {}
+},
+{
+"id": "book-n",
+"hw": "book",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a written work or composition published as a book",
+"a physical object consisting of pages bound together between covers",
+"a compilation of the known facts regarding something or someone",
+"a written version of a play or other dramatic composition; used in preparing for a performance",
+"a record in which commercial accounts are recorded"
+],
+"ipa": {}
+},
+{
+"id": "bookstore-n",
+"hw": "bookstore",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a shop where books are sold"
+],
+"ipa": {
+"uk": "ˈbʊkstɔː"
+}
+},
+{
+"id": "bottle-n",
+"hw": "bottle",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a glass or plastic vessel used for storing drinks or other liquids; typically cylindrical without handles and with a narrow neck that can be plugged or capped",
+"the quantity contained in a bottle",
+"a vessel fitted with a flexible teat and filled with milk or formula; used as a substitute for breast feeding infants and very young children"
+],
+"ipa": {}
+},
+{
+"id": "bottom-n",
+"hw": "bottom",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the lower side of anything",
+"the lowest part of anything",
+"the fleshy part of the human body that you sit on",
+"the second half of an inning; while the home team is at bat",
+"a depression forming the ground under a body of water"
+],
+"ipa": {
+"uk": "ˈbɒtəm",
+"us": "ˈbɑtəm"
+}
+},
+{
+"id": "bowl-n",
+"hw": "bowl",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a round vessel that is open at the top; used chiefly for holding grains or liquids",
+"a concave shape with an open top",
+"a dish that is round and open at the top for serving foods",
+"the quantity contained in a bowl",
+"a large structure for open-air sports or entertainments"
+],
+"ipa": {}
+},
+{
+"id": "box-n",
+"hw": "box",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a (usually rectangular) container; may have a lid",
+"private area in a theater or grandstand where a small group can watch the performance",
+"the quantity contained in a box",
+"a predicament from which a skillful or graceful escape is impossible",
+"a rectangular drawing"
+],
+"ipa": {}
+},
+{
+"id": "boy-n",
+"hw": "boy",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a youthful male person",
+"a friendly informal reference to a grown man",
+"a male human offspring",
+"(ethnic slur) offensive and disparaging term for Black man"
+],
+"ipa": {}
+},
+{
+"id": "boyfriend-n",
+"hw": "boyfriend",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a man who is the lover of a man or woman"
+],
+"ipa": {
+"us": "ˈbɔɪˌfrend"
+}
+},
+{
+"id": "brain-n",
+"hw": "brain",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"that part of the central nervous system that includes all the higher nervous centers; enclosed within the skull; continuous with the spinal cord",
+"mental ability",
+"that which is responsible for one's thoughts, feelings, and conscious brain functions; the seat of the faculty of reason",
+"someone who has exceptional intellectual ability and originality",
+"the brain of certain animals used as meat"
+],
+"ipa": {}
+},
+{
+"id": "bread-n",
+"hw": "bread",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"food made from dough of flour or meal and usually raised with yeast or baking powder and then baked",
+"informal terms for money"
+],
+"ipa": {}
+},
+{
+"id": "breakfast-n",
+"hw": "breakfast",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the first meal of the day (usually in the morning)"
+],
+"ipa": {}
+},
+{
+"id": "bridge-n",
+"hw": "bridge",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a structure that allows people or vehicles to cross an obstacle such as a river or canal or railway etc.",
+"a circuit consisting of two branches (4 arms arranged in a diamond configuration) across which a meter is connected",
+"something resembling a bridge in form or function",
+"the hard ridge that forms the upper part of the nose",
+"any of various card games based on whist for four players"
+],
+"ipa": {}
+},
+{
+"id": "brother-n",
+"hw": "brother",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a male with the same parents as someone else",
+"a male person who is a fellow member (of a fraternity or religion or other group)",
+"used as a term of address for those male persons engaged in the same movement",
+"a close male friend who accompanies his buddies in their activities"
+],
+"ipa": {
+"uk": "ˈbrʌðə(r)",
+"us": "ˈbrʌðər"
+}
+},
+{
+"id": "brush-n",
+"hw": "brush",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a dense growth of bushes",
+"an implement that has hairs or bristles firmly set into a handle",
+"momentary contact",
+"conducts current between rotating and stationary parts of a generator or motor",
+"a bushy tail or part of a bushy tail (especially of the fox)"
+],
+"ipa": {}
+},
+{
+"id": "bucket-n",
+"hw": "bucket",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a roughly cylindrical vessel that is open at the top",
+"the quantity contained in a bucket"
+],
+"ipa": {}
+},
+{
+"id": "building-n",
+"hw": "building",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a structure that has a roof and walls and stands more or less permanently in one place",
+"the act of constructing something",
+"the commercial activity involved in repairing old structures or constructing new ones",
+"the occupants of a building"
+],
+"ipa": {}
+},
+{
+"id": "burger-n",
+"hw": "burger",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a sandwich consisting of a fried cake of minced beef served on a bun, often with other ingredients"
+],
+"ipa": {}
+},
+{
+"id": "bus-n",
+"hw": "bus",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a vehicle carrying many passengers; used for public transport",
+"the topology of a network whose components are connected by a busbar",
+"an electrical conductor that makes a common connection between several circuits",
+"a car that is old and unreliable"
+],
+"ipa": {}
+},
+{
+"id": "business-n",
+"hw": "business",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a commercial or industrial enterprise and the people who constitute it",
+"the activity of providing goods and services involving financial and commercial and industrial aspects",
+"the principal activity in your life that you do to earn money",
+"a rightful concern or responsibility",
+"an immediate objective"
+],
+"ipa": {}
+},
+{
+"id": "butter-n",
+"hw": "butter",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an edible emulsion of fat globules made by churning milk or cream; for cooking and table use",
+"a fighter who strikes the opponent with their head"
+],
+"ipa": {}
+},
+{
+"id": "butterfly-n",
+"hw": "butterfly",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"diurnal insect typically having a slender body with knobbed antennae and broad colorful wings",
+"a swimming stroke in which the arms are thrown forward together out of the water while the feet kick up and down"
+],
+"ipa": {}
+},
+{
+"id": "button-n",
+"hw": "button",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a round fastener sewn to shirts and coats etc. to fit through buttonholes",
+"an electrical switch operated by pressing",
+"any of various plant parts that resemble buttons",
+"a round flat badge displaying information and suitable for pinning onto a garment",
+"a female sexual organ homologous to the penis"
+],
+"ipa": {}
+},
+{
+"id": "bye-n",
+"hw": "bye",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an automatic advance to the next round in a tournament without playing an opponent",
+"a farewell remark"
+],
+"ipa": {}
+},
+{
+"id": "cafe-n",
+"hw": "cafe",
+"pos": "noun",
+"cefr": "A1",
+"alts": [
+"café"
+],
+"wordnet": [
+"a small restaurant where drinks and snacks are sold"
+],
+"ipa": {
+"us": "ˌkæˈfeɪ",
+"uk": "ˈkæfeɪ"
+}
+},
+{
+"id": "cake-n",
+"hw": "cake",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a block of solid substance (such as soap or wax)",
+"small flat mass of chopped or ground food",
+"food made from or based on a mixture of flour, sugar, eggs, and fat, typically cooked in an oven"
+],
+"ipa": {}
+},
+{
+"id": "call-n",
+"hw": "call",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a method of contacting a person by phone",
+"a loud utterance; often in protest or opposition",
+"a demand",
+"the characteristic sound produced by a bird",
+"a brief social visit"
+],
+"ipa": {
+"uk": "kɔːl",
+"us": "kɔl"
+}
+},
+{
+"id": "camera-n",
+"hw": "camera",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"equipment for taking photographs (usually consisting of a lightproof box with a lens at one end and light-sensitive film at the other)",
+"television equipment consisting of a lens system that focuses an image on a photosensitive mosaic that is scanned by an electron beam"
+],
+"ipa": {}
+},
+{
+"id": "camp-n",
+"hw": "camp",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"temporary living quarters specially built by the army for soldiers",
+"a group of people living together in a camp",
+"temporary lodgings in the country for travelers or vacationers",
+"an exclusive circle of people with a common purpose",
+"a penal institution (often for forced labor)"
+],
+"ipa": {}
+},
+{
+"id": "candy-n",
+"hw": "candy",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a rich sweet made of flavored sugar and often combined with fruit or nuts"
+],
+"ipa": {}
+},
+{
+"id": "cap-n",
+"hw": "cap",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a tight-fitting headdress",
+"a top (as for a bottle)",
+"a mechanical or electrical explosive device or a small amount of explosive; can be used to initiate the reaction of a disrupting explosive",
+"something serving as a cover or protection",
+"a fruiting structure resembling an umbrella or a cone that forms the top of a stalked fleshy fungus such as a mushroom"
+],
+"ipa": {}
+},
+{
+"id": "car-n",
+"hw": "car",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a motor vehicle with four wheels; usually propelled by an internal combustion engine",
+"a wheeled vehicle adapted to the rails of railroad",
+"the compartment that is suspended from an airship and that carries personnel and the cargo and the power plant",
+"where passengers ride up and down",
+"a conveyance for passengers or freight on a cable railway"
+],
+"ipa": {}
+},
+{
+"id": "card-n",
+"hw": "card",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"one of a set of small pieces of stiff paper marked in various ways and used for playing games or for telling fortunes",
+"a card certifying the identity of the bearer",
+"a rectangular piece of stiff paper used to send messages (may have printed greetings or pictures)",
+"thin cardboard, usually rectangular",
+"a witty amusing person who makes jokes"
+],
+"ipa": {}
+},
+{
+"id": "care-n",
+"hw": "care",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the work of providing treatment for or attending to someone or something",
+"judiciousness in avoiding harm or danger",
+"an anxious feeling",
+"a cause for feeling concern",
+"attention and management implying responsibility for safety"
+],
+"ipa": {}
+},
+{
+"id": "cartoon-n",
+"hw": "cartoon",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a humorous or satirical drawing published in a newspaper or magazine",
+"a film made by photographing a series of cartoon drawings to give the illusion of movement when projected in rapid sequence"
+],
+"ipa": {
+"us": "kɑrˈtuːn",
+"uk": "kɑːˈtuːn"
+}
+},
+{
+"id": "case-n",
+"hw": "case",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an occurrence of something",
+"a special set of circumstances",
+"a comprehensive term for any proceeding in a court of law whereby an individual seeks a legal remedy",
+"the actual state of things",
+"a portable container for carrying several objects"
+],
+"ipa": {}
+},
+{
+"id": "cat-n",
+"hw": "cat",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"feline mammal usually having thick soft fur and no ability to roar",
+"an informal term for a youth or man",
+"a spiteful woman gossip",
+"the leaves of the shrub Catha edulis which are chewed like tobacco or used to make tea; has the effect of a euphoric stimulant",
+"a whip with nine knotted cords"
+],
+"ipa": {}
+},
+{
+"id": "catch-n",
+"hw": "catch",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a drawback or difficulty that is not readily evident",
+"the quantity that was caught",
+"a person regarded as a good matrimonial prospect",
+"anything that is caught (especially if it is worth catching)",
+"a break or check in the voice (usually a sign of strong emotion)"
+],
+"ipa": {}
+},
+{
+"id": "cd-n",
+"hw": "CD",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the basic unit of luminous intensity adopted under the Systeme International d'Unites; equal to 1/60 of the luminous intensity per square centimeter of a black body radiating at the temperature of 2,046 degrees Kelvin"
+],
+"ipa": {}
+},
+{
+"id": "cd-player-n",
+"hw": "CD player",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a stand-alone piece of electronic equipment that either has its own display or attaches to a television set"
+],
+"ipa": {}
+},
+{
+"id": "celebration-n",
+"hw": "celebration",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a joyful occasion for special festivities to mark some happy event",
+"any joyous diversion",
+"the public performance of a sacrament or solemn ceremony with all appropriate ritual"
+],
+"ipa": {}
+},
+{
+"id": "chair-n",
+"hw": "chair",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a seat for one person, with a support for the back",
+"the position of professor",
+"the officer who presides at the meetings of an organization",
+"an instrument of execution by electrocution; resembles an ordinary seat for one person",
+"a particular seat in an orchestra"
+],
+"ipa": {
+"uk": "t͡ʃeə(r)",
+"us": "t͡ʃeər"
+}
+},
+{
+"id": "change-n",
+"hw": "change",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an event that occurs when something passes from one state or phase to another",
+"a relational difference between states; especially between states before and after some event",
+"the action of changing something",
+"the result of alteration or modification",
+"the balance of money received when the amount you tender is greater than the amount due"
+],
+"ipa": {}
+},
+{
+"id": "character-n",
+"hw": "character",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an imaginary person represented in a work of fiction (play or film or story)",
+"a characteristic property that defines the apparent individual nature of something",
+"the inherent complex of attributes that determines a persons moral and ethical actions and reactions",
+"an actor's portrayal of someone in a play",
+"a person of a specified kind (usually with many eccentricities)"
+],
+"ipa": {
+"us": "ˈker(ə)ktər",
+"uk": "ˈkærəktə"
+}
+},
+{
+"id": "check-n",
+"hw": "check",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a written order directing a bank to pay money",
+"an appraisal of the state of affairs",
+"the bill in a restaurant",
+"the state of inactivity following an interruption",
+"additional proof that something that was believed (some fact or hypothesis or theory) is correct"
+],
+"ipa": {}
+},
+{
+"id": "cheese-n",
+"hw": "cheese",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a solid food prepared from the pressed curd of milk",
+"erect or decumbent Old World perennial with axillary clusters of rosy-purple flowers; introduced in United States"
+],
+"ipa": {}
+},
+{
+"id": "chicken-n",
+"hw": "chicken",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the flesh of a chicken used for food",
+"a domestic fowl bred for flesh or eggs; believed to have been developed from the red jungle fowl",
+"a person who lacks confidence, is irresolute and wishy-washy",
+"a foolhardy competition; a dangerous activity that is continued until one competitor becomes afraid and stops"
+],
+"ipa": {}
+},
+{
+"id": "child-n",
+"hw": "child",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a young person of either sex",
+"a human offspring (son or daughter) of any age",
+"an immature childish person",
+"a member of a clan or tribe"
+],
+"ipa": {}
+},
+{
+"id": "chocolate-n",
+"hw": "chocolate",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a beverage made from cocoa powder and milk and sugar; usually drunk hot",
+"a food made from roasted ground cacao beans",
+"a medium brown to dark-brown color"
+],
+"ipa": {
+"uk": "ˈt͡ʃɒk(ə)lɪt",
+"us": "ˈt͡ʃɔk(ə)lɪt"
+}
+},
+{
+"id": "church-n",
+"hw": "church",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"one of the groups of Christians who have their own beliefs and forms of worship",
+"a place for public (especially Christian) worship",
+"a service conducted in a house of worship",
+"the body of people who attend or belong to a particular local church"
+],
+"ipa": {
+"uk": "t͡ʃɜːt͡ʃ",
+"us": "t͡ʃɜːrt͡ʃ"
+}
+},
+{
+"id": "cinema-n",
+"hw": "cinema",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a medium that disseminates moving pictures",
+"a theater where films are shown"
+],
+"ipa": {
+"us": "ˈsɪnəmə",
+"uk": "ˈsɪnɪmə"
+}
+},
+{
+"id": "circle-n",
+"hw": "circle",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"ellipse in which the two axes are of equal length; a plane curve generated by one point moving at a constant distance from a fixed point",
+"an unofficial association of people or groups",
+"something approximating the shape of a circle",
+"movement once around a course",
+"a road junction at which traffic streams circularly around a central island"
+],
+"ipa": {}
+},
+{
+"id": "city-n",
+"hw": "city",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a large and densely populated urban area; may include several independent administrative districts",
+"an incorporated administrative district established by state charter",
+"people living in a large densely populated municipality"
+],
+"ipa": {}
+}
+]

@@ -1,0 +1,3339 @@
+[
+ {
+  "id": "more-pron",
+  "hw": "more",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "mɔː",
+   "us": "mɔːr"
+  },
+  "forms": [],
+  "note": "see also more (determiner) for more + noun (more time, more people)",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "a bigger number of people or things, or a bigger part of something, or extra on top of what there is already",
+    "pat": [
+     "more of the/my/these + noun",
+     "some/any/no more",
+     "number + more",
+     "more than …"
+    ],
+    "ex": [
+     "The soup is really good – is there any more?",
+     "We invited twenty people, but more came than we expected.",
+     "More of my classmates are taking online courses this year.",
+     "I've read three books by her and I want to read two more."
+    ],
+    "col": [
+     "some more",
+     "any more",
+     "two more",
+     "many more",
+     "much more"
+    ],
+    "opp": [
+     "less",
+     "fewer"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "the more …, the more …",
+    "label": "",
+    "en": "used to say that when one thing grows or happens more, another thing does too",
+    "ex": [
+     "The more you practise, the easier it gets.",
+     "The more I learn about the sea, the more I want to protect it."
+    ]
+   },
+   {
+    "idiom": "more and more",
+    "label": "",
+    "en": "a number or amount that keeps getting bigger",
+    "ex": [
+     "More and more young people are moving to the cities."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "most",
+    "pos": "pronoun"
+   },
+   {
+    "w": "many",
+    "pos": "pronoun"
+   },
+   {
+    "w": "much",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "more of + the/my/these",
+    "text": "Use more alone, or more of + the, my, these, us, them etc. Don't put more of straight before a noun.",
+    "right": [
+     "Can I have some more?",
+     "More of the students passed this year."
+    ],
+    "wrong": [
+     "More of students passed this year."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I'd like more one cup of tea.",
+   "good": "I'd like one more cup of tea.",
+   "why": "put the number before more"
+  },
+  "batch": 104,
+  "rev": 2
+ },
+ {
+  "id": "most-det",
+  "hw": "most",
+  "pos": "determiner",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "məʊst",
+   "us": "moʊst"
+  },
+  "forms": [],
+  "note": "most is the superlative of many and much; see also most (adverb) for most + adjective (the most beautiful)",
+  "senses": [
+   {
+    "sp": "almost all",
+    "gram": [],
+    "en": "used before a noun to mean nearly all of a group of people or things, or nearly all of something",
+    "pat": [
+     "most + plural noun",
+     "most + uncountable noun"
+    ],
+    "ex": [
+     "Most people in my town ride motorbikes to work.",
+     "Most fruit is cheaper in the summer.",
+     "In most schools, students wear a uniform.",
+     "Most days I get home before six."
+    ],
+    "col": [
+     "most people",
+     "most days",
+     "most of the time",
+     "in most cases"
+    ],
+    "syn": [
+     "nearly all"
+    ]
+   },
+   {
+    "sp": "the biggest amount",
+    "gram": [],
+    "en": "used with the before a noun to say that a person or thing has a bigger number than all the others",
+    "pat": [
+     "the most + noun",
+     "the most … of all"
+    ],
+    "ex": [
+     "Which team has the most points?",
+     "The north of the country gets the most rain in August.",
+     "Whoever sells the most tickets wins a prize."
+    ],
+    "col": [
+     "the most money",
+     "the most points",
+     "the most time"
+    ],
+    "opp": [
+     "the fewest",
+     "the least"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "more",
+    "pos": "determiner"
+   },
+   {
+    "w": "mostly",
+    "pos": "adverb"
+   },
+   {
+    "w": "many",
+    "pos": "determiner"
+   },
+   {
+    "w": "much",
+    "pos": "determiner"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "most people or most of the people?",
+    "text": "Use most + noun to talk about people or things in general. Use most of + the/my/these + noun for a group you already know about. Don't use the before most when you mean 'nearly all'.",
+    "right": [
+     "Most people like music.",
+     "Most of the people at the party were students."
+    ],
+    "wrong": [
+     "The most people like music.",
+     "Most of people like music."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Most of people in my class are girls.",
+   "good": "Most people in my class are girls.",
+   "why": "use most + noun, or most of the + noun"
+  },
+  "batch": 104,
+  "rev": 2
+ },
+ {
+  "id": "much-det",
+  "hw": "much",
+  "pos": "determiner",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "mʌtʃ",
+   "us": "mʌtʃ"
+  },
+  "forms": [],
+  "note": "much is used with uncountable nouns; with plural nouns use many. In positive sentences, a lot of is more usual: I've got a lot of homework.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used before nouns that you can't count, mainly in questions and negative sentences, to mean a lot of something",
+    "pat": [
+     "not much + uncountable noun",
+     "How much + uncountable noun …?",
+     "too/so/as much + uncountable noun"
+    ],
+    "ex": [
+     "We don't have much time before the train leaves.",
+     "How much money did you spend in Da Nang?",
+     "There's too much sugar in this coffee.",
+     "I didn't get much sleep because of the storm."
+    ],
+    "col": [
+     "not much time",
+     "how much money",
+     "too much sugar",
+     "so much noise",
+     "as much water as"
+    ],
+    "opp": [
+     "little"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "more",
+    "pos": "determiner"
+   },
+   {
+    "w": "most",
+    "pos": "determiner"
+   },
+   {
+    "w": "many",
+    "pos": "determiner"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "much, many or a lot of?",
+    "text": "Use much with uncountable nouns (much time, much water) and many with plural nouns (many people, many books). Both are common in questions and negatives. In positive sentences, a lot of sounds more natural with both: We had a lot of fun. There were a lot of people."
+   },
+   {
+    "type": "grammar",
+    "title": "too much, so much, as much",
+    "text": "Much is common in positive sentences after too, so and as.",
+    "right": [
+     "You spend too much time on your phone.",
+     "Drink as much water as you can."
+    ],
+    "wrong": [
+     "I have much homework today."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "There were much people at the market.",
+   "good": "There were a lot of people at the market.",
+   "why": "much is not used with plural nouns; use many or a lot of"
+  },
+  "batch": 104,
+  "rev": 2
+ },
+ {
+  "id": "much-pron",
+  "hw": "much",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "mʌtʃ",
+   "us": "mʌtʃ"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "a large amount",
+    "gram": [],
+    "en": "a lot of something, mainly in questions and negative sentences",
+    "pat": [
+     "not much",
+     "too/so much",
+     "much of the + noun",
+     "How much …?"
+    ],
+    "ex": [
+     "'Did you buy anything?' 'Not much – just a few postcards.'",
+     "Please stop – I've eaten too much!",
+     "Much of the old town was under water after the flood.",
+     "How much do you know about the history of Hue?"
+    ],
+    "col": [
+     "not much",
+     "too much",
+     "so much",
+     "much of the"
+    ]
+   },
+   {
+    "sp": "price",
+    "gram": [],
+    "en": "used in questions with how, to ask what something costs",
+    "pat": [
+     "How much is/are …?",
+     "How much does … cost?"
+    ],
+    "ex": [
+     "How much are these mangoes?",
+     "How much does it cost to send a parcel to Australia?"
+    ],
+    "col": [
+     "how much is",
+     "how much does it cost"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "not much of a …",
+    "label": "informal",
+    "en": "used to say that somebody or something is not very good as a particular kind of person or thing",
+    "ex": [
+     "I'm not much of a cook, but I can make fried rice.",
+     "It wasn't much of a holiday – it rained every day."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "more",
+    "pos": "pronoun"
+   },
+   {
+    "w": "most",
+    "pos": "pronoun"
+   },
+   {
+    "w": "many",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "How much? and How many?",
+    "text": "Use How much? for uncountable things and for prices. Use How many? for things you can count.",
+    "right": [
+     "How much milk do we need?",
+     "How much is it?",
+     "How many eggs do we need?"
+    ],
+    "wrong": [
+     "How many milk do we need?"
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "How much apples do you want?",
+   "good": "How many apples do you want?",
+   "why": "use How many? with things you can count"
+  },
+  "batch": 104,
+  "rev": 2
+ },
+ {
+  "id": "must-modalauxiliary",
+  "hw": "must",
+  "pos": "modal auxiliary",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "məst, mʌst",
+   "us": "məst, mʌst"
+  },
+  "forms": [
+   "mustn't"
+  ],
+  "note": "a modal verb: followed by a verb without to; no -s after he, she or it; no past form – use had to for the past",
+  "senses": [
+   {
+    "sp": "necessary",
+    "gram": [],
+    "en": "used to say that it is necessary or very important to do something, often because the speaker thinks so or because of a rule",
+    "pat": [
+     "must do something",
+     "must not / mustn't do something"
+    ],
+    "ex": [
+     "I must call my grandma tonight – it's her birthday.",
+     "All visitors must show their ID at the front desk.",
+     "We must leave by six, or we'll miss the flight.",
+     "You must wear a helmet on a motorbike."
+    ],
+    "col": [
+     "really must",
+     "must remember",
+     "must leave"
+    ],
+    "syn": [
+     "have to",
+     "need to"
+    ]
+   },
+   {
+    "sp": "not allowed",
+    "gram": [],
+    "en": "used in the negative form to say that something is not allowed or is a bad idea",
+    "pat": [
+     "mustn't do something",
+     "must not do something"
+    ],
+    "ex": [
+     "You mustn't use your phone during the exam.",
+     "Passengers must not leave bags unattended.",
+     "We mustn't forget to lock the back door."
+    ],
+    "col": [
+     "mustn't forget",
+     "must not leave"
+    ]
+   },
+   {
+    "sp": "sure",
+    "gram": [],
+    "en": "used to say that you are almost sure something is true, because of what you can see or know",
+    "pat": [
+     "must be …",
+     "must have done something"
+    ],
+    "ex": [
+     "You've been travelling all day – you must be tired.",
+     "Nobody's answering. They must be out.",
+     "This must be the right street – there's the café."
+    ],
+    "col": [
+     "must be tired",
+     "must be joking",
+     "must be wrong"
+    ]
+   },
+   {
+    "sp": "strong advice",
+    "gram": [
+     "spoken"
+    ],
+    "en": "used to tell somebody strongly that they should do something, because you think it is very good",
+    "pat": [
+     "You must …"
+    ],
+    "ex": [
+     "You must come and stay with us in Hanoi.",
+     "You must try the coconut ice cream here – it's amazing."
+    ],
+    "col": [
+     "must come",
+     "must try",
+     "must see"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "must",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "mustn't or don't have to?",
+    "text": "These look similar but mean very different things. You mustn't do something = it is not allowed: You mustn't smoke here. You don't have to do something = it is not necessary, but you can if you want: You don't have to come, but it would be nice."
+   },
+   {
+    "type": "grammar",
+    "title": "must + verb (no to, no -s)",
+    "text": "After must, use the verb without to. For the past, use had to.",
+    "right": [
+     "She must study tonight.",
+     "Yesterday I had to work late."
+    ],
+    "wrong": [
+     "She must to study tonight.",
+     "She musts study.",
+     "Yesterday I must work late."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "You must to finish this today.",
+   "good": "You must finish this today.",
+   "why": "must is followed by the verb without to"
+  },
+  "batch": 104,
+  "rev": 2
+ },
+ {
+  "id": "my-det",
+  "hw": "my",
+  "pos": "determiner",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "maɪ",
+   "us": "maɪ"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used before a noun to show that something belongs to the person who is speaking or writing, or is part of their life",
+    "pat": [
+     "my + noun",
+     "my own + noun"
+    ],
+    "ex": [
+     "My sister works at a bank in Ho Chi Minh City.",
+     "I can't find my keys anywhere.",
+     "I hurt my back playing football.",
+     "My English is much better than it was last year."
+    ],
+    "col": [
+     "my family",
+     "my friend",
+     "my own",
+     "my name"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "oh my!",
+    "label": "spoken",
+    "en": "used to show that you are surprised or shocked",
+    "ex": [
+     "Oh my! Look at all that rain!"
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "mine",
+    "pos": "pronoun"
+   },
+   {
+    "w": "me",
+    "pos": "pronoun"
+   },
+   {
+    "w": "I",
+    "pos": "pronoun"
+   },
+   {
+    "w": "myself",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "my with parts of the body",
+    "text": "In English, use my (your, his, her…) with parts of the body and with clothes, not the.",
+    "right": [
+     "I washed my hands.",
+     "I broke my arm.",
+     "I took off my shoes."
+    ],
+    "wrong": [
+     "I washed the hands.",
+     "I broke the arm."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I brush the teeth every morning.",
+   "good": "I brush my teeth every morning.",
+   "why": "use my, not the, with parts of your body"
+  },
+  "batch": 104,
+  "rev": 2
+ },
+ {
+  "id": "near-prep",
+  "hw": "near",
+  "pos": "preposition",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "nɪə",
+   "us": "nɪr"
+  },
+  "forms": [],
+  "note": "near can also be an adjective (the near future) and an adverb (Come near.)",
+  "senses": [
+   {
+    "sp": "place",
+    "gram": [],
+    "en": "not far from somebody or something",
+    "pat": [
+     "near something/somebody",
+     "near here",
+     "near to something (BrE)"
+    ],
+    "ex": [
+     "We live near the station, so I walk to work.",
+     "Is there a cash machine near here?",
+     "Don't stand so near the edge of the cliff!",
+     "My grandparents have a small farm near Da Lat."
+    ],
+    "col": [
+     "near here",
+     "near the station",
+     "near the sea",
+     "very near"
+    ],
+    "syn": [
+     "close to"
+    ],
+    "opp": [
+     "far from"
+    ]
+   },
+   {
+    "sp": "time",
+    "gram": [],
+    "en": "a short time before or after a time or event",
+    "pat": [
+     "near the end/start of something",
+     "near + time"
+    ],
+    "ex": [
+     "I fell asleep near the end of the film.",
+     "The shops get very busy near Tet.",
+     "My birthday is near the start of the school year."
+    ],
+    "col": [
+     "near the end",
+     "near the start",
+     "nearer the time"
+    ]
+   },
+   {
+    "sp": "amount/state",
+    "gram": [],
+    "en": "almost at a number, level or state",
+    "pat": [
+     "near + number",
+     "near something"
+    ],
+    "ex": [
+     "The temperature in the city was near forty degrees.",
+     "The new bridge is near completion.",
+     "After the long walk, the children were near tears."
+    ],
+    "col": [
+     "near zero",
+     "near the top",
+     "near completion"
+    ],
+    "syn": [
+     "almost",
+     "close to"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "nearly",
+    "pos": "adverb"
+   },
+   {
+    "w": "nearby",
+    "pos": "adjective"
+   },
+   {
+    "w": "near",
+    "pos": "adjective"
+   },
+   {
+    "w": "near",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "near, not near of",
+    "text": "Use near + noun. Near to is also possible in British English. Don't use of after near.",
+    "right": [
+     "We live near the park.",
+     "We live near to the park."
+    ],
+    "wrong": [
+     "We live near of the park.",
+     "We live near from the park."
+    ]
+   },
+   {
+    "type": "which",
+    "title": "near or nearby?",
+    "text": "Near is followed by a noun: a hotel near the beach. Nearby has no noun after it, or comes before a noun: There's a hotel nearby. We stayed at a nearby hotel."
+   }
+  ],
+  "mistake": {
+   "bad": "Our school is near of the river.",
+   "good": "Our school is near the river.",
+   "why": "don't use of after near"
+  },
+  "batch": 104,
+  "rev": 2
+ },
+ {
+  "id": "need-modalauxiliary",
+  "hw": "need",
+  "pos": "modal auxiliary",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "niːd",
+   "us": "niːd"
+  },
+  "forms": [
+   "needn't"
+  ],
+  "note": "as a modal verb, need is used mainly in British English, in negatives and questions, and is followed by a verb without to. More often, need is an ordinary verb: You don't need to come. Do I need to bring anything?",
+  "senses": [
+   {
+    "sp": "not necessary",
+    "gram": [],
+    "en": "used in the negative form to say that something is not necessary",
+    "pat": [
+     "needn't do something"
+    ],
+    "ex": [
+     "You needn't bring any food – there'll be plenty.",
+     "We needn't hurry. The film doesn't start until nine.",
+     "You needn't worry about the dog; it's very friendly."
+    ],
+    "col": [
+     "needn't worry",
+     "needn't bother",
+     "needn't hurry"
+    ],
+    "syn": [
+     "don't need to",
+     "don't have to"
+    ]
+   },
+   {
+    "sp": "not necessary (past)",
+    "gram": [],
+    "en": "used in the negative form with have and a past form of a verb, to say that somebody did something but it was not necessary",
+    "pat": [
+     "needn't have done something"
+    ],
+    "ex": [
+     "You needn't have bought flowers, but they're lovely.",
+     "I needn't have taken a coat – it was really warm.",
+     "We needn't have left so early; the roads were empty."
+    ],
+    "col": [
+     "needn't have worried",
+     "needn't have bothered"
+    ]
+   },
+   {
+    "sp": "asking",
+    "gram": [
+     "formal",
+     "BrE"
+    ],
+    "en": "used in questions to ask if something is necessary",
+    "pat": [
+     "Need I/we/you …?"
+    ],
+    "ex": [
+     "Need I say more?",
+     "Need we book a table, or can we just arrive?"
+    ],
+    "col": [
+     "need I say more"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "need",
+    "pos": "verb"
+   },
+   {
+    "w": "need",
+    "pos": "noun"
+   },
+   {
+    "w": "needless",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "needn't have done or didn't need to?",
+    "text": "You needn't have done something means you did it, but it was not necessary: I needn't have cooked – they'd already eaten. You didn't need to do something usually means it was not necessary, so you didn't do it: I didn't need to cook, because we went out."
+   },
+   {
+    "type": "grammar",
+    "title": "needn't + verb (no to)",
+    "text": "After the modal needn't, use the verb without to. After the ordinary verb need, use to.",
+    "right": [
+     "You needn't come.",
+     "You don't need to come."
+    ],
+    "wrong": [
+     "You needn't to come.",
+     "You don't need come."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "You needn't to pay for the tickets.",
+   "good": "You needn't pay for the tickets.",
+   "why": "the modal needn't is followed by the verb without to"
+  },
+  "batch": 104,
+  "rev": 2
+ },
+ {
+  "id": "nine-number",
+  "hw": "nine",
+  "pos": "number",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "naɪn",
+   "us": "naɪn"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the number 9",
+    "pat": [
+     "nine + plural noun",
+     "nine of …"
+    ],
+    "ex": [
+     "The train journey takes about nine hours.",
+     "Nine of the ten students passed the test.",
+     "We keep nine chickens and two ducks behind the house."
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "9 years old, or 9 o'clock",
+    "pat": [
+     "be nine",
+     "at nine"
+    ],
+    "ex": [
+     "Our daughter is nine and loves swimming.",
+     "Breakfast is served from seven until nine."
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "nine to five",
+    "label": "",
+    "en": "the usual working hours of an office job, from 9 in the morning to 5 in the afternoon",
+    "ex": [
+     "She's tired of working nine to five and wants to start her own business."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "ninth",
+    "pos": "number"
+   },
+   {
+    "w": "nineteen",
+    "pos": "number"
+   },
+   {
+    "w": "ninety",
+    "pos": "number"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "Today is the nineth of June.",
+   "good": "Today is the ninth of June.",
+   "why": "the order word is spelled ninth, with no e"
+  },
+  "batch": 104,
+  "rev": 2
+ },
+ {
+  "id": "nineteen-number",
+  "hw": "nineteen",
+  "pos": "number",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˌnaɪnˈtiːn",
+   "us": "ˌnaɪnˈtiːn"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the number 19",
+    "pat": [
+     "nineteen + plural noun",
+     "nineteen of …"
+    ],
+    "ex": [
+     "The flight leaves from gate nineteen.",
+     "Nineteen people were waiting at the bus stop.",
+     "The bus ride costs nineteen thousand dong."
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "19 years old",
+    "pat": [
+     "be nineteen",
+     "at nineteen"
+    ],
+    "ex": [
+     "My cousin is nineteen and studies medicine.",
+     "He started his first business at nineteen."
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "nineteenth",
+    "pos": "number"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "nineteen or ninety?",
+    "text": "Nineteen ends with a long 'ee' sound and usually has the stress at the end: nine-TEEN. Ninety has a short sound at the end and the stress at the start: NINE-ty. If you are not sure what you heard, ask: 'One nine or nine zero?'"
+   }
+  ],
+  "mistake": {
+   "bad": "Many factories opened in the nineteen century.",
+   "good": "Many factories opened in the nineteenth century.",
+   "why": "to show order, use nineteenth, not nineteen"
+  },
+  "batch": 104,
+  "rev": 2
+ },
+ {
+  "id": "ninety-number",
+  "hw": "ninety",
+  "pos": "number",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈnaɪnti",
+   "us": "ˈnaɪnti"
+  },
+  "forms": [
+   "nineties"
+  ],
+  "note": "don't confuse with nineteen: the stress is at the start, NINE-ty",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the number 90",
+    "pat": [
+     "ninety + plural noun",
+     "ninety of …"
+    ],
+    "ex": [
+     "The concert lasted about ninety minutes.",
+     "I got ninety per cent in my maths test.",
+     "Ninety of the hotel's rooms have a sea view."
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "90 years old",
+    "pat": [
+     "be ninety",
+     "at ninety"
+    ],
+    "ex": [
+     "My great-grandmother is ninety and still cooks every day.",
+     "He was still teaching piano at ninety."
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "in your nineties",
+    "label": "",
+    "en": "between the ages of 90 and 99",
+    "ex": [
+     "Many people on the island live into their nineties."
+    ]
+   },
+   {
+    "idiom": "the nineties",
+    "label": "",
+    "en": "the years from 1990 to 1999",
+    "ex": [
+     "This song was very popular in the nineties."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "ninetieth",
+    "pos": "number"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "My grandfather is ninty years old.",
+   "good": "My grandfather is ninety years old.",
+   "why": "ninety keeps the e from nine"
+  },
+  "batch": 104,
+  "rev": 2
+ },
+ {
+  "id": "no-det",
+  "hw": "no",
+  "pos": "determiner",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "nəʊ",
+   "us": "noʊ"
+  },
+  "forms": [],
+  "note": "see also no (exclamation) for answering questions (No, thanks.)",
+  "senses": [
+   {
+    "sp": "not any",
+    "gram": [],
+    "en": "not any; not one",
+    "pat": [
+     "no + uncountable noun",
+     "no + plural noun",
+     "no + singular noun"
+    ],
+    "ex": [
+     "There's no milk in the fridge – can you buy some?",
+     "No students were late this morning.",
+     "I have no idea where my glasses are.",
+     "There was no bus, so we took a taxi."
+    ],
+    "col": [
+     "no idea",
+     "no time",
+     "no money",
+     "no problem",
+     "no reason"
+    ],
+    "syn": [
+     "not any"
+    ]
+   },
+   {
+    "sp": "not allowed",
+    "gram": [],
+    "en": "used on signs and notices to say that something is not allowed",
+    "pat": [
+     "No + -ing form",
+     "No + noun"
+    ],
+    "ex": [
+     "No smoking anywhere in the building.",
+     "There was a 'No Parking' sign outside the gate.",
+     "No pets are allowed in the flats."
+    ],
+    "col": [
+     "no smoking",
+     "no parking",
+     "no entry"
+    ]
+   },
+   {
+    "sp": "not a … at all",
+    "gram": [],
+    "en": "used before a noun to say strongly that somebody or something is not at all that kind of person or thing",
+    "pat": [
+     "be no + noun"
+    ],
+    "ex": [
+     "I'm no expert, but I think the engine needs oil.",
+     "Ten minutes is no time to cook a proper dinner.",
+     "This weather is no fun for a day at the beach."
+    ],
+    "col": [
+     "no expert",
+     "no fun",
+     "no joke",
+     "no good"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "no way",
+    "label": "informal",
+    "en": "used to say strongly that something will not happen or that you do not believe something",
+    "ex": [
+     "No way am I walking home in this rain!",
+     "'I won the competition!' 'No way!'"
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "none",
+    "pos": "pronoun"
+   },
+   {
+    "w": "nothing",
+    "pos": "pronoun"
+   },
+   {
+    "w": "nobody",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "no + noun or not any + noun",
+    "text": "No + noun means the same as not any + noun, but it is stronger. Use only one negative in a sentence: with no, the verb is positive.",
+    "right": [
+     "I have no money.",
+     "I don't have any money."
+    ],
+    "wrong": [
+     "I don't have no money."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "We don't have no homework tonight.",
+   "good": "We don't have any homework tonight.",
+   "why": "use only one negative word: don't have any, or have no"
+  },
+  "batch": 104,
+  "rev": 2
+ },
+ {
+  "id": "nothing-pron",
+  "hw": "nothing",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈnʌθɪŋ",
+   "us": "ˈnʌθɪŋ"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "not anything",
+    "gram": [],
+    "en": "not a single thing; not any thing at all",
+    "pat": [
+     "nothing + verb",
+     "verb + nothing",
+     "nothing to do/eat/say",
+     "nothing + adjective",
+     "nothing else"
+    ],
+    "ex": [
+     "There's nothing in the box – it's empty.",
+     "I've had nothing to eat since breakfast.",
+     "Nothing interesting happened at work today.",
+     "She said nothing and just looked out of the window."
+    ],
+    "col": [
+     "nothing to do",
+     "nothing else",
+     "nothing special",
+     "nothing at all",
+     "almost nothing"
+    ],
+    "opp": [
+     "something",
+     "everything"
+    ]
+   },
+   {
+    "sp": "not important",
+    "gram": [],
+    "en": "a thing that is not important or not a problem",
+    "pat": [
+     "be nothing",
+     "It's nothing."
+    ],
+    "ex": [
+     "'What's wrong?' 'Oh, nothing. I'm just tired.'",
+     "Don't worry about the cut – it's nothing.",
+     "A two-hour delay is nothing compared to last year's trip."
+    ],
+    "col": [
+     "it's nothing",
+     "nothing serious",
+     "nothing compared to"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "for nothing",
+    "label": "",
+    "en": "without paying any money; or without getting the result you wanted",
+    "ex": [
+     "My neighbour gave me this old bike for nothing.",
+     "We waited three hours for nothing – the shop was closed."
+    ]
+   },
+   {
+    "idiom": "have nothing to do with somebody/something",
+    "label": "",
+    "en": "to not be connected with somebody or something",
+    "ex": [
+     "My bad mood has nothing to do with you."
+    ]
+   },
+   {
+    "idiom": "nothing but",
+    "label": "",
+    "en": "only",
+    "ex": [
+     "It's been nothing but rain all week."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "nobody",
+    "pos": "pronoun"
+   },
+   {
+    "w": "none",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "nothing + adjective, nothing to + verb",
+    "text": "Adjectives come after nothing, and you can add to + verb. With nothing, the verb is positive.",
+    "right": [
+     "There's nothing new.",
+     "There's nothing to do.",
+     "I saw nothing."
+    ],
+    "wrong": [
+     "There's new nothing.",
+     "I didn't see nothing."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I didn't buy nothing at the market.",
+   "good": "I didn't buy anything at the market.",
+   "why": "use only one negative: didn't buy anything, or bought nothing"
+  },
+  "batch": 104,
+  "rev": 2
+ },
+ {
+  "id": "of-prep",
+  "hw": "of",
+  "pos": "preposition",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "əv, ɒv",
+   "us": "əv, ʌv"
+  },
+  "forms": [],
+  "note": "of is usually said with the weak form əv; in fast speech it can sound like ə (a cup of tea)",
+  "senses": [
+   {
+    "sp": "belonging/part",
+    "gram": [],
+    "en": "used between two nouns to show that the first thing belongs to the second thing or has to do with it, for example a part such as the top or the end",
+    "pat": [
+     "the + noun + of + noun",
+     "the end/top/side of something"
+    ],
+    "ex": [
+     "The roof of our house needs fixing.",
+     "We sat at the back of the bus.",
+     "What's the name of the new teacher?",
+     "I didn't understand the end of the film."
+    ],
+    "col": [
+     "the end of",
+     "the top of",
+     "the name of",
+     "the back of",
+     "the middle of"
+    ]
+   },
+   {
+    "sp": "amounts",
+    "gram": [],
+    "en": "used after words such as a cup, a kilo or a lot, to say what thing there is and how much",
+    "pat": [
+     "a cup/kilo/piece of + noun",
+     "a lot of + noun"
+    ],
+    "ex": [
+     "Would you like a cup of tea?",
+     "Could I have a kilo of rice and two bottles of water?",
+     "A lot of people came to the festival.",
+     "She cut me a big piece of cake."
+    ],
+    "col": [
+     "a cup of",
+     "a lot of",
+     "a piece of",
+     "a bottle of",
+     "a kilo of"
+    ]
+   },
+   {
+    "sp": "from a group",
+    "gram": [],
+    "en": "used after numbers and words such as some, many or most, to talk about some people or things from a bigger group",
+    "pat": [
+     "one/some/most/all of + the/my/these + noun",
+     "one/some of us/you/them"
+    ],
+    "ex": [
+     "One of my friends is a nurse.",
+     "Some of the students are taking the exam online.",
+     "Most of us walked home after the party.",
+     "Three of the eggs were broken."
+    ],
+    "col": [
+     "one of",
+     "some of",
+     "most of",
+     "all of",
+     "both of"
+    ]
+   },
+   {
+    "sp": "what is shown",
+    "gram": [],
+    "en": "used to say what a picture, story, map etc. shows or is about",
+    "pat": [
+     "a photo/map/picture of + noun",
+     "the story of + noun"
+    ],
+    "ex": [
+     "This is a photo of my family at Tet.",
+     "Have you got a map of the city centre?",
+     "The book tells the story of a young farmer in the mountains."
+    ],
+    "col": [
+     "a photo of",
+     "a map of",
+     "a picture of",
+     "the story of"
+    ]
+   },
+   {
+    "sp": "dates/age",
+    "gram": [],
+    "en": "used in dates, and to say how old a person is",
+    "pat": [
+     "the + number + of + month",
+     "a + person + of + age"
+    ],
+    "ex": [
+     "My birthday is on the fifth of May.",
+     "A boy of six won the drawing competition."
+    ],
+    "col": [
+     "the first of",
+     "the tenth of May",
+     "a girl of ten"
+    ]
+   },
+   {
+    "sp": "after adjectives",
+    "gram": [],
+    "en": "used after some adjectives and verbs to say who or what a feeling or thought is about",
+    "pat": [
+     "adjective + of + noun/-ing",
+     "think/hear/dream of something"
+    ],
+    "ex": [
+     "My little brother is afraid of dogs.",
+     "We're all very proud of you.",
+     "I'm tired of waiting for the bus every morning.",
+     "Have you ever heard of this band?"
+    ],
+    "col": [
+     "afraid of",
+     "proud of",
+     "tired of",
+     "full of",
+     "think of",
+     "hear of"
+    ]
+   },
+   {
+    "sp": "name/kind",
+    "gram": [],
+    "en": "used before a name, such as the name for a city or a month, and to say what kind a thing is",
+    "pat": [
+     "the city/island of + name",
+     "a kind/type of + noun"
+    ],
+    "ex": [
+     "The city of Hue was once the capital.",
+     "Banh mi is a kind of sandwich.",
+     "We spent a week on the island of Phu Quoc."
+    ],
+    "col": [
+     "the city of",
+     "the island of",
+     "a kind of",
+     "a type of"
+    ]
+   },
+   {
+    "sp": "who made",
+    "gram": [],
+    "en": "used to show who did, made or owns something",
+    "pat": [
+     "the + noun + of + person/group"
+    ],
+    "ex": [
+     "The museum shows the work of local artists.",
+     "Who is the writer of this song?"
+    ],
+    "col": [
+     "the work of",
+     "the writer of"
+    ]
+   },
+   {
+    "sp": "material",
+    "gram": [],
+    "en": "used after made, and in a few other ways, to say what something is made from",
+    "pat": [
+     "made of + material",
+     "a … of + material"
+    ],
+    "ex": [
+     "The old bridge was made of wood, so it wasn't very safe.",
+     "She wore a necklace of small white shells."
+    ],
+    "col": [
+     "made of",
+     "built of"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "'s or of?",
+    "text": "Use 's (or s') for people and animals: my sister's car, the dog's bed. Use of for things and places, especially parts of them: the door of the car, the centre of the city.",
+    "right": [
+     "my sister's car",
+     "the end of the street"
+    ],
+    "wrong": [
+     "the car of my sister"
+    ]
+   },
+   {
+    "type": "grammar",
+    "title": "one of + plural noun",
+    "text": "After one of, some of, most of etc., use the, my, these etc. + a plural noun.",
+    "right": [
+     "one of my friends",
+     "some of the books"
+    ],
+    "wrong": [
+     "one of my friend",
+     "some of books"
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Can I have a cup tea, please?",
+   "good": "Can I have a cup of tea, please?",
+   "why": "use of between a word for an amount and the thing"
+  },
+  "batch": 104,
+  "rev": 2
+ },
+ {
+  "id": "on-prep",
+  "hw": "on",
+  "pos": "preposition",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɒn",
+   "us": "ɑːn, ɔːn"
+  },
+  "forms": [],
+  "note": "on is also an adverb (Put your coat on. Is the light on?)",
+  "senses": [
+   {
+    "sp": "surface",
+    "gram": [],
+    "en": "touching the top or side of something, or held up by it",
+    "pat": [
+     "on the table/wall/floor",
+     "put something on something"
+    ],
+    "ex": [
+     "Your keys are on the kitchen table.",
+     "There's a calendar on the wall above my desk.",
+     "We sat on the floor and played cards.",
+     "Put your bags on the shelf, please."
+    ],
+    "col": [
+     "on the table",
+     "on the floor",
+     "on the wall",
+     "on the shelf"
+    ],
+    "opp": [
+     "off"
+    ]
+   },
+   {
+    "sp": "days/dates",
+    "gram": [],
+    "en": "used to say the day or date when something happens",
+    "pat": [
+     "on + day",
+     "on + date",
+     "on + day + morning/evening"
+    ],
+    "ex": [
+     "The museum is closed on Mondays.",
+     "We're flying to Da Nang on 3 August.",
+     "What are you doing on your birthday?",
+     "I'll see you on Friday evening."
+    ],
+    "col": [
+     "on Monday",
+     "on 1 June",
+     "on my birthday",
+     "on the weekend (AmE)"
+    ]
+   },
+   {
+    "sp": "transport",
+    "gram": [],
+    "en": "used with buses, trains, planes, boats and bikes to say how somebody travels or where they are",
+    "pat": [
+     "on the bus/train/plane",
+     "on a/my bike",
+     "get on something"
+    ],
+    "ex": [
+     "I read a book on the train to work.",
+     "There were only five people on the bus.",
+     "She goes to school on her bike every day."
+    ],
+    "col": [
+     "on the bus",
+     "on the train",
+     "on a plane",
+     "on foot",
+     "on my bike"
+    ]
+   },
+   {
+    "sp": "TV/phone/internet",
+    "gram": [],
+    "en": "used with TV, the radio, the phone and the internet, to say how people watch, listen to or get something",
+    "pat": [
+     "on TV/the radio/the internet",
+     "on the phone",
+     "on + website/app"
+    ],
+    "ex": [
+     "Is there anything good on TV tonight?",
+     "I heard the news on the radio this morning.",
+     "Sorry, I can't talk now – I'm on the phone.",
+     "I found a great recipe on the internet."
+    ],
+    "col": [
+     "on TV",
+     "on the radio",
+     "on the phone",
+     "on the internet",
+     "on social media"
+    ]
+   },
+   {
+    "sp": "about",
+    "gram": [],
+    "en": "about a subject",
+    "pat": [
+     "a book/talk/film on something"
+    ],
+    "ex": [
+     "We watched a film on climate change in class.",
+     "She's writing a book on the history of Hanoi."
+    ],
+    "col": [
+     "a book on",
+     "a talk on",
+     "advice on",
+     "a report on"
+    ],
+    "syn": [
+     "about"
+    ]
+   },
+   {
+    "sp": "position",
+    "gram": [],
+    "en": "used to say where something is, for example at the left or right, by the sea, or at a level of a building",
+    "pat": [
+     "on the left/right",
+     "on the … floor",
+     "on the coast/river",
+     "on page …"
+    ],
+    "ex": [
+     "The bank is on the left, next to the post office.",
+     "Our flat is on the fourth floor.",
+     "Vung Tau is a busy town on the coast.",
+     "The answers are on page 45."
+    ],
+    "col": [
+     "on the left",
+     "on the right",
+     "on the second floor",
+     "on the coast"
+    ]
+   },
+   {
+    "sp": "money/time",
+    "gram": [],
+    "en": "used after spend to say what money or time is used for",
+    "pat": [
+     "spend money/time on something",
+     "waste something on something"
+    ],
+    "ex": [
+     "How much do you spend on food every week?",
+     "Don't waste your money on that game.",
+     "I spent the whole afternoon on my homework."
+    ],
+    "col": [
+     "spend on",
+     "waste on"
+    ]
+   },
+   {
+    "sp": "body/with you",
+    "gram": [],
+    "en": "used to say what is touching somebody's body, or what somebody is carrying with them",
+    "pat": [
+     "on + part of the body",
+     "on somebody"
+    ],
+    "ex": [
+     "She had a gold ring on her finger.",
+     "Have you got any cash on you?",
+     "He had a big smile on his face."
+    ],
+    "col": [
+     "on your face",
+     "on your finger",
+     "on you"
+    ]
+   },
+   {
+    "sp": "activity/state",
+    "gram": [],
+    "en": "used to say that somebody is doing something, such as a trip or a job, or that something is happening to something",
+    "pat": [
+     "on holiday/a trip/business",
+     "on sale",
+     "on fire"
+    ],
+    "ex": [
+     "We met them when we were on holiday in Thailand.",
+     "The new phone goes on sale next week.",
+     "Call the fire service – the house next door is on fire!"
+    ],
+    "col": [
+     "on holiday",
+     "on business",
+     "on a trip",
+     "on sale",
+     "on fire"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "in, on or at (time)",
+    "text": "Use on for days and dates. Use in for months, years and parts of the day. Use at for clock times. When a day comes before morning, afternoon etc., use on.",
+    "right": [
+     "on Sunday",
+     "on 1 June",
+     "on Sunday morning",
+     "in June",
+     "at seven o'clock"
+    ],
+    "wrong": [
+     "in Sunday",
+     "at Sunday morning",
+     "on June"
+    ]
+   },
+   {
+    "type": "british-american",
+    "title": "on the weekend, on a street",
+    "text": "British speakers usually say at the weekend and in a street; American speakers usually say on the weekend and on a street."
+   }
+  ],
+  "mistake": {
+   "bad": "I was born in Monday.",
+   "good": "I was born on a Monday.",
+   "why": "use on with days and dates"
+  },
+  "batch": 104,
+  "rev": 2
+ },
+ {
+  "id": "one-det",
+  "hw": "one",
+  "pos": "determiner",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "wʌn",
+   "us": "wʌn"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "single",
+    "gram": [],
+    "en": "used before a singular noun to mean a single person or thing, especially when you want to show it is not two or more",
+    "pat": [
+     "one + singular noun",
+     "only one + singular noun",
+     "one more + noun"
+    ],
+    "ex": [
+     "I have one brother and two sisters.",
+     "Only one student got every question right.",
+     "Can I ask one more question?",
+     "We stayed in Hoi An for one night."
+    ],
+    "col": [
+     "only one",
+     "one more",
+     "just one",
+     "one day",
+     "one at a time"
+    ]
+   },
+   {
+    "sp": "time",
+    "gram": [],
+    "en": "used to talk about a day or a time in the past or the future, without saying exactly when",
+    "pat": [
+     "one day/morning/evening",
+     "one day + future"
+    ],
+    "ex": [
+     "One evening last week, the lights in the whole street went out.",
+     "One day I'd like to climb Fansipan.",
+     "One morning we woke up to find snow in the garden."
+    ],
+    "col": [
+     "one day",
+     "one morning",
+     "one evening"
+    ]
+   },
+   {
+    "sp": "only",
+    "gram": [],
+    "en": "used to mean the only person or thing of a kind, or the most important thing",
+    "pat": [
+     "the one + noun",
+     "your one + noun"
+    ],
+    "ex": [
+     "She's the one person I can always talk to.",
+     "My one worry is the weather on the day."
+    ],
+    "col": [
+     "the one person",
+     "the one thing"
+    ],
+    "syn": [
+     "only"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "one",
+    "pos": "number"
+   },
+   {
+    "w": "one",
+    "pos": "pronoun"
+   },
+   {
+    "w": "once",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "one or a/an?",
+    "text": "Use a or an when the number is not important: I bought a new phone. Use one when you want to show it is one and not more: I bought one phone, not two. Don't use a and one together."
+   }
+  ],
+  "mistake": {
+   "bad": "I have a one brother.",
+   "good": "I have one brother.",
+   "why": "don't use a and one together"
+  },
+  "batch": 104,
+  "rev": 2
+ },
+ {
+  "id": "one-number",
+  "hw": "one",
+  "pos": "number",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "wʌn",
+   "us": "wʌn"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the number 1",
+    "pat": [
+     "one + singular noun",
+     "one of + plural noun"
+    ],
+    "ex": [
+     "Only one person answered my email.",
+     "The museum is only one kilometre from our hotel.",
+     "One of the windows is broken."
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "1 year old, or 1 o'clock",
+    "pat": [
+     "be one",
+     "at one"
+    ],
+    "ex": [
+     "My niece is one and is just starting to walk.",
+     "Shall we meet at one, outside the cinema?"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "one by one",
+    "label": "",
+    "en": "one person or thing after another",
+    "ex": [
+     "The students came in one by one and sat down."
+    ]
+   },
+   {
+    "idiom": "one or two",
+    "label": "",
+    "en": "a few",
+    "ex": [
+     "I've got one or two questions about the homework."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "first",
+    "pos": "number"
+   },
+   {
+    "w": "once",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "She is one of the best singer in the country.",
+   "good": "She is one of the best singers in the country.",
+   "why": "after one of, use a plural noun"
+  },
+  "batch": 104,
+  "rev": 2
+ },
+ {
+  "id": "or-conj",
+  "hw": "or",
+  "pos": "conjunction",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ə, ɔː",
+   "us": "ər, ɔːr"
+  },
+  "forms": [],
+  "note": "or is usually said with the weak form ə (UK) or ər (US)",
+  "senses": [
+   {
+    "sp": "choice",
+    "gram": [],
+    "en": "used between two things, and also in a list, to show that there is a choice",
+    "pat": [
+     "A or B",
+     "A, B or C",
+     "either A or B",
+     "whether A or B"
+    ],
+    "ex": [
+     "Would you like tea or coffee?",
+     "Is the meeting on Tuesday or Wednesday?",
+     "You can pay by card, in cash or online.",
+     "We can either take the bus or walk."
+    ],
+    "col": [
+     "either … or",
+     "whether … or",
+     "or not"
+    ]
+   },
+   {
+    "sp": "in negatives",
+    "gram": [],
+    "en": "used in negative sentences to join two things, to say that both are not true",
+    "pat": [
+     "not … A or B",
+     "never … A or B"
+    ],
+    "ex": [
+     "I don't eat meat or fish.",
+     "He never phones or writes.",
+     "There's no hot water or electricity in the hut."
+    ],
+    "col": [
+     "not … or",
+     "never … or"
+    ]
+   },
+   {
+    "sp": "warning",
+    "gram": [],
+    "en": "used to say what will happen if somebody does not do something",
+    "pat": [
+     "do something, or …",
+     "or else"
+    ],
+    "ex": [
+     "Hurry up, or we'll miss the train.",
+     "Wear a hat, or you'll get burnt.",
+     "Take your umbrella, or else you'll get wet."
+    ],
+    "col": [
+     "or else",
+     "or you'll"
+    ],
+    "syn": [
+     "otherwise"
+    ]
+   },
+   {
+    "sp": "about",
+    "gram": [],
+    "en": "used between two numbers to show that you do not know the number for sure",
+    "pat": [
+     "number or number",
+     "… or so"
+    ],
+    "ex": [
+     "The repair will take two or three days.",
+     "Wait a minute or so and then try again.",
+     "There were fifty or sixty people at the meeting."
+    ],
+    "col": [
+     "two or three",
+     "or so"
+    ]
+   },
+   {
+    "sp": "correcting",
+    "gram": [],
+    "en": "used to correct what you have just said, and to say it again in a better way",
+    "pat": [
+     "…, or …"
+    ],
+    "ex": [
+     "We met on Monday – or was it Tuesday?",
+     "It's cold today – or at least, it feels cold to me."
+    ],
+    "col": [
+     "or rather",
+     "or at least"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "either … or",
+    "text": "Use either … or to make the choice between two things very clear. Put either before the first thing.",
+    "right": [
+     "You can either stay here or come with us."
+    ],
+    "wrong": [
+     "You can stay either here or come with us."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I don't like coffee and tea.",
+   "good": "I don't like coffee or tea.",
+   "why": "in negative sentences use or to join two things"
+  },
+  "batch": 104,
+  "rev": 2
+ },
+ {
+  "id": "other-det",
+  "hw": "other",
+  "pos": "determiner",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈʌðə",
+   "us": "ˈʌðər"
+  },
+  "forms": [],
+  "note": "other is not used directly after a or an: use another (another cup)",
+  "senses": [
+   {
+    "sp": "more/different",
+    "gram": [],
+    "en": "used to talk about more people or things of the same kind, or different ones, besides the ones you have talked about",
+    "pat": [
+     "other + plural noun",
+     "other + uncountable noun",
+     "any/some/no other + noun"
+    ],
+    "ex": [
+     "Some students walk to school, but other students come by bus.",
+     "Do you have this shirt in any other colours?",
+     "I've got no other plans for the weekend.",
+     "We need to find other ways to save water."
+    ],
+    "col": [
+     "other people",
+     "other things",
+     "any other",
+     "some other",
+     "many other"
+    ],
+    "syn": [
+     "different"
+    ]
+   },
+   {
+    "sp": "the other",
+    "gram": [],
+    "en": "used with the to mean the second of two things or people, or the people or things that are left in a group",
+    "pat": [
+     "the other + noun",
+     "the other + plural noun",
+     "my/your other + noun"
+    ],
+    "ex": [
+     "The pharmacy is on the other side of the road.",
+     "I can only find one shoe. Where's the other one?",
+     "The other students have already gone home.",
+     "My other sister lives in Can Tho."
+    ],
+    "col": [
+     "the other side",
+     "the other one",
+     "the other end",
+     "the other way"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "the other day",
+    "label": "",
+    "en": "a few days ago",
+    "ex": [
+     "I saw your brother in the supermarket the other day."
+    ]
+   },
+   {
+    "idiom": "every other day/week",
+    "label": "",
+    "en": "on one day/week and not the next, and so on",
+    "ex": [
+     "I go swimming every other day."
+    ]
+   },
+   {
+    "idiom": "in other words",
+    "label": "",
+    "en": "used before you say something again in a different, simpler way",
+    "ex": [
+     "All the tickets have gone – in other words, we can't go to the concert."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "another",
+    "pos": "determiner"
+   },
+   {
+    "w": "others",
+    "pos": "pronoun"
+   },
+   {
+    "w": "otherwise",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "other, others or another?",
+    "text": "Other goes before a noun: other people, the other bag. Others is used alone, with no noun after it: Some like it; others don't. Another is a + other, used before a singular noun: another bag."
+   }
+  ],
+  "mistake": {
+   "bad": "I asked others people for help.",
+   "good": "I asked other people for help.",
+   "why": "use other, with no -s, before a noun"
+  },
+  "batch": 104,
+  "rev": 2
+ },
+ {
+  "id": "our-det",
+  "hw": "our",
+  "pos": "determiner",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈaʊə, ɑː",
+   "us": "ˈaʊər, ɑːr"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "belonging to us",
+    "gram": [],
+    "en": "used before a noun to show that something belongs to the speaker and one or more other people, or is part of their life",
+    "pat": [
+     "our + noun",
+     "our own + noun"
+    ],
+    "ex": [
+     "Our flat is on the fifth floor.",
+     "We're taking our kids to the beach at Vung Tau.",
+     "Our teacher gave us a lot of homework.",
+     "We grow our own vegetables in the garden."
+    ],
+    "col": [
+     "our family",
+     "our house",
+     "our own",
+     "our team"
+    ]
+   },
+   {
+    "sp": "everybody",
+    "gram": [],
+    "en": "belonging to all people, or to everybody in a country, city etc.",
+    "pat": [
+     "our + noun"
+    ],
+    "ex": [
+     "Plastic is a big problem for our planet.",
+     "Smartphones have changed our lives.",
+     "Clean air is important for our health."
+    ],
+    "col": [
+     "our planet",
+     "our lives",
+     "our health",
+     "our country"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "ours",
+    "pos": "pronoun"
+   },
+   {
+    "w": "we",
+    "pos": "pronoun"
+   },
+   {
+    "w": "ourselves",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "our, are or hour?",
+    "text": "Our can sound like are /ɑː/ in fast speech, and hour /ˈaʊə/ sounds the same as our in its full form. Our shows that something belongs to us: our car. Are is a form of be: We are late. Hour means sixty minutes."
+   }
+  ],
+  "mistake": {
+   "bad": "Are house is near the river.",
+   "good": "Our house is near the river.",
+   "why": "our (belonging to us) and are (a form of be) can sound the same but are different words"
+  },
+  "batch": 104,
+  "rev": 2
+ },
+ {
+  "id": "ours-pron",
+  "hw": "ours",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈaʊəz, ɑːz",
+   "us": "ˈaʊərz, ɑːrz"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used to talk about a thing that belongs to the speaker and one or more other people",
+    "pat": [
+     "be ours",
+     "noun + is/are ours",
+     "a friend of ours"
+    ],
+    "ex": [
+     "That car isn't ours – ours is the blue one.",
+     "Their garden is much bigger than ours.",
+     "A friend of ours is getting married in Hue next month.",
+     "The decision is ours, so let's think carefully."
+    ],
+    "col": [
+     "a friend of ours",
+     "it's ours"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "our",
+    "pos": "determiner"
+   },
+   {
+    "w": "we",
+    "pos": "pronoun"
+   },
+   {
+    "w": "ourselves",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "our or ours?",
+    "text": "Our goes before a noun. Ours is used alone, with no noun after it. Ours never has an apostrophe.",
+    "right": [
+     "This is our room.",
+     "This room is ours."
+    ],
+    "wrong": [
+     "This room is our.",
+     "This room is our's."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "The red bikes are our's.",
+   "good": "The red bikes are ours.",
+   "why": "ours has no apostrophe"
+  },
+  "batch": 104,
+  "rev": 2
+ },
+ {
+  "id": "over-prep",
+  "hw": "over",
+  "pos": "preposition",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈəʊvə",
+   "us": "ˈoʊvər"
+  },
+  "forms": [],
+  "note": "over is also an adverb (Come over tonight. The film is over.)",
+  "senses": [
+   {
+    "sp": "above",
+    "gram": [],
+    "en": "in or to a higher place than something, without touching it",
+    "pat": [
+     "over something",
+     "fly/hang over something"
+    ],
+    "ex": [
+     "There's a lamp over the dining table.",
+     "Planes fly low over our house before they land.",
+     "Dark clouds were moving over the hills."
+    ],
+    "col": [
+     "fly over",
+     "hang over",
+     "right over"
+    ],
+    "syn": [
+     "above"
+    ],
+    "opp": [
+     "under",
+     "below"
+    ]
+   },
+   {
+    "sp": "covering",
+    "gram": [],
+    "en": "on top of something so that it covers it",
+    "pat": [
+     "put something over something",
+     "wear something over something"
+    ],
+    "ex": [
+     "She put a blanket over the sleeping baby.",
+     "I always wear a jacket over my shirt on the motorbike.",
+     "She held her hands over her ears because the music was so loud."
+    ],
+    "col": [
+     "put over",
+     "wear over"
+    ]
+   },
+   {
+    "sp": "across",
+    "gram": [],
+    "en": "from one side of something to the other, especially by going up and down",
+    "pat": [
+     "go/jump/climb over something",
+     "a bridge over something"
+    ],
+    "ex": [
+     "The cat jumped over the fence.",
+     "There's a new bridge over the river.",
+     "We climbed over the rocks to reach the beach."
+    ],
+    "col": [
+     "jump over",
+     "climb over",
+     "a bridge over"
+    ],
+    "syn": [
+     "across"
+    ]
+   },
+   {
+    "sp": "more than",
+    "gram": [],
+    "en": "more than a number, an age or a time",
+    "pat": [
+     "over + number",
+     "over + age",
+     "children over + age"
+    ],
+    "ex": [
+     "Over 200 people came to the opening.",
+     "The film is only for people over eighteen.",
+     "It took over an hour to get through the traffic."
+    ],
+    "col": [
+     "over a hundred",
+     "just over",
+     "well over",
+     "over an hour"
+    ],
+    "syn": [
+     "more than"
+    ],
+    "opp": [
+     "under"
+    ]
+   },
+   {
+    "sp": "during",
+    "gram": [],
+    "en": "during a period of time",
+    "pat": [
+     "over the weekend/summer/holiday",
+     "over the last/next + time"
+    ],
+    "ex": [
+     "Are you doing anything over the weekend?",
+     "The city has grown very fast over the last ten years.",
+     "We can talk about it over lunch."
+    ],
+    "col": [
+     "over the weekend",
+     "over the summer",
+     "over the years",
+     "over lunch"
+    ]
+   },
+   {
+    "sp": "using",
+    "gram": [],
+    "en": "using the phone, the radio etc.",
+    "pat": [
+     "over the phone/radio"
+    ],
+    "ex": [
+     "I booked the room over the phone.",
+     "The news came over the radio at midnight."
+    ],
+    "col": [
+     "over the phone",
+     "over the radio"
+    ]
+   },
+   {
+    "sp": "everywhere",
+    "gram": [],
+    "en": "used after all to mean in every part of a place",
+    "pat": [
+     "all over + place",
+     "from all over + place"
+    ],
+    "ex": [
+     "Our team has players from all over the world.",
+     "There was water all over the bathroom floor."
+    ],
+    "col": [
+     "all over the world",
+     "all over the country",
+     "all over the place"
+    ]
+   },
+   {
+    "sp": "about",
+    "gram": [],
+    "en": "about something, especially when people disagree",
+    "pat": [
+     "argue/fight over something"
+    ],
+    "ex": [
+     "My brothers are always arguing over the TV remote.",
+     "The two villages fought over the land for years."
+    ],
+    "col": [
+     "argue over",
+     "fight over"
+    ],
+    "syn": [
+     "about"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "over",
+    "pos": "adverb"
+   },
+   {
+    "w": "over",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "over or above?",
+    "text": "Both can mean 'higher than': a light over/above the door. Use over, not above, when something covers something else or moves across it: jump over a wall, a bridge over the river. Use above for levels and measurements, such as temperature: above zero."
+   }
+  ],
+  "mistake": {
+   "bad": "The horse jumped above the fence.",
+   "good": "The horse jumped over the fence.",
+   "why": "use over, not above, for moving across something"
+  },
+  "batch": 104,
+  "rev": 2
+ },
+ {
+  "id": "past-prep",
+  "hw": "past",
+  "pos": "preposition",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "pɑːst",
+   "us": "pæst"
+  },
+  "forms": [],
+  "note": "past is also a noun (in the past), an adjective (the past week) and an adverb (A car drove past.)",
+  "senses": [
+   {
+    "sp": "time",
+    "gram": [],
+    "en": "used to say a time that is a number of minutes after an hour",
+    "pat": [
+     "number + past + hour",
+     "half/(a) quarter past + hour"
+    ],
+    "ex": [
+     "It's ten past three.",
+     "The bus leaves at half past six.",
+     "I'll meet you at quarter past eight outside the cinema."
+    ],
+    "col": [
+     "half past",
+     "quarter past",
+     "ten past"
+    ],
+    "opp": [
+     "to"
+    ]
+   },
+   {
+    "sp": "later than",
+    "gram": [],
+    "en": "later than a time, or older than an age",
+    "pat": [
+     "past + time",
+     "past + age"
+    ],
+    "ex": [
+     "It's past midnight – we should go to bed.",
+     "The children are still awake, and it's way past their bedtime.",
+     "My grandfather is past eighty but still works on his farm."
+    ],
+    "col": [
+     "past midnight",
+     "past your bedtime",
+     "past eighty"
+    ],
+    "syn": [
+     "after"
+    ]
+   },
+   {
+    "sp": "going by",
+    "gram": [],
+    "en": "from one side of somebody or something to the other side, without stopping",
+    "pat": [
+     "walk/drive/go past something/somebody",
+     "run past somebody"
+    ],
+    "ex": [
+     "I walk past a lovely bakery on my way to school.",
+     "A man on a bike went past me very fast.",
+     "We drove past your house this morning."
+    ],
+    "col": [
+     "walk past",
+     "drive past",
+     "go past",
+     "run past"
+    ],
+    "syn": [
+     "by"
+    ]
+   },
+   {
+    "sp": "further than",
+    "gram": [],
+    "en": "on the far side of something; further along than something",
+    "pat": [
+     "just past something",
+     "past the + place"
+    ],
+    "ex": [
+     "The hotel is just past the post office.",
+     "Turn left a hundred metres past the traffic lights."
+    ],
+    "col": [
+     "just past",
+     "a little past"
+    ],
+    "syn": [
+     "after"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "past",
+    "pos": "noun"
+   },
+   {
+    "w": "past",
+    "pos": "adjective"
+   },
+   {
+    "w": "past",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "british-american",
+    "title": "telling the time",
+    "text": "British speakers say ten past three and half past three. American speakers often say ten after three, and three thirty is common in both. People in both countries say three fifteen or (a) quarter past three."
+   },
+   {
+    "type": "which",
+    "title": "past or passed?",
+    "text": "They sound the same. Passed is the past form of the verb pass: We passed the bank. Past is a preposition, adverb, noun or adjective: We walked past the bank."
+   }
+  ],
+  "mistake": {
+   "bad": "We walked passed the market.",
+   "good": "We walked past the market.",
+   "why": "past is the preposition; passed is a form of the verb pass"
+  },
+  "batch": 104,
+  "rev": 2
+ },
+ {
+  "id": "same-pron",
+  "hw": "same",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "seɪm",
+   "us": "seɪm"
+  },
+  "forms": [],
+  "note": "see also same (adjective) for the same + noun (the same school)",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used with the to mean exactly the thing you have just talked about, or one that is like it in every way",
+    "pat": [
+     "the same",
+     "the same as somebody/something",
+     "do the same",
+     "look/feel/taste the same"
+    ],
+    "ex": [
+     "'I'll have the noodle soup.' 'The same for me, please.'",
+     "My phone is the same as yours.",
+     "All the houses on our street look the same.",
+     "She left the party early, and I did the same."
+    ],
+    "col": [
+     "exactly the same",
+     "the same as",
+     "do the same",
+     "look the same",
+     "almost the same"
+    ],
+    "opp": [
+     "different"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "same here",
+    "label": "informal",
+    "en": "used to say that you feel the same or that the same is true for you",
+    "ex": [
+     "'I'm so hungry.' 'Same here!'"
+    ]
+   },
+   {
+    "idiom": "all the same",
+    "label": "",
+    "en": "used to say that something is still true, even after what was just said",
+    "ex": [
+     "It was raining, but we enjoyed the trip all the same."
+    ]
+   },
+   {
+    "idiom": "(the) same to you",
+    "label": "spoken",
+    "en": "used to answer somebody who wishes you something good",
+    "ex": [
+     "'Happy New Year!' 'Thanks, and the same to you!'"
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "same",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "the same as, not the same like",
+    "text": "Use the before same, and as after it.",
+    "right": [
+     "My bag is the same as yours."
+    ],
+    "wrong": [
+     "My bag is same as yours.",
+     "My bag is the same like yours.",
+     "My bag is the same with yours."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Her answer was the same like mine.",
+   "good": "Her answer was the same as mine.",
+   "why": "use the same as"
+  },
+  "batch": 104,
+  "rev": 2
+ },
+ {
+  "id": "seven-number",
+  "hw": "seven",
+  "pos": "number",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈsevn",
+   "us": "ˈsevn"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the number 7",
+    "pat": [
+     "seven + plural noun",
+     "seven of …"
+    ],
+    "ex": [
+     "There are seven days in a week.",
+     "Seven of us went camping by the lake.",
+     "The library is open seven days a week."
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "7 years old, or 7 o'clock",
+    "pat": [
+     "be seven",
+     "at seven"
+    ],
+    "ex": [
+     "My son is seven and has just started piano lessons.",
+     "Dinner will be ready at seven."
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "be in seventh heaven",
+    "label": "informal",
+    "en": "to be extremely happy",
+    "ex": [
+     "She was in seventh heaven when she got the job."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "seventh",
+    "pos": "number"
+   },
+   {
+    "w": "seventeen",
+    "pos": "number"
+   },
+   {
+    "w": "seventy",
+    "pos": "number"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "The race is on the seven of June.",
+   "good": "The race is on the seventh of June.",
+   "why": "in dates, use the order word seventh, not seven"
+  },
+  "batch": 104,
+  "rev": 2
+ },
+ {
+  "id": "seventeen-number",
+  "hw": "seventeen",
+  "pos": "number",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˌsevnˈtiːn",
+   "us": "ˌsevnˈtiːn"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the number 17",
+    "pat": [
+     "seventeen + plural noun",
+     "seventeen of …"
+    ],
+    "ex": [
+     "Our class has seventeen boys and twelve girls.",
+     "The bus to the airport is number seventeen.",
+     "Seventeen countries took part in the games."
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "17 years old",
+    "pat": [
+     "be seventeen",
+     "at seventeen"
+    ],
+    "ex": [
+     "You can learn to drive at seventeen in the UK.",
+     "My sister is seventeen and works in a café at weekends."
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "seventeenth",
+    "pos": "number"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "seventeen or seventy?",
+    "text": "Seventeen has a long 'ee' sound at the end and the stress there: seven-TEEN. Seventy has the stress at the start: SEV-en-ty. With prices and phone numbers, check if you are not sure."
+   }
+  ],
+  "mistake": {
+   "bad": "She left school at the age of seventeen years.",
+   "good": "She left school at the age of seventeen.",
+   "why": "after at the age of, use just the number"
+  },
+  "batch": 104,
+  "rev": 2
+ },
+ {
+  "id": "seventy-number",
+  "hw": "seventy",
+  "pos": "number",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈsevnti",
+   "us": "ˈsevnti"
+  },
+  "forms": [
+   "seventies"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the number 70",
+    "pat": [
+     "seventy + plural noun",
+     "seventy of …"
+    ],
+    "ex": [
+     "The phone was seventy per cent cheaper in the sale.",
+     "About seventy people work in the factory.",
+     "Seventy of the hundred houses were damaged by the storm."
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "70 years old",
+    "pat": [
+     "be seventy",
+     "at seventy"
+    ],
+    "ex": [
+     "My grandmother is seventy and goes dancing every week.",
+     "He learned to swim at seventy."
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "in your seventies",
+    "label": "",
+    "en": "between the ages of 70 and 79",
+    "ex": [
+     "My parents are in their seventies now."
+    ]
+   },
+   {
+    "idiom": "the seventies",
+    "label": "",
+    "en": "the years from 1970 to 1979",
+    "ex": [
+     "This building was built in the seventies."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "seventieth",
+    "pos": "number"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 104,
+  "rev": 2
+ },
+ {
+  "id": "she-pron",
+  "hw": "she",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ʃi, ʃiː",
+   "us": "ʃi, ʃiː"
+  },
+  "forms": [],
+  "note": "Use she as the subject. The object form is her (see her); the possessive forms are her and hers.",
+  "senses": [
+   {
+    "sp": "woman/girl",
+    "gram": [],
+    "en": "used as the subject of a verb to talk about a woman, a girl or a female animal that has already been talked about or that everybody knows about",
+    "pat": [
+     "she + verb",
+     "she's (= she is / she has)"
+    ],
+    "ex": [
+     "My aunt is a nurse. She works nights at a hospital in Hue.",
+     "'Where's Mai?' 'She's at the library.'",
+     "Our cat is very old, but she still catches mice.",
+     "She'll be here in ten minutes."
+    ],
+    "col": [
+     "she says",
+     "she's",
+     "she'll"
+    ]
+   },
+   {
+    "sp": "ship/country",
+    "gram": [
+     "old-fashioned"
+    ],
+    "en": "used to talk about a ship, a car or a country",
+    "pat": [
+     "she + verb"
+    ],
+    "ex": [
+     "The old ship was slow, but she was strong.",
+     "'What a lovely car!' 'Yes, she's twenty years old and still runs well.'"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "her",
+    "pos": "pronoun"
+   },
+   {
+    "w": "her",
+    "pos": "determiner"
+   },
+   {
+    "w": "hers",
+    "pos": "pronoun"
+   },
+   {
+    "w": "herself",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "she, her or hers?",
+    "text": "She is the subject of a verb. Her is the object of a verb or comes after a preposition; her also goes before a noun. Hers is used alone, with no noun after it.",
+    "right": [
+     "She called me.",
+     "I called her.",
+     "This is her bag.",
+     "This bag is hers."
+    ],
+    "wrong": [
+     "Her called me.",
+     "I called she."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Her is my best friend.",
+   "good": "She is my best friend.",
+   "why": "use she, not her, as the subject of a verb"
+  },
+  "batch": 104,
+  "rev": 2
+ },
+ {
+  "id": "should-modalauxiliary",
+  "hw": "should",
+  "pos": "modal auxiliary",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ʃəd, ʃʊd",
+   "us": "ʃəd, ʃʊd"
+  },
+  "forms": [
+   "shouldn't"
+  ],
+  "note": "a modal verb: followed by a verb without to; no -s after he, she or it; negative should not or shouldn't",
+  "senses": [
+   {
+    "sp": "advice",
+    "gram": [],
+    "en": "used to say what is the right or best thing to do, or to give or ask for advice",
+    "pat": [
+     "should do something",
+     "shouldn't do something",
+     "Should I …?"
+    ],
+    "ex": [
+     "You should see a doctor about that cough.",
+     "We should leave now if we want to get a seat.",
+     "Should I bring anything to the party?",
+     "You shouldn't drink so much coffee at night."
+    ],
+    "col": [
+     "really should",
+     "probably should",
+     "should try",
+     "shouldn't worry"
+    ],
+    "syn": [
+     "ought to"
+    ]
+   },
+   {
+    "sp": "expected",
+    "gram": [],
+    "en": "used to say that you expect something to happen or to be true",
+    "pat": [
+     "should be …",
+     "should do something"
+    ],
+    "ex": [
+     "The bus should be here in five minutes.",
+     "It shouldn't take long to fix your bike.",
+     "The weather should be better at the weekend."
+    ],
+    "col": [
+     "should be here",
+     "should be fine",
+     "shouldn't take long"
+    ],
+    "syn": [
+     "will probably"
+    ]
+   },
+   {
+    "sp": "past mistake",
+    "gram": [],
+    "en": "used with have and a past form of a verb, to say that somebody did not do the right thing in the past",
+    "pat": [
+     "should have done something",
+     "shouldn't have done something"
+    ],
+    "ex": [
+     "You should have told me you were ill.",
+     "I shouldn't have eaten that last piece of cake.",
+     "We should have booked a hotel before we came."
+    ],
+    "col": [
+     "should have known",
+     "should have told",
+     "shouldn't have said"
+    ]
+   },
+   {
+    "sp": "rule/duty",
+    "gram": [],
+    "en": "used to say what is correct because of a rule, or what somebody has to do because it is their job",
+    "pat": [
+     "should do something",
+     "should be done"
+    ],
+    "ex": [
+     "All forms should be written in black ink.",
+     "Children should always wear a helmet on a bike."
+    ],
+    "col": [
+     "should be done"
+    ]
+   },
+   {
+    "sp": "if",
+    "gram": [
+     "formal"
+    ],
+    "en": "used to talk about something that might happen",
+    "pat": [
+     "Should + subject + verb, …",
+     "if + subject + should …"
+    ],
+    "ex": [
+     "Should you need any help, please call reception.",
+     "If anyone should ask, I'm working from home today."
+    ],
+    "col": [
+     "should you need"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "shall",
+    "pos": "modal auxiliary"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "should or must?",
+    "text": "Should gives advice or says what is a good idea: You should sleep more. Must is much stronger: it says something is necessary or is a rule: You must sign here. Use should when you want to sound kind, not strict."
+   },
+   {
+    "type": "grammar",
+    "title": "should + verb (no to)",
+    "text": "After should, use the verb without to. For the past, use should have + past participle.",
+    "right": [
+     "You should rest.",
+     "You should have rested."
+    ],
+    "wrong": [
+     "You should to rest.",
+     "You should rested."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "You should to drink more water.",
+   "good": "You should drink more water.",
+   "why": "should is followed by the verb without to"
+  },
+  "batch": 104,
+  "rev": 2
+ },
+ {
+  "id": "six-number",
+  "hw": "six",
+  "pos": "number",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "sɪks",
+   "us": "sɪks"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the number 6",
+    "pat": [
+     "six + plural noun",
+     "six of …"
+    ],
+    "ex": [
+     "I bought six eggs and a loaf of bread.",
+     "Six of the players are under twenty.",
+     "The course lasts six weeks."
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "6 years old, or 6 o'clock",
+    "pat": [
+     "be six",
+     "at six"
+    ],
+    "ex": [
+     "Children start primary school at six in Vietnam.",
+     "I usually get up at six to go running."
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "at sixes and sevens",
+    "label": "BrE",
+    "en": "in a state of confusion, with nothing organised",
+    "ex": [
+     "The office was at sixes and sevens after the move."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "sixth",
+    "pos": "number"
+   },
+   {
+    "w": "sixteen",
+    "pos": "number"
+   },
+   {
+    "w": "sixty",
+    "pos": "number"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "Our classroom is on the six floor.",
+   "good": "Our classroom is on the sixth floor.",
+   "why": "to show order (1st, 2nd … 6th), use sixth"
+  },
+  "batch": 104,
+  "rev": 2
+ }
+]

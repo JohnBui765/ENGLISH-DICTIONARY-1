@@ -3,8 +3,9 @@
 import * as db from './db.js';
 import * as packs from './packs.js';
 import { buildIndex } from '../core/search.js';
+import { entryId } from '../core/text.js';
 
-export const DEFAULT_SETTINGS = Object.freeze({ accent: 'uk', rate: 0.9, showVi: false });
+export const DEFAULT_SETTINGS = Object.freeze({ accent: 'uk', rate: 0.9 });
 let settings = { ...DEFAULT_SETTINGS };
 let rows = [];
 let index = null;
@@ -23,14 +24,14 @@ export async function init() {
 }
 
 // Builds the index from the CEFR lists plus the short search records that
-// each downloaded pack keeps (forms, phrases, Vietnamese meanings).
+// each downloaded learner pack keeps (forms, phrases, idioms, phrasal verbs).
 export async function rebuild() {
   const have = (await db.getAll('packs')).filter((p) => !p.removed);
   const slim = have.flatMap((p) => p.slim || []);
   // Entries written but not downloaded yet still get their dot and id, so the
   // entry page can offer the download.
   const got = new Set(slim.map((e) => e.id));
-  const stubs = (manifest?.packs || []).flatMap((p) => (p.words || [])
+  const stubs = (manifest?.packs || []).filter((p) => p.kind !== 'basic').flatMap((p) => (p.words || [])
     .filter(([id]) => !got.has(id)).map(([id, hw, pos]) => ({ id, hw, pos, cefr: p.level })));
   index = buildIndex(rows, [...slim, ...stubs]);
   return index;
@@ -42,17 +43,19 @@ export async function setSetting(key, value) {
 }
 
 export const getEntry = (id) => db.get('entries', id);
+// The basic (Open English WordNet) entry for a word, if its level is downloaded.
+export const getBasic = (hw, pos) => db.get('entries', 'basic:' + entryId(hw, pos));
 export const installedPacks = () => packs.installed();
 
 export async function downloadPack(pack, onProgress) {
   const n = await packs.download(pack, onProgress);
+  if (pack.kind === 'basic') return n;
   // Keep a short search record per entry with the pack.
   const entries = (await db.getAll('entries')).filter((e) => e.pack === pack.id);
   const p = await db.get('packs', pack.id);
   p.slim = entries.map((e) => ({
     id: e.id, hw: e.hw, pos: e.pos, cefr: e.cefr, forms: e.forms || [],
-    phrases: (e.phrases || []).map((x) => ({ phrase: x.phrase })),
-    senses: (e.senses || []).map((s) => ({ vi: s.vi })),
+    phrases: [...(e.idioms || []).map((x) => ({ phrase: x.idiom })), ...(e.phrasal || []).map((x) => ({ phrase: x.pv }))],
   }));
   await db.put('packs', p);
   await rebuild();

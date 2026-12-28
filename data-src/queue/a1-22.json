@@ -1,0 +1,858 @@
+[
+{
+"id": "thick-adj",
+"hw": "thick",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"not thin; of a specific thickness or of relatively great extent from one surface to the opposite usually in the smallest of the three solid dimensions",
+"having component parts closely crowded together",
+"relatively dense in consistency",
+"spoken as if with a thick tongue",
+"having a short and solid form or stature"
+],
+"ipa": {}
+},
+{
+"id": "thin-adj",
+"hw": "thin",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"of relatively small extent from one surface to the opposite or in cross section",
+"lacking excess flesh",
+"very narrow",
+"not dense",
+"relatively thin in consistency or low in density; not viscous"
+],
+"ipa": {}
+},
+{
+"id": "tight-adj",
+"hw": "tight",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"closely constrained or constricted or constricting",
+"pulled or drawn tight",
+"set so close together as to be invulnerable to penetration",
+"pressed tightly together",
+"(used of persons or behavior) characterized by or indicative of lack of generosity"
+],
+"ipa": {}
+},
+{
+"id": "tired-adj",
+"hw": "tired",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"depleted of strength or energy",
+"repeated too often; overfamiliar through overuse"
+],
+"ipa": {
+"us": "taɪərd",
+"uk": "taɪəd"
+}
+},
+{
+"id": "true-adj",
+"hw": "true",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"consistent with fact or reality; not false",
+"accurately placed or thrown",
+"devoted (sometimes fanatically) to a cause or concept or truth",
+"expressing or given to expressing the truth",
+"conforming to definitive criteria"
+],
+"ipa": {
+"uk": "truː",
+"us": "tru"
+}
+},
+{
+"id": "ugly-adj",
+"hw": "ugly",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"displeasing to the senses",
+"inclined to anger or bad feelings with overtones of menace",
+"morally reprehensible",
+"provoking horror"
+],
+"ipa": {}
+},
+{
+"id": "warm-adj",
+"hw": "warm",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"having or producing a comfortable and agreeable degree of heat or imparting or maintaining heat",
+"psychologically warm; friendly and responsive",
+"inducing the impression of warmth; used especially of reds and oranges and yellows when referring to color",
+"freshly made or left",
+"easily aroused or excited"
+],
+"ipa": {}
+},
+{
+"id": "well-adj",
+"hw": "well",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"in good health especially after having suffered illness or injury",
+"resulting favorably",
+"wise or advantageous and hence advisable"
+],
+"ipa": {}
+},
+{
+"id": "white-adj",
+"hw": "white",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"being of the achromatic color of maximum lightness; having little or no hue owing to reflection of almost all incident light",
+"of or belonging to a racial group having light skin coloration",
+"free from moral blemish or impurity; unsullied",
+"marked by the presence of snow",
+"restricted to whites only"
+],
+"ipa": {}
+},
+{
+"id": "wonderful-adj",
+"hw": "wonderful",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"extraordinarily good or great; used especially as intensifiers"
+],
+"ipa": {
+"uk": "ˈwʌndəfl",
+"us": "ˈwʌndərfl"
+}
+},
+{
+"id": "wrong-adj",
+"hw": "wrong",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"not correct; not in conformity with fact or truth",
+"contrary to conscience or morality or law",
+"not appropriate for a purpose or occasion",
+"not functioning properly",
+"based on or acting or judging in error"
+],
+"ipa": {
+"uk": "rɒŋ",
+"us": "rɔŋ"
+}
+},
+{
+"id": "yellow-adj",
+"hw": "yellow",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"of the color intermediate between green and orange in the color spectrum; of something resembling the color of an egg yolk",
+"easily frightened",
+"changed to a yellowish color by age",
+"typical of tabloids",
+"cowardly or treacherous"
+],
+"ipa": {
+"uk": "ˈjeləʊ",
+"us": "ˈjeloʊ"
+}
+},
+{
+"id": "young-adj",
+"hw": "young",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"(used of living things especially persons) in an early period of life or development or growth",
+"(of crops) harvested at an early stage of development; before complete maturity",
+"suggestive of youth; vigorous and fresh",
+"being in its early stage",
+"not tried or tested by experience"
+],
+"ipa": {}
+},
+{
+"id": "a.m.-adv",
+"hw": "a.m.",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [
+"am",
+"AM"
+],
+"wordnet": [
+"before 12 noon"
+],
+"ipa": {}
+},
+{
+"id": "about-adv",
+"hw": "about",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"(of quantities) imprecise but fairly close to correct",
+"all around or on all sides",
+"in the area or vicinity",
+"used of movement to or among many different places or in no particular direction",
+"in or to a reversed position or direction"
+],
+"ipa": {
+"us": "əˈ baʊt"
+}
+},
+{
+"id": "above-adv",
+"hw": "above",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"(in writing) at an earlier place",
+"in or to a place that is higher"
+],
+"ipa": {
+"uk": "əˈbʌv",
+"us": "əˈbʌv"
+}
+},
+{
+"id": "again-adv",
+"hw": "again",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"anew"
+],
+"ipa": {}
+},
+{
+"id": "ago-adv",
+"hw": "ago",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"in the past"
+],
+"ipa": {
+"us": "əˈɡoʊ",
+"uk": "əˈɡəʊ"
+}
+},
+{
+"id": "all-right-adv",
+"hw": "all right",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an expression of agreement normally occurring at the beginning of a sentence",
+"without doubt (used to reinforce an assertion)",
+"in a satisfactory or adequate manner"
+],
+"ipa": {}
+},
+{
+"id": "almost-adv",
+"hw": "almost",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"(of actions or states) slightly short of or not quite accomplished; all but"
+],
+"ipa": {
+"uk": "ˈɔːlməʊst",
+"us": "ˈɔlmoʊst"
+}
+},
+{
+"id": "alone-adv",
+"hw": "alone",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"without any others being included or involved",
+"without anybody else or anything else"
+],
+"ipa": {
+"uk": "əˈləʊn",
+"us": "əˈloʊn"
+}
+},
+{
+"id": "along-adv",
+"hw": "along",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"with a forward motion",
+"in accompaniment or as a companion",
+"to a more advanced state",
+"in addition (usually followed by ‘with’)",
+"in line with a length or direction (often followed by ‘by’ or ‘beside’)"
+],
+"ipa": {
+"uk": "əˈlɒŋ",
+"us": "əˈlɔŋ"
+}
+},
+{
+"id": "already-adv",
+"hw": "already",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"prior to a specified or implied time"
+],
+"ipa": {}
+},
+{
+"id": "also-adv",
+"hw": "also",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"in addition"
+],
+"ipa": {
+"uk": "ˈɔːlsəʊ",
+"us": "ˈɔlsoʊ"
+}
+},
+{
+"id": "always-adv",
+"hw": "always",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"at all times; all the time and on every occasion",
+"without variation or change, in every case",
+"invariably",
+"at any time or in any event",
+"forever; throughout all time"
+],
+"ipa": {
+"uk": "ˈɔː(l)weɪz",
+"us": "ˈɔlweɪz"
+}
+},
+{
+"id": "away-adv",
+"hw": "away",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"from a particular thing or place or position (‘forth’ is obsolete)",
+"from one's possession",
+"out of the way (especially away from one's thoughts)",
+"out of existence",
+"at a distance in space or time"
+],
+"ipa": {}
+},
+{
+"id": "back-adv",
+"hw": "back",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"in or to or toward a former location",
+"at or to or toward the back or rear",
+"in or to or toward an original condition",
+"in or to or toward a past time",
+"in reply"
+],
+"ipa": {}
+},
+{
+"id": "before-adv",
+"hw": "before",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"earlier in time; previously",
+"at or in the front"
+],
+"ipa": {
+"uk": "bɪˈfɔː",
+"us": "bəˈfɔr"
+}
+},
+{
+"id": "behind-adv",
+"hw": "behind",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"in or to or toward the rear",
+"remaining in a place or condition that has been left or departed from",
+"showing a time that is earlier than the actual time",
+"in or into an inferior position",
+"in debt"
+],
+"ipa": {}
+},
+{
+"id": "below-adv",
+"hw": "below",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"in or to a place that is lower",
+"(in writing) at a later place",
+"on a floor below",
+"further down"
+],
+"ipa": {
+"uk": "bɪˈləʊ",
+"us": "bəˈloʊ"
+}
+},
+{
+"id": "best-adv",
+"hw": "best",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"in a most excellent way or manner",
+"it would be sensible",
+"from a position of superiority or authority"
+],
+"ipa": {}
+},
+{
+"id": "both-adv",
+"hw": "both",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "carefully-adv",
+"hw": "carefully",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"taking care or paying attention",
+"as if with kid gloves; with caution or prudence or tact"
+],
+"ipa": {
+"uk": "ˈkeːfəli",
+"us": "ˈkerfəli"
+}
+},
+{
+"id": "down-adv",
+"hw": "down",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"spatially or metaphorically from a higher to a lower level or position",
+"away from a more central or a more northerly place",
+"paid in cash at time of purchase",
+"from an earlier time",
+"to a lower intensity"
+],
+"ipa": {}
+},
+{
+"id": "early-adv",
+"hw": "early",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"during an early stage",
+"before the usual time or the time expected",
+"in good time"
+],
+"ipa": {
+"us": "ˈɜːrli",
+"uk": "ˈɜːli"
+}
+},
+{
+"id": "either-adv",
+"hw": "either",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"after a negative statement used as an intensive meaning something like ‘likewise’ or ‘also’"
+],
+"ipa": {}
+},
+{
+"id": "else-adv",
+"hw": "else",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "everywhere-adv",
+"hw": "everywhere",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"to or in any or all places; pronoun, location; quantifier: universal"
+],
+"ipa": {
+"uk": "evri(h)weə(r)",
+"us": "evri(h)wer"
+}
+},
+{
+"id": "fast-adv",
+"hw": "fast",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"quickly or rapidly (often used as a combining form)",
+"firmly or closely"
+],
+"ipa": {}
+},
+{
+"id": "first-adv",
+"hw": "first",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"before anything else",
+"the initial time",
+"before another in time, space, or importance",
+"prominently forward"
+],
+"ipa": {}
+},
+{
+"id": "hard-adv",
+"hw": "hard",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"with effort or force or vigor",
+"with firmness",
+"earnestly or intently",
+"causing great damage or hardship",
+"slowly and with difficulty"
+],
+"ipa": {
+"uk": "hɑːd",
+"us": "hɑrd"
+}
+},
+{
+"id": "here-adv",
+"hw": "here",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"in or at this place; where the speaker or writer is",
+"in this circumstance or respect or on this point or detail",
+"to this place (especially toward the speaker)",
+"at this time; now"
+],
+"ipa": {
+"uk": "hɪə(r)",
+"us": "hɪr"
+}
+},
+{
+"id": "how-adv",
+"hw": "how",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "just-adv",
+"hw": "just",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"and nothing more",
+"indicating exactness or preciseness",
+"only a moment ago",
+"(used for emphasis) absolutely",
+"only a very short time before"
+],
+"ipa": {}
+},
+{
+"id": "late-adv",
+"hw": "late",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"later than usual or than expected",
+"to an advanced time",
+"at an advanced age or stage",
+"in the recent past"
+],
+"ipa": {}
+},
+{
+"id": "later-adv",
+"hw": "later",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"happening at a time subsequent to a reference time",
+"at some eventual time in the future",
+"comparative of the adverb ‘late’"
+],
+"ipa": {
+"uk": "ˈleɪtə",
+"us": "ˈleɪtər"
+}
+},
+{
+"id": "little-adv",
+"hw": "little",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"not much"
+],
+"ipa": {
+"uk": "ˈlɪtəl",
+"us": "ˈlɪtl"
+}
+},
+{
+"id": "lot-adv",
+"hw": "lot",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "maybe-adv",
+"hw": "maybe",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"by chance"
+],
+"ipa": {}
+},
+{
+"id": "much-adv",
+"hw": "much",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"to a great degree or extent",
+"incredibly",
+"(degree adverb used before a noun phrase) for all practical purposes but not completely",
+"frequently or in great quantities"
+],
+"ipa": {}
+},
+{
+"id": "never-adv",
+"hw": "never",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"not at all; certainly not; not in any circumstances; not ever; at no time in the past or future"
+],
+"ipa": {
+"uk": "ˈnevə(r)",
+"us": "ˈnevər"
+}
+},
+{
+"id": "no-adv",
+"hw": "no",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"referring to the degree to which a certain quality is present",
+"not in any degree or manner; not at all",
+"used to express refusal or denial or disagreement etc. or especially to emphasize a negative statement"
+],
+"ipa": {}
+},
+{
+"id": "not-adv",
+"hw": "not",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"negation of a word or group of words"
+],
+"ipa": {}
+},
+{
+"id": "now-adv",
+"hw": "now",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"in the historical present; at this point in the narration of a series of past events",
+"in these times",
+"used to preface a command or reproof or request",
+"at the present moment",
+"without delay or hesitation; with no time intervening"
+],
+"ipa": {}
+},
+{
+"id": "o'clock-adv",
+"hw": "o'clock",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"according to the clock"
+],
+"ipa": {
+"uk": "əˈklɒk",
+"us": "əˈklɑk"
+}
+},
+{
+"id": "often-adv",
+"hw": "often",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"many times at short intervals",
+"frequently or in great quantities",
+"in many cases or instances"
+],
+"ipa": {
+"uk": "ˈɒf(t)ən",
+"us": "ˈɔf(t)ən"
+}
+},
+{
+"id": "ok-adv",
+"hw": "OK",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [
+"okay"
+],
+"wordnet": [
+"an expression of agreement normally occurring at the beginning of a sentence"
+],
+"ipa": {}
+},
+{
+"id": "once-adv",
+"hw": "once",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"on one occasion",
+"as soon as",
+"at a previous time"
+],
+"ipa": {}
+},
+{
+"id": "only-adv",
+"hw": "only",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"and nothing more",
+"without any others being included or involved",
+"with nevertheless the final result",
+"in the final outcome",
+"except that"
+],
+"ipa": {
+"uk": "ˈəʊnli",
+"us": "ˈoʊnli"
+}
+},
+{
+"id": "out-adv",
+"hw": "out",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"away from home",
+"moving or appearing to move away from a place, especially one that is enclosed or hidden",
+"from one's possession"
+],
+"ipa": {}
+}
+]

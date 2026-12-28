@@ -1,0 +1,853 @@
+[
+{
+"id": "student-n",
+"hw": "student",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a learner who is enrolled in an educational institution",
+"someone (especially a child) who learns (as from a teacher) or takes up knowledge or beliefs"
+],
+"ipa": {
+"uk": "ˈstjuːdənt",
+"us": "ˈstudnt"
+}
+},
+{
+"id": "subject-n",
+"hw": "subject",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the subject matter of a conversation or discussion",
+"something (a person or object or scene) selected by an artist or photographer for graphic representation",
+"a branch of knowledge",
+"some situation or event that is thought about",
+"(grammar) one of the two main constituents of a sentence; the grammatical constituent about which something is predicated"
+],
+"ipa": {}
+},
+{
+"id": "subway-n",
+"hw": "subway",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an electric railway operating below the surface of the ground (usually in a city)",
+"an underground tunnel or passage enabling pedestrians to cross a road or railway"
+],
+"ipa": {}
+},
+{
+"id": "sugar-n",
+"hw": "sugar",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a white crystalline carbohydrate used as a sweetener and preservative",
+"an essential structural component of living cells and source of energy for animals; includes simple sugars with small molecules as well as macromolecular substances; are classified according to the number of monosaccharide groups they contain",
+"informal terms for money"
+],
+"ipa": {
+"uk": "ˈʃʊɡə(r)",
+"us": "ˈʃʊɡər"
+}
+},
+{
+"id": "suggestion-n",
+"hw": "suggestion",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an idea that is suggested",
+"a proposal offered for acceptance or rejection",
+"a just detectable amount",
+"the act of inducing an idea, belief, or behavior in a person without rational argument or critical reflection",
+"the sequential mental process in which one thought leads to another by association"
+],
+"ipa": {
+"uk": "səˈd͡ʒestʃən",
+"us": "səɡˈd͡ʒestʃən"
+}
+},
+{
+"id": "sum-n",
+"hw": "sum",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a quantity of money",
+"a quantity obtained by the addition of a group of numbers",
+"the final aggregate",
+"the choicest or most essential or most vital part of some idea or experience",
+"the whole amount"
+],
+"ipa": {}
+},
+{
+"id": "summer-n",
+"hw": "summer",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the warmest season of the year; in the Northern Hemisphere it extends from the summer solstice to the autumnal equinox",
+"the period of finest development, happiness, or beauty"
+],
+"ipa": {}
+},
+{
+"id": "sun-n",
+"hw": "sun",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the rays of the sun",
+"a person considered as a source of warmth or energy or glory etc",
+"any star around which a planetary system revolves"
+],
+"ipa": {}
+},
+{
+"id": "sunday-n",
+"hw": "Sunday",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"first day of the week; observed as a day of rest and worship by most Christians"
+],
+"ipa": {}
+},
+{
+"id": "sunshine-n",
+"hw": "sunshine",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the rays of the sun",
+"moderate weather; suitable for outdoor activities",
+"the quality of being cheerful and dispelling gloom"
+],
+"ipa": {}
+},
+{
+"id": "supermarket-n",
+"hw": "supermarket",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a large self-service grocery store selling groceries and dairy products and household goods"
+],
+"ipa": {
+"us": "ˌsupərˈmɑrkət",
+"uk": "ˌsuːpəˈmɑːkɪt"
+}
+},
+{
+"id": "surf-n",
+"hw": "surf",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"waves breaking on the shore"
+],
+"ipa": {
+"uk": "sɜːf",
+"us": "sɜːrf"
+}
+},
+{
+"id": "surprise-n",
+"hw": "surprise",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the astonishment you feel when something totally unexpected happens to you",
+"a sudden unexpected event",
+"the act of surprising someone"
+],
+"ipa": {
+"uk": "səˈpraɪz",
+"us": "sərˈpraɪz"
+}
+},
+{
+"id": "survey-n",
+"hw": "survey",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a detailed critical inspection",
+"short descriptive summary (of events)",
+"the act of looking or seeing or observing"
+],
+"ipa": {
+"uk": "ˈsɜːveɪ",
+"us": "ˈsɜːrveɪ"
+}
+},
+{
+"id": "swim-n",
+"hw": "swim",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the act of swimming"
+],
+"ipa": {}
+},
+{
+"id": "swimming-n",
+"hw": "swimming",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the act of swimming"
+],
+"ipa": {}
+},
+{
+"id": "swimming-pool-n",
+"hw": "swimming pool",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"pool that provides a facility for swimming"
+],
+"ipa": {}
+},
+{
+"id": "t-shirt-n",
+"hw": "T-shirt",
+"pos": "noun",
+"cefr": "A1",
+"alts": [
+"tee-shirt"
+],
+"wordnet": [
+"a close-fitting pullover shirt"
+],
+"ipa": {
+"uk": "ˈtiːʃɜːt",
+"us": "ˈtiːʃərt"
+}
+},
+{
+"id": "table-n",
+"hw": "table",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a set of data arranged in rows and columns",
+"a piece of furniture having a smooth flat top that is usually supported by one or more vertical legs",
+"a piece of furniture with tableware for a meal laid out on it",
+"flat tableland with steep edges",
+"a company of people assembled at a table for a meal or game"
+],
+"ipa": {}
+},
+{
+"id": "taxi-n",
+"hw": "taxi",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a car driven by a person whose job is to take passengers where they want to go in exchange for money"
+],
+"ipa": {}
+},
+{
+"id": "tea-n",
+"hw": "tea",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a beverage made by steeping tea leaves in water",
+"a light midafternoon meal of tea and sandwiches or cakes",
+"a tropical evergreen shrub or small tree extensively cultivated in e.g. China and Japan and India; source of tea leaves",
+"dried leaves of the tea shrub; used to make tea"
+],
+"ipa": {
+"us": "ti",
+"uk": "tiː"
+}
+},
+{
+"id": "teacher-n",
+"hw": "teacher",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a person whose occupation is teaching",
+"a personified abstraction that teaches"
+],
+"ipa": {
+"us": "ˈtit͡ʃər",
+"uk": "ˈtiːt͡ʃə"
+}
+},
+{
+"id": "team-n",
+"hw": "team",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a cooperative unit (especially in sports)",
+"two or more draft animals that work together to pull something"
+],
+"ipa": {}
+},
+{
+"id": "technology-n",
+"hw": "technology",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the application of the knowledge and usage of tools (such as machines or utensils) and techniques to control one's environment",
+"the discipline dealing with the art or science of applying scientific knowledge to practical problems",
+"machinery and equipment developed from engineering or other applied sciences"
+],
+"ipa": {
+"uk": "tekˈnɒlədʒi",
+"us": "tekˈnɑlədʒi"
+}
+},
+{
+"id": "telephone-n",
+"hw": "telephone",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"electronic equipment that converts sound into electrical signals that can be transmitted over distances and then converts received signals back into sounds",
+"transmitting speech at a distance"
+],
+"ipa": {
+"uk": "ˈ telɪˌfəʊn",
+"us": "ˈ teləˌfoʊn"
+}
+},
+{
+"id": "television-n",
+"hw": "television",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"broadcasting visual images of stationary or moving objects",
+"a telecommunication system that transmits images of objects (stationary or moving) between distant points",
+"an electronic device that receives television signals and displays them on a screen"
+],
+"ipa": {}
+},
+{
+"id": "temple-n",
+"hw": "temple",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"place of worship consisting of an edifice for the worship of a deity",
+"the flat area on either side of the forehead",
+"an edifice devoted to special or exalted purposes",
+"(Judaism) the place of worship for a Jewish congregation"
+],
+"ipa": {}
+},
+{
+"id": "tennis-n",
+"hw": "tennis",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a game played with rackets by two or four players who hit a ball back and forth over a net that divides the court"
+],
+"ipa": {}
+},
+{
+"id": "test-n",
+"hw": "test",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"trying something to find out about it",
+"any standardized procedure for measuring sensitivity or memory or intelligence or aptitude or personality etc",
+"a set of questions or exercises evaluating skill or knowledge",
+"the act of undergoing testing",
+"the act of testing something"
+],
+"ipa": {}
+},
+{
+"id": "thanks-n",
+"hw": "thanks",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an acknowledgment of appreciation",
+"with the help of or owing to"
+],
+"ipa": {
+"uk": "θæŋks",
+"us": "θæŋks"
+}
+},
+{
+"id": "theater-n",
+"hw": "theater",
+"pos": "noun",
+"cefr": "A1",
+"alts": [
+"theatre"
+],
+"wordnet": [
+"a building where theatrical performances or motion-picture shows can be presented",
+"the art of writing and producing plays",
+"a region in which active military operations are in progress"
+],
+"ipa": {
+"us": "ˈθi(ə)tər",
+"uk": "ˈθiːətə"
+}
+},
+{
+"id": "thing-n",
+"hw": "thing",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a special situation",
+"an action",
+"a special abstraction",
+"an artifact",
+"an event"
+],
+"ipa": {}
+},
+{
+"id": "throw-n",
+"hw": "throw",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the act of throwing (propelling something with a rapid movement of the arm and wrist)",
+"a single chance or instance",
+"the maximum movement available to a pivoted or reciprocating piece by a cam",
+"bedclothes consisting of a lightweight cloth covering (an afghan or bedspread) that is casually thrown over something",
+"casting an object in order to determine an outcome randomly"
+],
+"ipa": {}
+},
+{
+"id": "thursday-n",
+"hw": "Thursday",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the fifth day of the week; the fourth working day"
+],
+"ipa": {
+"uk": "ˈθɜːzdeɪ",
+"us": "ˈθɜːrzdeɪ"
+}
+},
+{
+"id": "ticket-n",
+"hw": "ticket",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a commercial document showing that the holder is entitled to something (as to ride on public transportation or to enter a public entertainment)",
+"a label written or printed on paper, cardboard, or plastic that is attached to something to indicate its owner, nature, price, etc.",
+"a summons issued to an offender (especially to someone who violates a traffic regulation)",
+"a list of candidates nominated by a political party to run for election to public offices",
+"the appropriate or desirable thing"
+],
+"ipa": {}
+},
+{
+"id": "tiger-n",
+"hw": "tiger",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a fierce or audacious person",
+"large feline of forests in most of Asia having a tawny coat with black stripes; endangered"
+],
+"ipa": {
+"us": "ˈtaɪɡər",
+"uk": "ˈtaɪɡə"
+}
+},
+{
+"id": "time-n",
+"hw": "time",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an instance or single occasion for some event",
+"a period of time considered as a resource under your control and sufficient to accomplish something",
+"an indefinite period (usually marked by specific attributes or activities)",
+"a suitable moment",
+"the continuum of experience in which events pass from the future through the present to the past"
+],
+"ipa": {
+"us": "taɪm"
+}
+},
+{
+"id": "today-n",
+"hw": "today",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the present time or age",
+"the day that includes the present moment (as opposed to yesterday or tomorrow)"
+],
+"ipa": {
+"uk": "təˈdeɪ",
+"us": "təˈdeɪ"
+}
+},
+{
+"id": "toilet-n",
+"hw": "toilet",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a room or building equipped with one or more toilets",
+"a plumbing fixture for defecation and urination",
+"misfortune resulting in lost effort or money",
+"the act of dressing and preparing yourself"
+],
+"ipa": {}
+},
+{
+"id": "tomato-n",
+"hw": "tomato",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"mildly acid red or yellow pulpy fruit eaten as a vegetable",
+"native to South America; widely cultivated in many varieties"
+],
+"ipa": {}
+},
+{
+"id": "tomorrow-n",
+"hw": "tomorrow",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the day after today",
+"the near future"
+],
+"ipa": {
+"uk": "təˈmɒrəʊ",
+"us": "təˈmɑroʊ"
+}
+},
+{
+"id": "tool-n",
+"hw": "tool",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an implement used in the practice of a vocation",
+"the means whereby some act is accomplished",
+"a person who is controlled by others and is used to perform unpleasant or dishonest tasks for someone else",
+"obscene terms for penis"
+],
+"ipa": {}
+},
+{
+"id": "tooth-n",
+"hw": "tooth",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"hard bonelike structures in the jaws of vertebrates; used for biting and chewing or for attack and defense",
+"something resembling the tooth of an animal",
+"toothlike structure in invertebrates found in the mouth or alimentary canal or on a shell",
+"a means of enforcement",
+"one of a number of uniform projections on a gear"
+],
+"ipa": {}
+},
+{
+"id": "top-n",
+"hw": "top",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the upper part of anything",
+"the highest or uppermost side of anything",
+"the top or extreme point of something (usually a mountain or hill)",
+"the first half of an inning; while the visiting team is at bat",
+"the highest level or degree attainable; the highest stage of development"
+],
+"ipa": {
+"uk": "tɒp",
+"us": "tɑp"
+}
+},
+{
+"id": "topic-n",
+"hw": "topic",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the subject matter of a conversation or discussion",
+"some situation or event that is thought about"
+],
+"ipa": {
+"uk": "ˈtɒpɪk",
+"us": "ˈtɑpɪk"
+}
+},
+{
+"id": "touch-n",
+"hw": "touch",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the event of something coming in contact with the body",
+"the faculty by which external objects or forces are perceived through contact with the body (especially the hands)",
+"a suggestion of some quality",
+"a distinguishing style",
+"the act of putting two things together with no space between them"
+],
+"ipa": {}
+},
+{
+"id": "towel-n",
+"hw": "towel",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a rectangular piece of absorbent cloth (or paper) for drying or wiping"
+],
+"ipa": {}
+},
+{
+"id": "tower-n",
+"hw": "tower",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "town-n",
+"hw": "town",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an urban area with a fixed boundary that is smaller than a city",
+"the people living in a municipality smaller than a city",
+"an administrative division of a county"
+],
+"ipa": {}
+},
+{
+"id": "toy-n",
+"hw": "toy",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an artifact designed to be played with",
+"a nonfunctional replica of something else (frequently used as a modifier)",
+"a device regarded as providing amusement",
+"a copy that reproduces a person or thing in greatly reduced size",
+"any of several breeds of very small dogs kept purely as pets"
+],
+"ipa": {}
+},
+{
+"id": "train-n",
+"hw": "train",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"public transport provided by a line of railway cars coupled together and drawn by a locomotive",
+"a sequentially ordered set of things or events or ideas in which each successive member is related to the preceding",
+"a procession (of wagons or mules or camels) traveling together in single file",
+"a series of consequences wrought by an event",
+"piece of cloth forming the long back section of a gown that is drawn along the floor"
+],
+"ipa": {}
+},
+{
+"id": "tree-n",
+"hw": "tree",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a tall perennial woody plant having a main trunk and branches forming a distinct elevated crown; includes both gymnosperms and angiosperms",
+"a figure that branches from a single root"
+],
+"ipa": {
+"uk": "triː",
+"us": "tri"
+}
+},
+{
+"id": "trip-n",
+"hw": "trip",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a journey for some purpose (usually including the return)",
+"a hallucinatory experience induced by drugs",
+"an accidental misstep threatening (or causing) a fall",
+"an exciting or stimulating experience",
+"a catch mechanism that acts as a switch"
+],
+"ipa": {}
+},
+{
+"id": "trousers-n",
+"hw": "trousers",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"(usually in the plural) a garment extending from the waist to the knee or ankle, covering each leg separately"
+],
+"ipa": {
+"uk": "ˈtraʊzəz",
+"us": "ˈtraʊzərz"
+}
+},
+{
+"id": "truck-n",
+"hw": "truck",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an automotive vehicle suitable for hauling",
+"a handcart that has a frame with two low wheels and a ledge at the bottom and handles at the top; used to move crates or other heavy objects"
+],
+"ipa": {}
+},
+{
+"id": "try-n",
+"hw": "try",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"earnest and conscientious activity intended to do or accomplish something"
+],
+"ipa": {}
+},
+{
+"id": "tube-n",
+"hw": "tube",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"conduit consisting of a long hollow object (usually cylindrical) used to hold and conduct objects or liquids or gases",
+"electronic device consisting of a system of electrodes arranged in an evacuated glass or metal envelope",
+"a hollow cylindrical shape",
+"(anatomy) any hollow cylindrical body structure",
+"an electric railway operating below the surface of the ground (usually in a city)"
+],
+"ipa": {}
+},
+{
+"id": "tuesday-n",
+"hw": "Tuesday",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the third day of the week; the second working day"
+],
+"ipa": {
+"uk": "ˈtjuːzd(e)ɪ",
+"us": "ˈt(j)uzdeɪ"
+}
+},
+{
+"id": "turkey-n",
+"hw": "turkey",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"large gallinaceous bird with fan-shaped tail; widely domesticated for food",
+"a person who does something thoughtless or annoying",
+"flesh of large domesticated fowl usually roasted",
+"an event that fails badly or is totally ineffectual"
+],
+"ipa": {
+"uk": "ˈtɜːki",
+"us": "ˈtɜːrki"
+}
+},
+{
+"id": "turn-n",
+"hw": "turn",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a circular segment of a curve",
+"the act of changing or reversing the direction of the course",
+"(game) the activity of doing something in an agreed succession",
+"an unforeseen development",
+"a movement in a new direction"
+],
+"ipa": {}
+}
+]

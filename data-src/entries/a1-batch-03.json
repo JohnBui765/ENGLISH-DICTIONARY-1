@@ -1,0 +1,2987 @@
+[
+ {
+  "id": "good-night-interjection",
+  "hw": "good night",
+  "pos": "interjection",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɡʊd ˈnaɪt",
+   "us": "ɡʊd ˈnaɪt"
+  },
+  "forms": [],
+  "note": "also written goodnight; informally people often just say Night!",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used when you leave somebody late in the evening, or before you or they go to bed",
+    "pat": [
+     "Good night (, + name/everyone).",
+     "say good night to somebody",
+     "kiss somebody good night"
+    ],
+    "ex": [
+     "Good night, Mum! See you in the morning.",
+     "It's nearly midnight, so I'll say good night now.",
+     "The children kissed their grandparents good night and went upstairs.",
+     "Good night, everyone – thanks for a lovely dinner."
+    ],
+    "col": [
+     "say good night",
+     "kiss somebody good night",
+     "good night, everyone"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "good night or good evening?",
+    "text": "Good evening is used to say hello when you meet somebody in the evening. Good night is only used to say goodbye, when you leave late in the evening or when somebody is going to bed."
+   }
+  ],
+  "mistake": {
+   "bad": "Good night, everyone! Welcome to the show.",
+   "good": "Good evening, everyone! Welcome to the show.",
+   "why": "good night means goodbye; use good evening to say hello in the evening"
+  },
+  "batch": 103,
+  "rev": 2
+ },
+ {
+  "id": "had-haveverb",
+  "hw": "had",
+  "pos": "have-verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "həd, hæd",
+   "us": "həd, hæd"
+  },
+  "forms": [
+   "hadn't",
+   "'d"
+  ],
+  "note": "The weak form həd (or just 'd after a pronoun) is normal; hæd is used when the word is stressed. See have.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the past form of \"have\"; it is also used with forms such as gone or finished to talk about an action that happened before another time in the past",
+    "pat": [
+     "had something",
+     "had + past participle",
+     "had to do something"
+    ],
+    "ex": [
+     "We had dinner at a small restaurant by the river.",
+     "When we got to the cinema, the film had already started.",
+     "I had to work late yesterday, so I missed the match."
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "Did you had a good holiday?",
+   "good": "Did you have a good holiday?",
+   "why": "after did, use have, not had"
+  },
+  "batch": 103,
+  "rev": 2
+ },
+ {
+  "id": "has-haveverb",
+  "hw": "has",
+  "pos": "have-verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "həz, hæz",
+   "us": "həz, hæz"
+  },
+  "forms": [
+   "hasn't",
+   "'s"
+  ],
+  "note": "The weak form həz (or just 's after a pronoun or noun) is normal; hæz is used when the word is stressed. See have.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the form of \"have\" used with he, she, it and singular nouns in the present; it is also used with forms such as gone or finished to make the present perfect",
+    "pat": [
+     "he/she/it has something",
+     "has + past participle",
+     "has to do something"
+    ],
+    "ex": [
+     "My brother has two children and a dog.",
+     "She has just finished her homework, so she can go out now.",
+     "He has to leave early on Fridays to pick up his son."
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "He have a new bike.",
+   "good": "He has a new bike.",
+   "why": "use has, not have, after he, she and it"
+  },
+  "batch": 103,
+  "rev": 2
+ },
+ {
+  "id": "have-haveverb",
+  "hw": "have",
+  "pos": "have-verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "həv, hæv",
+   "us": "həv, hæv"
+  },
+  "forms": [
+   "has",
+   "had",
+   "having",
+   "haven't",
+   "hasn't",
+   "hadn't"
+  ],
+  "note": "As a helping verb, have makes the perfect tenses, and its weak form həv (or 've) is normal. As a main verb it is always hæv. For have to, see have to.",
+  "senses": [
+   {
+    "sp": "perfect tenses",
+    "gram": [],
+    "en": "used with forms such as been, done or finished to make the present perfect and the past perfect",
+    "pat": [
+     "have/has + past participle",
+     "had + past participle",
+     "have been + -ing"
+    ],
+    "ex": [
+     "I have never been to Japan.",
+     "Have you finished your homework yet?",
+     "She has lived in Hue since 2019.",
+     "We had already eaten when the guests arrived."
+    ],
+    "col": [
+     "have just",
+     "have already",
+     "have never",
+     "have you ever"
+    ]
+   },
+   {
+    "sp": "own",
+    "gram": [
+     "T",
+     "not used in the progressive"
+    ],
+    "en": "to own something, or to be the person that something belongs to",
+    "pat": [
+     "have something",
+     "have got something (BrE, spoken)"
+    ],
+    "ex": [
+     "We have a small house near the beach.",
+     "Do you have a pen I could borrow?",
+     "I don't have enough money for a new laptop."
+    ],
+    "col": [
+     "have a car",
+     "have money",
+     "have a house"
+    ],
+    "syn": [
+     "own",
+     "have got"
+    ]
+   },
+   {
+    "sp": "family/friends",
+    "gram": [
+     "T",
+     "not used in the progressive"
+    ],
+    "en": "used to say who is in your family, or who your friends are",
+    "pat": [
+     "have a brother/sister/child",
+     "have friends"
+    ],
+    "ex": [
+     "He has three older sisters.",
+     "I don't have any brothers or sisters.",
+     "She has a lot of friends at her new school."
+    ],
+    "col": [
+     "have a brother",
+     "have children",
+     "have friends"
+    ]
+   },
+   {
+    "sp": "what is part of",
+    "gram": [
+     "T",
+     "not used in the progressive"
+    ],
+    "en": "used to say what somebody or something looks like, or what is part of them",
+    "pat": [
+     "somebody has + hair/eyes",
+     "something has + part"
+    ],
+    "ex": [
+     "My grandmother has long white hair.",
+     "The hotel has a pool and a small gym.",
+     "Our flat has two bedrooms and a balcony."
+    ],
+    "col": [
+     "have long hair",
+     "have blue eyes",
+     "have a garden"
+    ]
+   },
+   {
+    "sp": "time/chance",
+    "gram": [
+     "T",
+     "not used in the progressive"
+    ],
+    "en": "used to say that there is time or a chance for you to do something",
+    "pat": [
+     "have time (to do something)",
+     "have a chance (to do something)"
+    ],
+    "ex": [
+     "I don't have time to cook tonight.",
+     "Did you have a chance to read my email?",
+     "We had plenty of time to look around the market."
+    ],
+    "col": [
+     "have time",
+     "have a chance",
+     "have an hour"
+    ]
+   },
+   {
+    "sp": "eat/drink",
+    "gram": [
+     "T"
+    ],
+    "en": "to eat or drink something",
+    "pat": [
+     "have breakfast/lunch/dinner",
+     "have a drink/coffee",
+     "have something for lunch"
+    ],
+    "ex": [
+     "What time do you usually have breakfast?",
+     "Let's have a coffee before the meeting.",
+     "I'll have the fish soup, please.",
+     "We're having noodles for lunch today."
+    ],
+    "col": [
+     "have breakfast",
+     "have lunch",
+     "have dinner",
+     "have a drink",
+     "have a meal"
+    ]
+   },
+   {
+    "sp": "do an action",
+    "gram": [
+     "T"
+    ],
+    "en": "used with some nouns to say that somebody does an action",
+    "pat": [
+     "have a shower/rest/swim",
+     "have a look (at something)",
+     "have a talk"
+    ],
+    "ex": [
+     "I usually have a shower before bed.",
+     "Can I have a look at your photos?",
+     "We had a long talk about our plans for the summer."
+    ],
+    "col": [
+     "have a shower",
+     "have a rest",
+     "have a look",
+     "have a swim",
+     "have a try"
+    ]
+   },
+   {
+    "sp": "an event",
+    "gram": [
+     "T"
+    ],
+    "en": "used to say that an event such as a party or a meeting takes place, or that something good or bad happens to you",
+    "pat": [
+     "have a party/meeting",
+     "have a good time",
+     "have a problem (with something)"
+    ],
+    "ex": [
+     "Did you have a good time in Phu Quoc?",
+     "We're having a party on Saturday – can you come?",
+     "I'm having problems with my phone again."
+    ],
+    "col": [
+     "have fun",
+     "have a good time",
+     "have a party",
+     "have a problem",
+     "have a meeting"
+    ]
+   },
+   {
+    "sp": "illness",
+    "gram": [
+     "T",
+     "not used in the progressive"
+    ],
+    "en": "to be ill with something, or to feel that a part of your body hurts",
+    "pat": [
+     "have a cold/headache/fever",
+     "have a pain in something"
+    ],
+    "ex": [
+     "I have a terrible headache.",
+     "She's had a cold all week.",
+     "My son had a high temperature last night, so he stayed at home from school."
+    ],
+    "col": [
+     "have a cold",
+     "have a headache",
+     "have a temperature",
+     "have a stomach ache"
+    ]
+   },
+   {
+    "sp": "get something done",
+    "gram": [
+     "T"
+    ],
+    "en": "to ask or pay somebody to do a job for you",
+    "pat": [
+     "have something done"
+    ],
+    "ex": [
+     "I had my hair cut yesterday.",
+     "We're having the kitchen painted next week.",
+     "You should have your eyes tested every two years."
+    ],
+    "col": [
+     "have your hair cut",
+     "have something repaired",
+     "have something delivered"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "have on",
+    "gram": [
+     "T",
+     "not used in the progressive"
+    ],
+    "en": "to be wearing clothes or shoes",
+    "pat": [
+     "have something on",
+     "have nothing on"
+    ],
+    "ex": [
+     "She had a red dress on at the wedding.",
+     "He had his new trainers on."
+    ]
+   },
+   {
+    "pv": "have round",
+    "gram": [
+     "T",
+     "BrE"
+    ],
+    "en": "to invite somebody to come to your home, usually for a meal or a drink",
+    "pat": [
+     "have somebody round",
+     "have somebody over (AmE)"
+    ],
+    "ex": [
+     "We're having some friends round for dinner on Friday."
+    ]
+   }
+  ],
+  "idioms": [
+   {
+    "idiom": "had better do something",
+    "label": "",
+    "en": "used to say what somebody should do, or what is a good idea",
+    "ex": [
+     "You'd better take a coat – it's getting cold.",
+     "We'd better leave now, or we'll miss the bus."
+    ]
+   },
+   {
+    "idiom": "have a go (at something)",
+    "label": "BrE, informal",
+    "en": "to try to do something",
+    "ex": [
+     "I've never surfed before, but I'd love to have a go."
+    ]
+   },
+   {
+    "idiom": "have a nice/good day",
+    "label": "",
+    "en": "used to say goodbye to somebody in a friendly way",
+    "ex": [
+     "Thanks for coming in. Have a nice day!"
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "have or have got?",
+    "text": "In British English, people often use have got in speech for owning things, family, how somebody looks and illnesses. Have got is not used for actions such as eating or taking a shower. In American English, have is more common.",
+    "right": [
+     "I've got two sisters.",
+     "I have two sisters.",
+     "I have breakfast at seven."
+    ],
+    "wrong": [
+     "I've got breakfast at seven."
+    ]
+   },
+   {
+    "type": "grammar",
+    "title": "have in the progressive",
+    "text": "When have means own or describes family, looks or illness, it is not used in the progressive. When it means eat, drink, do or spend time doing something, it can be.",
+    "right": [
+     "I have a new phone.",
+     "We're having lunch at the moment."
+    ],
+    "wrong": [
+     "I'm having a new phone."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I am having two brothers.",
+   "good": "I have two brothers.",
+   "why": "when have is about family or owning things, don't use the progressive"
+  },
+  "batch": 103,
+  "rev": 2
+ },
+ {
+  "id": "have-to-modalauxiliary",
+  "hw": "have to",
+  "pos": "modal auxiliary",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈhæf tə, ˈhæv tə",
+   "us": "ˈhæf tə, ˈhæv tə"
+  },
+  "forms": [
+   "has to",
+   "had to",
+   "having to"
+  ],
+  "note": "has to with he, she and it; past had to; questions and negatives use do: Do you have to…? I don't have to…",
+  "senses": [
+   {
+    "sp": "necessary",
+    "gram": [],
+    "en": "used to say that something is necessary, or that a rule or another person makes you do it",
+    "pat": [
+     "have to do something",
+     "has to do something",
+     "had to do something",
+     "Do you have to …?"
+    ],
+    "ex": [
+     "I have to get up at six for work.",
+     "Do we have to wear a uniform at this school?",
+     "She had to wait two hours for her flight.",
+     "You'll have to show your passport at the gate."
+    ],
+    "col": [
+     "really have to",
+     "will have to",
+     "had to wait"
+    ],
+    "syn": [
+     "must",
+     "need to"
+    ]
+   },
+   {
+    "sp": "not necessary",
+    "gram": [],
+    "en": "used in the form \"don't have to\" to say that something is not necessary",
+    "pat": [
+     "don't have to do something",
+     "doesn't have to do something"
+    ],
+    "ex": [
+     "You don't have to bring anything – we've got lots of food.",
+     "It's Sunday, so I don't have to go to work.",
+     "Students don't have to pay to use the library."
+    ],
+    "col": [
+     "don't have to worry",
+     "don't have to pay"
+    ],
+    "syn": [
+     "don't need to"
+    ]
+   },
+   {
+    "sp": "sure",
+    "gram": [],
+    "en": "used to say that you are sure something is true",
+    "pat": [
+     "have to be …"
+    ],
+    "ex": [
+     "There has to be a mistake – I didn't order this.",
+     "That has to be the best meal I've ever eaten."
+    ],
+    "col": [
+     "has to be"
+    ],
+    "syn": [
+     "must"
+    ]
+   },
+   {
+    "sp": "strong advice",
+    "gram": [
+     "spoken"
+    ],
+    "en": "used to tell somebody strongly that they should do something because it is very good",
+    "pat": [
+     "You have to …"
+    ],
+    "ex": [
+     "You have to try the noodle soup at this place!",
+     "You really have to see that film – it's brilliant."
+    ],
+    "col": [
+     "really have to"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "have to or must?",
+    "text": "Both show that something is necessary. Must often shows what the speaker feels is needed: I must call my mum. Have to often shows a rule or a situation: I have to wear a tie at work. In the negative they are very different: you mustn't means it is not allowed; you don't have to means it is not necessary."
+   },
+   {
+    "type": "grammar",
+    "title": "questions and negatives with do",
+    "text": "Have to makes questions and negatives with do, does and did.",
+    "right": [
+     "Do you have to work tomorrow?",
+     "She doesn't have to come."
+    ],
+    "wrong": [
+     "Have you to work tomorrow?",
+     "She hasn't to come."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "She have to study tonight.",
+   "good": "She has to study tonight.",
+   "why": "use has to after he, she and it"
+  },
+  "batch": 103,
+  "rev": 2
+ },
+ {
+  "id": "he-pron",
+  "hw": "he",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "hi, hiː",
+   "us": "hi, hiː"
+  },
+  "forms": [],
+  "note": "Use he as the subject. The object form is him (see him); the possessive forms are his (see his).",
+  "senses": [
+   {
+    "sp": "man/boy",
+    "gram": [],
+    "en": "used as the subject of a verb to talk about a man, a boy or a male animal that has already been talked about or that everybody knows about",
+    "pat": [
+     "he + verb",
+     "he's (= he is / he has)"
+    ],
+    "ex": [
+     "My dad is a doctor. He works at a hospital in the city centre.",
+     "'Where's Minh?' 'He's in the kitchen.'",
+     "Our dog is old, but he still loves long walks.",
+     "He's lived in Da Nang for ten years."
+    ],
+    "col": [
+     "he says",
+     "he's",
+     "he'll"
+    ]
+   },
+   {
+    "sp": "anybody",
+    "gram": [
+     "old-fashioned"
+    ],
+    "en": "used to talk about a person when you do not know or do not say if they are a man or a woman; today many people use they in this way",
+    "pat": [
+     "every/any + noun … he"
+    ],
+    "ex": [
+     "In the past, books often said that every student should do the best he could.",
+     "If a doctor makes a mistake, he must tell the patient."
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "him",
+    "pos": "pronoun"
+   },
+   {
+    "w": "his",
+    "pos": "determiner"
+   },
+   {
+    "w": "himself",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "he, him or his?",
+    "text": "He is the subject of a verb. Him is the object of a verb or comes after a preposition. His shows that something belongs to him.",
+    "right": [
+     "He called me.",
+     "I called him.",
+     "This is his bag."
+    ],
+    "wrong": [
+     "Him called me.",
+     "I called he."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "My mother is a nurse. He works at night.",
+   "good": "My mother is a nurse. She works at night.",
+   "why": "use he for a man or boy and she for a woman or girl"
+  },
+  "batch": 103,
+  "rev": 2
+ },
+ {
+  "id": "her-det",
+  "hw": "her",
+  "pos": "determiner",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "hə, hɜː",
+   "us": "hər, hɜːr"
+  },
+  "forms": [],
+  "note": "see also her (pronoun) and hers",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used to show that something belongs to, or has to do with, a woman, a girl or a female animal that has already been talked about",
+    "pat": [
+     "her + noun",
+     "her own + noun"
+    ],
+    "ex": [
+     "Lan lives with her grandparents in Hoi An.",
+     "My sister lost her phone on the bus.",
+     "Mrs Hoa is very proud of her students.",
+     "The cat was feeding her kittens in the box."
+    ],
+    "col": [
+     "her own",
+     "her name",
+     "her family"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "his or her?",
+    "text": "In English, choose his or her by the person who owns the thing, not by the thing. Use his for a man or boy and her for a woman or girl: Minh and his mother; Lan and her father."
+   }
+  ],
+  "mistake": {
+   "bad": "Lan is visiting his grandmother.",
+   "good": "Lan is visiting her grandmother.",
+   "why": "use her when the owner is a woman or girl"
+  },
+  "batch": 103,
+  "rev": 2
+ },
+ {
+  "id": "her-pron",
+  "hw": "her",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "hə, hɜː",
+   "us": "hər, hɜːr"
+  },
+  "forms": [],
+  "note": "Use her as the object; use she as the subject. See also her (determiner) and hers.",
+  "senses": [
+   {
+    "sp": "object",
+    "gram": [],
+    "en": "used after a verb, or after words such as to, with and for, to talk about a woman, a girl or a female animal",
+    "pat": [
+     "verb + her",
+     "preposition + her",
+     "give/tell her something"
+    ],
+    "ex": [
+     "I saw Mai at the market and gave her a lift home.",
+     "Have you spoken to her about the trip?",
+     "My aunt is ill, so we're going to visit her this weekend."
+    ],
+    "col": [
+     "tell her",
+     "ask her",
+     "with her",
+     "for her"
+    ]
+   },
+   {
+    "sp": "after be/than",
+    "gram": [
+     "spoken"
+    ],
+    "en": "used instead of \"she\" after be, than or as, especially in speech",
+    "pat": [
+     "It's her.",
+     "than her",
+     "as … as her"
+    ],
+    "ex": [
+     "'Who's the new teacher?' 'That's her, by the window.'",
+     "My little brother is taller than her now."
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "hers",
+    "pos": "pronoun"
+   },
+   {
+    "w": "herself",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "she or her?",
+    "text": "Use she as the subject of a verb. Use her after a verb or a preposition.",
+    "right": [
+     "She likes me.",
+     "I like her.",
+     "I went with her."
+    ],
+    "wrong": [
+     "Her likes me.",
+     "I like she."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I like she very much.",
+   "good": "I like her very much.",
+   "why": "after a verb, use her, not she"
+  },
+  "batch": 103,
+  "rev": 2
+ },
+ {
+  "id": "hers-pron",
+  "hw": "hers",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "hɜːz",
+   "us": "hɜːrz"
+  },
+  "forms": [],
+  "note": "never written with an apostrophe",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used to talk about a thing that belongs to a woman or girl who has already been talked about",
+    "pat": [
+     "be hers",
+     "noun + is/are hers",
+     "a friend of hers"
+    ],
+    "ex": [
+     "That isn't my umbrella – it's hers.",
+     "My phone is black and hers is silver.",
+     "Linh came to the party with a friend of hers from work.",
+     "Is this book yours or hers?"
+    ],
+    "col": [
+     "a friend of hers",
+     "it's hers"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "her",
+    "pos": "determiner"
+   },
+   {
+    "w": "she",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "This coat is her's.",
+   "good": "This coat is hers.",
+   "why": "hers has no apostrophe"
+  },
+  "batch": 103,
+  "rev": 2
+ },
+ {
+  "id": "hi-interjection",
+  "hw": "hi",
+  "pos": "interjection",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "haɪ",
+   "us": "haɪ"
+  },
+  "forms": [],
+  "note": "friendly and informal; in emails people often write Hi + name",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "informal"
+    ],
+    "en": "used to say hello to somebody in a friendly way",
+    "pat": [
+     "Hi (, + name).",
+     "say hi (to somebody)"
+    ],
+    "ex": [
+     "Hi, Tuan! How are you?",
+     "Say hi to your parents for me.",
+     "Hi everyone, sorry I'm late.",
+     "She waved and said hi as she walked past."
+    ],
+    "col": [
+     "say hi",
+     "hi there",
+     "just wanted to say hi"
+    ],
+    "syn": [
+     "hello"
+    ],
+    "opp": [
+     "bye"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "hi, hello or good morning?",
+    "text": "Hi is friendly and informal; use it with friends, family and people of your age. Hello is fine in almost every situation. Good morning, good afternoon and good evening are more polite, for example with customers or at a meeting."
+   }
+  ],
+  "mistake": {
+   "bad": "Say hi my sister for me.",
+   "good": "Say hi to my sister for me.",
+   "why": "use say hi to somebody"
+  },
+  "batch": 103,
+  "rev": 2
+ },
+ {
+  "id": "him-pron",
+  "hw": "him",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɪm, hɪm",
+   "us": "ɪm, hɪm"
+  },
+  "forms": [],
+  "note": "The weak form ɪm is normal in fast speech; hɪm is used when the word is stressed. Use him as the object; use he as the subject.",
+  "senses": [
+   {
+    "sp": "object",
+    "gram": [],
+    "en": "used after a verb, or after words such as to, with and for, to talk about a man, a boy or a male animal",
+    "pat": [
+     "verb + him",
+     "preposition + him",
+     "give/send him something"
+    ],
+    "ex": [
+     "I phoned Nam, but he didn't answer, so I sent him a message.",
+     "Do you know him? He lives on our street.",
+     "We bought him a cake for his birthday.",
+     "Give the dog some water – it's too hot for him."
+    ],
+    "col": [
+     "tell him",
+     "ask him",
+     "with him",
+     "for him"
+    ]
+   },
+   {
+    "sp": "after be/than",
+    "gram": [
+     "spoken"
+    ],
+    "en": "used instead of \"he\" after be, than or as, especially in speech",
+    "pat": [
+     "It's him.",
+     "than him",
+     "as … as him"
+    ],
+    "ex": [
+     "'Is that your brother?' 'Yes, that's him on the left.'",
+     "She's two years older than him."
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "his",
+    "pos": "determiner"
+   },
+   {
+    "w": "himself",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I gave he the book.",
+   "good": "I gave him the book.",
+   "why": "after a verb, use him, not he"
+  },
+  "batch": 103,
+  "rev": 2
+ },
+ {
+  "id": "his-det",
+  "hw": "his",
+  "pos": "determiner",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɪz, hɪz",
+   "us": "ɪz, hɪz"
+  },
+  "forms": [],
+  "note": "see also his (pronoun)",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used to show that something belongs to, or has to do with, a man, a boy or a male animal that has already been talked about",
+    "pat": [
+     "his + noun",
+     "his own + noun"
+    ],
+    "ex": [
+     "Minh forgot his keys again this morning.",
+     "My grandfather spent his whole life in the mountains.",
+     "The dog wagged his tail when we came in.",
+     "Mr Long drives his children to school every day."
+    ],
+    "col": [
+     "his own",
+     "his name",
+     "his wife"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "his or her?",
+    "text": "Choose his or her by the owner, not by the thing: Nam and his sister; Lan and her brother. Use his for a man or boy."
+   }
+  ],
+  "mistake": {
+   "bad": "Nam is visiting her uncle in Hue.",
+   "good": "Nam is visiting his uncle in Hue.",
+   "why": "use his when the owner is a man or boy"
+  },
+  "batch": 103,
+  "rev": 2
+ },
+ {
+  "id": "his-pron",
+  "hw": "his",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "hɪz",
+   "us": "hɪz"
+  },
+  "forms": [],
+  "note": "see also his (determiner)",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used to talk about a thing that belongs to a man or boy who has already been talked about",
+    "pat": [
+     "be his",
+     "noun + is/are his",
+     "a friend of his"
+    ],
+    "ex": [
+     "This isn't my jacket – I think it's his.",
+     "My bike is newer than his.",
+     "Tuan came to dinner with a cousin of his.",
+     "Which of these desks is his?"
+    ],
+    "col": [
+     "a friend of his",
+     "it's his"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "he",
+    "pos": "pronoun"
+   },
+   {
+    "w": "him",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "He's a friend of him.",
+   "good": "He's a friend of his.",
+   "why": "say a friend of his, not a friend of him"
+  },
+  "batch": 103,
+  "rev": 2
+ },
+ {
+  "id": "i-pron",
+  "hw": "I",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "aɪ",
+   "us": "aɪ"
+  },
+  "forms": [],
+  "note": "always written with a capital letter; the object form is me",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used by the person who is speaking or writing, as the subject of a verb, to talk about themselves",
+    "pat": [
+     "I + verb",
+     "I'm / I've / I'll / I'd",
+     "somebody and I"
+    ],
+    "ex": [
+     "I live in a small flat near the river.",
+     "I'm hungry – can we stop for lunch?",
+     "My brother and I share a bedroom.",
+     "I've never been to London, but I'd love to go."
+    ],
+    "col": [
+     "I think",
+     "I'm sorry",
+     "I know",
+     "I'd like"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "me",
+    "pos": "pronoun"
+   },
+   {
+    "w": "my",
+    "pos": "determiner"
+   },
+   {
+    "w": "mine",
+    "pos": "pronoun"
+   },
+   {
+    "w": "myself",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "I or me?",
+    "text": "Use I as the subject of a verb and me as the object. When you talk about another person and yourself, put the other person first: my friend and I (subject), my friend and me (object).",
+    "right": [
+     "My friend and I went to the cinema.",
+     "She invited my friend and me."
+    ],
+    "wrong": [
+     "Me and my friend went to the cinema.",
+     "She invited my friend and I."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Yesterday i went to the market.",
+   "good": "Yesterday I went to the market.",
+   "why": "always write I with a capital letter"
+  },
+  "batch": 103,
+  "rev": 2
+ },
+ {
+  "id": "if-conj",
+  "hw": "if",
+  "pos": "conjunction",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɪf",
+   "us": "ɪf"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "condition",
+    "gram": [],
+    "en": "used to say that one thing can happen or be true only when another thing happens or is true",
+    "pat": [
+     "If + present, … will/can …",
+     "If + present, … present",
+     "… if …"
+    ],
+    "ex": [
+     "If it rains tomorrow, we'll stay at home.",
+     "You can borrow my bike if you want.",
+     "If you heat ice, it melts.",
+     "Call me if you need any help."
+    ],
+    "col": [
+     "if possible",
+     "if necessary",
+     "if you like",
+     "if you want"
+    ]
+   },
+   {
+    "sp": "not real",
+    "gram": [],
+    "en": "used to talk about something that is not true now or did not happen, and what would be different",
+    "pat": [
+     "If + past, … would …",
+     "If + had + past participle, … would have …"
+    ],
+    "ex": [
+     "If I had more time, I'd learn the guitar.",
+     "If we had left earlier, we wouldn't have missed the train.",
+     "What would you do if you found a lot of money in the street?",
+     "If I were you, I'd talk to the teacher."
+    ],
+    "col": [
+     "if I were you",
+     "if only"
+    ]
+   },
+   {
+    "sp": "yes/no question",
+    "gram": [],
+    "en": "used to talk about a question when the answer is yes or no",
+    "pat": [
+     "ask/know/wonder if …",
+     "see if …"
+    ],
+    "ex": [
+     "Can you tell me if the shop is open on Sunday?",
+     "I don't know if he's coming tonight.",
+     "She asked if she could sit next to me.",
+     "Let's check if there are any seats left."
+    ],
+    "col": [
+     "ask if",
+     "wonder if",
+     "see if",
+     "not sure if"
+    ],
+    "syn": [
+     "whether"
+    ]
+   },
+   {
+    "sp": "polite asking",
+    "gram": [],
+    "en": "used to ask for something in a polite way",
+    "pat": [
+     "I wonder if you could …",
+     "If you could …, please.",
+     "… if you don't mind"
+    ],
+    "ex": [
+     "I wonder if you could help me with this form.",
+     "If you could just sign here, please.",
+     "I'll open the window, if you don't mind."
+    ],
+    "col": [
+     "if you don't mind",
+     "I wonder if"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "if so",
+    "label": "",
+    "en": "used to mean \"if this is true\"",
+    "ex": [
+     "Are you free tonight? If so, let's eat out."
+    ]
+   },
+   {
+    "idiom": "if only",
+    "label": "",
+    "en": "used to show that you wish very much that something was true or different",
+    "ex": [
+     "If only I'd studied harder for the exam!",
+     "If only it would stop raining."
+    ]
+   },
+   {
+    "idiom": "even if",
+    "label": "",
+    "en": "used to say that something will still be true, whatever happens",
+    "ex": [
+     "I'm going to the beach even if it rains."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "if + present for the future",
+    "text": "When an if-sentence talks about the future, use the present simple after if, not will.",
+    "right": [
+     "If it rains, we'll stay in.",
+     "If you see Mai, tell her to call me."
+    ],
+    "wrong": [
+     "If it will rain, we'll stay in."
+    ]
+   },
+   {
+    "type": "which",
+    "title": "if or when?",
+    "text": "Use when for something that you are sure will happen: When I get home, I'll call you. Use if when you are not sure: If I see her, I'll tell her."
+   }
+  ],
+  "mistake": {
+   "bad": "If I will see him, I will tell him.",
+   "good": "If I see him, I will tell him.",
+   "why": "after if, use the present simple to talk about the future"
+  },
+  "batch": 103,
+  "rev": 2
+ },
+ {
+  "id": "in-prep",
+  "hw": "in",
+  "pos": "preposition",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɪn",
+   "us": "ɪn"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "inside a place",
+    "gram": [],
+    "en": "used to say where somebody or something is, when they are inside a place, a thing or an area",
+    "pat": [
+     "in + room/building/box",
+     "in + town/country",
+     "in bed/hospital"
+    ],
+    "ex": [
+     "The keys are in my bag.",
+     "My parents live in a village near Hue.",
+     "There wasn't a cloud in the sky.",
+     "Who's that man in the photo?"
+    ],
+    "col": [
+     "in the room",
+     "in the city",
+     "in bed",
+     "in the world",
+     "in the picture"
+    ]
+   },
+   {
+    "sp": "into",
+    "gram": [],
+    "en": "used with verbs such as put, jump and fall, to say where somebody or something goes",
+    "pat": [
+     "put something in something",
+     "jump/fall in something"
+    ],
+    "ex": [
+     "Put the milk in the fridge, please.",
+     "The boy jumped in the pool with all his clothes on.",
+     "Throw those old papers in the bin."
+    ],
+    "col": [
+     "put in",
+     "fall in",
+     "jump in"
+    ],
+    "syn": [
+     "into"
+    ]
+   },
+   {
+    "sp": "months/years",
+    "gram": [],
+    "en": "used with months, years, parts of the day, and times such as the summer or the winter",
+    "pat": [
+     "in + month/year/season",
+     "in the morning/afternoon/evening"
+    ],
+    "ex": [
+     "My birthday is in May.",
+     "It gets very hot here in the summer.",
+     "I usually study in the evening.",
+     "She was born in 1998."
+    ],
+    "col": [
+     "in the morning",
+     "in the evening",
+     "in July",
+     "in 2025",
+     "in the summer"
+    ]
+   },
+   {
+    "sp": "after a time",
+    "gram": [],
+    "en": "used to say how much time will pass before something happens",
+    "pat": [
+     "in + time (ten minutes, a week)"
+    ],
+    "ex": [
+     "The bus will leave in ten minutes.",
+     "I'll see you in a week.",
+     "Dinner will be ready in half an hour."
+    ],
+    "col": [
+     "in a minute",
+     "in a moment",
+     "in a few days"
+    ]
+   },
+   {
+    "sp": "time taken",
+    "gram": [],
+    "en": "used to say how long it takes to do something",
+    "pat": [
+     "do something in + time"
+    ],
+    "ex": [
+     "She finished the test in twenty minutes.",
+     "They built the new bridge in less than a year."
+    ],
+    "col": [
+     "in record time",
+     "in less than"
+    ]
+   },
+   {
+    "sp": "clothes",
+    "gram": [],
+    "en": "wearing something",
+    "pat": [
+     "in + clothes/colour"
+    ],
+    "ex": [
+     "Who's the girl in the red dress?",
+     "He came to the party in jeans and a T-shirt.",
+     "The nurses were all in white."
+    ],
+    "col": [
+     "in uniform",
+     "in black",
+     "in jeans"
+    ]
+   },
+   {
+    "sp": "language/way",
+    "gram": [],
+    "en": "used to say what language, method or thing you use to do something",
+    "pat": [
+     "in + language",
+     "in pen/pencil/ink",
+     "in cash"
+    ],
+    "ex": [
+     "Can you say that in English?",
+     "Please write your answers in pen.",
+     "We paid for the room in cash."
+    ],
+    "col": [
+     "in English",
+     "in cash",
+     "in pen",
+     "in writing"
+    ]
+   },
+   {
+    "sp": "situation",
+    "gram": [],
+    "en": "used to say the situation or state of somebody or something",
+    "pat": [
+     "be in + noun"
+    ],
+    "ex": [
+     "Sorry, I can't talk now – I'm in a hurry.",
+     "They've been in love since university.",
+     "The old house was in a terrible state.",
+     "The company is in trouble after a very bad year."
+    ],
+    "col": [
+     "in a hurry",
+     "in love",
+     "in danger",
+     "in trouble",
+     "in good condition"
+    ]
+   },
+   {
+    "sp": "job/activity",
+    "gram": [],
+    "en": "used to say what kind of work or activity somebody does",
+    "pat": [
+     "work in + area of work",
+     "be in + group"
+    ],
+    "ex": [
+     "My aunt works in tourism.",
+     "He's in a band with some friends from school."
+    ],
+    "col": [
+     "work in",
+     "be in a team",
+     "in business"
+    ]
+   },
+   {
+    "sp": "groups/shapes",
+    "gram": [],
+    "en": "used to show how people or things stand, sit or are put together",
+    "pat": [
+     "in + line/circle/group",
+     "in pairs/twos"
+    ],
+    "ex": [
+     "Please stand in a line by the door.",
+     "Work in pairs for this exercise.",
+     "We sat in a circle around the fire."
+    ],
+    "col": [
+     "in pairs",
+     "in groups",
+     "in a line",
+     "in a row"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "in fact",
+    "label": "",
+    "en": "used to add something that is true, often something more surprising",
+    "ex": [
+     "The test wasn't hard. In fact, it was quite easy."
+    ]
+   },
+   {
+    "idiom": "in time (for something)",
+    "label": "",
+    "en": "early enough, not late",
+    "ex": [
+     "We got to the station just in time for the last train."
+    ]
+   },
+   {
+    "idiom": "in the end",
+    "label": "",
+    "en": "after a long time, or after a lot of changes",
+    "ex": [
+     "We looked at ten flats, and in the end we chose the first one."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "in, on or at (places)",
+    "text": "Use in for areas and for the inside of something: in Vietnam, in the kitchen, in a box. Use on for surfaces: on the table, on the wall. Use at for a point or a place where something happens: at the bus stop, at home, at school.",
+    "right": [
+     "in the garden",
+     "on the floor",
+     "at the station"
+    ],
+    "wrong": [
+     "at Vietnam",
+     "in the bus stop"
+    ]
+   },
+   {
+    "type": "grammar",
+    "title": "in, on or at (time)",
+    "text": "Use in for months, years, seasons and parts of the day. Use on for days and dates. Use at for clock times and with night.",
+    "right": [
+     "in July",
+     "in the morning",
+     "on Monday",
+     "on 2 September",
+     "at six o'clock",
+     "at night"
+    ],
+    "wrong": [
+     "in Monday",
+     "on the morning",
+     "in night"
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I was born on 1998.",
+   "good": "I was born in 1998.",
+   "why": "use in with years and months, and on with days and dates"
+  },
+  "batch": 103,
+  "rev": 2
+ },
+ {
+  "id": "inside-prep",
+  "hw": "inside",
+  "pos": "preposition",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˌɪnˈsaɪd",
+   "us": "ˌɪnˈsaɪd"
+  },
+  "forms": [],
+  "note": "In American English, inside of is also used.",
+  "senses": [
+   {
+    "sp": "in a place",
+    "gram": [],
+    "en": "in or into a room, building, container or other space",
+    "pat": [
+     "inside something",
+     "go/come inside something"
+    ],
+    "ex": [
+     "It's raining – let's wait inside the café.",
+     "What's inside the box?",
+     "Keep your passport inside your bag at all times.",
+     "It was dark inside the cave, so we used our phone lights."
+    ],
+    "col": [
+     "inside the house",
+     "inside the building",
+     "just inside"
+    ],
+    "opp": [
+     "outside"
+    ]
+   },
+   {
+    "sp": "less than a time",
+    "gram": [
+     "informal"
+    ],
+    "en": "in less than a certain time",
+    "pat": [
+     "inside + time (an hour, a week)"
+    ],
+    "ex": [
+     "We finished the job inside an hour.",
+     "The concert tickets sold out inside a week."
+    ],
+    "col": [
+     "inside an hour",
+     "inside a week"
+    ],
+    "syn": [
+     "within"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "inside",
+    "pos": "adverb"
+   },
+   {
+    "w": "inside",
+    "pos": "noun"
+   },
+   {
+    "w": "inside",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "in or inside?",
+    "text": "Inside is stronger than in. It shows clearly that something is within walls, sides or a cover, often to compare with outside: The keys are in my bag. It's warm inside the house, but freezing outside."
+   }
+  ],
+  "mistake": {
+   "bad": "Let's go inside to the house.",
+   "good": "Let's go inside the house.",
+   "why": "don't use to after inside"
+  },
+  "batch": 103,
+  "rev": 2
+ },
+ {
+  "id": "into-prep",
+  "hw": "into",
+  "pos": "preposition",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈɪntə, ˈɪntuː",
+   "us": "ˈɪntə, ˈɪntuː"
+  },
+  "forms": [],
+  "note": "The weak form ˈɪntə is used before consonants; ˈɪntuː is used before vowels and when the word is stressed.",
+  "senses": [
+   {
+    "sp": "to the inside",
+    "gram": [],
+    "en": "moving from outside to a position inside a place or thing",
+    "pat": [
+     "go/come/get into something",
+     "put something into something"
+    ],
+    "ex": [
+     "She walked into the kitchen and turned on the light.",
+     "Pour the water into a large pot.",
+     "Get into the car – we're late!",
+     "He put all the photos into an old box."
+    ],
+    "col": [
+     "go into",
+     "come into",
+     "get into",
+     "put something into"
+    ]
+   },
+   {
+    "sp": "hit",
+    "gram": [],
+    "en": "moving towards something and hitting it",
+    "pat": [
+     "crash/run/walk into something"
+    ],
+    "ex": [
+     "The bus crashed into a tree.",
+     "I wasn't looking and walked into a glass door."
+    ],
+    "col": [
+     "crash into",
+     "run into",
+     "bump into",
+     "drive into"
+    ]
+   },
+   {
+    "sp": "change",
+    "gram": [],
+    "en": "used to show that somebody or something changes from one form or state to another",
+    "pat": [
+     "turn/change into something",
+     "translate something into something",
+     "cut something into pieces"
+    ],
+    "ex": [
+     "Can you translate this letter into English?",
+     "Water turns into ice at zero degrees.",
+     "Cut the cake into eight pieces."
+    ],
+    "col": [
+     "turn into",
+     "change into",
+     "translate into",
+     "cut into"
+    ]
+   },
+   {
+    "sp": "direction",
+    "gram": [],
+    "en": "towards a place or in a direction",
+    "pat": [
+     "look/speak/shine into something"
+    ],
+    "ex": [
+     "Please speak into the microphone.",
+     "She looked into the mirror and smiled.",
+     "The sun was shining straight into my eyes."
+    ],
+    "col": [
+     "look into the mirror",
+     "speak into the microphone",
+     "straight into"
+    ]
+   },
+   {
+    "sp": "time",
+    "gram": [],
+    "en": "until a point in time, or after the start of a period of time",
+    "pat": [
+     "late into the night",
+     "into + period of time"
+    ],
+    "ex": [
+     "We talked late into the night.",
+     "He was still working well into his seventies.",
+     "Ten minutes into the film, the power went off."
+    ],
+    "col": [
+     "late into the night",
+     "well into"
+    ]
+   },
+   {
+    "sp": "interested",
+    "gram": [
+     "informal"
+    ],
+    "en": "very interested in something and liking it a lot",
+    "pat": [
+     "be into something",
+     "be into doing something"
+    ],
+    "ex": [
+     "My son is really into football at the moment.",
+     "What kind of music are you into?",
+     "She's into cooking Thai food."
+    ],
+    "col": [
+     "be really into",
+     "be into music"
+    ]
+   },
+   {
+    "sp": "dividing",
+    "gram": [],
+    "en": "used when you divide one number by another",
+    "pat": [
+     "number + into + number"
+    ],
+    "ex": [
+     "Three into twelve goes four times.",
+     "Two into nine won't go exactly."
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "in or into?",
+    "text": "Into shows movement from outside to inside: She went into the room. In usually shows where something is: She is in the room. After put, jump, fall and throw, both are possible: Put it in/into the box."
+   }
+  ],
+  "mistake": {
+   "bad": "She entered into the room.",
+   "good": "She entered the room.",
+   "why": "enter is followed directly by the place, with no into"
+  },
+  "batch": 103,
+  "rev": 2
+ },
+ {
+  "id": "is-beverb",
+  "hw": "is",
+  "pos": "be-verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɪz",
+   "us": "ɪz"
+  },
+  "forms": [
+   "isn't",
+   "'s"
+  ],
+  "note": "The short form is 's (see 's); the negative short form is isn't. See be.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the form of the verb be used with he, she, it and singular nouns to talk about the present",
+    "pat": [
+     "he/she/it is + adjective/noun",
+     "is + place",
+     "is he/she/it…?"
+    ],
+    "ex": [
+     "My hometown is famous for its beaches.",
+     "Is your brother older than you?",
+     "It is very cold today.",
+     "Where is the nearest bus stop?"
+    ],
+    "col": [
+     "is it",
+     "there is",
+     "it is",
+     "what is"
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used before forms such as cooking or waiting for an action happening now, and before forms such as made or done to show what happens to somebody or something",
+    "pat": [
+     "is + -ing",
+     "is + past participle"
+    ],
+    "ex": [
+     "She is cooking dinner right now.",
+     "English is spoken in many countries.",
+     "It is going to rain later, so take an umbrella."
+    ],
+    "col": [
+     "is going to",
+     "is made",
+     "is called"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "She is go to school every day.",
+   "good": "She goes to school every day.",
+   "why": "don't use is before the base form of a verb; use the present simple"
+  },
+  "batch": 103,
+  "rev": 2
+ },
+ {
+  "id": "it-pron",
+  "hw": "it",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɪt",
+   "us": "ɪt"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "thing/animal",
+    "gram": [],
+    "en": "used to talk about a thing, an animal or an idea that has already been talked about or that is easy to know",
+    "pat": [
+     "it + verb",
+     "verb + it",
+     "preposition + it"
+    ],
+    "ex": [
+     "I bought a new phone, but it doesn't work.",
+     "Where's my coffee? I left it on the table.",
+     "This is a great song – listen to it!",
+     "The bird hurt its wing, so it couldn't fly."
+    ],
+    "col": [
+     "like it",
+     "do it",
+     "about it"
+    ]
+   },
+   {
+    "sp": "who somebody is",
+    "gram": [],
+    "en": "used to say who a person is, especially on the phone or at the door",
+    "pat": [
+     "It's + person.",
+     "Who is it?"
+    ],
+    "ex": [
+     "'Who's at the door?' 'It's the man with our parcel.'",
+     "It's me – can you open the door?",
+     "Hello, it's Linh. Is Hoa there?"
+    ],
+    "col": [
+     "it's me",
+     "who is it"
+    ]
+   },
+   {
+    "sp": "weather/time",
+    "gram": [],
+    "en": "used as the subject of a sentence about the weather, the time, dates, or how far away a place is",
+    "pat": [
+     "It's + weather word",
+     "It's + time/day/date",
+     "It's + distance + to + place"
+    ],
+    "ex": [
+     "It's raining again.",
+     "It's half past seven – hurry up!",
+     "It's about ten kilometres to the beach.",
+     "It was my birthday yesterday."
+    ],
+    "col": [
+     "it's raining",
+     "it's hot",
+     "it's late",
+     "it's Monday"
+    ]
+   },
+   {
+    "sp": "real subject later",
+    "gram": [],
+    "en": "used as the subject of a sentence, or after verbs such as find, when the real idea comes later in the sentence",
+    "pat": [
+     "It's + adjective + to do something",
+     "It's + adjective + that …",
+     "find it + adjective + to do something"
+    ],
+    "ex": [
+     "It's hard to learn a new language.",
+     "It was nice to see you again.",
+     "I find it difficult to wake up early.",
+     "It's a pity that you can't come."
+    ],
+    "col": [
+     "it's easy to",
+     "it's important to",
+     "it's a shame that"
+    ]
+   },
+   {
+    "sp": "the situation",
+    "gram": [],
+    "en": "used to talk about a situation as a whole, or about life at the moment",
+    "pat": [
+     "How's it going?",
+     "I like/love it here.",
+     "It's my turn."
+    ],
+    "ex": [
+     "I love it here – the people are so friendly!",
+     "How's it going at your new job?",
+     "It's your turn to do the washing-up."
+    ],
+    "col": [
+     "how's it going",
+     "it's OK",
+     "it's my turn"
+    ]
+   },
+   {
+    "sp": "important part",
+    "gram": [],
+    "en": "used to show which part of a sentence is important",
+    "pat": [
+     "It is/was … who/that …"
+    ],
+    "ex": [
+     "It was Lan who found the keys, not me.",
+     "It's the noise that I can't stand."
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "that's it",
+    "label": "",
+    "en": "used to say that something is finished, or that something is exactly right",
+    "ex": [
+     "That's it – we've finished for today.",
+     "Yes, that's it! You've got the answer."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "its",
+    "pos": "determiner"
+   },
+   {
+    "w": "itself",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "it is or there is?",
+    "text": "Use there is / there are to say that something exists or is in a place. Use it to talk about a thing that you have already talked about. Do not use it has for this.",
+    "right": [
+     "There's a park near my house. It's very big."
+    ],
+    "wrong": [
+     "It has a park near my house."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Is very hot today.",
+   "good": "It's very hot today.",
+   "why": "an English sentence needs a subject; use it for the weather"
+  },
+  "batch": 103,
+  "rev": 2
+ },
+ {
+  "id": "its-det",
+  "hw": "its",
+  "pos": "determiner",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɪts",
+   "us": "ɪts"
+  },
+  "forms": [],
+  "note": "never written with an apostrophe; it's means it is or it has",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used to show that something belongs to, or has to do with, a thing, an animal, a place or a group that has already been talked about",
+    "pat": [
+     "its + noun",
+     "its own + noun"
+    ],
+    "ex": [
+     "The cat licked its paws and went to sleep.",
+     "Hanoi is famous for its old streets and lakes.",
+     "The company has moved its office to District 7.",
+     "Every room in the hotel has its own bathroom."
+    ],
+    "col": [
+     "its own",
+     "its name",
+     "its size"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "it",
+    "pos": "pronoun"
+   },
+   {
+    "w": "itself",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "its or it's?",
+    "text": "Its (no apostrophe) means belonging to it: The dog wagged its tail. It's is the short form of it is or it has: It's late. It's been a long day."
+   }
+  ],
+  "mistake": {
+   "bad": "The tree lost all it's leaves.",
+   "good": "The tree lost all its leaves.",
+   "why": "its (belonging to it) has no apostrophe"
+  },
+  "batch": 103,
+  "rev": 2
+ },
+ {
+  "id": "its-pron",
+  "hw": "its",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɪts",
+   "us": "ɪts"
+  },
+  "forms": [],
+  "note": "rare; its is usually a determiner before a noun (its tail). See its (determiner).",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used to talk about something that belongs to a thing, an animal, a place or a group; nearly always used with own",
+    "pat": [
+     "of its own",
+     "all its own"
+    ],
+    "ex": [
+     "The old town has a feeling all of its own.",
+     "Each region of Vietnam has a style of cooking that is truly its own."
+    ],
+    "col": [
+     "of its own",
+     "all its own"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "it",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 103,
+  "rev": 2
+ },
+ {
+  "id": "like-prep",
+  "hw": "like",
+  "pos": "preposition",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "laɪk",
+   "us": "laɪk"
+  },
+  "forms": [],
+  "note": "see also like (verb): I like coffee",
+  "senses": [
+   {
+    "sp": "similar",
+    "gram": [],
+    "en": "nearly the same as somebody or something",
+    "pat": [
+     "look/sound/taste/smell/feel like something",
+     "be like somebody/something",
+     "a noun like this/that"
+    ],
+    "ex": [
+     "She looks just like her mother.",
+     "This tea tastes a bit like flowers.",
+     "I want a bag like yours.",
+     "It sounds like a great idea."
+    ],
+    "col": [
+     "look like",
+     "sound like",
+     "just like",
+     "a bit like",
+     "nothing like"
+    ],
+    "syn": [
+     "similar to"
+    ],
+    "opp": [
+     "unlike"
+    ]
+   },
+   {
+    "sp": "in the same way",
+    "gram": [],
+    "en": "in the same way as somebody or something",
+    "pat": [
+     "verb + like + noun",
+     "like this/that"
+    ],
+    "ex": [
+     "Stop behaving like a child!",
+     "He swims like a fish.",
+     "Hold the chopsticks like this, not like that."
+    ],
+    "col": [
+     "like this",
+     "like that",
+     "just like"
+    ]
+   },
+   {
+    "sp": "for example",
+    "gram": [],
+    "en": "used to give examples of something",
+    "pat": [
+     "noun + like + noun and noun"
+    ],
+    "ex": [
+     "I love tropical fruits like mango and durian.",
+     "Big cities like Hanoi and Da Nang are getting busier every year."
+    ],
+    "syn": [
+     "such as"
+    ]
+   },
+   {
+    "sp": "describing",
+    "gram": [],
+    "en": "used to ask somebody to describe a person, a thing or a place, or to talk about how they seem",
+    "pat": [
+     "What is somebody/something like?",
+     "what it's like to do something"
+    ],
+    "ex": [
+     "What's your new teacher like?",
+     "What was the weather like in Sapa?",
+     "I don't know what it's like to live abroad."
+    ],
+    "col": [
+     "what's … like",
+     "what it's like"
+    ]
+   },
+   {
+    "sp": "typical",
+    "gram": [],
+    "en": "used to say that something is usual or normal for a person",
+    "pat": [
+     "It's (not) like somebody to do something",
+     "That's just like somebody."
+    ],
+    "ex": [
+     "It's not like Minh to be late – he's always early.",
+     "She forgot her keys again? That's just like her!"
+    ],
+    "col": [
+     "not like somebody",
+     "just like somebody"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "unlike",
+    "pos": "preposition"
+   },
+   {
+    "w": "alike",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "What is she like? or What does she like?",
+    "text": "What is she like? asks about a person's character or looks: She's funny and kind. What does she like? asks about the things she enjoys: She likes music. What does she look like? asks only about her looks. How is she? asks about her health or how she feels."
+   },
+   {
+    "type": "which",
+    "title": "like or as?",
+    "text": "Use like + noun to say that something is similar: She sings like a bird (she is not a bird). Use as + noun to talk about a job or a use: She works as a nurse (she is a nurse)."
+   }
+  ],
+  "mistake": {
+   "bad": "She works like a teacher at my school.",
+   "good": "She works as a teacher at my school.",
+   "why": "use as, not like, to say what job somebody does"
+  },
+  "batch": 103,
+  "rev": 2
+ },
+ {
+  "id": "lot-pron",
+  "hw": "lot",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "lɒt",
+   "us": "lɑːt"
+  },
+  "forms": [],
+  "note": "used as a lot or lots (lots is more informal); see also a lot (adverb): I like it a lot",
+  "senses": [
+   {
+    "sp": "large amount",
+    "gram": [],
+    "en": "many things or people, or much of something",
+    "pat": [
+     "a lot (of something)",
+     "lots (of something)",
+     "a lot to do/see/learn"
+    ],
+    "ex": [
+     "'How much food did you buy?' 'A lot!'",
+     "There's lots to see in Da Nang.",
+     "I've learned a lot this year.",
+     "We have a lot to talk about."
+    ],
+    "col": [
+     "quite a lot",
+     "an awful lot",
+     "lots to do",
+     "a lot to learn"
+    ],
+    "syn": [
+     "plenty"
+    ]
+   },
+   {
+    "sp": "everything",
+    "gram": [
+     "BrE",
+     "informal"
+    ],
+    "en": "all of something; everything",
+    "pat": [
+     "the lot",
+     "the whole lot"
+    ],
+    "ex": [
+     "He was so hungry that he ate the lot in five minutes!",
+     "These mangoes look great – I'll take the lot."
+    ],
+    "col": [
+     "the whole lot",
+     "take the lot"
+    ],
+    "syn": [
+     "all of it"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "a lot or a lot of?",
+    "text": "Use a lot of / lots of before a noun, with both countable and uncountable nouns. When no noun follows, use a lot or lots without of.",
+    "right": [
+     "I've got a lot of friends.",
+     "'Do you have friends here?' 'Yes, a lot.'"
+    ],
+    "wrong": [
+     "'Do you have friends here?' 'Yes, a lot of.'"
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I have a lots of homework.",
+   "good": "I have a lot of homework.",
+   "why": "say a lot of or lots of, not a lots of"
+  },
+  "batch": 103,
+  "rev": 2
+ },
+ {
+  "id": "many-det",
+  "hw": "many",
+  "pos": "determiner",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈmeni",
+   "us": "ˈmeni"
+  },
+  "forms": [
+   "more",
+   "most"
+  ],
+  "note": "used with plural nouns; in positive sentences a lot of is often more natural in speech",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "a large number of; used with plural nouns, especially in questions and negative sentences",
+    "pat": [
+     "many + plural noun",
+     "How many …?",
+     "not many …",
+     "too/so many …"
+    ],
+    "ex": [
+     "Were there many people at the concert?",
+     "I don't have many friends in this city yet.",
+     "How many brothers and sisters have you got?",
+     "Many students find English spelling difficult."
+    ],
+    "col": [
+     "how many",
+     "too many",
+     "so many",
+     "not many",
+     "very many"
+    ],
+    "opp": [
+     "few"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "a great/good many",
+    "label": "",
+    "en": "a very large number",
+    "ex": [
+     "A great many tourists visit Ha Long Bay every year."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "more",
+    "pos": "determiner"
+   },
+   {
+    "w": "most",
+    "pos": "determiner"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "many or much?",
+    "text": "Use many with plural nouns that you can count: many books, many people. Use much with nouns that you cannot count: much time, much money.",
+    "right": [
+     "How many apples do you want?",
+     "How much money do you need?"
+    ],
+    "wrong": [
+     "How much apples do you want?",
+     "How many money do you need?"
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "There are many peoples in the park.",
+   "good": "There are many people in the park.",
+   "why": "people is already plural, so don't add -s"
+  },
+  "batch": 103,
+  "rev": 2
+ },
+ {
+  "id": "many-pron",
+  "hw": "many",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈmeni",
+   "us": "ˈmeni"
+  },
+  "forms": [],
+  "note": "see also many (determiner)",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "a large number of people or things",
+    "pat": [
+     "many of + the/my/these + plural noun",
+     "many of us/them",
+     "not many",
+     "How many …?"
+    ],
+    "ex": [
+     "'Do you have any foreign friends?' 'Not many.'",
+     "Many of my classmates want to study abroad.",
+     "We have lots of old photos, but many are damaged.",
+     "How many do you need for the party?"
+    ],
+    "col": [
+     "many of them",
+     "many of us",
+     "not many",
+     "how many"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "Many of students passed the test.",
+   "good": "Many of the students passed the test.",
+   "why": "after many of, use the, my, these etc. before the noun"
+  },
+  "batch": 103,
+  "rev": 2
+ },
+ {
+  "id": "may-modalauxiliary",
+  "hw": "may",
+  "pos": "modal auxiliary",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "meɪ",
+   "us": "meɪ"
+  },
+  "forms": [
+   "may not",
+   "might"
+  ],
+  "note": "a modal verb: followed by a verb without to; no -s after he, she or it; negative may not (no short form in normal use)",
+  "senses": [
+   {
+    "sp": "possible",
+    "gram": [],
+    "en": "used to say that something is possible",
+    "pat": [
+     "may do something",
+     "may not do something",
+     "may have done something"
+    ],
+    "ex": [
+     "Take a coat – it may be cold later.",
+     "He may not know about the meeting.",
+     "The train may be late because of the storm.",
+     "She may have missed the bus."
+    ],
+    "col": [
+     "may well",
+     "may or may not"
+    ],
+    "syn": [
+     "might",
+     "could"
+    ]
+   },
+   {
+    "sp": "permission",
+    "gram": [
+     "formal"
+    ],
+    "en": "used politely to ask if you can do something, or to say that somebody can do something",
+    "pat": [
+     "May I …?",
+     "You may …",
+     "may not do something"
+    ],
+    "ex": [
+     "May I come in?",
+     "You may leave when you have finished the test.",
+     "Visitors may not take photos inside the museum."
+    ],
+    "col": [
+     "May I …?",
+     "may not"
+    ]
+   },
+   {
+    "sp": "although",
+    "gram": [],
+    "en": "used to say that something is true, but that something else is also true",
+    "pat": [
+     "may be …, but …"
+    ],
+    "ex": [
+     "He may be young, but he's very good at his job.",
+     "The flat may be small, but it's close to everything."
+    ]
+   },
+   {
+    "sp": "wishes",
+    "gram": [
+     "formal"
+    ],
+    "en": "used to say that you hope something will happen to somebody",
+    "pat": [
+     "May + subject + verb"
+    ],
+    "ex": [
+     "May you both be very happy together!",
+     "May the new year bring you good health."
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "may/might as well (do something)",
+    "label": "",
+    "en": "used to say that something is the best thing to do because there is nothing better",
+    "ex": [
+     "There's no bus for an hour, so we may as well walk."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "maybe",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "may or might?",
+    "text": "Both can show that something is possible: It may/might rain. Might is a little less sure. To ask for permission, May I…? is polite and Can I…? is more common in everyday speech; Might I…? is very formal."
+   },
+   {
+    "type": "grammar",
+    "title": "may + verb (no to, no -s)",
+    "text": "After may, use the verb without to. May does not change after he, she or it.",
+    "right": [
+     "She may come later."
+    ],
+    "wrong": [
+     "She mays come later.",
+     "She may to come later."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "It mays rain tomorrow.",
+   "good": "It may rain tomorrow.",
+   "why": "may never has -s"
+  },
+  "batch": 103,
+  "rev": 2
+ },
+ {
+  "id": "me-pron",
+  "hw": "me",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "mi, miː",
+   "us": "mi, miː"
+  },
+  "forms": [],
+  "note": "Use me as the object; use I as the subject.",
+  "senses": [
+   {
+    "sp": "object",
+    "gram": [],
+    "en": "used by the person who is speaking or writing to talk about themselves, after a verb or after words such as to, with and for",
+    "pat": [
+     "verb + me",
+     "preposition + me",
+     "give/tell/send me something"
+    ],
+    "ex": [
+     "Can you help me with this bag?",
+     "My grandmother sent me a letter from Hue.",
+     "Come and sit next to me.",
+     "Is this present for me?"
+    ],
+    "col": [
+     "tell me",
+     "help me",
+     "excuse me",
+     "with me",
+     "for me"
+    ]
+   },
+   {
+    "sp": "after be/than",
+    "gram": [
+     "spoken"
+    ],
+    "en": "used instead of \"I\" after be, than or as, and in short answers, especially in speech",
+    "pat": [
+     "It's me.",
+     "than me",
+     "Me too.",
+     "Not me."
+    ],
+    "ex": [
+     "'Who's there?' 'It's me.'",
+     "My sister is two years younger than me.",
+     "'I'm hungry.' 'Me too!'"
+    ],
+    "col": [
+     "me too",
+     "it's me",
+     "not me"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "my",
+    "pos": "determiner"
+   },
+   {
+    "w": "mine",
+    "pos": "pronoun"
+   },
+   {
+    "w": "myself",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "Me and Lan are in the same class.",
+   "good": "Lan and I are in the same class.",
+   "why": "use I as the subject, and put the other person first"
+  },
+  "batch": 103,
+  "rev": 2
+ },
+ {
+  "id": "mine-pron",
+  "hw": "mine",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "maɪn",
+   "us": "maɪn"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used to talk about a thing that belongs to the person who is speaking or writing",
+    "pat": [
+     "be mine",
+     "noun + is/are mine",
+     "a friend of mine"
+    ],
+    "ex": [
+     "That isn't your phone – it's mine!",
+     "Your bag is much bigger than mine.",
+     "Can I borrow your pen? I've lost mine.",
+     "A friend of mine runs a café in Da Lat."
+    ],
+    "col": [
+     "a friend of mine",
+     "it's mine"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "my",
+    "pos": "determiner"
+   },
+   {
+    "w": "me",
+    "pos": "pronoun"
+   },
+   {
+    "w": "I",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "my or mine?",
+    "text": "My goes before a noun. Mine is used alone, with no noun after it. Never say the mine or a friend of me.",
+    "right": [
+     "It's my bag.",
+     "The bag is mine.",
+     "a friend of mine"
+    ],
+    "wrong": [
+     "It's mine bag.",
+     "The bag is my.",
+     "a friend of me"
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "This book is my.",
+   "good": "This book is mine.",
+   "why": "use mine, not my, when no noun follows"
+  },
+  "batch": 103,
+  "rev": 2
+ },
+ {
+  "id": "more-det",
+  "hw": "more",
+  "pos": "determiner",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "mɔː",
+   "us": "mɔːr"
+  },
+  "forms": [],
+  "note": "more is the comparative of many and much; see also more (adverb) for more + adjective (more expensive)",
+  "senses": [
+   {
+    "sp": "a larger amount",
+    "gram": [],
+    "en": "used before a noun to mean a bigger number of people or things, or a bigger part of something such as water or time",
+    "pat": [
+     "more + plural noun",
+     "more + uncountable noun",
+     "more … than …"
+    ],
+    "ex": [
+     "We need more chairs – people are standing at the back.",
+     "You should eat more vegetables and less sugar.",
+     "There are more tourists in Hoi An this year than last year.",
+     "Cities use much more water than villages."
+    ],
+    "col": [
+     "many more",
+     "much more",
+     "far more",
+     "a lot more"
+    ],
+    "opp": [
+     "less",
+     "fewer"
+    ]
+   },
+   {
+    "sp": "extra",
+    "gram": [],
+    "en": "used to talk about extra people or things, on top of what you already have",
+    "pat": [
+     "some/any more + noun",
+     "number + more + noun",
+     "no more + noun"
+    ],
+    "ex": [
+     "Would you like some more rice?",
+     "I need two more days to finish the project.",
+     "Is there any more coffee in the pot?",
+     "There are no more buses tonight."
+    ],
+    "col": [
+     "some more",
+     "any more",
+     "one more",
+     "two more",
+     "no more"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "most",
+    "pos": "determiner"
+   },
+   {
+    "w": "many",
+    "pos": "determiner"
+   },
+   {
+    "w": "much",
+    "pos": "determiner"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "many more or much more?",
+    "text": "Use many more with plural nouns and much more with uncountable nouns. To say that you want extra, put the number before more.",
+    "right": [
+     "We need many more helpers.",
+     "It takes much more time.",
+     "two more days"
+    ],
+    "wrong": [
+     "We need much more helpers.",
+     "more two days"
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I want more two days to finish.",
+   "good": "I want two more days to finish.",
+   "why": "put the number before more"
+  },
+  "batch": 103,
+  "rev": 2
+ }
+]

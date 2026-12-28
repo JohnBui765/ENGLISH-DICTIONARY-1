@@ -1,0 +1,859 @@
+[
+{
+"id": "glass-n",
+"hw": "glass",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a brittle transparent solid with irregular atomic structure",
+"a container made of glass for holding liquids while drinking",
+"the quantity a glass will hold",
+"a small refracting telescope",
+"an amphetamine derivative (trade name Methedrine) used in the form of a crystalline hydrochloride; used as a stimulant to the nervous system and as an appetite suppressant"
+],
+"ipa": {
+"uk": "ɡlɑːs",
+"us": "ɡlæs"
+}
+},
+{
+"id": "glasses-n",
+"hw": "glasses",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"(plural) optical instrument consisting of a frame that holds a pair of lenses for correcting defective vision"
+],
+"ipa": {
+"us": "ˈɡlæsɪz",
+"uk": "ˈɡlasɪz"
+}
+},
+{
+"id": "goal-n",
+"hw": "goal",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the state of affairs that a plan is intended to achieve and that (when achieved) terminates behavior intended to achieve it",
+"the place designated as the end (as of a race or journey)",
+"game equipment consisting of the place toward which players of a game try to advance a ball or puck in order to score points",
+"a successful attempt at scoring"
+],
+"ipa": {
+"uk": "ɡəʊl",
+"us": "ɡoʊl"
+}
+},
+{
+"id": "grade-n",
+"hw": "grade",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a body of students who are taught together",
+"a relative position or degree of value in a graded group",
+"the gradient of a slope or road or other surface",
+"one-hundredth of a right angle",
+"a degree of ablaut"
+],
+"ipa": {}
+},
+{
+"id": "grammar-n",
+"hw": "grammar",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the branch of linguistics that deals with syntax and morphology (and sometimes also deals with semantics)"
+],
+"ipa": {
+"uk": "ˈɡræmə(r)",
+"us": "ˈɡræmər"
+}
+},
+{
+"id": "grandfather-n",
+"hw": "grandfather",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the father of your father or mother"
+],
+"ipa": {}
+},
+{
+"id": "grandma-n",
+"hw": "grandma",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the mother of your father or mother"
+],
+"ipa": {}
+},
+{
+"id": "grandmother-n",
+"hw": "grandmother",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the mother of your father or mother"
+],
+"ipa": {
+"uk": "ˈɡræn(d)ˌmʌðə(r)",
+"us": "ˈɡræn(d)ˌmʌðər"
+}
+},
+{
+"id": "grandpa-n",
+"hw": "grandpa",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the father of your father or mother"
+],
+"ipa": {}
+},
+{
+"id": "grandparent-n",
+"hw": "grandparent",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a parent of your father or mother"
+],
+"ipa": {
+"us": "ˈɡræn(d)peərənt"
+}
+},
+{
+"id": "grape-n",
+"hw": "grape",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"any of various juicy fruit of the genus Vitis with green or purple skins; grow in clusters",
+"any of numerous woody vines of genus Vitis bearing clusters of edible berries",
+"a cluster of small projectiles fired together from a cannon to produce a hail of shot"
+],
+"ipa": {}
+},
+{
+"id": "grass-n",
+"hw": "grass",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"narrow-leaved green herbage: grown as lawns; used as pasture for grazing animals; cut and dried as hay",
+"a police informer who implicates many people",
+"bulky food like grass or hay for browsing or grazing horses or cattle",
+"street names for marijuana"
+],
+"ipa": {}
+},
+{
+"id": "gray-n",
+"hw": "gray",
+"pos": "noun",
+"cefr": "A1",
+"alts": [
+"grey"
+],
+"wordnet": [
+"a neutral achromatic color midway between white and black",
+"clothing that is a grey color",
+"any organization or party whose uniforms or badges are grey",
+"horse of a light gray or whitish color",
+"the SI unit of energy absorbed from ionizing radiation; equal to the absorption of one joule of radiation energy by one kilogram of matter; one gray equals 100 rad"
+],
+"ipa": {}
+},
+{
+"id": "ground-n",
+"hw": "ground",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the solid part of the earth's surface",
+"a rational motive for a belief or action",
+"the loose soft material that makes up a large part of the land surface",
+"a relation that provides the foundation for something",
+"a position to be won or defended in battle (or as if in battle)"
+],
+"ipa": {}
+},
+{
+"id": "group-n",
+"hw": "group",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"any number of entities (members) considered as a unit",
+"(chemistry) two or more atoms bound together as a single unit and forming part of a molecule",
+"a set that is closed, associative, has an identity element and every element has an inverse"
+],
+"ipa": {}
+},
+{
+"id": "guest-n",
+"hw": "guest",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a visitor to whom hospitality is extended",
+"a customer of a hotel or restaurant etc.",
+"(computer science) any computer that is hooked up to a computer network"
+],
+"ipa": {}
+},
+{
+"id": "guitar-n",
+"hw": "guitar",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a stringed instrument usually having six strings; played by strumming or plucking"
+],
+"ipa": {
+"uk": "ɡɪˈtɑː(r)",
+"us": "ɡɪˈtɑr"
+}
+},
+{
+"id": "guy-n",
+"hw": "guy",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an informal term for a youth or man",
+"a cable, wire, or rope that is used to brace something (especially a tent)"
+],
+"ipa": {}
+},
+{
+"id": "habit-n",
+"hw": "habit",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an established custom",
+"(psychology) an automatic pattern of behavior in reaction to a specific situation; may be inherited or acquired through frequent repetition",
+"a distinctive attire worn by a member of a religious order",
+"the general form or mode of growth (especially of a plant or crystal)",
+"attire that is typically worn by a horseback rider (especially a woman's attire)"
+],
+"ipa": {}
+},
+{
+"id": "hair-n",
+"hw": "hair",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a covering for the body (or parts of it) consisting of a dense growth of threadlike structures (as on the human head); helps to prevent heat loss",
+"a very small distance or space",
+"filamentous hairlike growth on a plant",
+"any of the cylindrical filaments characteristically growing from the epidermis of a mammal",
+"cloth woven from horsehair or camelhair; used for upholstery or stiffening in garments"
+],
+"ipa": {}
+},
+{
+"id": "haircut-n",
+"hw": "haircut",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the style in which hair has been cut",
+"the act of cutting the hair"
+],
+"ipa": {}
+},
+{
+"id": "half-n",
+"hw": "half",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"one of two equal parts of a divisible whole",
+"one of two divisions into which some games or performances are divided: the two divisions are separated by an interval"
+],
+"ipa": {
+"uk": "hɑːf",
+"us": "hæf"
+}
+},
+{
+"id": "hall-n",
+"hw": "hall",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an interior passage or corridor onto which rooms open",
+"a large entrance or reception room or area",
+"a large room for gatherings, receiving guests, or entertainment",
+"a college or university building containing living quarters for students",
+"the large room of a manor or castle"
+],
+"ipa": {
+"uk": "hɔːl",
+"us": "hɔl"
+}
+},
+{
+"id": "hamburger-n",
+"hw": "hamburger",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a sandwich consisting of a fried cake of minced beef served on a bun, often with other ingredients",
+"beef that has been ground"
+],
+"ipa": {
+"uk": "ˈhæmˌbɜːɡə",
+"us": "ˈhæmˌbɜːrɡər"
+}
+},
+{
+"id": "hand-n",
+"hw": "hand",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the (prehensile) extremity of the superior limb",
+"a hired laborer on a farm or ranch",
+"something written by hand",
+"ability",
+"a position given by its location to the side of an object"
+],
+"ipa": {}
+},
+{
+"id": "hat-n",
+"hw": "hat",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"headdress that protects the head from bad weather; has shaped crown and usually a brim",
+"an informal term for a person's role"
+],
+"ipa": {}
+},
+{
+"id": "head-n",
+"hw": "head",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the upper part of the human body or the front part of the body in animals; contains the face and brains",
+"a single domestic animal",
+"that which is responsible for one's thoughts, feelings, and conscious brain functions; the seat of the faculty of reason",
+"a person who is in charge",
+"the front of a military formation or procession"
+],
+"ipa": {}
+},
+{
+"id": "headache-n",
+"hw": "headache",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"something or someone that causes anxiety; a source of unhappiness",
+"pain in the head caused by dilation of cerebral arteries or muscle contractions or a reaction to drugs"
+],
+"ipa": {}
+},
+{
+"id": "health-n",
+"hw": "health",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a healthy state of wellbeing free from disease",
+"the general condition of body and mind"
+],
+"ipa": {}
+},
+{
+"id": "heart-n",
+"hw": "heart",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the locus of feelings and intuitions",
+"the hollow muscular organ located behind the sternum and between the lungs; its rhythmic contractions move the blood through the body",
+"the courage to carry on",
+"an area that is approximately central within some larger region",
+"the choicest or most essential or most vital part of some idea or experience"
+],
+"ipa": {
+"uk": "hɑːt",
+"us": "hɑrt"
+}
+},
+{
+"id": "hello-n",
+"hw": "hello",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an expression of greeting"
+],
+"ipa": {
+"uk": "həˈləʊ",
+"us": "heˈloʊ"
+}
+},
+{
+"id": "hill-n",
+"hw": "hill",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a local and well-defined elevation of the land",
+"structure consisting of an artificial heap or bank usually of earth or stones",
+"(baseball) the slight elevation on which the pitcher stands"
+],
+"ipa": {}
+},
+{
+"id": "history-n",
+"hw": "history",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the aggregate of past events",
+"a record or narrative description of past events",
+"the discipline that records and interprets past events involving human beings",
+"the continuum of events occurring in succession leading from the past to the present and even into the future",
+"all that is remembered of the past as preserved in writing; a body of knowledge"
+],
+"ipa": {}
+},
+{
+"id": "hobby-n",
+"hw": "hobby",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an auxiliary activity",
+"a child's plaything consisting of an imitation horse mounted on rockers; the child straddles it and pretends to ride",
+"small Old World falcon formerly trained and flown at small birds"
+],
+"ipa": {}
+},
+{
+"id": "hold-n",
+"hw": "hold",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the act of grasping",
+"understanding of the nature or meaning or quality or magnitude of something",
+"power by which something or someone is affected or dominated",
+"time during which some action is awaited",
+"a state of being confined (usually for a short time)"
+],
+"ipa": {}
+},
+{
+"id": "hole-n",
+"hw": "hole",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an opening into or through something",
+"an opening deliberately made in or through something",
+"one playing period (from tee to green) on a golf course",
+"an unoccupied space",
+"a depression hollowed out of solid matter"
+],
+"ipa": {}
+},
+{
+"id": "holiday-n",
+"hw": "holiday",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"leisure time away from work devoted to rest or pleasure",
+"a day on which work is suspended by law or custom"
+],
+"ipa": {
+"uk": "ˈhɒlɪdeɪ",
+"us": "ˈhɑləˌdeɪ"
+}
+},
+{
+"id": "home-n",
+"hw": "home",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"where you live at a particular time",
+"housing that someone is living in",
+"the country or state or city where you live",
+"(baseball) base consisting of a rubber slab where the batter stands; it must be touched by a base runner in order to score",
+"the place where you are stationed and from which missions start and end"
+],
+"ipa": {
+"uk": "(h)əʊm",
+"us": "hoʊm"
+}
+},
+{
+"id": "hometown-n",
+"hw": "hometown",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the town (or city) where you grew up or where you have your principal residence"
+],
+"ipa": {}
+},
+{
+"id": "homework-n",
+"hw": "homework",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"work, such as schoolwork or piecework, that is done at home"
+],
+"ipa": {
+"uk": "ˈhəʊmˌwɜːk",
+"us": "ˈhoʊmˌwɜːrk"
+}
+},
+{
+"id": "hope-n",
+"hw": "hope",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a specific instance of feeling hopeful",
+"the general feeling that some desire will be fulfilled",
+"grounds for feeling hopeful about the future",
+"someone (or something) on which expectations are centered",
+"one of the three Christian virtues"
+],
+"ipa": {}
+},
+{
+"id": "horse-n",
+"hw": "horse",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"solid-hoofed herbivorous quadruped domesticated since prehistoric times",
+"a padded gymnastic apparatus on legs",
+"troops trained to fight on horseback",
+"a framework for holding wood that is being sawed",
+"a chessman shaped to resemble the head of a horse; can move two squares horizontally and one vertically (or vice versa)"
+],
+"ipa": {}
+},
+{
+"id": "hospital-n",
+"hw": "hospital",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a health facility where patients receive treatment",
+"a medical institution where sick or injured people are given medical or surgical care"
+],
+"ipa": {
+"uk": "ˈhɒspɪtl",
+"us": "ˈhɑspɪtl"
+}
+},
+{
+"id": "hotel-n",
+"hw": "hotel",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a building where travelers can pay for lodging and meals and other services"
+],
+"ipa": {
+"uk": "(h)əʊˈtel",
+"us": "hoʊˈtel"
+}
+},
+{
+"id": "hour-n",
+"hw": "hour",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a period of time equal to 1/24th of a day",
+"clock time",
+"a special and memorable period",
+"distance measured by the time taken to cover it"
+],
+"ipa": {
+"uk": "ˈaʊə(r)",
+"us": "ˈaʊər"
+}
+},
+{
+"id": "house-n",
+"hw": "house",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a dwelling that serves as living quarters for one or more families",
+"the members of a business organization that owns or operates one or more establishments",
+"the members of a religious community living together",
+"the audience gathered together in a theatre or cinema",
+"an official assembly having legislative powers"
+],
+"ipa": {}
+},
+{
+"id": "hurry-n",
+"hw": "hurry",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a condition of urgency making it necessary to hurry",
+"overly eager speed (and possible carelessness)",
+"the act of moving hurriedly and in a careless manner"
+],
+"ipa": {
+"us": "ˈhʌri"
+}
+},
+{
+"id": "husband-n",
+"hw": "husband",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a married man; a woman's partner in marriage"
+],
+"ipa": {}
+},
+{
+"id": "ice-n",
+"hw": "ice",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"water frozen in the solid state",
+"the frozen part of a body of water",
+"diamonds",
+"a flavored sugar topping used to coat and decorate cakes",
+"a frozen dessert with fruit flavoring (especially one containing no milk)"
+],
+"ipa": {}
+},
+{
+"id": "ice-cream-n",
+"hw": "ice cream",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"frozen dessert containing cream and sugar and flavoring"
+],
+"ipa": {
+"uk": "ˌaɪsˈkriːm"
+}
+},
+{
+"id": "idea-n",
+"hw": "idea",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the content of cognition; the main thing you are thinking about",
+"your intention; what you intend to do",
+"a personal view",
+"an approximate calculation of quantity or degree or worth",
+"(music) melodic subject of a musical composition"
+],
+"ipa": {
+"uk": "aɪˈdɪə",
+"us": "aɪˈdiə"
+}
+},
+{
+"id": "information-n",
+"hw": "information",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a message received and understood",
+"knowledge acquired through study or experience or instruction",
+"formal accusation of a crime",
+"a collection of facts from which conclusions may be drawn",
+"(communication theory) a numerical measure of the uncertainty of an outcome"
+],
+"ipa": {
+"uk": "ˌɪnfəˈmeɪʃən",
+"us": "ˌɪnfərˈmeɪʃən"
+}
+},
+{
+"id": "internet-n",
+"hw": "Internet",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a computer network consisting of a worldwide network of computer networks that use the TCP/IP network protocols to facilitate data transmission and exchange"
+],
+"ipa": {
+"uk": "ˈɪntəˌnet",
+"us": "ˈɪt̃ərˌnet"
+}
+},
+{
+"id": "interview-n",
+"hw": "interview",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the questioning of a person (or a conversation in which information is elicited); often conducted by journalists",
+"a conference (usually with someone important)"
+],
+"ipa": {
+"uk": "ˈɪntəvjuː",
+"us": "ˈɪntərvjuː"
+}
+},
+{
+"id": "interviewer-n",
+"hw": "interviewer",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a person who conducts an interview"
+],
+"ipa": {
+"us": "ˈɪntərvjuər",
+"uk": "ˈɪntəvjuːə"
+}
+},
+{
+"id": "island-n",
+"hw": "island",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a land mass (smaller than a continent) that is surrounded by water",
+"a zone or area resembling an island"
+],
+"ipa": {}
+},
+{
+"id": "item-n",
+"hw": "item",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a distinct part that can be specified separately in a group of things that could be enumerated on a list",
+"a small part that can be considered separately from the whole",
+"a whole individual unit; especially when included in a list or collection",
+"an isolated fact that is considered separately from the whole",
+"an individual instance of a type of symbol"
+],
+"ipa": {}
+},
+{
+"id": "jacket-n",
+"hw": "jacket",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a short coat",
+"an outer wrapping or casing",
+"(dentistry) dental appliance consisting of an artificial crown for a broken or decayed tooth",
+"the outer skin of a potato",
+"the tough metal shell casing for certain kinds of ammunition"
+],
+"ipa": {
+"uk": "ˈd͡ʒækɪt",
+"us": "ˈd͡ʒækɪt"
+}
+},
+{
+"id": "january-n",
+"hw": "January",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the first month of the year; begins 10 days after the winter solstice"
+],
+"ipa": {}
+},
+{
+"id": "jeans-n",
+"hw": "jeans",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"(used in the plural) close-fitting trousers of heavy denim for manual work or casual wear"
+],
+"ipa": {}
+}
+]

@@ -1,0 +1,272 @@
+[
+{
+"id": "both-pron",
+"hw": "both",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "but-conj",
+"hw": "but",
+"pos": "conjunction",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "by-prep",
+"hw": "by",
+"pos": "preposition",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "can-modalauxiliary",
+"hw": "can",
+"pos": "modal auxiliary",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "could-modalauxiliary",
+"hw": "could",
+"pos": "modal auxiliary",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "did-doverb",
+"hw": "did",
+"pos": "do-verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "do-doverb",
+"hw": "do",
+"pos": "do-verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "does-doverb",
+"hw": "does",
+"pos": "do-verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "doing-doverb",
+"hw": "doing",
+"pos": "do-verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "each-det",
+"hw": "each",
+"pos": "determiner",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "each-pron",
+"hw": "each",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "each-other-pron",
+"hw": "each other",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "eight-number",
+"hw": "eight",
+"pos": "number",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "eighteen-number",
+"hw": "eighteen",
+"pos": "number",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "eighty-number",
+"hw": "eighty",
+"pos": "number",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "eleven-number",
+"hw": "eleven",
+"pos": "number",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "every-det",
+"hw": "every",
+"pos": "determiner",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "everybody-pron",
+"hw": "everybody",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "everyone-pron",
+"hw": "everyone",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "everything-pron",
+"hw": "everything",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "fifteen-number",
+"hw": "fifteen",
+"pos": "number",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "fifty-number",
+"hw": "fifty",
+"pos": "number",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "five-number",
+"hw": "five",
+"pos": "number",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "for-prep",
+"hw": "for",
+"pos": "preposition",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "forty-number",
+"hw": "forty",
+"pos": "number",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "four-number",
+"hw": "four",
+"pos": "number",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "fourteen-number",
+"hw": "fourteen",
+"pos": "number",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "from-prep",
+"hw": "from",
+"pos": "preposition",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "good-afternoon-interjection",
+"hw": "good afternoon",
+"pos": "interjection",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "good-morning-interjection",
+"hw": "good morning",
+"pos": "interjection",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+}
+]

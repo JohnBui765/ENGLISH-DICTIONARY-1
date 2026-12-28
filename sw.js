@@ -3,10 +3,10 @@
 //
 // Every app on johnbui765.github.io shares one origin and one list of caches,
 // so this worker only opens, reads and deletes caches whose name starts with
-// PREFIX (the repo name). Level packs (data/packs/) are not cached here: the
-// app keeps them in IndexedDB.
+// PREFIX (the repo name). Entry packs (data/packs/, data/open/basic/) are not
+// cached here: the app keeps them in IndexedDB.
 const PREFIX = 'english-dictionary-1-';
-const VERSION = 'f75fa6051c';
+const VERSION = '21197ea5db';
 const CACHE = PREFIX + VERSION;
 const PRECACHE = [
   './',
@@ -58,7 +58,7 @@ self.addEventListener('fetch', (event) => {
   const scope = new URL(self.registration.scope);
   if (url.origin !== scope.origin || !url.pathname.startsWith(scope.pathname)) return;
   const path = url.pathname.slice(scope.pathname.length);
-  if (path.startsWith('data/packs/')) return; // straight to the network
+  if (path.startsWith('data/packs/') || path.startsWith('data/open/basic/')) return; // straight to the network
   if (path === 'data/manifest.json') { event.respondWith(networkFirst(req)); return; }
   if (req.mode === 'navigate') { event.respondWith(caches.open(CACHE).then((c) => c.match('./').then((r) => r || fetch(req)))); return; }
   event.respondWith(caches.open(CACHE).then((c) => c.match(req, { ignoreSearch: true }).then((r) => r || fetch(req))));

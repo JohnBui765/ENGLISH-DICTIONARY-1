@@ -1,20 +1,20 @@
 {
- "afford-v": [
-  "sense 2: defining words above B1: can't"
- ],
+ "afford-v": [],
  "abandon-v": [],
- "absorb-v": [],
+ "absorb-v": [
+  "US IPA differs from Open English WordNet (/æbˈsɔrb/)"
+ ],
  "acquire-v": [],
  "adapt-v": [],
  "affect-v": [],
- "approve-v": [],
- "arrange-v": [
-  "sense 2: defining words above B1: particular"
+ "approve-v": [
+  "sense 1: defining words above B1: payment"
  ],
+ "arrange-v": [],
  "assume-v": [],
  "attract-v": [],
  "cancel-v": [
-  "sense 2: defining words above B1: contract"
+  "sense 2: defining words above B1: payment"
  ],
  "charge-v": [],
  "deserve-v": [],
@@ -24,43 +24,45 @@
  "suffer-v": [],
  "rely-v": [],
  "recommend-v": [],
- "require-v": [],
+ "require-v": [
+  "US IPA differs from Open English WordNet (/rɪˈkwaɪr/)"
+ ],
  "access-n": [],
  "achievement-n": [],
- "agreement-n": [
-  "sense 1: defining words above B1: contract"
- ],
+ "agreement-n": [],
  "amount-n": [],
  "approach-n": [],
  "aspect-n": [],
- "atmosphere-n": [
-  "sense 2: defining words above B1: mixture"
+ "atmosphere-n": [],
+ "benefit-n": [
+  "US IPA differs from Open English WordNet (/ˈbenəfɪt/)"
  ],
- "benefit-n": [],
  "career-n": [],
- "climate-n": [
-  "sense 1: defining words above B1: particular",
-  "sense 2: defining words above B1: particular"
- ],
+ "climate-n": [],
  "income-n": [],
  "charge-n": [],
  "claim-n": [],
  "available-adj": [],
- "aware-adj": [],
+ "aware-adj": [
+  "US IPA differs from Open English WordNet (/əˈweər/)"
+ ],
  "awkward-adj": [],
  "brief-adj": [],
  "capable-adj": [],
  "casual-adj": [],
  "cautious-adj": [],
- "accurate-adj": [],
+ "accurate-adj": [
+  "UK IPA differs from Open English WordNet (/ˈækjʊrət/)",
+  "US IPA differs from Open English WordNet (/ˈækjərɪt/)"
+ ],
  "ambitious-adj": [],
  "efficient-adj": [
+  "UK IPA differs from Open English WordNet (/ɪˈfɪʃənt/)",
+  "US IPA differs from Open English WordNet (/əˈfɪʃənt/)",
   "sense 2: defining words above B1: energy"
  ],
  "reliable-adj": [],
- "essential-adj": [
-  "sense 1: defining words above B1: particular"
- ],
+ "essential-adj": [],
  "absolutely-adv": [],
  "approximately-adv": [],
  "barely-adv": [],

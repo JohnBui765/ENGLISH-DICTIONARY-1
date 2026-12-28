@@ -1,0 +1,872 @@
+[
+{
+"id": "travel-v",
+"hw": "travel",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"change location; move, travel, or proceed, also metaphorically",
+"undertake a journey or trip",
+"make a trip for pleasure",
+"travel upon or across",
+"undergo transportation as in a vehicle"
+],
+"ipa": {}
+},
+{
+"id": "turn-v",
+"hw": "turn",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"to change orientation or direction",
+"undergo a transformation or a change of position or action",
+"undergo a change or development",
+"cause to move around or rotate",
+"change to the contrary"
+],
+"ipa": {}
+},
+{
+"id": "use-v",
+"hw": "use",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"put into service; make work or employ for a particular purpose or for its inherent or natural purpose",
+"take or consume (regularly or habitually)",
+"seek or achieve an end by using to one's advantage",
+"avail oneself to",
+"habitually do something or be in a certain state or place (use only in the past tense)"
+],
+"ipa": {}
+},
+{
+"id": "visit-v",
+"hw": "visit",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"go to see a place, as for entertainment",
+"go to certain places as for sightseeing",
+"pay a brief visit",
+"come to see in an official or professional capacity",
+"impose something unpleasant"
+],
+"ipa": {}
+},
+{
+"id": "wait-v",
+"hw": "wait",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"stay in one place and anticipate or expect something",
+"wait before acting",
+"look forward to the probable occurrence of",
+"serve as a waiter or waitress in a restaurant"
+],
+"ipa": {}
+},
+{
+"id": "walk-v",
+"hw": "walk",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"use one's feet to advance; advance by steps",
+"accompany or escort",
+"obtain a base on balls",
+"traverse or cover by walking",
+"give a base on balls to"
+],
+"ipa": {}
+},
+{
+"id": "want-v",
+"hw": "want",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"feel or have a desire for; want strongly",
+"have need of",
+"hunt or look for; want for a particular reason",
+"wish or demand the presence of",
+"be without, lack; be deficient in"
+],
+"ipa": {
+"uk": "wɒnt",
+"us": "wɑnt"
+}
+},
+{
+"id": "wash-v",
+"hw": "wash",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"clean with some chemical process",
+"cleanse (one's body) with soap and water",
+"cleanse with a cleaning agent, such as soap, and water",
+"move by or as if by water",
+"be capable of being washed"
+],
+"ipa": {
+"uk": "wɒʃ",
+"us": "wɔʃ"
+}
+},
+{
+"id": "watch-v",
+"hw": "watch",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"look attentively",
+"follow with the eyes or the mind",
+"see or watch",
+"observe without intervening",
+"be vigilant, be on the lookout or be careful"
+],
+"ipa": {}
+},
+{
+"id": "wear-v",
+"hw": "wear",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"be dressed in",
+"have on one's person",
+"have in one's aspect; wear an expression of one's attitude or personality",
+"deteriorate through use or stress",
+"have or show an appearance of"
+],
+"ipa": {
+"uk": "weə",
+"us": "weə(r)"
+}
+},
+{
+"id": "welcome-v",
+"hw": "welcome",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"accept gladly",
+"bid welcome to; greet upon arrival",
+"receive someone, as into one's house"
+],
+"ipa": {}
+},
+{
+"id": "win-v",
+"hw": "win",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"be the winner in a contest or competition; be victorious",
+"win something through one's efforts",
+"obtain advantages, such as points, etc.",
+"attain success or reach a desired goal",
+"acquire or deserve by one's efforts or actions"
+],
+"ipa": {}
+},
+{
+"id": "work-v",
+"hw": "work",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"exert oneself by doing mental or physical work for a purpose or out of necessity; work",
+"be employed",
+"have an effect or outcome; often the one desired or expected",
+"perform as expected when applied",
+"shape, form, or improve a material"
+],
+"ipa": {}
+},
+{
+"id": "write-v",
+"hw": "write",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"produce a literary work",
+"communicate or express by writing",
+"contact in writing",
+"write music",
+"mark or trace words or symbols on a surface"
+],
+"ipa": {}
+},
+{
+"id": "action-n",
+"hw": "action",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"something done (usually as opposed to something said)",
+"the state of being active",
+"a military engagement",
+"a process existing in or produced by nature (rather than by the intent of human beings)",
+"the series of events that form a plot"
+],
+"ipa": {}
+},
+{
+"id": "activity-n",
+"hw": "activity",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"any specific behavior",
+"the state of being active",
+"an organic process that takes place in the body",
+"(chemistry) the capacity of a substance to take part in a chemical reaction",
+"a process existing in or produced by nature (rather than by the intent of human beings)"
+],
+"ipa": {}
+},
+{
+"id": "actor-n",
+"hw": "actor",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a theatrical performer",
+"a person who acts and gets things done"
+],
+"ipa": {
+"uk": "ˈæktə",
+"us": "ˈæktər"
+}
+},
+{
+"id": "address-n",
+"hw": "address",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"(computer science) the code that identifies where a piece of information is stored",
+"the place where a person or organization can be found or communicated with",
+"the act of delivering a formal spoken communication to an audience",
+"the manner of speaking to another individual",
+"a sign in front of a house or business carrying the conventional form by which its location is described"
+],
+"ipa": {}
+},
+{
+"id": "afternoon-n",
+"hw": "afternoon",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the part of the day between noon and evening",
+"a conventional expression of greeting or farewell, used to wish someone a good afternoon"
+],
+"ipa": {
+"uk": "ˌɑːftəˈnuːn",
+"us": "ˌæftərˈnun"
+}
+},
+{
+"id": "age-n",
+"hw": "age",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"how long something has existed",
+"an era of history having some distinctive feature",
+"a time of life (usually defined in years) at which some particular qualification or power arises",
+"a prolonged period of time",
+"a late time of life"
+],
+"ipa": {}
+},
+{
+"id": "airplane-n",
+"hw": "airplane",
+"pos": "noun",
+"cefr": "A1",
+"alts": [
+"aeroplane"
+],
+"wordnet": [
+"an aircraft that has a fixed wing and is powered by propellers or jets"
+],
+"ipa": {
+"uk": "ˈeəpleɪn",
+"us": "ˈeərˌpleɪ̯n"
+}
+},
+{
+"id": "airport-n",
+"hw": "airport",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an airfield equipped with control tower and hangars as well as accommodations for passengers and cargo"
+],
+"ipa": {
+"uk": "ˈeəpɔːt",
+"us": "ˈerpɔrt"
+}
+},
+{
+"id": "album-n",
+"hw": "album",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"one or more recordings issued together; originally released on 12-inch phonograph records (usually with attractive record covers) and later on cassette audiotape and compact disc",
+"a book of blank pages with pockets or envelopes; for organizing photographs or stamp collections etc"
+],
+"ipa": {}
+},
+{
+"id": "animal-n",
+"hw": "animal",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a living organism characterized by voluntary movement"
+],
+"ipa": {}
+},
+{
+"id": "answer-n",
+"hw": "answer",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a statement (either spoken or written) that is made to reply to a question or request or criticism or accusation",
+"a statement that solves a problem or explains how to solve the problem",
+"the speech act of replying to a question",
+"the principal pleading by the defendant in response to plaintiff's complaint; in criminal law it consists of the defendant's plea of ‘guilty’ or ‘not guilty’ (or nolo contendere); in civil law it must contain denials of all allegations in the plaintiff's complaint that the defendant hopes to controvert and it can contain affirmative defenses or counterclaims",
+"a nonverbal reaction"
+],
+"ipa": {}
+},
+{
+"id": "apple-n",
+"hw": "apple",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"fruit with red or yellow or green skin and sweet to tart crisp whitish flesh",
+"native Eurasian tree widely cultivated in many varieties for its firm rounded edible fruits"
+],
+"ipa": {}
+},
+{
+"id": "april-n",
+"hw": "April",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the month following March and preceding May"
+],
+"ipa": {
+"uk": "ˈeɪprɪl",
+"us": "ˈeɪprəl"
+}
+},
+{
+"id": "apron-n",
+"hw": "apron",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a garment of cloth or leather or plastic that is tied about the waist and worn to protect your clothing",
+"(golf) the part of the fairway leading onto the green",
+"the part of a modern theater stage between the curtain and the orchestra (i.e., in front of the curtain)",
+"a paved surface where aircraft stand while not being used"
+],
+"ipa": {}
+},
+{
+"id": "arm-n",
+"hw": "arm",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a human limb; technically the part of the superior limb between the shoulder and the elbow but commonly used to refer to the whole superior limb",
+"any projection that is thought to resemble a human arm",
+"any instrument or instrumentality used in fighting or hunting",
+"the part of an armchair or sofa that supports the elbow and forearm of a seated person",
+"a division of some larger or more complex organization"
+],
+"ipa": {}
+},
+{
+"id": "art-n",
+"hw": "art",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the products of human creativity; works of art collectively",
+"the creation of beautiful or significant things",
+"a superior skill that you can learn by study and practice and observation",
+"photographs or other visual representations in a printed publication"
+],
+"ipa": {}
+},
+{
+"id": "article-n",
+"hw": "article",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"nonfictional prose forming an independent part of a publication",
+"one of a class of artifacts",
+"a separate section of a legal document (as a statute or contract or will)",
+"(grammar) a determiner that may indicate the specificity of reference of a noun phrase"
+],
+"ipa": {
+"uk": "ˈɑːtɪkəl",
+"us": "ˈɑrtɪkəl"
+}
+},
+{
+"id": "august-n",
+"hw": "August",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the month following July and preceding September"
+],
+"ipa": {}
+},
+{
+"id": "aunt-n",
+"hw": "aunt",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the sister of your father or mother; the wife of your uncle"
+],
+"ipa": {
+"us": "ɑ(ː)nt"
+}
+},
+{
+"id": "autumn-n",
+"hw": "autumn",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the season when the leaves fall from the trees"
+],
+"ipa": {
+"uk": "ˈɔːtəm",
+"us": "ˈɔtəm"
+}
+},
+{
+"id": "baby-n",
+"hw": "baby",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a very young child (birth to 1 year) who has not yet begun to walk or talk",
+"the youngest member of a group (not necessarily young)",
+"an immature childish person",
+"an unborn child; a human fetus",
+"a very young mammal"
+],
+"ipa": {}
+},
+{
+"id": "back-n",
+"hw": "back",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the posterior part of a human (or animal) body from the neck to the end of the spine",
+"the side that goes last or is not normally seen",
+"the part of something that is furthest from the normal viewer",
+"(football) a person who plays in the backfield",
+"the series of vertebrae forming the axis of the skeleton and protecting the spinal cord"
+],
+"ipa": {}
+},
+{
+"id": "bag-n",
+"hw": "bag",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a flexible container with a single opening",
+"the quantity of game taken in a particular period (usually by one person)",
+"a place that the runner must touch before scoring",
+"a container used for carrying money and small personal items or accessories (especially by women)",
+"the quantity that a bag will hold"
+],
+"ipa": {}
+},
+{
+"id": "ball-n",
+"hw": "ball",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"round object that is hit or thrown or kicked in games",
+"a solid projectile that is shot by a musket",
+"an object with a spherical shape",
+"one of the two male reproductive glands that produce spermatozoa and secrete androgens",
+"a spherical object used as a plaything"
+],
+"ipa": {}
+},
+{
+"id": "banana-n",
+"hw": "banana",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"any of several tropical and subtropical treelike herbs of the genus Musa having a terminal crown of large entire leaves and usually bearing hanging clusters of elongated fruits",
+"elongated crescent-shaped yellow fruit with soft sweet flesh"
+],
+"ipa": {
+"uk": "bəˈnɑːnə",
+"us": "bəˈnænə"
+}
+},
+{
+"id": "band-n",
+"hw": "band",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an unofficial association of people or groups",
+"instrumentalists not including string players",
+"a stripe or stripes of contrasting color",
+"an adornment consisting of a strip of a contrasting color or material",
+"a group of musicians playing popular music for dancing"
+],
+"ipa": {}
+},
+{
+"id": "bank-n",
+"hw": "bank",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"sloping land (especially the slope beside a body of water)",
+"a financial institution that accepts deposits and channels the money into lending activities",
+"a long ridge or pile",
+"an arrangement of similar objects in a row or in tiers",
+"a supply or stock held in reserve for future use (especially in emergencies)"
+],
+"ipa": {}
+},
+{
+"id": "bar-n",
+"hw": "bar",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a room or establishment where alcoholic drinks are served over a counter",
+"a counter where you can obtain food or drink",
+"a rigid piece of metal or wood; usually used as a fastening or obstruction or weapon",
+"musical notation for a repeating pattern of musical beats",
+"an obstruction (usually metal) placed at the top of a goal"
+],
+"ipa": {}
+},
+{
+"id": "baseball-n",
+"hw": "baseball",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a ball game played with a bat and ball between two teams of nine players; teams take turns at bat trying to score runs",
+"a ball used in playing baseball"
+],
+"ipa": {
+"uk": "ˈbeɪsbɔːl",
+"us": "ˈbeɪsbɔl"
+}
+},
+{
+"id": "basketball-n",
+"hw": "basketball",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a game played on a court by two opposing teams of 5 players; points are scored by throwing the ball through an elevated horizontal hoop",
+"an inflated ball used in playing basketball"
+],
+"ipa": {
+"uk": "ˈbɑːskɪtbɔːl",
+"us": "ˈbæskɪtbɔːl"
+}
+},
+{
+"id": "bat-n",
+"hw": "bat",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"nocturnal mouselike mammal with forelimbs modified to form membranous wings and anatomical adaptations for echolocation by which they navigate",
+"(baseball) a turn trying to get a hit",
+"a small racket with a long handle used for playing squash",
+"the club used in playing cricket",
+"a club used for hitting a ball in various games"
+],
+"ipa": {}
+},
+{
+"id": "bath-n",
+"hw": "bath",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a vessel containing liquid in which something is immersed (as to process it or to maintain it at a constant temperature or to lubricate it)",
+"a soaking and washing in a bathtub",
+"an ancient Hebrew liquid measure equal to about 10 gallons"
+],
+"ipa": {}
+},
+{
+"id": "bathroom-n",
+"hw": "bathroom",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a room (as in a residence) containing a bathtub or shower and usually a washbasin and toilet",
+"a room or building equipped with one or more toilets"
+],
+"ipa": {
+"uk": "ˈbɑːθruːm",
+"us": "ˈbæθrum"
+}
+},
+{
+"id": "beach-n",
+"hw": "beach",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an area of sand sloping down to the water of a sea or lake"
+],
+"ipa": {
+"us": "bit͡ʃ",
+"uk": "biːt͡ʃ"
+}
+},
+{
+"id": "bean-n",
+"hw": "bean",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"any of various edible seeds of plants of the family Leguminosae used for food",
+"any of various seeds or fruits that are beans or resemble beans",
+"any of various leguminous plants grown for their edible seeds and pods",
+"informal terms for a human head"
+],
+"ipa": {}
+},
+{
+"id": "bear-n",
+"hw": "bear",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"massive plantigrade carnivorous or omnivorous mammals with long shaggy coats and strong claws",
+"an investor with a pessimistic market outlook; an investor who expects prices to fall and so sells now in order to buy later at a lower price"
+],
+"ipa": {}
+},
+{
+"id": "bed-n",
+"hw": "bed",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a piece of furniture that provides a place to sleep",
+"a plot of ground in which plants are growing",
+"a depression forming the ground under a body of water",
+"(geology) a stratum of rock (especially sedimentary rock)",
+"a stratum of ore or coal thick enough to be mined with profit"
+],
+"ipa": {}
+},
+{
+"id": "bedroom-n",
+"hw": "bedroom",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a room used primarily for sleeping"
+],
+"ipa": {
+"us": "ˈbedˌrum"
+}
+},
+{
+"id": "bee-n",
+"hw": "bee",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"any of numerous hairy-bodied insects including social and solitary species",
+"a social gathering to carry out some communal task or to hold competitions"
+],
+"ipa": {}
+},
+{
+"id": "beef-n",
+"hw": "beef",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"cattle that are reared for their meat",
+"meat from an adult domestic bovine",
+"informal terms for objecting"
+],
+"ipa": {
+"us": "bif",
+"uk": "biːf"
+}
+},
+{
+"id": "bell-n",
+"hw": "bell",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a hollow device made of metal that makes a ringing sound when struck",
+"a push button at an outer door that gives a ringing or buzzing signal when pushed",
+"the sound of a bell being struck",
+"(nautical) each of the eight half-hour units of nautical time signaled by strokes of a ship's bell; eight bells signals 4:00, 8:00, or 12:00 o'clock, either a.m. or p.m.",
+"the shape of a bell"
+],
+"ipa": {}
+},
+{
+"id": "bicycle-n",
+"hw": "bicycle",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a wheeled vehicle that has two wheels and is moved by foot pedals"
+],
+"ipa": {}
+},
+{
+"id": "bike-n",
+"hw": "bike",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a motor vehicle with two wheels and a strong frame",
+"a wheeled vehicle that has two wheels and is moved by foot pedals"
+],
+"ipa": {}
+},
+{
+"id": "bird-n",
+"hw": "bird",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"warm-blooded egg-laying vertebrates characterized by feathers and forelimbs modified as wings",
+"the flesh of a bird or fowl (wild or domestic) used as food",
+"informal terms for a (young) woman",
+"a cry or noise made to express displeasure or contempt",
+"badminton equipment consisting of a ball of cork or rubber with a crown of feathers"
+],
+"ipa": {}
+},
+{
+"id": "birth-n",
+"hw": "birth",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the time when something begins (especially life)",
+"the event of being born",
+"the process of giving birth",
+"the kinship relation of an offspring to the parents",
+"a baby born; an offspring"
+],
+"ipa": {}
+},
+{
+"id": "birthday-n",
+"hw": "birthday",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an anniversary of the day on which a person was born (or the celebration of it)",
+"the date on which a person was born"
+],
+"ipa": {
+"uk": "ˈbɜːθdeɪ",
+"us": "ˈbɜːrθˌdeɪ"
+}
+}
+]

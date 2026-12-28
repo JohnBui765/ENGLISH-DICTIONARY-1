@@ -1,0 +1,272 @@
+[
+{
+"id": "sixteen-number",
+"hw": "sixteen",
+"pos": "number",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "sixty-number",
+"hw": "sixty",
+"pos": "number",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "so-conj",
+"hw": "so",
+"pos": "conjunction",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "some-det",
+"hw": "some",
+"pos": "determiner",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "some-pron",
+"hw": "some",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "someone-pron",
+"hw": "someone",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "something-pron",
+"hw": "something",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "ten-number",
+"hw": "ten",
+"pos": "number",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "than-conj",
+"hw": "than",
+"pos": "conjunction",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "than-prep",
+"hw": "than",
+"pos": "preposition",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "that-conj",
+"hw": "that",
+"pos": "conjunction",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "that-det",
+"hw": "that",
+"pos": "determiner",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "that-pron",
+"hw": "that",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "the-det",
+"hw": "the",
+"pos": "determiner",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "their-det",
+"hw": "their",
+"pos": "determiner",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "them-pron",
+"hw": "them",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "these-det",
+"hw": "these",
+"pos": "determiner",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "these-pron",
+"hw": "these",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "they-pron",
+"hw": "they",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "thirteen-number",
+"hw": "thirteen",
+"pos": "number",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "thirty-number",
+"hw": "thirty",
+"pos": "number",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "this-det",
+"hw": "this",
+"pos": "determiner",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "this-pron",
+"hw": "this",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "those-det",
+"hw": "those",
+"pos": "determiner",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "those-pron",
+"hw": "those",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "three-number",
+"hw": "three",
+"pos": "number",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "through-prep",
+"hw": "through",
+"pos": "preposition",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "to-infinitiveto",
+"hw": "to",
+"pos": "infinitive-to",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "to-prep",
+"hw": "to",
+"pos": "preposition",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "twelve-number",
+"hw": "twelve",
+"pos": "number",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+}
+]

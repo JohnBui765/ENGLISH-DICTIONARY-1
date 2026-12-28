@@ -55,7 +55,7 @@ export async function download(pack, onProgress = () => {}) {
   if (pack.sha256 && (await sha256(text)) !== pack.sha256) throw new Error('The download was damaged. Please try again.');
   const data = JSON.parse(text);
   if (!Array.isArray(data.entries) || data.entries.length !== pack.count) throw new Error('The download is incomplete. Please try again.');
-  await db.replacePack({ id: pack.id, level: pack.level, version: pack.version, count: pack.count, at: Date.now() }, data.entries);
+  await db.replacePack({ id: pack.id, kind: pack.kind || 'learner', level: pack.level, version: pack.version, count: pack.count, at: Date.now() }, data.entries);
   onProgress(1);
   return data.entries.length;
 }

@@ -28,6 +28,12 @@ Parts made by others (their own terms apply, not the ones above)
     Commons Attribution-ShareAlike 4.0 International licence
     (https://creativecommons.org/licenses/by-sa/4.0/). Anyone may copy and change these two files
     under that licence; the reservations above do not apply to them. See data/open/LICENSE.txt.
+  - data/open/basic/*.json and data-src/basic/*.json (the "basic entries"):
+    selected from Open English WordNet 2026 by the Open English WordNet team
+    (https://github.com/globalwordnet/english-wordnet), under the Creative Commons Attribution 4.0
+    International licence (https://creativecommons.org/licenses/by/4.0/), derived from Princeton
+    WordNet 3.0 (Copyright 2006 by Princeton University; WordNet licence). Anyone may copy and change
+    these files under that licence, with the same credit; the reservations above do not apply to them.
 
 No warranty
   The Work is provided as it is, without any warranty. The owner is not liable for any damage that comes

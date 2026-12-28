@@ -1,0 +1,9132 @@
+[
+ {
+  "id": "add-v",
+  "hw": "add",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "æd",
+   "us": "æd"
+  },
+  "forms": [
+   "adds",
+   "added",
+   "adding"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "put with",
+    "gram": [
+     "T"
+    ],
+    "en": "to put something together with something else, or put it into something",
+    "pat": [
+     "add something",
+     "add something to something"
+    ],
+    "ex": [
+     "Add a little salt and stir the soup.",
+     "Can you add my name to the list?",
+     "They're adding a new room to the back of the house."
+    ],
+    "col": [
+     "add salt",
+     "add sugar",
+     "add a name",
+     "add to a list"
+    ]
+   },
+   {
+    "sp": "numbers",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to put numbers together to find out how much they make",
+    "pat": [
+     "add something and something",
+     "add something to something",
+     "add something up"
+    ],
+    "ex": [
+     "If you add six and four, you get ten.",
+     "Add the cost of the hotel to the price of the flights.",
+     "My little brother is learning to add and take away."
+    ],
+    "col": [
+     "add two numbers",
+     "add something together",
+     "add correctly"
+    ],
+    "opp": [
+     "subtract",
+     "take away"
+    ]
+   },
+   {
+    "sp": "say more",
+    "gram": [
+     "T"
+    ],
+    "en": "to say something more after you have already said something",
+    "pat": [
+     "add that…",
+     "add something",
+     "\"…,\" somebody added"
+    ],
+    "ex": [
+     "\"And please don't be late,\" she added.",
+     "The teacher added that the test would be next Friday.",
+     "Is there anything you'd like to add?"
+    ],
+    "col": [
+     "add a comment",
+     "quickly add",
+     "add that…"
+    ]
+   },
+   {
+    "sp": "make better",
+    "gram": [
+     "T"
+    ],
+    "en": "to give something an extra quality",
+    "pat": [
+     "add something to something"
+    ],
+    "ex": [
+     "The flowers add colour to the room.",
+     "A good title can add a lot to a presentation.",
+     "Music adds something special to a long journey."
+    ],
+    "col": [
+     "add colour",
+     "add interest",
+     "add value"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "add up",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to put numbers together to get a total; (of facts) to seem true or make sense",
+    "pat": [
+     "add something up",
+     "something adds up"
+    ],
+    "ex": [
+     "Let's add up how much we spent this week.",
+     "His story just doesn't add up."
+    ]
+   },
+   {
+    "pv": "add up to something",
+    "gram": [
+     "T"
+    ],
+    "en": "to make a total of something",
+    "pat": [
+     "add up to something"
+    ],
+    "ex": [
+     "The small costs add up to a lot of money each month."
+    ]
+   }
+  ],
+  "idioms": [],
+  "family": [
+   {
+    "w": "addition",
+    "pos": "noun"
+   },
+   {
+    "w": "additional",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "Add sugar in the tea.",
+   "good": "Add sugar to the tea.",
+   "why": "you add something to something"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "agree-v",
+  "hw": "agree",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "əˈɡriː",
+   "us": "əˈɡriː"
+  },
+  "forms": [
+   "agrees",
+   "agreed",
+   "agreeing"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "same opinion",
+    "gram": [
+     "I"
+    ],
+    "en": "to have the same opinion as somebody",
+    "pat": [
+     "agree with somebody/something",
+     "agree about/on something",
+     "agree that…"
+    ],
+    "ex": [
+     "I agree with you about the film. It was too long.",
+     "Most scientists agree that the climate is changing.",
+     "We don't always agree, but we're good friends."
+    ],
+    "col": [
+     "completely agree",
+     "strongly agree",
+     "agree with somebody"
+    ],
+    "opp": [
+     "disagree"
+    ]
+   },
+   {
+    "sp": "say yes",
+    "gram": [
+     "I"
+    ],
+    "en": "to say that you will do something or that you will allow it",
+    "pat": [
+     "agree to something",
+     "agree to do something"
+    ],
+    "ex": [
+     "My parents agreed to let me travel alone.",
+     "The company finally agreed to our plan.",
+     "She agreed to help me with my homework."
+    ],
+    "col": [
+     "agree to a plan",
+     "agree to help"
+    ],
+    "syn": [
+     "accept",
+     "say yes"
+    ],
+    "opp": [
+     "refuse"
+    ]
+   },
+   {
+    "sp": "decide together",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to decide something together with other people",
+    "pat": [
+     "agree on something",
+     "agree something",
+     "agree to do something"
+    ],
+    "ex": [
+     "We agreed on a time to meet.",
+     "The two countries agreed a new trade deal.",
+     "Let's agree to meet outside the station at six."
+    ],
+    "col": [
+     "agree a price",
+     "agree on a date",
+     "agree a plan"
+    ]
+   },
+   {
+    "sp": "food",
+    "gram": [
+     "I"
+    ],
+    "en": "if a type of food does not agree with you, it makes you feel ill",
+    "pat": [
+     "something doesn't agree with somebody"
+    ],
+    "ex": [
+     "Spicy food doesn't agree with my stomach.",
+     "Milk has never agreed with me."
+    ],
+    "col": [
+     "not agree with somebody"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "agreement",
+    "pos": "noun"
+   },
+   {
+    "w": "agreeable",
+    "pos": "adjective"
+   },
+   {
+    "w": "disagree",
+    "pos": "verb"
+   },
+   {
+    "w": "disagreement",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I am agree with you.",
+   "good": "I agree with you.",
+   "why": "agree is a verb, so it does not need be"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "answer-v",
+  "hw": "answer",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈɑːnsə",
+   "us": "ˈænsər"
+  },
+  "forms": [
+   "answers",
+   "answered",
+   "answering"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "question",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to say or write something back when somebody asks you a question",
+    "pat": [
+     "answer something",
+     "answer somebody",
+     "answer that…"
+    ],
+    "ex": [
+     "Please answer all the questions on the paper.",
+     "I asked him twice, but he didn't answer.",
+     "She answered that she was too busy to come."
+    ],
+    "col": [
+     "answer a question",
+     "answer correctly",
+     "answer honestly"
+    ],
+    "syn": [
+     "reply",
+     "respond"
+    ]
+   },
+   {
+    "sp": "phone/door",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to pick up the phone when it rings, or open the door when somebody knocks",
+    "pat": [
+     "answer the phone",
+     "answer the door"
+    ],
+    "ex": [
+     "Can you answer the phone? My hands are wet.",
+     "Nobody answered when I knocked on the door.",
+     "I called three times, but you didn't answer."
+    ],
+    "col": [
+     "answer the phone",
+     "answer the door"
+    ]
+   },
+   {
+    "sp": "letter/email",
+    "gram": [
+     "T"
+    ],
+    "en": "to write back to a letter or email",
+    "pat": [
+     "answer something"
+    ],
+    "ex": [
+     "I try to answer all my emails before lunch.",
+     "She still hasn't answered my letter."
+    ],
+    "col": [
+     "answer an email",
+     "answer a letter"
+    ],
+    "syn": [
+     "reply to"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "answer back",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to speak rudely to somebody, often an adult or a teacher, when they tell you something",
+    "pat": [
+     "answer back",
+     "answer somebody back"
+    ],
+    "ex": [
+     "Don't answer back when your grandmother is talking to you."
+    ]
+   }
+  ],
+  "idioms": [],
+  "family": [
+   {
+    "w": "answer",
+    "pos": "noun"
+   },
+   {
+    "w": "answerable",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "Please answer to my question.",
+   "good": "Please answer my question.",
+   "why": "answer takes a direct object, with no to"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "arrive-v",
+  "hw": "arrive",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "əˈraɪv",
+   "us": "əˈraɪv"
+  },
+  "forms": [
+   "arrives",
+   "arrived",
+   "arriving"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "place",
+    "gram": [
+     "I"
+    ],
+    "en": "to get to a place, especially at the end of a journey",
+    "pat": [
+     "arrive at/in somewhere",
+     "arrive home/here/there",
+     "arrive from somewhere"
+    ],
+    "ex": [
+     "What time does the train arrive in Da Nang?",
+     "We arrived at the hotel late at night.",
+     "Call me when you arrive home."
+    ],
+    "col": [
+     "arrive early",
+     "arrive late",
+     "arrive on time",
+     "arrive safely"
+    ],
+    "syn": [
+     "get to",
+     "reach"
+    ],
+    "opp": [
+     "leave"
+    ]
+   },
+   {
+    "sp": "thing",
+    "gram": [
+     "I"
+    ],
+    "en": "to be brought or sent to somebody",
+    "pat": [
+     "something arrives"
+    ],
+    "ex": [
+     "Your parcel should arrive on Monday.",
+     "The letter arrived two weeks late."
+    ],
+    "col": [
+     "a letter arrives",
+     "a parcel arrives"
+    ]
+   },
+   {
+    "sp": "event/time",
+    "gram": [
+     "I"
+    ],
+    "en": "if a time or an event arrives, it happens or comes",
+    "pat": [
+     "something arrives"
+    ],
+    "ex": [
+     "When Tet arrived, the whole city was full of flowers.",
+     "At last the day of the exam arrived."
+    ],
+    "col": [
+     "the day arrives",
+     "the moment arrives"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "arrive at something",
+    "gram": [
+     "T"
+    ],
+    "en": "to come to a decision or an answer after thinking",
+    "pat": [
+     "arrive at a decision/an answer"
+    ],
+    "ex": [
+     "After a long meeting, we arrived at a decision."
+    ]
+   }
+  ],
+  "idioms": [],
+  "family": [
+   {
+    "w": "arrival",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "arrive at or arrive in?",
+    "text": "Use arrive in with a country or a city, and arrive at with a building or a smaller place. Use arrive with no preposition before home, here and there.",
+    "right": [
+     "We arrived in Hanoi.",
+     "We arrived at the airport.",
+     "I arrived home at nine."
+    ],
+    "wrong": [
+     "We arrived to Hanoi.",
+     "I arrived to home."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "We arrived to London at night.",
+   "good": "We arrived in London at night.",
+   "why": "use arrive in or arrive at, never arrive to"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "ask-v",
+  "hw": "ask",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɑːsk",
+   "us": "æsk"
+  },
+  "forms": [
+   "asks",
+   "asked",
+   "asking"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "question",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to say or write something to somebody because you want them to tell you something",
+    "pat": [
+     "ask somebody something",
+     "ask (somebody) about something",
+     "ask wh-…",
+     "ask if/whether…"
+    ],
+    "ex": [
+     "Can I ask you a question?",
+     "She asked me where the bus station was.",
+     "He asked about my family.",
+     "Ask the teacher if you don't understand."
+    ],
+    "col": [
+     "ask a question",
+     "ask the way",
+     "ask about something"
+    ]
+   },
+   {
+    "sp": "want something",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to say that you would like somebody to give you something or do something",
+    "pat": [
+     "ask (somebody) for something",
+     "ask somebody to do something",
+     "ask to do something"
+    ],
+    "ex": [
+     "I asked my brother for some money.",
+     "The doctor asked me to wait outside.",
+     "She asked to see the manager."
+    ],
+    "col": [
+     "ask for help",
+     "ask for advice",
+     "ask a favour"
+    ]
+   },
+   {
+    "sp": "invite",
+    "gram": [
+     "T"
+    ],
+    "en": "to invite somebody to go somewhere or do something with you",
+    "pat": [
+     "ask somebody to something",
+     "ask somebody out/over/round"
+    ],
+    "ex": [
+     "They asked us to their wedding.",
+     "He asked her to dinner on Saturday."
+    ],
+    "col": [
+     "ask somebody to a party",
+     "ask somebody to dinner"
+    ],
+    "syn": [
+     "invite"
+    ]
+   },
+   {
+    "sp": "price",
+    "gram": [
+     "T"
+    ],
+    "en": "to say how much money you want for something you are selling",
+    "pat": [
+     "ask something for something"
+    ],
+    "ex": [
+     "How much is he asking for his old motorbike?",
+     "They're asking too much for that flat."
+    ],
+    "col": [
+     "ask too much",
+     "ask a fair price",
+     "ask a lot for"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "ask after somebody",
+    "gram": [
+     "T"
+    ],
+    "en": "to ask how somebody is",
+    "pat": [
+     "ask after somebody"
+    ],
+    "ex": [
+     "Your aunt was asking after you."
+    ]
+   },
+   {
+    "pv": "ask somebody out",
+    "gram": [
+     "T"
+    ],
+    "en": "to invite somebody to go out with you, often romantically",
+    "pat": [
+     "ask somebody out"
+    ],
+    "ex": [
+     "He finally asked her out for a coffee."
+    ]
+   }
+  ],
+  "idioms": [
+   {
+    "idiom": "if you ask me",
+    "label": "spoken",
+    "en": "used when you give your own opinion",
+    "ex": [
+     "If you ask me, the new road is a big mistake."
+    ]
+   },
+   {
+    "idiom": "be asking for trouble",
+    "label": "",
+    "en": "to be doing something that will very probably cause problems for you",
+    "ex": [
+     "Leaving your bike without a lock is asking for trouble."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "ask for something",
+    "text": "Use ask for when you want to get a thing. Use ask with no preposition before a question or a person.",
+    "right": [
+     "She asked for a glass of water.",
+     "She asked me a question."
+    ],
+    "wrong": [
+     "She asked a glass of water.",
+     "She asked to me a question."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I asked to him about the homework.",
+   "good": "I asked him about the homework.",
+   "why": "ask takes the person directly, with no to"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "become-v",
+  "hw": "become",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "bɪˈkʌm",
+   "us": "bɪˈkʌm, bəˈkʌm"
+  },
+  "forms": [
+   "becomes",
+   "became",
+   "becoming"
+  ],
+  "note": "past participle is become: It has become a problem.",
+  "senses": [
+   {
+    "sp": "change",
+    "gram": [
+     "I"
+    ],
+    "en": "to start to be something or to have a quality",
+    "pat": [
+     "become + adjective",
+     "become + noun"
+    ],
+    "ex": [
+     "The weather became colder in the evening.",
+     "It's becoming more and more difficult to find a cheap flat.",
+     "She became famous after her first song."
+    ],
+    "col": [
+     "become popular",
+     "become clear",
+     "become interested",
+     "become friends"
+    ],
+    "syn": [
+     "get",
+     "grow"
+    ]
+   },
+   {
+    "sp": "job/role",
+    "gram": [
+     "I"
+    ],
+    "en": "to start to have a job or position",
+    "pat": [
+     "become + noun"
+    ],
+    "ex": [
+     "My cousin wants to become a doctor.",
+     "He became the head of the school in 2020.",
+     "They became parents last year."
+    ],
+    "col": [
+     "become a teacher",
+     "become a member",
+     "become president"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "become of somebody/something",
+    "gram": [
+     "T"
+    ],
+    "en": "used in questions to ask what has happened to somebody or something",
+    "pat": [
+     "what became of somebody/something?"
+    ],
+    "ex": [
+     "Whatever became of that old friend of yours from school?"
+    ]
+   }
+  ],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "become or get?",
+    "text": "Both mean 'start to be'. Get is more common in speech before adjectives (get tired, get cold). Become is more common in writing, and you must use become before a noun.",
+    "right": [
+     "She became a nurse.",
+     "It's getting late."
+    ],
+    "wrong": [
+     "She got a nurse."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "He wants to become to a pilot.",
+   "good": "He wants to become a pilot.",
+   "why": "become is followed directly by a noun or an adjective"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "begin-v",
+  "hw": "begin",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "bɪˈɡɪn",
+   "us": "bɪˈɡɪn"
+  },
+  "forms": [
+   "begins",
+   "began",
+   "begun",
+   "beginning"
+  ],
+  "note": "begin is a little more formal than start",
+  "senses": [
+   {
+    "sp": "start doing",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to start doing something",
+    "pat": [
+     "begin something",
+     "begin to do something",
+     "begin doing something",
+     "begin with something"
+    ],
+    "ex": [
+     "Let's begin the lesson with a short song.",
+     "It began to rain as soon as we left.",
+     "I began learning English when I was six."
+    ],
+    "col": [
+     "begin work",
+     "begin a lesson",
+     "begin again"
+    ],
+    "syn": [
+     "start"
+    ],
+    "opp": [
+     "finish",
+     "stop"
+    ]
+   },
+   {
+    "sp": "start happening",
+    "gram": [
+     "I"
+    ],
+    "en": "to start to happen or exist",
+    "pat": [
+     "something begins",
+     "begin at/on/in…"
+    ],
+    "ex": [
+     "The film begins at eight o'clock.",
+     "The new school year begins in September.",
+     "When did the problem first begin?"
+    ],
+    "col": [
+     "begin on time",
+     "begin soon",
+     "begin at eight"
+    ],
+    "opp": [
+     "end"
+    ]
+   },
+   {
+    "sp": "first part",
+    "gram": [
+     "I"
+    ],
+    "en": "if something begins with or as something, that is its first part or state",
+    "pat": [
+     "begin with something",
+     "begin as something"
+    ],
+    "ex": [
+     "The word 'island' begins with an i.",
+     "The company began as a small shop in Hue."
+    ],
+    "col": [
+     "begin with a letter",
+     "begin as something"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "to begin with",
+    "label": "",
+    "en": "used to give the first and most important reason; or at first",
+    "ex": [
+     "To begin with, the hotel was too far from the beach.",
+     "To begin with, I didn't like spicy food, but now I love it."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "beginning",
+    "pos": "noun"
+   },
+   {
+    "w": "beginner",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I have began a new job.",
+   "good": "I have begun a new job.",
+   "why": "the past participle is begun"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "believe-v",
+  "hw": "believe",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "bɪˈliːv",
+   "us": "bɪˈliːv"
+  },
+  "forms": [
+   "believes",
+   "believed",
+   "believing"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "think true",
+    "gram": [
+     "T",
+     "not used in the progressive"
+    ],
+    "en": "to feel sure that something is true or that somebody is telling the truth",
+    "pat": [
+     "believe something",
+     "believe somebody",
+     "believe that…"
+    ],
+    "ex": [
+     "I don't believe his story.",
+     "You should believe her. She never lies.",
+     "Many people believe that the old house is haunted."
+    ],
+    "col": [
+     "really believe",
+     "find it hard to believe",
+     "can't believe"
+    ],
+    "opp": [
+     "doubt"
+    ]
+   },
+   {
+    "sp": "opinion",
+    "gram": [
+     "T",
+     "not used in the progressive"
+    ],
+    "en": "to think that something is true, but not be completely sure",
+    "pat": [
+     "believe (that)…",
+     "be believed to be/have…"
+    ],
+    "ex": [
+     "I believe the shop opens at nine, but check first.",
+     "The painting is believed to be over 300 years old."
+    ],
+    "col": [
+     "I believe so",
+     "widely believed"
+    ],
+    "syn": [
+     "think"
+    ]
+   },
+   {
+    "sp": "religion",
+    "gram": [
+     "I"
+    ],
+    "en": "to have a religion and feel sure that it is true",
+    "pat": [
+     "believe (in God)"
+    ],
+    "ex": [
+     "My grandparents believe strongly in God.",
+     "She doesn't believe, but she respects people who do."
+    ],
+    "col": [
+     "believe in God"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "believe in something/somebody",
+    "gram": [
+     "T"
+    ],
+    "en": "to feel sure that something exists or is good, or that somebody will do well",
+    "pat": [
+     "believe in something",
+     "believe in somebody",
+     "believe in doing something"
+    ],
+    "ex": [
+     "Do you believe in ghosts?",
+     "My coach always believed in me.",
+     "We believe in giving every child a chance."
+    ]
+   }
+  ],
+  "idioms": [
+   {
+    "idiom": "believe it or not",
+    "label": "",
+    "en": "used to say that something is true although it is surprising",
+    "ex": [
+     "Believe it or not, he has never seen the sea."
+    ]
+   },
+   {
+    "idiom": "I can't believe…",
+    "label": "spoken",
+    "en": "used to show that you are very surprised or angry",
+    "ex": [
+     "I can't believe you forgot my birthday again!"
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "belief",
+    "pos": "noun"
+   },
+   {
+    "w": "believable",
+    "pos": "adjective"
+   },
+   {
+    "w": "unbelievable",
+    "pos": "adjective"
+   },
+   {
+    "w": "believer",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I am believing you.",
+   "good": "I believe you.",
+   "why": "believe is not usually used in the progressive"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "blow-v",
+  "hw": "blow",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "bləʊ",
+   "us": "bloʊ"
+  },
+  "forms": [
+   "blows",
+   "blew",
+   "blown",
+   "blowing"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "wind",
+    "gram": [
+     "I, T"
+    ],
+    "en": "if the wind blows, the air moves, and it can move things too",
+    "pat": [
+     "the wind blows",
+     "blow something + adverb/preposition"
+    ],
+    "ex": [
+     "A cold wind was blowing from the north.",
+     "The storm blew the roof off our neighbour's house.",
+     "My hat blew away on the beach."
+    ],
+    "col": [
+     "the wind blows",
+     "blow hard",
+     "blow away"
+    ]
+   },
+   {
+    "sp": "from mouth",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to push air out of your mouth",
+    "pat": [
+     "blow on something",
+     "blow something"
+    ],
+    "ex": [
+     "She blew on her hot tea to cool it.",
+     "Blow gently on the fire to help it burn.",
+     "He blew the dust off the old book."
+    ],
+    "col": [
+     "blow on",
+     "blow gently",
+     "blow a kiss"
+    ]
+   },
+   {
+    "sp": "make sound",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to make a sound by pushing air into or through something",
+    "pat": [
+     "blow something",
+     "something blows"
+    ],
+    "ex": [
+     "The referee blew his whistle and the game started.",
+     "Taxi drivers kept blowing their horns in the traffic."
+    ],
+    "col": [
+     "blow a whistle",
+     "blow a horn"
+    ]
+   },
+   {
+    "sp": "nose",
+    "gram": [
+     "T"
+    ],
+    "en": "to clear your nose by pushing air out through it, usually into a piece of soft paper",
+    "pat": [
+     "blow your nose"
+    ],
+    "ex": [
+     "I've got a cold and I keep blowing my nose.",
+     "Here, use this tissue to blow your nose."
+    ],
+    "col": [
+     "blow your nose"
+    ]
+   },
+   {
+    "sp": "money",
+    "gram": [
+     "T",
+     "informal"
+    ],
+    "en": "to spend a lot of money quickly, often on something not needed",
+    "pat": [
+     "blow something on something"
+    ],
+    "ex": [
+     "He blew all his birthday money on video games.",
+     "We blew our whole holiday budget in three days."
+    ],
+    "col": [
+     "blow money",
+     "blow everything"
+    ],
+    "syn": [
+     "waste"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "blow up",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to explode, or to make something explode; to fill something with air",
+    "pat": [
+     "blow something up",
+     "something blows up"
+    ],
+    "ex": [
+     "The old car blew up after the accident.",
+     "Can you help me blow up these balloons?"
+    ]
+   },
+   {
+    "pv": "blow out",
+    "gram": [
+     "T"
+    ],
+    "en": "to stop a flame by blowing on it",
+    "pat": [
+     "blow something out"
+    ],
+    "ex": [
+     "Don't forget to blow out the candle before you go to bed."
+    ]
+   }
+  ],
+  "idioms": [],
+  "family": [
+   {
+    "w": "blow",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "The wind blowed all night.",
+   "good": "The wind blew all night.",
+   "why": "the past tense is blew, and the past participle is blown"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "borrow-v",
+  "hw": "borrow",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈbɒrəʊ",
+   "us": "ˈbɑːroʊ, ˈbɔːroʊ"
+  },
+  "forms": [
+   "borrows",
+   "borrowed",
+   "borrowing"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "use for a time",
+    "gram": [
+     "T"
+    ],
+    "en": "to take and use something that belongs to somebody else, and give it back later",
+    "pat": [
+     "borrow something",
+     "borrow something from somebody/something"
+    ],
+    "ex": [
+     "Can I borrow your pen for a minute?",
+     "I borrowed three books from the library.",
+     "She borrowed her sister's dress for the party."
+    ],
+    "col": [
+     "borrow a book",
+     "borrow a car",
+     "borrow from a friend"
+    ],
+    "opp": [
+     "lend"
+    ]
+   },
+   {
+    "sp": "money",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to take money from a bank or a person and pay it back later",
+    "pat": [
+     "borrow (something) from somebody/something"
+    ],
+    "ex": [
+     "We had to borrow money from the bank to buy the house.",
+     "He never borrows from his friends."
+    ],
+    "col": [
+     "borrow money",
+     "borrow from a bank"
+    ],
+    "opp": [
+     "lend"
+    ]
+   },
+   {
+    "sp": "words/ideas",
+    "gram": [
+     "T"
+    ],
+    "en": "to take a word or an idea from another language or person and use it",
+    "pat": [
+     "borrow something from something"
+    ],
+    "ex": [
+     "English has borrowed many words from French.",
+     "The designer borrowed ideas from traditional Vietnamese houses."
+    ],
+    "col": [
+     "borrow a word",
+     "borrow an idea"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "borrower",
+    "pos": "noun"
+   },
+   {
+    "w": "borrowing",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "borrow or lend?",
+    "text": "You borrow something from somebody: you take it. You lend something to somebody: you give it. So you say Can I borrow your bike? or Can you lend me your bike?"
+   }
+  ],
+  "mistake": {
+   "bad": "Can you borrow me your pen?",
+   "good": "Can you lend me your pen?",
+   "why": "you borrow from somebody, but you lend to somebody"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "break-v",
+  "hw": "break",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "breɪk",
+   "us": "breɪk"
+  },
+  "forms": [
+   "breaks",
+   "broke",
+   "broken",
+   "breaking"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "into pieces",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to make something go into two or more pieces, often because you drop or hit it; or to go into pieces like this",
+    "pat": [
+     "break something",
+     "something breaks"
+    ],
+    "ex": [
+     "Be careful not to break those glasses.",
+     "The plate fell on the floor and broke.",
+     "He broke the chocolate into four pieces."
+    ],
+    "col": [
+     "break a window",
+     "break a glass",
+     "break into pieces"
+    ]
+   },
+   {
+    "sp": "body",
+    "gram": [
+     "T"
+    ],
+    "en": "to hurt a bone in your body so badly that it is no longer in one piece",
+    "pat": [
+     "break your arm/leg"
+    ],
+    "ex": [
+     "She broke her leg skiing last winter.",
+     "I fell off my bike and broke my wrist."
+    ],
+    "col": [
+     "break your arm",
+     "break your leg",
+     "break a bone"
+    ]
+   },
+   {
+    "sp": "stop working",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to do something to a machine so that it stops working; or to stop working in this way",
+    "pat": [
+     "break something",
+     "something breaks"
+    ],
+    "ex": [
+     "Who broke the printer?",
+     "My phone broke, so I couldn't call you."
+    ],
+    "col": [
+     "break a phone",
+     "break a machine"
+    ],
+    "syn": [
+     "damage"
+    ],
+    "opp": [
+     "fix",
+     "mend"
+    ]
+   },
+   {
+    "sp": "rule/law",
+    "gram": [
+     "T"
+    ],
+    "en": "to do something that a rule or law says you must not do",
+    "pat": [
+     "break something"
+    ],
+    "ex": [
+     "If you break the speed limit, you'll have to pay.",
+     "He was sent home for breaking the school rules."
+    ],
+    "col": [
+     "break the law",
+     "break the rules"
+    ],
+    "opp": [
+     "obey"
+    ]
+   },
+   {
+    "sp": "promise",
+    "gram": [
+     "T"
+    ],
+    "en": "to not do what you promised or agreed to do",
+    "pat": [
+     "break something"
+    ],
+    "ex": [
+     "You promised to help me, and you broke your promise.",
+     "The company broke its agreement with the workers."
+    ],
+    "col": [
+     "break a promise",
+     "break your word",
+     "break an agreement"
+    ],
+    "opp": [
+     "keep"
+    ]
+   },
+   {
+    "sp": "rest",
+    "gram": [
+     "I"
+    ],
+    "en": "to stop doing something for a short time to relax or eat",
+    "pat": [
+     "break for something"
+    ],
+    "ex": [
+     "Let's break for lunch and start again at two.",
+     "The workers broke for ten minutes to drink some water."
+    ],
+    "col": [
+     "break for lunch",
+     "break for coffee"
+    ]
+   },
+   {
+    "sp": "record",
+    "gram": [
+     "T"
+    ],
+    "en": "to do better than the best result before",
+    "pat": [
+     "break a record"
+    ],
+    "ex": [
+     "She broke the national record for the 100 metres.",
+     "Temperatures broke records across the country this summer."
+    ],
+    "col": [
+     "break a record",
+     "break the world record"
+    ]
+   },
+   {
+    "sp": "news",
+    "gram": [
+     "T"
+    ],
+    "en": "to tell somebody bad or surprising news",
+    "pat": [
+     "break something to somebody",
+     "break the news"
+    ],
+    "ex": [
+     "Who's going to break the news to Grandma?",
+     "The doctor broke the news gently."
+    ],
+    "col": [
+     "break the news",
+     "break it to somebody"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "break down",
+    "gram": [
+     "I"
+    ],
+    "en": "(of a machine or car) to stop working; (of a person) to start crying",
+    "pat": [
+     "something breaks down",
+     "somebody breaks down"
+    ],
+    "ex": [
+     "Our bus broke down on the way to Hue.",
+     "She broke down when she heard the news."
+    ]
+   },
+   {
+    "pv": "break into something",
+    "gram": [
+     "T"
+    ],
+    "en": "to go into a building or a car by force to steal something",
+    "pat": [
+     "break into something"
+    ],
+    "ex": [
+     "Someone broke into our car last night."
+    ]
+   },
+   {
+    "pv": "break up",
+    "gram": [
+     "I"
+    ],
+    "en": "to end a romantic relationship; (BrE) to finish school for the holidays",
+    "pat": [
+     "break up (with somebody)"
+    ],
+    "ex": [
+     "She broke up with her boyfriend last month.",
+     "We break up for the summer on Friday."
+    ]
+   },
+   {
+    "pv": "break out",
+    "gram": [
+     "I"
+    ],
+    "en": "(of a fire, a war or an illness) to start suddenly",
+    "pat": [
+     "something breaks out"
+    ],
+    "ex": [
+     "A fire broke out in the kitchen during the night."
+    ]
+   }
+  ],
+  "idioms": [
+   {
+    "idiom": "break the ice",
+    "label": "",
+    "en": "to say or do something that makes people who have just met feel more relaxed",
+    "ex": [
+     "The teacher played a game to break the ice on the first day."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "break",
+    "pos": "noun"
+   },
+   {
+    "w": "broken",
+    "pos": "adjective"
+   },
+   {
+    "w": "breakable",
+    "pos": "adjective"
+   },
+   {
+    "w": "unbreakable",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "My phone is break.",
+   "good": "My phone is broken.",
+   "why": "use the past participle broken after be"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "breathe-v",
+  "hw": "breathe",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "briːð",
+   "us": "briːð"
+  },
+  "forms": [
+   "breathes",
+   "breathed",
+   "breathing"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "air",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to take air into your body and let it out again",
+    "pat": [
+     "breathe in/out",
+     "breathe something (in)",
+     "breathe deeply"
+    ],
+    "ex": [
+     "Breathe in through your nose and out through your mouth.",
+     "It's hard to breathe in this smoky air.",
+     "The baby was breathing quietly in her sleep."
+    ],
+    "col": [
+     "breathe deeply",
+     "breathe in",
+     "breathe out",
+     "breathe fresh air"
+    ]
+   },
+   {
+    "sp": "let air in",
+    "gram": [
+     "I"
+    ],
+    "en": "if clothes or materials breathe, air can pass through them",
+    "pat": [
+     "something breathes"
+    ],
+    "ex": [
+     "Cotton shirts breathe well in hot weather.",
+     "These shoes let your feet breathe."
+    ],
+    "col": [
+     "breathe well"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "breathe a sigh of relief",
+    "label": "",
+    "en": "to feel happy because something bad did not happen or is finished",
+    "ex": [
+     "We all breathed a sigh of relief when the exam results came out."
+    ]
+   },
+   {
+    "idiom": "not breathe a word",
+    "label": "",
+    "en": "to keep something secret",
+    "ex": [
+     "Don't breathe a word about the party to Mum."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "breath",
+    "pos": "noun"
+   },
+   {
+    "w": "breathing",
+    "pos": "noun"
+   },
+   {
+    "w": "breathless",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "breath or breathe?",
+    "text": "Breath /breθ/ is the noun: Take a deep breath. Breathe /briːð/ is the verb: Breathe slowly. The verb has an e at the end and a long vowel."
+   }
+  ],
+  "mistake": {
+   "bad": "Take a deep breathe.",
+   "good": "Take a deep breath.",
+   "why": "breath is the noun and breathe is the verb"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "bring-v",
+  "hw": "bring",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "brɪŋ",
+   "us": "brɪŋ"
+  },
+  "forms": [
+   "brings",
+   "brought",
+   "bringing"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "come with",
+    "gram": [
+     "T"
+    ],
+    "en": "to take somebody or something with you to the place where you are going, or where the speaker is",
+    "pat": [
+     "bring something/somebody",
+     "bring somebody something",
+     "bring something for/to somebody"
+    ],
+    "ex": [
+     "Can you bring some drinks to the party?",
+     "Bring your sister with you next time.",
+     "She brought me a cup of tea."
+    ],
+    "col": [
+     "bring a friend",
+     "bring food",
+     "bring your own",
+     "bring something with you"
+    ]
+   },
+   {
+    "sp": "cause",
+    "gram": [
+     "T"
+    ],
+    "en": "to make something happen or make somebody feel something",
+    "pat": [
+     "bring something",
+     "bring somebody something",
+     "bring something to somebody"
+    ],
+    "ex": [
+     "The rain brought cooler weather to the city.",
+     "Her music brings joy to millions of people.",
+     "I hope the new year brings you good luck."
+    ],
+    "col": [
+     "bring change",
+     "bring happiness",
+     "bring peace"
+    ],
+    "syn": [
+     "cause"
+    ]
+   },
+   {
+    "sp": "state",
+    "gram": [
+     "T"
+    ],
+    "en": "to move somebody or something to a new place or situation",
+    "pat": [
+     "bring something to an end",
+     "bring something into something"
+    ],
+    "ex": [
+     "The war was finally brought to an end.",
+     "We need to bring the old computers up to date."
+    ],
+    "col": [
+     "bring to an end",
+     "bring to life"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "bring up",
+    "gram": [
+     "T"
+    ],
+    "en": "to look after a child until it is an adult; to start to talk about something",
+    "pat": [
+     "bring somebody up",
+     "bring something up"
+    ],
+    "ex": [
+     "She was brought up by her grandparents in Can Tho.",
+     "Don't bring up money at dinner."
+    ]
+   },
+   {
+    "pv": "bring back",
+    "gram": [
+     "T"
+    ],
+    "en": "to return something; to make you remember something",
+    "pat": [
+     "bring something back"
+    ],
+    "ex": [
+     "Please bring my book back tomorrow.",
+     "This song brings back happy memories."
+    ]
+   },
+   {
+    "pv": "bring in",
+    "gram": [
+     "T"
+    ],
+    "en": "to start using a new law or system",
+    "pat": [
+     "bring something in"
+    ],
+    "ex": [
+     "The city brought in new rules for motorbikes."
+    ]
+   }
+  ],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "bring or take?",
+    "text": "Use bring for movement towards the speaker or the place you are talking about: Bring it here. Use take for movement away: Take it to your room."
+   }
+  ],
+  "mistake": {
+   "bad": "I brang my lunch to school.",
+   "good": "I brought my lunch to school.",
+   "why": "the past tense of bring is brought"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "brush-v",
+  "hw": "brush",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "brʌʃ",
+   "us": "brʌʃ"
+  },
+  "forms": [
+   "brushes",
+   "brushed",
+   "brushing"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "clean/tidy",
+    "gram": [
+     "T"
+    ],
+    "en": "to clean something or make it tidy with a tool that has a lot of short hairs on it",
+    "pat": [
+     "brush something",
+     "brush your teeth/hair"
+    ],
+    "ex": [
+     "Brush your teeth before you go to bed.",
+     "She brushed her long hair in front of the mirror.",
+     "Please brush the dog outside, not on the sofa."
+    ],
+    "col": [
+     "brush your teeth",
+     "brush your hair"
+    ]
+   },
+   {
+    "sp": "remove",
+    "gram": [
+     "T"
+    ],
+    "en": "to move something away with your hand or with a tool like this",
+    "pat": [
+     "brush something off/from something",
+     "brush something away"
+    ],
+    "ex": [
+     "He brushed the sand off his feet.",
+     "She brushed the hair out of her eyes."
+    ],
+    "col": [
+     "brush something off",
+     "brush something away"
+    ]
+   },
+   {
+    "sp": "touch",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to touch somebody or something lightly as you pass",
+    "pat": [
+     "brush against/past somebody/something",
+     "brush something"
+    ],
+    "ex": [
+     "Her arm brushed against mine in the crowd.",
+     "The branches brushed the top of the bus."
+    ],
+    "col": [
+     "brush against",
+     "brush past"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "brush up (on) something",
+    "gram": [
+     "T"
+    ],
+    "en": "to practise something so that you get better at it again",
+    "pat": [
+     "brush up (on) something"
+    ],
+    "ex": [
+     "I need to brush up on my French before the trip."
+    ]
+   }
+  ],
+  "idioms": [],
+  "family": [
+   {
+    "w": "brush",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I wash my teeth twice a day.",
+   "good": "I brush my teeth twice a day.",
+   "why": "in English you brush your teeth, not wash them"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "build-v",
+  "hw": "build",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "bɪld",
+   "us": "bɪld"
+  },
+  "forms": [
+   "builds",
+   "built",
+   "building"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "make",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to make a house, road, bridge, etc. by putting parts together",
+    "pat": [
+     "build something",
+     "build something for somebody",
+     "build somebody something"
+    ],
+    "ex": [
+     "They're building a new bridge across the river.",
+     "The temple was built in the 11th century.",
+     "My dad built us a small wooden table."
+    ],
+    "col": [
+     "build a house",
+     "build a road",
+     "build a school"
+    ],
+    "syn": [
+     "make",
+     "put up"
+    ]
+   },
+   {
+    "sp": "develop",
+    "gram": [
+     "T"
+    ],
+    "en": "to make something become bigger or stronger over time",
+    "pat": [
+     "build something"
+    ],
+    "ex": [
+     "It takes years to build a successful business.",
+     "Playing in a team helps children build confidence.",
+     "We want to build a better future for our children."
+    ],
+    "col": [
+     "build trust",
+     "build confidence",
+     "build a business",
+     "build a relationship"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "build up",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to increase or make something increase slowly",
+    "pat": [
+     "build something up",
+     "something builds up"
+    ],
+    "ex": [
+     "Traffic builds up quickly after five o'clock.",
+     "Swimming helps to build up your strength."
+    ]
+   }
+  ],
+  "idioms": [],
+  "family": [
+   {
+    "w": "building",
+    "pos": "noun"
+   },
+   {
+    "w": "builder",
+    "pos": "noun"
+   },
+   {
+    "w": "build",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "This house was builded in 1990.",
+   "good": "This house was built in 1990.",
+   "why": "the past tense and past participle are built"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "buy-v",
+  "hw": "buy",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "baɪ",
+   "us": "baɪ"
+  },
+  "forms": [
+   "buys",
+   "bought",
+   "buying"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "pay for",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to get something by giving money for it",
+    "pat": [
+     "buy something",
+     "buy something for somebody",
+     "buy somebody something",
+     "buy something from somebody"
+    ],
+    "ex": [
+     "I bought a new phone last week.",
+     "We buy fruit from the market near our house.",
+     "He bought his mother some flowers.",
+     "Did you buy anything for the trip?"
+    ],
+    "col": [
+     "buy food",
+     "buy a ticket",
+     "buy online",
+     "buy a house"
+    ],
+    "opp": [
+     "sell"
+    ]
+   },
+   {
+    "sp": "be enough for",
+    "gram": [
+     "T"
+    ],
+    "en": "if some money buys something, you can get that thing with it",
+    "pat": [
+     "something buys something"
+    ],
+    "ex": [
+     "Ten dollars won't buy much in this city.",
+     "Money can't buy you happiness."
+    ],
+    "col": [
+     "money can buy"
+    ]
+   },
+   {
+    "sp": "believe",
+    "gram": [
+     "T",
+     "informal"
+    ],
+    "en": "to believe something that somebody tells you",
+    "pat": [
+     "buy something"
+    ],
+    "ex": [
+     "He said the bus was late, but I don't buy it.",
+     "She told her boss a long story, and he bought it."
+    ],
+    "col": [
+     "not buy it"
+    ],
+    "syn": [
+     "believe"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "buy something up",
+    "gram": [
+     "T"
+    ],
+    "en": "to buy all or a lot of something",
+    "pat": [
+     "buy something up"
+    ],
+    "ex": [
+     "Big companies are buying up land near the airport."
+    ]
+   }
+  ],
+  "idioms": [
+   {
+    "idiom": "buy time",
+    "label": "",
+    "en": "to do something to get more time before something happens",
+    "ex": [
+     "He asked a lot of questions to buy time."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "buyer",
+    "pos": "noun"
+   },
+   {
+    "w": "buy",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I buyed a new bag.",
+   "good": "I bought a new bag.",
+   "why": "the past tense of buy is bought"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "carry-v",
+  "hw": "carry",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈkæri",
+   "us": "ˈkæri, ˈkeri"
+  },
+  "forms": [
+   "carries",
+   "carried",
+   "carrying"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "hold and move",
+    "gram": [
+     "T"
+    ],
+    "en": "to hold somebody or something and take them from one place to another",
+    "pat": [
+     "carry something/somebody",
+     "carry something to/into somewhere"
+    ],
+    "ex": [
+     "Can you help me carry these bags to the car?",
+     "She was carrying her baby on her back.",
+     "He carried the boxes up the stairs."
+    ],
+    "col": [
+     "carry a bag",
+     "carry a box",
+     "carry somebody in your arms"
+    ]
+   },
+   {
+    "sp": "have with you",
+    "gram": [
+     "T"
+    ],
+    "en": "to have something with you in your pocket or bag",
+    "pat": [
+     "carry something"
+    ],
+    "ex": [
+     "I always carry an umbrella in the rainy season.",
+     "Do you carry your passport with you?"
+    ],
+    "col": [
+     "carry money",
+     "carry an ID card",
+     "carry a phone"
+    ]
+   },
+   {
+    "sp": "transport",
+    "gram": [
+     "T"
+    ],
+    "en": "to take people or things from one place to another",
+    "pat": [
+     "carry somebody/something"
+    ],
+    "ex": [
+     "The plane was carrying 200 passengers.",
+     "Pipes carry water to the village."
+    ],
+    "col": [
+     "carry passengers",
+     "carry goods"
+    ],
+    "syn": [
+     "transport"
+    ]
+   },
+   {
+    "sp": "illness",
+    "gram": [
+     "T"
+    ],
+    "en": "to have something in your body that can make other people or animals ill",
+    "pat": [
+     "carry something"
+    ],
+    "ex": [
+     "Mosquitoes can carry dangerous diseases.",
+     "Some animals carry illnesses without being sick themselves."
+    ],
+    "col": [
+     "carry a disease",
+     "carry a virus"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "carry on",
+    "gram": [
+     "I"
+    ],
+    "en": "to continue doing something",
+    "pat": [
+     "carry on (doing something)",
+     "carry on with something"
+    ],
+    "ex": [
+     "Carry on reading until the bell rings.",
+     "Sorry I stopped you. Please carry on."
+    ]
+   },
+   {
+    "pv": "carry out",
+    "gram": [
+     "T"
+    ],
+    "en": "to do a job, a plan or a test",
+    "pat": [
+     "carry something out"
+    ],
+    "ex": [
+     "The students carried out a survey about plastic waste."
+    ]
+   }
+  ],
+  "idioms": [
+   {
+    "idiom": "get carried away",
+    "label": "",
+    "en": "to become so excited that you do too much",
+    "ex": [
+     "I got carried away at the market and spent all my money."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "carrier",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I carryed the bags home.",
+   "good": "I carried the bags home.",
+   "why": "after a consonant, y becomes ied in the past tense"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "catch-v",
+  "hw": "catch",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "kætʃ",
+   "us": "kætʃ"
+  },
+  "forms": [
+   "catches",
+   "caught",
+   "catching"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "hold",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to take and hold something that is moving through the air",
+    "pat": [
+     "catch something"
+    ],
+    "ex": [
+     "Catch the ball with both hands!",
+     "I threw her the keys and she caught them.",
+     "The dog jumped up and caught the stick."
+    ],
+    "col": [
+     "catch a ball",
+     "catch something in your hands"
+    ],
+    "opp": [
+     "drop"
+    ]
+   },
+   {
+    "sp": "take/stop",
+    "gram": [
+     "T"
+    ],
+    "en": "to find and stop a person or animal that is running away",
+    "pat": [
+     "catch somebody/something"
+    ],
+    "ex": [
+     "The police finally caught the thief.",
+     "We caught three fish in the river."
+    ],
+    "col": [
+     "catch a thief",
+     "catch fish",
+     "catch a mouse"
+    ]
+   },
+   {
+    "sp": "bus/train",
+    "gram": [
+     "T"
+    ],
+    "en": "to get on a bus, train or plane",
+    "pat": [
+     "catch something"
+    ],
+    "ex": [
+     "I catch the bus to work every morning.",
+     "We need to leave now to catch the last train."
+    ],
+    "col": [
+     "catch a bus",
+     "catch a train",
+     "catch a flight"
+    ],
+    "syn": [
+     "take",
+     "get"
+    ],
+    "opp": [
+     "miss"
+    ]
+   },
+   {
+    "sp": "illness",
+    "gram": [
+     "T"
+    ],
+    "en": "to become ill with something, such as a cold, that you get from somebody or something",
+    "pat": [
+     "catch something",
+     "catch something from somebody"
+    ],
+    "ex": [
+     "I caught a cold from my little brother.",
+     "Wash your hands so you don't catch anything."
+    ],
+    "col": [
+     "catch a cold",
+     "catch flu",
+     "catch a virus"
+    ]
+   },
+   {
+    "sp": "see doing",
+    "gram": [
+     "T"
+    ],
+    "en": "to see somebody doing something wrong",
+    "pat": [
+     "catch somebody doing something",
+     "catch somebody"
+    ],
+    "ex": [
+     "The teacher caught him using his phone in the exam.",
+     "She caught me eating the last cake."
+    ],
+    "col": [
+     "catch somebody doing something",
+     "catch somebody red-handed"
+    ]
+   },
+   {
+    "sp": "hear",
+    "gram": [
+     "T"
+    ],
+    "en": "to hear or understand something",
+    "pat": [
+     "catch something"
+    ],
+    "ex": [
+     "Sorry, I didn't catch your name.",
+     "I couldn't catch what she said because of the noise."
+    ],
+    "col": [
+     "catch a name",
+     "not catch something"
+    ]
+   },
+   {
+    "sp": "get stuck",
+    "gram": [
+     "I, T"
+    ],
+    "en": "if something catches on something, it is held by it and can't move; or to hold something in this way by accident",
+    "pat": [
+     "catch something on/in something",
+     "something catches on something"
+    ],
+    "ex": [
+     "My shirt caught on a nail and tore.",
+     "She caught her finger in the door."
+    ],
+    "col": [
+     "catch your finger",
+     "catch on a nail"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "catch up",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to reach somebody who is in front of you; to do work that you did not do before",
+    "pat": [
+     "catch up with somebody",
+     "catch somebody up",
+     "catch up on something"
+    ],
+    "ex": [
+     "Walk on and I'll catch up with you.",
+     "I need to catch up on my homework this weekend."
+    ]
+   }
+  ],
+  "idioms": [
+   {
+    "idiom": "catch fire",
+    "label": "",
+    "en": "to start to burn",
+    "ex": [
+     "The old wooden house caught fire."
+    ]
+   },
+   {
+    "idiom": "catch your breath",
+    "label": "",
+    "en": "to breathe normally again after running or working hard",
+    "ex": [
+     "Wait a minute, let me catch my breath."
+    ]
+   },
+   {
+    "idiom": "catch somebody's eye",
+    "label": "",
+    "en": "to make somebody notice you or something",
+    "ex": [
+     "A red dress in the window caught my eye."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "catch",
+    "pos": "noun"
+   },
+   {
+    "w": "catchy",
+    "pos": "adjective"
+   },
+   {
+    "w": "catcher",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I catched a cold last week.",
+   "good": "I caught a cold last week.",
+   "why": "the past tense of catch is caught"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "celebrate-v",
+  "hw": "celebrate",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈselɪbreɪt",
+   "us": "ˈselɪbreɪt"
+  },
+  "forms": [
+   "celebrates",
+   "celebrated",
+   "celebrating"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "special day",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to do something fun, such as having a party, because it is a special day or something good has happened",
+    "pat": [
+     "celebrate something",
+     "celebrate with somebody"
+    ],
+    "ex": [
+     "How do you celebrate Tet in your family?",
+     "We went out for dinner to celebrate her new job.",
+     "Let's celebrate! We won the match!"
+    ],
+    "col": [
+     "celebrate a birthday",
+     "celebrate Tet",
+     "celebrate a win",
+     "celebrate together"
+    ]
+   },
+   {
+    "sp": "praise",
+    "gram": [
+     "T",
+     "formal"
+    ],
+    "en": "to say in public how good or important somebody or something is",
+    "pat": [
+     "celebrate somebody/something"
+    ],
+    "ex": [
+     "The festival celebrates the music of the region.",
+     "The book celebrates the lives of ordinary workers."
+    ],
+    "col": [
+     "celebrate the life of",
+     "celebrate a culture"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "celebration",
+    "pos": "noun"
+   },
+   {
+    "w": "celebrated",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "We celebrated for Tet with my grandparents.",
+   "good": "We celebrated Tet with my grandparents.",
+   "why": "celebrate takes the day or event as its object, with no for"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "change-v",
+  "hw": "change",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "tʃeɪndʒ",
+   "us": "tʃeɪndʒ"
+  },
+  "forms": [
+   "changes",
+   "changed",
+   "changing"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "become different",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to become different, or to make somebody or something different",
+    "pat": [
+     "something changes",
+     "change something",
+     "change (from something) to/into something"
+    ],
+    "ex": [
+     "The city has changed a lot in ten years.",
+     "Can we change the time of the meeting?",
+     "The traffic lights changed from red to green."
+    ],
+    "col": [
+     "change a lot",
+     "change completely",
+     "change your mind",
+     "change the rules"
+    ]
+   },
+   {
+    "sp": "replace",
+    "gram": [
+     "T"
+    ],
+    "en": "to stop having or using one thing and start having or using another",
+    "pat": [
+     "change something",
+     "change something for something"
+    ],
+    "ex": [
+     "I'm going to change my phone number.",
+     "She changed schools when her family moved to Hanoi.",
+     "Can I change this shirt for a bigger size?"
+    ],
+    "col": [
+     "change jobs",
+     "change schools",
+     "change your name"
+    ],
+    "syn": [
+     "switch",
+     "replace"
+    ]
+   },
+   {
+    "sp": "clothes",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to take off your clothes and put on different ones",
+    "pat": [
+     "change",
+     "change into something",
+     "change your clothes",
+     "get changed"
+    ],
+    "ex": [
+     "I'm just going to change before dinner.",
+     "He changed into his football kit.",
+     "Give me five minutes to get changed."
+    ],
+    "col": [
+     "change your clothes",
+     "get changed",
+     "change into"
+    ]
+   },
+   {
+    "sp": "transport",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to get off one bus, train or plane and get on another",
+    "pat": [
+     "change (something)",
+     "change at somewhere"
+    ],
+    "ex": [
+     "We have to change trains in Hue.",
+     "Change at the next stop for the airport."
+    ],
+    "col": [
+     "change trains",
+     "change buses",
+     "change planes"
+    ]
+   },
+   {
+    "sp": "money",
+    "gram": [
+     "T"
+    ],
+    "en": "to give money and get the same value back in smaller notes or in the money of another country",
+    "pat": [
+     "change something (into something)"
+    ],
+    "ex": [
+     "Where can I change dollars into dong?",
+     "Can you change a 500,000-dong note?"
+    ],
+    "col": [
+     "change money",
+     "change dollars"
+    ]
+   },
+   {
+    "sp": "bed/baby",
+    "gram": [
+     "T"
+    ],
+    "en": "to put clean covers on a bed, or put a clean piece of cloth or paper around a baby's bottom",
+    "pat": [
+     "change something"
+    ],
+    "ex": [
+     "I change the sheets every Sunday.",
+     "It's your turn to change the baby."
+    ],
+    "col": [
+     "change the bed",
+     "change the sheets",
+     "change a nappy"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "change over",
+    "gram": [
+     "I"
+    ],
+    "en": "to stop using one system and start using another",
+    "pat": [
+     "change over (from something) (to something)"
+    ],
+    "ex": [
+     "The school changed over to online lessons in a week."
+    ]
+   }
+  ],
+  "idioms": [
+   {
+    "idiom": "change your mind",
+    "label": "",
+    "en": "to have a new idea or opinion about something",
+    "ex": [
+     "I was going to buy the red one, but I changed my mind."
+    ]
+   },
+   {
+    "idiom": "for a change",
+    "label": "",
+    "en": "because it is different from what usually happens",
+    "ex": [
+     "Let's eat out tonight for a change."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "change",
+    "pos": "noun"
+   },
+   {
+    "w": "changeable",
+    "pos": "adjective"
+   },
+   {
+    "w": "unchanged",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I changed my idea.",
+   "good": "I changed my mind.",
+   "why": "the fixed phrase is change your mind"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "choose-v",
+  "hw": "choose",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "tʃuːz",
+   "us": "tʃuːz"
+  },
+  "forms": [
+   "chooses",
+   "chose",
+   "chosen",
+   "choosing"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "pick",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to decide which thing or person you want from two or more",
+    "pat": [
+     "choose something/somebody",
+     "choose between A and B",
+     "choose from something",
+     "choose somebody as/for something"
+    ],
+    "ex": [
+     "You can choose any dessert from the menu.",
+     "It was hard to choose between the two jobs.",
+     "They chose her as the new team captain."
+    ],
+    "col": [
+     "choose carefully",
+     "choose wisely",
+     "choose between",
+     "choose from a list"
+    ],
+    "syn": [
+     "pick",
+     "select"
+    ]
+   },
+   {
+    "sp": "decide",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to decide that you want to do something",
+    "pat": [
+     "choose to do something"
+    ],
+    "ex": [
+     "Many young people choose to live in the city.",
+     "He chose not to go to university."
+    ],
+    "col": [
+     "choose to do",
+     "choose not to do"
+    ],
+    "syn": [
+     "decide"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "choice",
+    "pos": "noun"
+   },
+   {
+    "w": "choosy",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "choose to do",
+    "text": "Use choose to do something when you decide to do it.",
+    "right": [
+     "She chose to study medicine."
+    ],
+    "wrong": [
+     "She chose studying medicine."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I have choosed the blue one.",
+   "good": "I have chosen the blue one.",
+   "why": "the past tense is chose and the past participle is chosen"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "clean-v",
+  "hw": "clean",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "kliːn",
+   "us": "kliːn"
+  },
+  "forms": [
+   "cleans",
+   "cleaned",
+   "cleaning"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "remove dirt",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to make something no longer dirty",
+    "pat": [
+     "clean something",
+     "clean something with something"
+    ],
+    "ex": [
+     "I clean the kitchen every evening.",
+     "Clean the cut with water before you put a plaster on it.",
+     "Who cleans the classrooms at your school?"
+    ],
+    "col": [
+     "clean the house",
+     "clean your room",
+     "clean the windows"
+    ],
+    "syn": [
+     "wash",
+     "wipe"
+    ]
+   },
+   {
+    "sp": "teeth",
+    "gram": [
+     "T"
+    ],
+    "en": "to brush your teeth so that they are not dirty",
+    "pat": [
+     "clean your teeth"
+    ],
+    "ex": [
+     "Clean your teeth before you go to bed.",
+     "She cleans her teeth after every meal."
+    ],
+    "col": [
+     "clean your teeth"
+    ],
+    "syn": [
+     "brush"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "clean up",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to make a place clean and tidy",
+    "pat": [
+     "clean up",
+     "clean something up",
+     "clean up after somebody"
+    ],
+    "ex": [
+     "Let's clean up before our parents get home.",
+     "Volunteers cleaned up the beach after the storm."
+    ]
+   },
+   {
+    "pv": "clean out",
+    "gram": [
+     "T"
+    ],
+    "en": "to clean the inside of something and take things out of it",
+    "pat": [
+     "clean something out"
+    ],
+    "ex": [
+     "I cleaned out my wardrobe and gave old clothes to charity."
+    ]
+   }
+  ],
+  "idioms": [],
+  "family": [
+   {
+    "w": "clean",
+    "pos": "adjective"
+   },
+   {
+    "w": "cleaner",
+    "pos": "noun"
+   },
+   {
+    "w": "cleaning",
+    "pos": "noun"
+   },
+   {
+    "w": "cleanly",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I must clean my clothes.",
+   "good": "I must wash my clothes.",
+   "why": "you usually wash clothes, and clean rooms or objects"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "close-v",
+  "hw": "close",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "kləʊz",
+   "us": "kloʊz"
+  },
+  "forms": [
+   "closes",
+   "closed",
+   "closing"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "shut",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to move a door, window, box, etc. so that it is not open; or to move in this way",
+    "pat": [
+     "close something",
+     "something closes"
+    ],
+    "ex": [
+     "Could you close the window, please? It's cold.",
+     "The door closed behind him.",
+     "Close your eyes and make a wish."
+    ],
+    "col": [
+     "close a door",
+     "close a window",
+     "close your eyes",
+     "close a book"
+    ],
+    "syn": [
+     "shut"
+    ],
+    "opp": [
+     "open"
+    ]
+   },
+   {
+    "sp": "not open",
+    "gram": [
+     "I, T"
+    ],
+    "en": "if a shop or building closes, people can't go in it for a time",
+    "pat": [
+     "something closes",
+     "close something"
+    ],
+    "ex": [
+     "The bank closes at four on Fridays.",
+     "The museum is closed on Mondays.",
+     "They closed the road because of the flood."
+    ],
+    "col": [
+     "close early",
+     "close for the day",
+     "close a road"
+    ],
+    "opp": [
+     "open"
+    ]
+   },
+   {
+    "sp": "stop for ever",
+    "gram": [
+     "I, T"
+    ],
+    "en": "if a business or a school closes, it stops working for ever",
+    "pat": [
+     "something closes (down)",
+     "close something (down)"
+    ],
+    "ex": [
+     "The old cinema closed last year.",
+     "They're closing the factory and moving to another city."
+    ],
+    "col": [
+     "close a business",
+     "close a factory"
+    ]
+   },
+   {
+    "sp": "finish",
+    "gram": [
+     "T"
+    ],
+    "en": "to end something, such as a meeting or a file on a computer",
+    "pat": [
+     "close something"
+    ],
+    "ex": [
+     "Save your work before you close the file.",
+     "The teacher closed the lesson with a short quiz."
+    ],
+    "col": [
+     "close a file",
+     "close a meeting",
+     "close an account"
+    ],
+    "syn": [
+     "end"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "close down",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to stop a business for ever",
+    "pat": [
+     "close something down",
+     "something closes down"
+    ],
+    "ex": [
+     "Many small shops closed down during the crisis."
+    ]
+   }
+  ],
+  "idioms": [],
+  "family": [
+   {
+    "w": "closed",
+    "pos": "adjective"
+   },
+   {
+    "w": "closure",
+    "pos": "noun"
+   },
+   {
+    "w": "closing",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "close or shut?",
+    "text": "Both mean the same for doors, windows, eyes and books. Close is more common for shops, banks and roads, and for computer files. Shut is a little more informal."
+   }
+  ],
+  "mistake": {
+   "bad": "The shop is close today.",
+   "good": "The shop is closed today.",
+   "why": "use the adjective closed after be"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "collect-v",
+  "hw": "collect",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "kəˈlekt",
+   "us": "kəˈlekt"
+  },
+  "forms": [
+   "collects",
+   "collected",
+   "collecting"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "bring together",
+    "gram": [
+     "T"
+    ],
+    "en": "to bring things together from different people or places",
+    "pat": [
+     "collect something",
+     "collect something from somebody/something"
+    ],
+    "ex": [
+     "The teacher collected our homework at the end of the lesson.",
+     "Scientists collected water from twenty rivers.",
+     "We're collecting old clothes for the flood victims."
+    ],
+    "col": [
+     "collect data",
+     "collect information",
+     "collect rubbish"
+    ],
+    "syn": [
+     "gather"
+    ]
+   },
+   {
+    "sp": "as a hobby",
+    "gram": [
+     "T"
+    ],
+    "en": "to get and keep things of one type because you like them",
+    "pat": [
+     "collect something"
+    ],
+    "ex": [
+     "My uncle collects old coins.",
+     "Do you collect anything, like stamps or postcards?"
+    ],
+    "col": [
+     "collect stamps",
+     "collect coins"
+    ]
+   },
+   {
+    "sp": "go and get",
+    "gram": [
+     "T"
+    ],
+    "en": "to go to a place and take somebody or something away from there",
+    "pat": [
+     "collect somebody/something",
+     "collect somebody/something from somewhere"
+    ],
+    "ex": [
+     "I have to collect my son from school at four.",
+     "You can collect your passport on Friday."
+    ],
+    "col": [
+     "collect the children",
+     "collect a parcel",
+     "collect a ticket"
+    ],
+    "syn": [
+     "pick up",
+     "fetch"
+    ]
+   },
+   {
+    "sp": "money",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to ask people to give money for a group that helps others",
+    "pat": [
+     "collect (money) for something"
+    ],
+    "ex": [
+     "They're collecting money for the new hospital.",
+     "Students collected for children in the mountains."
+    ],
+    "col": [
+     "collect money",
+     "collect for charity"
+    ],
+    "syn": [
+     "raise"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "collection",
+    "pos": "noun"
+   },
+   {
+    "w": "collector",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "He collects the stamps.",
+   "good": "He collects stamps.",
+   "why": "use no the when you talk about a hobby in general"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "color-v",
+  "hw": "color",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈkʌlə",
+   "us": "ˈkʌlər"
+  },
+  "forms": [
+   "colours",
+   "coloured",
+   "colouring"
+  ],
+  "note": "AmE spelling color, colors, colored, coloring; BrE colour, colours, coloured, colouring",
+  "senses": [
+   {
+    "sp": "put colour on",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to make a picture or a thing red, blue, green, etc., for example with pens or paint",
+    "pat": [
+     "colour something",
+     "colour something + colour",
+     "colour something in"
+    ],
+    "ex": [
+     "The children coloured the flowers red and yellow.",
+     "She coloured in the map of Vietnam with green pens.",
+     "My little sister loves colouring."
+    ],
+    "col": [
+     "colour a picture",
+     "colour something in",
+     "colour something red"
+    ]
+   },
+   {
+    "sp": "hair",
+    "gram": [
+     "T"
+    ],
+    "en": "to make your hair red, brown, black, etc. with something special that you put on it",
+    "pat": [
+     "colour your hair"
+    ],
+    "ex": [
+     "She colours her hair every two months.",
+     "He coloured his hair blue for the festival."
+    ],
+    "col": [
+     "colour your hair"
+    ],
+    "syn": [
+     "dye"
+    ]
+   },
+   {
+    "sp": "change opinion",
+    "gram": [
+     "T"
+    ],
+    "en": "to change the way that somebody thinks about something",
+    "pat": [
+     "colour something"
+    ],
+    "ex": [
+     "His bad experience coloured his opinion of the city.",
+     "Our feelings about a city are often coloured by the weather on our first visit."
+    ],
+    "col": [
+     "colour your opinion",
+     "colour your view"
+    ],
+    "syn": [
+     "affect",
+     "influence"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "colour in",
+    "gram": [
+     "T"
+    ],
+    "en": "to fill a shape or a picture with colour",
+    "pat": [
+     "colour something in"
+    ],
+    "ex": [
+     "Colour in all the triangles with a blue pencil."
+    ]
+   }
+  ],
+  "idioms": [],
+  "family": [
+   {
+    "w": "colour",
+    "pos": "noun"
+   },
+   {
+    "w": "colourful",
+    "pos": "adjective"
+   },
+   {
+    "w": "coloured",
+    "pos": "adjective"
+   },
+   {
+    "w": "colouring",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "british-american",
+    "title": "colour or color?",
+    "text": "British English writes colour, coloured, colourful. American English writes color, colored, colorful. The sound is the same."
+   }
+  ],
+  "mistake": {
+   "bad": "She coloured the wall with blue.",
+   "good": "She coloured the wall blue.",
+   "why": "colour something + colour, with no with"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "come-v",
+  "hw": "come",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "kʌm",
+   "us": "kʌm"
+  },
+  "forms": [
+   "comes",
+   "came",
+   "come",
+   "coming"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "move here",
+    "gram": [
+     "I"
+    ],
+    "en": "to move towards the speaker or to the place where the speaker is",
+    "pat": [
+     "come here/to somewhere",
+     "come in/out/back/home",
+     "come and do something"
+    ],
+    "ex": [
+     "Come here! I want to show you something.",
+     "When are you coming back from Da Nang?",
+     "Come and see our new flat."
+    ],
+    "col": [
+     "come home",
+     "come back",
+     "come in",
+     "come here"
+    ],
+    "opp": [
+     "go"
+    ]
+   },
+   {
+    "sp": "arrive",
+    "gram": [
+     "I"
+    ],
+    "en": "to arrive at a place, or to be brought to you",
+    "pat": [
+     "come to somewhere",
+     "something comes"
+    ],
+    "ex": [
+     "The bus came ten minutes late.",
+     "Has the post come yet?",
+     "Winter comes early in the mountains."
+    ],
+    "col": [
+     "come late",
+     "come early",
+     "come on time"
+    ],
+    "syn": [
+     "arrive"
+    ]
+   },
+   {
+    "sp": "go with",
+    "gram": [
+     "I"
+    ],
+    "en": "to go somewhere with the speaker",
+    "pat": [
+     "come (with somebody)",
+     "come to something"
+    ],
+    "ex": [
+     "We're going to the cinema. Do you want to come?",
+     "Can my brother come with us?",
+     "Are you coming to my party?"
+    ],
+    "col": [
+     "come with somebody",
+     "come to a party",
+     "come along"
+    ]
+   },
+   {
+    "sp": "from a place",
+    "gram": [
+     "I",
+     "not used in the progressive"
+    ],
+    "en": "to be from a place, because you started your life there or lived there for a long time",
+    "pat": [
+     "come from somewhere"
+    ],
+    "ex": [
+     "Where do you come from?",
+     "She comes from a small village near Hue."
+    ],
+    "col": [
+     "come from"
+    ]
+   },
+   {
+    "sp": "position",
+    "gram": [
+     "I"
+    ],
+    "en": "to be in a position, such as first or last, in a competition, a list or an order",
+    "pat": [
+     "come first/second/last",
+     "come before/after something"
+    ],
+    "ex": [
+     "Our team came second in the competition.",
+     "In the alphabet, F comes after E."
+    ],
+    "col": [
+     "come first",
+     "come last",
+     "come top"
+    ]
+   },
+   {
+    "sp": "happen",
+    "gram": [
+     "I"
+    ],
+    "en": "to happen or become real",
+    "pat": [
+     "something comes",
+     "come true"
+    ],
+    "ex": [
+     "Your dreams will come true one day.",
+     "The rain came at the worst time."
+    ],
+    "col": [
+     "come true",
+     "the time has come"
+    ]
+   },
+   {
+    "sp": "be sold/made",
+    "gram": [
+     "I"
+    ],
+    "en": "to be made in a certain way, or have something with it, when you buy it",
+    "pat": [
+     "come in something",
+     "come with something"
+    ],
+    "ex": [
+     "This shirt comes in four colours.",
+     "The phone comes with a free case."
+    ],
+    "col": [
+     "come in sizes",
+     "come in colours",
+     "come with"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "come across something/somebody",
+    "gram": [
+     "T"
+    ],
+    "en": "to find or meet something or somebody by chance",
+    "pat": [
+     "come across something/somebody"
+    ],
+    "ex": [
+     "I came across some old photos in a drawer."
+    ]
+   },
+   {
+    "pv": "come on",
+    "gram": [
+     "I"
+    ],
+    "en": "used to tell somebody to hurry or to try harder",
+    "pat": [
+     "come on!"
+    ],
+    "ex": [
+     "Come on, we're going to miss the train!"
+    ]
+   },
+   {
+    "pv": "come up",
+    "gram": [
+     "I"
+    ],
+    "en": "to be talked about; to happen, often suddenly",
+    "pat": [
+     "something comes up"
+    ],
+    "ex": [
+     "Sorry, something came up at work, so I can't meet you."
+    ]
+   },
+   {
+    "pv": "come round/over",
+    "gram": [
+     "I"
+    ],
+    "en": "to visit somebody at their home",
+    "pat": [
+     "come round/over (to somewhere)"
+    ],
+    "ex": [
+     "Why don't you come round for dinner on Friday?"
+    ]
+   }
+  ],
+  "idioms": [
+   {
+    "idiom": "how come?",
+    "label": "informal",
+    "en": "used to ask why something happens",
+    "ex": [
+     "How come you're not at school today?"
+    ]
+   },
+   {
+    "idiom": "come to think of it",
+    "label": "spoken",
+    "en": "used when you suddenly remember something",
+    "ex": [
+     "Come to think of it, I haven't seen her for a week."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "coming",
+    "pos": "noun"
+   },
+   {
+    "w": "incoming",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "come or go?",
+    "text": "Use come for movement towards the speaker or listener: Can you come to my house? Use go for movement away from the speaker: I'm going to the shop."
+   }
+  ],
+  "mistake": {
+   "bad": "Where are you come from?",
+   "good": "Where do you come from?",
+   "why": "come is a verb, so questions use do, not be"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "cook-v",
+  "hw": "cook",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "kʊk",
+   "us": "kʊk"
+  },
+  "forms": [
+   "cooks",
+   "cooked",
+   "cooking"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "make food",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to make food ready to eat by heating it",
+    "pat": [
+     "cook something",
+     "cook something for somebody",
+     "cook somebody something"
+    ],
+    "ex": [
+     "My grandmother cooked a big meal for the whole family.",
+     "Who usually cooks in your house?",
+     "Cook the rice for about fifteen minutes."
+    ],
+    "col": [
+     "cook dinner",
+     "cook a meal",
+     "cook rice",
+     "cook well"
+    ]
+   },
+   {
+    "sp": "food gets ready",
+    "gram": [
+     "I"
+    ],
+    "en": "if food cooks, it is heated until it is ready to eat",
+    "pat": [
+     "something cooks"
+    ],
+    "ex": [
+     "While the soup was cooking, I set the table.",
+     "Fish cooks very quickly, so watch it carefully."
+    ],
+    "col": [
+     "cook slowly",
+     "cook quickly"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "cook up something",
+    "gram": [
+     "T",
+     "informal"
+    ],
+    "en": "to invent a story or a plan, often to trick somebody",
+    "pat": [
+     "cook something up"
+    ],
+    "ex": [
+     "He cooked up a story about losing his homework."
+    ]
+   }
+  ],
+  "idioms": [],
+  "family": [
+   {
+    "w": "cook",
+    "pos": "noun"
+   },
+   {
+    "w": "cooker",
+    "pos": "noun"
+   },
+   {
+    "w": "cooking",
+    "pos": "noun"
+   },
+   {
+    "w": "cookery",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "cook, cooker or chef?",
+    "text": "A cook is a person who cooks; a chef is a cook in a restaurant. A cooker is a machine for cooking in the kitchen."
+   }
+  ],
+  "mistake": {
+   "bad": "My mother is a good cooker.",
+   "good": "My mother is a good cook.",
+   "why": "a cooker is a machine; a person who cooks is a cook"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "cut-v",
+  "hw": "cut",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "kʌt",
+   "us": "kʌt"
+  },
+  "forms": [
+   "cuts",
+   "cut",
+   "cutting"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "with knife",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to make a hole in something, or open or divide it, using a knife or scissors",
+    "pat": [
+     "cut something",
+     "cut something into something",
+     "cut something in half"
+    ],
+    "ex": [
+     "Cut the cake into eight pieces.",
+     "She cut the paper with a pair of scissors.",
+     "Can you cut the bread, please?"
+    ],
+    "col": [
+     "cut bread",
+     "cut in half",
+     "cut into pieces"
+    ]
+   },
+   {
+    "sp": "hurt",
+    "gram": [
+     "T"
+    ],
+    "en": "to hurt yourself with a knife or something like it so that blood comes out",
+    "pat": [
+     "cut yourself",
+     "cut your finger/hand"
+    ],
+    "ex": [
+     "I cut my finger on some broken glass.",
+     "Be careful, you'll cut yourself with that knife."
+    ],
+    "col": [
+     "cut your finger",
+     "cut yourself badly"
+    ]
+   },
+   {
+    "sp": "make shorter",
+    "gram": [
+     "T"
+    ],
+    "en": "to make something shorter with a knife or scissors",
+    "pat": [
+     "cut something",
+     "have/get your hair cut"
+    ],
+    "ex": [
+     "I'm going to get my hair cut tomorrow.",
+     "Dad cuts the grass every weekend."
+    ],
+    "col": [
+     "cut your hair",
+     "cut the grass",
+     "cut your nails"
+    ]
+   },
+   {
+    "sp": "make less",
+    "gram": [
+     "T"
+    ],
+    "en": "to make the number, size or cost of something smaller",
+    "pat": [
+     "cut something",
+     "cut something by …"
+    ],
+    "ex": [
+     "The company is cutting jobs this year.",
+     "We need to cut the amount of plastic we use.",
+     "The government cut taxes by five per cent."
+    ],
+    "col": [
+     "cut costs",
+     "cut prices",
+     "cut jobs",
+     "cut taxes"
+    ],
+    "syn": [
+     "reduce"
+    ],
+    "opp": [
+     "increase"
+    ]
+   },
+   {
+    "sp": "remove",
+    "gram": [
+     "T"
+    ],
+    "en": "to take out part of a film, book or text",
+    "pat": [
+     "cut something (from something)"
+    ],
+    "ex": [
+     "Two scenes were cut from the film.",
+     "Can you cut this paragraph? It's too long."
+    ],
+    "col": [
+     "cut a scene",
+     "cut text"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "cut down (on) something",
+    "gram": [
+     "T"
+    ],
+    "en": "to eat, drink or use less of something",
+    "pat": [
+     "cut down on something"
+    ],
+    "ex": [
+     "I'm trying to cut down on sugar."
+    ]
+   },
+   {
+    "pv": "cut off",
+    "gram": [
+     "T"
+    ],
+    "en": "to stop the supply of something; to stop somebody from going somewhere",
+    "pat": [
+     "cut something off",
+     "be cut off"
+    ],
+    "ex": [
+     "Our electricity was cut off during the storm.",
+     "The village was cut off by the floods."
+    ]
+   },
+   {
+    "pv": "cut up",
+    "gram": [
+     "T"
+    ],
+    "en": "to cut something into small pieces",
+    "pat": [
+     "cut something up"
+    ],
+    "ex": [
+     "Cut up the vegetables and put them in the pan."
+    ]
+   }
+  ],
+  "idioms": [
+   {
+    "idiom": "cut it out!",
+    "label": "informal",
+    "en": "used to tell somebody to stop doing something annoying",
+    "ex": [
+     "Cut it out! I'm trying to study."
+    ]
+   },
+   {
+    "idiom": "cut corners",
+    "label": "",
+    "en": "to do something badly or quickly to save money or time",
+    "ex": [
+     "The builders cut corners and the roof leaked."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "cut",
+    "pos": "noun"
+   },
+   {
+    "w": "cutting",
+    "pos": "noun"
+   },
+   {
+    "w": "cutter",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I cutted the paper.",
+   "good": "I cut the paper.",
+   "why": "the past tense and past participle are cut"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "dance-v",
+  "hw": "dance",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "dɑːns",
+   "us": "dæns"
+  },
+  "forms": [
+   "dances",
+   "danced",
+   "dancing"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "move to music",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to move your body to music",
+    "pat": [
+     "dance (with somebody)",
+     "dance to something",
+     "dance something"
+    ],
+    "ex": [
+     "Will you dance with me?",
+     "Everyone was dancing to the new song.",
+     "At the wedding, the older guests danced a slow waltz."
+    ],
+    "col": [
+     "dance well",
+     "dance together",
+     "dance all night",
+     "dance to music"
+    ]
+   },
+   {
+    "sp": "move lightly",
+    "gram": [
+     "I",
+     "literary"
+    ],
+    "en": "to move quickly and lightly",
+    "pat": [
+     "dance + adverb/preposition"
+    ],
+    "ex": [
+     "Leaves were dancing in the wind.",
+     "Light danced on the water of the lake."
+    ],
+    "col": [
+     "dance in the wind"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "dance",
+    "pos": "noun"
+   },
+   {
+    "w": "dancer",
+    "pos": "noun"
+   },
+   {
+    "w": "dancing",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "We danced with the music.",
+   "good": "We danced to the music.",
+   "why": "you dance to music, and with a person"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "describe-v",
+  "hw": "describe",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "dɪˈskraɪb",
+   "us": "dɪˈskraɪb"
+  },
+  "forms": [
+   "describes",
+   "described",
+   "describing"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "say what like",
+    "gram": [
+     "T"
+    ],
+    "en": "to say or write what somebody or something is like",
+    "pat": [
+     "describe something/somebody",
+     "describe something to somebody",
+     "describe wh-…",
+     "describe somebody/something as something"
+    ],
+    "ex": [
+     "Can you describe the man you saw?",
+     "She described her new school to me.",
+     "Describe how you made the cake.",
+     "He described the hotel as 'perfect'."
+    ],
+    "col": [
+     "describe in detail",
+     "describe clearly",
+     "describe a person",
+     "describe a picture"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "description",
+    "pos": "noun"
+   },
+   {
+    "w": "descriptive",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "Can you describe me your town?",
+   "good": "Can you describe your town to me?",
+   "why": "describe something to somebody, not describe somebody something"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "discuss-v",
+  "hw": "discuss",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "dɪˈskʌs",
+   "us": "dɪˈskʌs"
+  },
+  "forms": [
+   "discusses",
+   "discussed",
+   "discussing"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "talk about",
+    "gram": [
+     "T"
+    ],
+    "en": "to talk about something with somebody, often to decide something",
+    "pat": [
+     "discuss something (with somebody)",
+     "discuss wh-…",
+     "discuss doing something"
+    ],
+    "ex": [
+     "We discussed the plan for the weekend.",
+     "I need to discuss my exam results with my teacher.",
+     "They discussed where to go for their holiday."
+    ],
+    "col": [
+     "discuss a problem",
+     "discuss a plan",
+     "discuss in detail",
+     "discuss openly"
+    ],
+    "syn": [
+     "talk about"
+    ]
+   },
+   {
+    "sp": "in writing",
+    "gram": [
+     "T"
+    ],
+    "en": "to write or talk about a subject in detail, showing different ideas about it",
+    "pat": [
+     "discuss something"
+    ],
+    "ex": [
+     "The first chapter discusses the history of rice farming.",
+     "In your essay, discuss the good and bad sides of social media."
+    ],
+    "col": [
+     "discuss a topic",
+     "discuss a subject"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "discussion",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "discuss something, not discuss about something",
+    "text": "Discuss takes a direct object. Do not use about after it. (You can say have a discussion about something.)",
+    "right": [
+     "We discussed the problem."
+    ],
+    "wrong": [
+     "We discussed about the problem."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Let's discuss about the trip.",
+   "good": "Let's discuss the trip.",
+   "why": "discuss takes a direct object, with no about"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "draw-v",
+  "hw": "draw",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "drɔː",
+   "us": "drɔː, drɑː"
+  },
+  "forms": [
+   "draws",
+   "drew",
+   "drawn",
+   "drawing"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "picture",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to make a picture with a pen or pencil",
+    "pat": [
+     "draw something",
+     "draw somebody something",
+     "draw something for somebody"
+    ],
+    "ex": [
+     "My daughter drew a picture of our cat.",
+     "Can you draw me a map of how to get there?",
+     "He loves to draw in his free time."
+    ],
+    "col": [
+     "draw a picture",
+     "draw a map",
+     "draw a line",
+     "draw well"
+    ]
+   },
+   {
+    "sp": "pull",
+    "gram": [
+     "T"
+    ],
+    "en": "to move something by pulling it",
+    "pat": [
+     "draw something",
+     "draw something + adverb/preposition"
+    ],
+    "ex": [
+     "She drew the curtains to keep out the sun.",
+     "He drew a chair up to the table."
+    ],
+    "col": [
+     "draw the curtains",
+     "draw a chair up"
+    ],
+    "syn": [
+     "pull"
+    ]
+   },
+   {
+    "sp": "attract",
+    "gram": [
+     "T"
+    ],
+    "en": "to make people come to see or take part in something",
+    "pat": [
+     "draw something/somebody",
+     "draw somebody to something"
+    ],
+    "ex": [
+     "The festival draws thousands of tourists every year.",
+     "What first drew you to teaching?"
+    ],
+    "col": [
+     "draw a crowd",
+     "draw visitors",
+     "draw attention to"
+    ],
+    "syn": [
+     "attract"
+    ]
+   },
+   {
+    "sp": "idea/result",
+    "gram": [
+     "T"
+    ],
+    "en": "to have or get an idea or answer from what you have seen or learned",
+    "pat": [
+     "draw something from something"
+    ],
+    "ex": [
+     "What can we draw from these results?",
+     "It's too early to draw any conclusions."
+    ],
+    "col": [
+     "draw a conclusion",
+     "draw a lesson"
+    ]
+   },
+   {
+    "sp": "game",
+    "gram": [
+     "I, T",
+     "BrE"
+    ],
+    "en": "to end a game when both teams or players have the same number of points or goals",
+    "pat": [
+     "draw (something)",
+     "draw with somebody"
+    ],
+    "ex": [
+     "We drew 2–2 with the team from Hai Phong.",
+     "The match was drawn, so there will be a second game."
+    ],
+    "col": [
+     "draw a match",
+     "draw 1–1"
+    ],
+    "syn": [
+     "tie"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "draw up",
+    "gram": [
+     "T"
+    ],
+    "en": "to write a plan, a list or an agreement",
+    "pat": [
+     "draw something up"
+    ],
+    "ex": [
+     "We drew up a list of things to take on the trip."
+    ]
+   }
+  ],
+  "idioms": [],
+  "family": [
+   {
+    "w": "drawing",
+    "pos": "noun"
+   },
+   {
+    "w": "draw",
+    "pos": "noun"
+   },
+   {
+    "w": "drawer",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "She drawed a beautiful house.",
+   "good": "She drew a beautiful house.",
+   "why": "the past tense is drew and the past participle is drawn"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "drink-v",
+  "hw": "drink",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "drɪŋk",
+   "us": "drɪŋk"
+  },
+  "forms": [
+   "drinks",
+   "drank",
+   "drunk",
+   "drinking"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "liquid",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to take water, milk, coffee, etc. into your mouth and swallow it",
+    "pat": [
+     "drink something",
+     "drink from something"
+    ],
+    "ex": [
+     "You should drink at least two litres of water a day.",
+     "She drinks her coffee without sugar.",
+     "The dog drank from the river."
+    ],
+    "col": [
+     "drink water",
+     "drink tea",
+     "drink coffee",
+     "drink slowly"
+    ]
+   },
+   {
+    "sp": "alcohol",
+    "gram": [
+     "I"
+    ],
+    "en": "to have beer, wine, etc., often or a lot",
+    "pat": [
+     "drink",
+     "drink and drive"
+    ],
+    "ex": [
+     "He doesn't drink, so he ordered juice.",
+     "Never drink and drive."
+    ],
+    "col": [
+     "drink too much",
+     "drink heavily",
+     "drink and drive"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "drink up",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to finish all of a drink",
+    "pat": [
+     "drink something up",
+     "drink up"
+    ],
+    "ex": [
+     "Drink up your milk, it's time for school."
+    ]
+   },
+   {
+    "pv": "drink to somebody/something",
+    "gram": [
+     "T"
+    ],
+    "en": "to hold up your glass and wish somebody or something good luck",
+    "pat": [
+     "drink to somebody/something"
+    ],
+    "ex": [
+     "Let's drink to the happy couple!"
+    ]
+   }
+  ],
+  "idioms": [],
+  "family": [
+   {
+    "w": "drink",
+    "pos": "noun"
+   },
+   {
+    "w": "drinker",
+    "pos": "noun"
+   },
+   {
+    "w": "drinkable",
+    "pos": "adjective"
+   },
+   {
+    "w": "drunk",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "drink or have?",
+    "text": "In everyday English, people often use have for a drink at one time: Let's have a coffee. Use drink for what somebody usually drinks: I don't drink coffee."
+   }
+  ],
+  "mistake": {
+   "bad": "I have drank three cups of coffee.",
+   "good": "I have drunk three cups of coffee.",
+   "why": "the past participle is drunk"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "drop-v",
+  "hw": "drop",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "drɒp",
+   "us": "drɑːp"
+  },
+  "forms": [
+   "drops",
+   "dropped",
+   "dropping"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "let fall",
+    "gram": [
+     "T"
+    ],
+    "en": "to let something fall by accident or on purpose",
+    "pat": [
+     "drop something",
+     "drop something on/into something"
+    ],
+    "ex": [
+     "Be careful not to drop the eggs.",
+     "I dropped my phone and the screen broke.",
+     "She dropped a coin into the box."
+    ],
+    "col": [
+     "drop something on the floor",
+     "drop a glass"
+    ]
+   },
+   {
+    "sp": "fall",
+    "gram": [
+     "I"
+    ],
+    "en": "to fall down",
+    "pat": [
+     "something drops",
+     "drop to something"
+    ],
+    "ex": [
+     "An apple dropped from the tree.",
+     "He dropped to his knees in the sand."
+    ],
+    "col": [
+     "drop to the ground",
+     "drop to your knees"
+    ],
+    "syn": [
+     "fall"
+    ]
+   },
+   {
+    "sp": "get less",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to become lower or smaller; or to make something lower or smaller",
+    "pat": [
+     "something drops",
+     "drop by…",
+     "drop from A to B"
+    ],
+    "ex": [
+     "The temperature dropped to ten degrees last night.",
+     "Prices have dropped by twenty per cent.",
+     "Sales dropped sharply after the new supermarket opened."
+    ],
+    "col": [
+     "prices drop",
+     "temperatures drop",
+     "drop sharply"
+    ],
+    "syn": [
+     "fall",
+     "go down"
+    ],
+    "opp": [
+     "rise",
+     "go up"
+    ]
+   },
+   {
+    "sp": "take somewhere",
+    "gram": [
+     "T"
+    ],
+    "en": "to take somebody somewhere in a car and leave them there",
+    "pat": [
+     "drop somebody (off)",
+     "drop somebody at somewhere"
+    ],
+    "ex": [
+     "Can you drop me at the station?",
+     "Mum drops us at school every morning."
+    ],
+    "col": [
+     "drop somebody at",
+     "drop somebody off"
+    ]
+   },
+   {
+    "sp": "stop doing",
+    "gram": [
+     "T"
+    ],
+    "en": "to stop doing or including something",
+    "pat": [
+     "drop something",
+     "drop somebody from something"
+    ],
+    "ex": [
+     "I dropped music to have more time for science.",
+     "He was dropped from the team after the injury."
+    ],
+    "col": [
+     "drop a subject",
+     "drop a plan",
+     "drop the idea"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "drop by/in",
+    "gram": [
+     "I"
+    ],
+    "en": "to visit somebody without planning it",
+    "pat": [
+     "drop by/in",
+     "drop in on somebody"
+    ],
+    "ex": [
+     "Drop by after work if you have time."
+    ]
+   },
+   {
+    "pv": "drop off",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to take somebody or something to a place; (informal) to fall asleep",
+    "pat": [
+     "drop somebody/something off",
+     "drop off"
+    ],
+    "ex": [
+     "I'll drop the books off at the library.",
+     "Grandpa dropped off in front of the TV."
+    ]
+   },
+   {
+    "pv": "drop out",
+    "gram": [
+     "I"
+    ],
+    "en": "to stop going to school or a course before it ends",
+    "pat": [
+     "drop out (of something)"
+    ],
+    "ex": [
+     "She dropped out of college after a year."
+    ]
+   }
+  ],
+  "idioms": [
+   {
+    "idiom": "drop somebody a line",
+    "label": "informal",
+    "en": "to send somebody a short message",
+    "ex": [
+     "Drop me a line when you get to Hanoi."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "drop",
+    "pos": "noun"
+   },
+   {
+    "w": "droplet",
+    "pos": "noun"
+   },
+   {
+    "w": "dropout",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I droped my keys.",
+   "good": "I dropped my keys.",
+   "why": "double the p before -ed and -ing"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "eat-v",
+  "hw": "eat",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "iːt",
+   "us": "iːt"
+  },
+  "forms": [
+   "eats",
+   "ate",
+   "eaten",
+   "eating"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "food",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to put food in your mouth, bite it and swallow it",
+    "pat": [
+     "eat something"
+    ],
+    "ex": [
+     "What did you eat for breakfast?",
+     "I don't eat meat.",
+     "You should eat more fruit and vegetables."
+    ],
+    "col": [
+     "eat breakfast",
+     "eat well",
+     "eat healthily",
+     "eat a meal"
+    ]
+   },
+   {
+    "sp": "have a meal",
+    "gram": [
+     "I"
+    ],
+    "en": "to have a meal",
+    "pat": [
+     "eat",
+     "eat in",
+     "eat at home"
+    ],
+    "ex": [
+     "What time do you usually eat in the evening?",
+     "We ate at a small restaurant by the river.",
+     "Have you eaten yet? There's some rice in the fridge."
+    ],
+    "col": [
+     "eat together",
+     "eat at home",
+     "eat late"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "eat out",
+    "gram": [
+     "I"
+    ],
+    "en": "to have a meal in a restaurant, not at home",
+    "pat": [
+     "eat out"
+    ],
+    "ex": [
+     "We usually eat out on Saturday nights."
+    ]
+   },
+   {
+    "pv": "eat up",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to eat all of something",
+    "pat": [
+     "eat something up",
+     "eat up"
+    ],
+    "ex": [
+     "Eat up your vegetables, please."
+    ]
+   }
+  ],
+  "idioms": [
+   {
+    "idiom": "eat your words",
+    "label": "",
+    "en": "to say that you were wrong about something",
+    "ex": [
+     "He said our team would lose, but he had to eat his words."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "eater",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I have ate already.",
+   "good": "I have eaten already.",
+   "why": "the past participle is eaten"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "enjoy-v",
+  "hw": "enjoy",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɪnˈdʒɔɪ",
+   "us": "ɪnˈdʒɔɪ"
+  },
+  "forms": [
+   "enjoys",
+   "enjoyed",
+   "enjoying"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "like",
+    "gram": [
+     "T"
+    ],
+    "en": "to get pleasure from something",
+    "pat": [
+     "enjoy something",
+     "enjoy doing something"
+    ],
+    "ex": [
+     "Did you enjoy the film?",
+     "I really enjoy cooking for my friends.",
+     "She enjoys walking along the beach in the morning."
+    ],
+    "col": [
+     "really enjoy",
+     "enjoy a lot",
+     "enjoy the view",
+     "enjoy the music"
+    ],
+    "syn": [
+     "like",
+     "love"
+    ]
+   },
+   {
+    "sp": "good time",
+    "gram": [
+     "T"
+    ],
+    "en": "to have a good time",
+    "pat": [
+     "enjoy yourself"
+    ],
+    "ex": [
+     "Enjoy yourselves at the party!",
+     "Did the children enjoy themselves at the zoo?"
+    ],
+    "col": [
+     "enjoy yourself"
+    ]
+   },
+   {
+    "sp": "have",
+    "gram": [
+     "T",
+     "formal"
+    ],
+    "en": "to have something good, such as health or an advantage",
+    "pat": [
+     "enjoy something"
+    ],
+    "ex": [
+     "Our town enjoys warm weather all year.",
+     "My grandfather enjoys good health at eighty."
+    ],
+    "col": [
+     "enjoy good health",
+     "enjoy success"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "enjoy!",
+    "label": "spoken",
+    "en": "used to say that you hope somebody likes something you have given them",
+    "ex": [
+     "Here's your soup. Enjoy!"
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "enjoyable",
+    "pos": "adjective"
+   },
+   {
+    "w": "enjoyment",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "enjoy + -ing, enjoy yourself",
+    "text": "Use enjoy doing something, not enjoy to do something. Enjoy usually needs an object: if you mean 'have a good time', say enjoy yourself.",
+    "right": [
+     "I enjoy swimming.",
+     "We enjoyed ourselves."
+    ],
+    "wrong": [
+     "I enjoy to swim.",
+     "We enjoyed very much."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I enjoy to play football.",
+   "good": "I enjoy playing football.",
+   "why": "enjoy is followed by -ing, not to"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "exercise-v",
+  "hw": "exercise",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈeksəsaɪz",
+   "us": "ˈeksərsaɪz"
+  },
+  "forms": [
+   "exercises",
+   "exercised",
+   "exercising"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "keep fit",
+    "gram": [
+     "I"
+    ],
+    "en": "to move your body to make it strong and keep healthy",
+    "pat": [
+     "exercise",
+     "exercise regularly"
+    ],
+    "ex": [
+     "I try to exercise for thirty minutes every day.",
+     "Doctors say older people should exercise regularly.",
+     "She exercises in the park before work."
+    ],
+    "col": [
+     "exercise regularly",
+     "exercise every day",
+     "exercise more"
+    ],
+    "syn": [
+     "work out"
+    ]
+   },
+   {
+    "sp": "animal/body part",
+    "gram": [
+     "T"
+    ],
+    "en": "to make an animal or a part of your body move so that it stays strong and healthy",
+    "pat": [
+     "exercise something"
+    ],
+    "ex": [
+     "We exercise the dog twice a day.",
+     "These movements exercise the muscles in your back."
+    ],
+    "col": [
+     "exercise a dog",
+     "exercise muscles"
+    ]
+   },
+   {
+    "sp": "use",
+    "gram": [
+     "T",
+     "formal"
+    ],
+    "en": "to use a power or a right that you have",
+    "pat": [
+     "exercise something"
+    ],
+    "ex": [
+     "Every adult should exercise their right to vote.",
+     "Please exercise care when you cross the road."
+    ],
+    "col": [
+     "exercise a right",
+     "exercise care",
+     "exercise control"
+    ],
+    "syn": [
+     "use"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "exercise",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I make exercise every morning.",
+   "good": "I exercise every morning.",
+   "why": "say exercise or do exercise, not make exercise"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "feel-v",
+  "hw": "feel",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "fiːl",
+   "us": "fiːl"
+  },
+  "forms": [
+   "feels",
+   "felt",
+   "feeling"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "emotion/body",
+    "gram": [
+     "I"
+    ],
+    "en": "to be in a state, such as happy, sad, tired or ill",
+    "pat": [
+     "feel + adjective",
+     "feel like something",
+     "feel as if/though…"
+    ],
+    "ex": [
+     "I feel really tired today.",
+     "She felt sad when her best friend moved away.",
+     "Do you feel better now?",
+     "I felt like a child again."
+    ],
+    "col": [
+     "feel good",
+     "feel sick",
+     "feel sorry for",
+     "feel at home"
+    ]
+   },
+   {
+    "sp": "touch",
+    "gram": [
+     "T"
+    ],
+    "en": "to touch something with your hand to find out what it is like",
+    "pat": [
+     "feel something"
+    ],
+    "ex": [
+     "Feel this jacket. It's so soft.",
+     "The doctor felt my arm to see if it was broken."
+    ],
+    "col": [
+     "feel the material",
+     "feel your head"
+    ],
+    "syn": [
+     "touch"
+    ]
+   },
+   {
+    "sp": "seem",
+    "gram": [
+     "I"
+    ],
+    "en": "to seem to be something when you touch it or are in it",
+    "pat": [
+     "feel + adjective",
+     "feel like something"
+    ],
+    "ex": [
+     "The water feels warm.",
+     "This room feels very cold in the morning.",
+     "It feels like silk."
+    ],
+    "col": [
+     "feel soft",
+     "feel warm",
+     "feel strange"
+    ]
+   },
+   {
+    "sp": "notice",
+    "gram": [
+     "T",
+     "not used in the progressive"
+    ],
+    "en": "to notice something in or on your body",
+    "pat": [
+     "feel something",
+     "feel something do/doing something"
+    ],
+    "ex": [
+     "I felt a cold wind on my face.",
+     "She felt something bite her leg.",
+     "Can you feel the ground shaking?"
+    ],
+    "col": [
+     "feel pain",
+     "feel the heat",
+     "feel the wind"
+    ]
+   },
+   {
+    "sp": "think",
+    "gram": [
+     "T",
+     "not used in the progressive"
+    ],
+    "en": "to have an opinion about something",
+    "pat": [
+     "feel (that)…",
+     "feel strongly about something"
+    ],
+    "ex": [
+     "I feel that we should leave early.",
+     "How do you feel about the new teacher?",
+     "She feels strongly about protecting animals."
+    ],
+    "col": [
+     "feel strongly",
+     "feel the same"
+    ],
+    "syn": [
+     "think",
+     "believe"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "feel like something/doing something",
+    "gram": [
+     "T"
+    ],
+    "en": "to want something or want to do something",
+    "pat": [
+     "feel like something",
+     "feel like doing something"
+    ],
+    "ex": [
+     "I don't feel like cooking tonight.",
+     "Do you feel like a walk?"
+    ]
+   },
+   {
+    "pv": "feel for somebody",
+    "gram": [
+     "T"
+    ],
+    "en": "to feel sorry for somebody",
+    "pat": [
+     "feel for somebody"
+    ],
+    "ex": [
+     "I really feel for her. It's a hard time."
+    ]
+   }
+  ],
+  "idioms": [
+   {
+    "idiom": "feel free (to do something)",
+    "label": "spoken",
+    "en": "used to say that somebody can do something if they want",
+    "ex": [
+     "Feel free to call me if you have any questions."
+    ]
+   },
+   {
+    "idiom": "feel at home",
+    "label": "",
+    "en": "to feel happy and relaxed in a place",
+    "ex": [
+     "Our host family made us feel at home."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "feeling",
+    "pos": "noun"
+   },
+   {
+    "w": "feel",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "feel + adjective",
+    "text": "Use an adjective, not an adverb, after feel when it describes your state.",
+    "right": [
+     "I feel happy.",
+     "I feel terrible about it."
+    ],
+    "wrong": [
+     "I feel happily."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I feel myself tired.",
+   "good": "I feel tired.",
+   "why": "feel is not used with myself in this meaning"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "fill-v",
+  "hw": "fill",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "fɪl",
+   "us": "fɪl"
+  },
+  "forms": [
+   "fills",
+   "filled",
+   "filling"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "make full",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to put so much into something that there is no more space in it; or to become like this",
+    "pat": [
+     "fill something (with something)",
+     "something fills (with something)"
+    ],
+    "ex": [
+     "Fill the bottle with cold water.",
+     "Her eyes filled with tears.",
+     "The room quickly filled with people."
+    ],
+    "col": [
+     "fill a glass",
+     "fill with water",
+     "fill completely"
+    ],
+    "opp": [
+     "empty"
+    ]
+   },
+   {
+    "sp": "take space",
+    "gram": [
+     "T"
+    ],
+    "en": "to be in all of a space or place",
+    "pat": [
+     "fill something"
+    ],
+    "ex": [
+     "Students filled the hall for the concert.",
+     "The smell of fresh bread filled the kitchen."
+    ],
+    "col": [
+     "fill a room",
+     "fill the air"
+    ]
+   },
+   {
+    "sp": "hole",
+    "gram": [
+     "T"
+    ],
+    "en": "to put something into a hole so that it is not there any more",
+    "pat": [
+     "fill something (in)"
+    ],
+    "ex": [
+     "The workers filled the holes in the road.",
+     "The dentist filled two of my teeth."
+    ],
+    "col": [
+     "fill a hole",
+     "fill a gap"
+    ]
+   },
+   {
+    "sp": "job",
+    "gram": [
+     "T"
+    ],
+    "en": "to find somebody for a job",
+    "pat": [
+     "fill something"
+    ],
+    "ex": [
+     "The company is looking for someone to fill the manager's job.",
+     "We still need to fill three places on the team."
+    ],
+    "col": [
+     "fill a job",
+     "fill a place"
+    ]
+   },
+   {
+    "sp": "time",
+    "gram": [
+     "T"
+    ],
+    "en": "to use time doing something",
+    "pat": [
+     "fill something (with something)"
+    ],
+    "ex": [
+     "She fills her weekends with sport and music.",
+     "I filled the long wait by reading."
+    ],
+    "col": [
+     "fill your time",
+     "fill the day"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "fill in/out",
+    "gram": [
+     "T"
+    ],
+    "en": "to write the information that is needed on a form",
+    "pat": [
+     "fill something in",
+     "fill something out"
+    ],
+    "ex": [
+     "Please fill in this form and sign it.",
+     "You need to fill out an online form for the visa."
+    ]
+   },
+   {
+    "pv": "fill up",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to become full, or to make something full",
+    "pat": [
+     "fill something up",
+     "something fills up"
+    ],
+    "ex": [
+     "We filled up the car before the long drive.",
+     "The bus filled up quickly."
+    ]
+   }
+  ],
+  "idioms": [],
+  "family": [
+   {
+    "w": "full",
+    "pos": "adjective"
+   },
+   {
+    "w": "filling",
+    "pos": "noun"
+   },
+   {
+    "w": "refill",
+    "pos": "verb"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "Please fill this form.",
+   "good": "Please fill in this form.",
+   "why": "you fill in or fill out a form"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "find-v",
+  "hw": "find",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "faɪnd",
+   "us": "faɪnd"
+  },
+  "forms": [
+   "finds",
+   "found",
+   "finding"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "after looking",
+    "gram": [
+     "T"
+    ],
+    "en": "to see or get something or somebody after you have looked for them",
+    "pat": [
+     "find something/somebody",
+     "find somebody something",
+     "find something for somebody"
+    ],
+    "ex": [
+     "I can't find my keys anywhere.",
+     "Did you find the book you wanted?",
+     "Can you find me a cheap hotel near the beach?"
+    ],
+    "col": [
+     "find a job",
+     "find a place",
+     "find your way",
+     "hard to find"
+    ],
+    "opp": [
+     "lose"
+    ]
+   },
+   {
+    "sp": "by chance",
+    "gram": [
+     "T"
+    ],
+    "en": "to see or discover something or somebody by chance",
+    "pat": [
+     "find something/somebody",
+     "find somebody doing something"
+    ],
+    "ex": [
+     "I found a coin in the street.",
+     "We found a little cat under the car.",
+     "I came home and found him sleeping on the sofa."
+    ],
+    "col": [
+     "find by chance"
+    ]
+   },
+   {
+    "sp": "learn",
+    "gram": [
+     "T"
+    ],
+    "en": "to learn or discover something by study or by trying",
+    "pat": [
+     "find that…",
+     "find something"
+    ],
+    "ex": [
+     "Scientists have found that sleep helps memory.",
+     "We found the answer in an old book."
+    ],
+    "col": [
+     "find an answer",
+     "find a way",
+     "find a reason"
+    ],
+    "syn": [
+     "discover"
+    ]
+   },
+   {
+    "sp": "opinion",
+    "gram": [
+     "T"
+    ],
+    "en": "to have an opinion or a feeling about something after you try it",
+    "pat": [
+     "find something/somebody + adjective",
+     "find it + adjective + to do something"
+    ],
+    "ex": [
+     "I found the exam quite easy.",
+     "She finds it hard to sleep when it's hot.",
+     "How did you find your first week at work?"
+    ],
+    "col": [
+     "find it easy",
+     "find it difficult",
+     "find something interesting"
+    ]
+   },
+   {
+    "sp": "have time/money",
+    "gram": [
+     "T"
+    ],
+    "en": "to have enough time or money for something",
+    "pat": [
+     "find something (for something)",
+     "find the time/money to do something"
+    ],
+    "ex": [
+     "I can never find the time to read.",
+     "They couldn't find the money for a new car."
+    ],
+    "col": [
+     "find time",
+     "find the money"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "find out",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to get information about something; to learn a fact",
+    "pat": [
+     "find out (something)",
+     "find out wh-…",
+     "find out that…",
+     "find out about something"
+    ],
+    "ex": [
+     "Can you find out what time the bus leaves?",
+     "I found out that she was leaving the company."
+    ]
+   }
+  ],
+  "idioms": [
+   {
+    "idiom": "find your feet",
+    "label": "",
+    "en": "to become confident in a new situation",
+    "ex": [
+     "It took me a month to find my feet at my new school."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "finding",
+    "pos": "noun"
+   },
+   {
+    "w": "finder",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "find or find out?",
+    "text": "Use find for things or people you look for: I found my glasses. Use find out for information or facts: I found out his phone number."
+   }
+  ],
+  "mistake": {
+   "bad": "Can you find what time the film starts?",
+   "good": "Can you find out what time the film starts?",
+   "why": "use find out for a fact you learn by asking or looking"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "finish-v",
+  "hw": "finish",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈfɪnɪʃ",
+   "us": "ˈfɪnɪʃ"
+  },
+  "forms": [
+   "finishes",
+   "finished",
+   "finishing"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "complete",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to do the last part of something so that it is done",
+    "pat": [
+     "finish something",
+     "finish doing something"
+    ],
+    "ex": [
+     "Have you finished your homework?",
+     "I'll call you when I finish work.",
+     "She finished writing her essay at midnight."
+    ],
+    "col": [
+     "finish work",
+     "finish school",
+     "finish a job",
+     "finish early"
+    ],
+    "syn": [
+     "complete"
+    ],
+    "opp": [
+     "start",
+     "begin"
+    ]
+   },
+   {
+    "sp": "end",
+    "gram": [
+     "I"
+    ],
+    "en": "to come to an end",
+    "pat": [
+     "something finishes",
+     "finish at/on…"
+    ],
+    "ex": [
+     "The film finishes at ten thirty.",
+     "What time does the lesson finish?"
+    ],
+    "col": [
+     "finish late",
+     "finish at"
+    ],
+    "syn": [
+     "end"
+    ],
+    "opp": [
+     "start",
+     "begin"
+    ]
+   },
+   {
+    "sp": "eat/drink all",
+    "gram": [
+     "T"
+    ],
+    "en": "to eat, drink or use all of something",
+    "pat": [
+     "finish something"
+    ],
+    "ex": [
+     "Finish your rice before you have dessert.",
+     "Who finished the milk?"
+    ],
+    "col": [
+     "finish your food",
+     "finish a drink"
+    ]
+   },
+   {
+    "sp": "position",
+    "gram": [
+     "I"
+    ],
+    "en": "to be in a position, such as first or last, at the end of a competition",
+    "pat": [
+     "finish first/second/last"
+    ],
+    "ex": [
+     "She finished third in the city marathon.",
+     "Our team finished top of the league."
+    ],
+    "col": [
+     "finish first",
+     "finish last",
+     "finish second"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "finish off",
+    "gram": [
+     "T"
+    ],
+    "en": "to do or eat the last part of something",
+    "pat": [
+     "finish something off"
+    ],
+    "ex": [
+     "Let me just finish off this email."
+    ]
+   },
+   {
+    "pv": "finish with something/somebody",
+    "gram": [
+     "T"
+    ],
+    "en": "to stop using or needing something; (BrE) to end a romantic relationship",
+    "pat": [
+     "finish with something/somebody"
+    ],
+    "ex": [
+     "Have you finished with the scissors?"
+    ]
+   }
+  ],
+  "idioms": [],
+  "family": [
+   {
+    "w": "finish",
+    "pos": "noun"
+   },
+   {
+    "w": "finished",
+    "pos": "adjective"
+   },
+   {
+    "w": "unfinished",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I finished to read the book.",
+   "good": "I finished reading the book.",
+   "why": "finish is followed by -ing, not to"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "fly-v",
+  "hw": "fly",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "flaɪ",
+   "us": "flaɪ"
+  },
+  "forms": [
+   "flies",
+   "flew",
+   "flown",
+   "flying"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "bird/insect",
+    "gram": [
+     "I"
+    ],
+    "en": "to move through the air, as birds do",
+    "pat": [
+     "fly + adverb/preposition"
+    ],
+    "ex": [
+     "The birds flew south for the winter.",
+     "A small bee flew into the classroom."
+    ],
+    "col": [
+     "fly away",
+     "fly south",
+     "fly high"
+    ]
+   },
+   {
+    "sp": "travel",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to travel by plane",
+    "pat": [
+     "fly (from A) to B",
+     "fly somebody/something somewhere",
+     "fly with an airline"
+    ],
+    "ex": [
+     "We're flying to Bangkok next week.",
+     "It's cheaper to fly than to take the train.",
+     "How long does it take to fly from Hanoi to Ho Chi Minh City?"
+    ],
+    "col": [
+     "fly to",
+     "fly home",
+     "fly business class"
+    ]
+   },
+   {
+    "sp": "plane",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to control a plane",
+    "pat": [
+     "fly something"
+    ],
+    "ex": [
+     "My uncle learned to fly when he was twenty.",
+     "She flies planes for a big company."
+    ],
+    "col": [
+     "fly a plane",
+     "fly a helicopter"
+    ]
+   },
+   {
+    "sp": "move fast",
+    "gram": [
+     "I"
+    ],
+    "en": "to move very quickly",
+    "pat": [
+     "fly + adverb/preposition"
+    ],
+    "ex": [
+     "The door flew open and the children ran in.",
+     "He flew down the stairs to answer the door."
+    ],
+    "col": [
+     "fly open",
+     "fly past"
+    ]
+   },
+   {
+    "sp": "time",
+    "gram": [
+     "I"
+    ],
+    "en": "if time flies, it seems to go very quickly",
+    "pat": [
+     "time flies"
+    ],
+    "ex": [
+     "The holidays flew by.",
+     "Time flies when you're having fun."
+    ],
+    "col": [
+     "time flies",
+     "fly by"
+    ]
+   },
+   {
+    "sp": "kite/flag",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to make a kite or a flag move high in the air",
+    "pat": [
+     "fly something",
+     "something flies"
+    ],
+    "ex": [
+     "The children were flying kites on the beach.",
+     "Flags were flying from every building on National Day."
+    ],
+    "col": [
+     "fly a kite",
+     "fly a flag"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "flight",
+    "pos": "noun"
+   },
+   {
+    "w": "flyer",
+    "pos": "noun"
+   },
+   {
+    "w": "flying",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "Last year we flied to Japan.",
+   "good": "Last year we flew to Japan.",
+   "why": "the past tense is flew and the past participle is flown"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "focus-v",
+  "hw": "focus",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈfəʊkəs",
+   "us": "ˈfoʊkəs"
+  },
+  "forms": [
+   "focuses",
+   "focused",
+   "focusing"
+  ],
+  "note": "BrE also focusses, focussed, focussing",
+  "senses": [
+   {
+    "sp": "give attention",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to give all your attention to one thing",
+    "pat": [
+     "focus on something",
+     "focus something on something"
+    ],
+    "ex": [
+     "I can't focus on my work with all this noise.",
+     "The lesson focused on speaking skills.",
+     "Let's focus our energy on the most important jobs."
+    ],
+    "col": [
+     "focus on",
+     "focus attention",
+     "focus your mind",
+     "clearly focus"
+    ],
+    "syn": [
+     "concentrate"
+    ]
+   },
+   {
+    "sp": "eyes/camera",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to change your eyes or a camera so that you can see clearly",
+    "pat": [
+     "focus (something) on something"
+    ],
+    "ex": [
+     "It took a moment for my eyes to focus in the dark.",
+     "Focus the camera on the flowers in front."
+    ],
+    "col": [
+     "focus a camera",
+     "focus your eyes"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "focus",
+    "pos": "noun"
+   },
+   {
+    "w": "focused",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I want to focus in my studies.",
+   "good": "I want to focus on my studies.",
+   "why": "use focus on"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "forget-v",
+  "hw": "forget",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "fəˈɡet",
+   "us": "fərˈɡet"
+  },
+  "forms": [
+   "forgets",
+   "forgot",
+   "forgotten",
+   "forgetting"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "not remember",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to not remember something",
+    "pat": [
+     "forget something",
+     "forget about something",
+     "forget wh-…",
+     "forget (that)…"
+    ],
+    "ex": [
+     "I've forgotten her name.",
+     "Sorry, I forgot that you don't eat meat.",
+     "I've forgotten how to ride a bike."
+    ],
+    "col": [
+     "completely forget",
+     "never forget",
+     "quickly forget"
+    ],
+    "opp": [
+     "remember"
+    ]
+   },
+   {
+    "sp": "not do",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to not remember to do something that you should do",
+    "pat": [
+     "forget to do something",
+     "forget about something"
+    ],
+    "ex": [
+     "Don't forget to lock the door.",
+     "He forgot about the meeting and stayed at home."
+    ],
+    "col": [
+     "forget to do",
+     "forget about"
+    ]
+   },
+   {
+    "sp": "leave",
+    "gram": [
+     "T"
+    ],
+    "en": "to not remember to bring or take something with you",
+    "pat": [
+     "forget something"
+    ],
+    "ex": [
+     "I forgot my umbrella and got wet.",
+     "Oh no, I've forgotten my passport!"
+    ],
+    "col": [
+     "forget your keys",
+     "forget your bag"
+    ]
+   },
+   {
+    "sp": "stop thinking",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to stop thinking about something",
+    "pat": [
+     "forget something",
+     "forget about something/somebody"
+    ],
+    "ex": [
+     "Try to forget the argument and relax.",
+     "Forget about work this weekend."
+    ],
+    "col": [
+     "forget the past",
+     "forget about it"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "forget it",
+    "label": "spoken",
+    "en": "used to say that something is not important, or that something will not happen",
+    "ex": [
+     "\"Sorry I'm late.\" \"Forget it.\"",
+     "You want to borrow my car? Forget it!"
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "forgetful",
+    "pos": "adjective"
+   },
+   {
+    "w": "unforgettable",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "forget or leave?",
+    "text": "Don't say forget + a place. If you name the place, use leave: I left my phone at home, not I forgot my phone at home."
+   }
+  ],
+  "mistake": {
+   "bad": "I forgot my bag at school.",
+   "good": "I left my bag at school.",
+   "why": "use leave, not forget, when you say where"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "get-v",
+  "hw": "get",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɡet",
+   "us": "ɡet"
+  },
+  "forms": [
+   "gets",
+   "got",
+   "getting"
+  ],
+  "note": "past participle got; AmE also gotten",
+  "senses": [
+   {
+    "sp": "receive",
+    "gram": [
+     "T",
+     "no passive"
+    ],
+    "en": "to receive something, or to be given it",
+    "pat": [
+     "get something",
+     "get something from somebody"
+    ],
+    "ex": [
+     "I got a lovely present from my aunt.",
+     "Did you get my email?",
+     "She got a good mark in the test."
+    ],
+    "col": [
+     "get a message",
+     "get a present",
+     "get a letter",
+     "get a mark"
+    ],
+    "syn": [
+     "receive"
+    ]
+   },
+   {
+    "sp": "buy/find",
+    "gram": [
+     "T"
+    ],
+    "en": "to buy or find something",
+    "pat": [
+     "get something",
+     "get somebody something",
+     "get something for somebody"
+    ],
+    "ex": [
+     "Where did you get those shoes?",
+     "Can you get me some bread from the shop?",
+     "He got a job in a hotel."
+    ],
+    "col": [
+     "get a job",
+     "get a ticket",
+     "get some food"
+    ],
+    "syn": [
+     "buy",
+     "find"
+    ]
+   },
+   {
+    "sp": "bring",
+    "gram": [
+     "T"
+    ],
+    "en": "to go and bring somebody or something back",
+    "pat": [
+     "get somebody/something",
+     "get somebody something"
+    ],
+    "ex": [
+     "Can you get my glasses from the bedroom?",
+     "I'll get you a glass of water."
+    ],
+    "col": [
+     "get a drink",
+     "get help"
+    ],
+    "syn": [
+     "fetch"
+    ]
+   },
+   {
+    "sp": "become",
+    "gram": [
+     "I"
+    ],
+    "en": "to start to be in a state",
+    "pat": [
+     "get + adjective",
+     "get + comparative"
+    ],
+    "ex": [
+     "It's getting dark. Let's go home.",
+     "She got angry when he was late again.",
+     "The traffic is getting worse every year."
+    ],
+    "col": [
+     "get tired",
+     "get cold",
+     "get better",
+     "get married",
+     "get lost"
+    ],
+    "syn": [
+     "become"
+    ]
+   },
+   {
+    "sp": "arrive",
+    "gram": [
+     "I"
+    ],
+    "en": "to arrive at or reach a place",
+    "pat": [
+     "get to/home/here/there"
+    ],
+    "ex": [
+     "What time did you get home last night?",
+     "How do I get to the museum from here?"
+    ],
+    "col": [
+     "get home",
+     "get to work",
+     "get there"
+    ],
+    "syn": [
+     "arrive",
+     "reach"
+    ]
+   },
+   {
+    "sp": "move",
+    "gram": [
+     "I"
+    ],
+    "en": "to move into, out of or through something",
+    "pat": [
+     "get in/out/on/off/up/into something"
+    ],
+    "ex": [
+     "Get in the car, quickly!",
+     "We got off the bus at the market.",
+     "She got into a taxi outside the hotel."
+    ],
+    "col": [
+     "get in",
+     "get out",
+     "get on",
+     "get off"
+    ]
+   },
+   {
+    "sp": "travel by",
+    "gram": [
+     "T"
+    ],
+    "en": "to use a bus, train, taxi, etc. to travel",
+    "pat": [
+     "get something"
+    ],
+    "ex": [
+     "I usually get the bus to work.",
+     "Let's get a taxi. It's raining."
+    ],
+    "col": [
+     "get a bus",
+     "get a taxi",
+     "get a train"
+    ],
+    "syn": [
+     "take",
+     "catch"
+    ]
+   },
+   {
+    "sp": "illness",
+    "gram": [
+     "T"
+    ],
+    "en": "to start to be ill with something, such as a cold",
+    "pat": [
+     "get something"
+    ],
+    "ex": [
+     "I got a terrible cold last week.",
+     "Lots of children get flu in winter."
+    ],
+    "col": [
+     "get a cold",
+     "get flu",
+     "get a headache"
+    ],
+    "syn": [
+     "catch"
+    ]
+   },
+   {
+    "sp": "understand",
+    "gram": [
+     "T",
+     "informal"
+    ],
+    "en": "to understand something",
+    "pat": [
+     "get something",
+     "get it"
+    ],
+    "ex": [
+     "I don't get the joke.",
+     "Do you get what I mean?"
+    ],
+    "col": [
+     "get the joke",
+     "get it",
+     "get the point"
+    ],
+    "syn": [
+     "understand"
+    ]
+   },
+   {
+    "sp": "make happen",
+    "gram": [
+     "T"
+    ],
+    "en": "to make somebody do something, or make something happen",
+    "pat": [
+     "get somebody to do something",
+     "get something done",
+     "get something + adjective"
+    ],
+    "ex": [
+     "I got my brother to help me move.",
+     "We need to get the car fixed.",
+     "Can you get the children ready for school?"
+    ],
+    "col": [
+     "get something done",
+     "get something fixed",
+     "get ready"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "get up",
+    "gram": [
+     "I"
+    ],
+    "en": "to get out of bed",
+    "pat": [
+     "get up"
+    ],
+    "ex": [
+     "I get up at half past six on weekdays."
+    ]
+   },
+   {
+    "pv": "get on",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to go onto a bus, train or plane; to have a friendly relationship with somebody; to make progress with something",
+    "pat": [
+     "get on (something)",
+     "get on (well) with somebody",
+     "get on with something"
+    ],
+    "ex": [
+     "We got on the train just before it left.",
+     "I get on well with my sister.",
+     "How are you getting on with your project?"
+    ]
+   },
+   {
+    "pv": "get back",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to return; to have something again",
+    "pat": [
+     "get back (from somewhere)",
+     "get something back"
+    ],
+    "ex": [
+     "We got back from Sapa on Sunday.",
+     "Did you get your money back?"
+    ]
+   },
+   {
+    "pv": "get over something",
+    "gram": [
+     "T"
+    ],
+    "en": "to feel normal again after an illness or something bad",
+    "pat": [
+     "get over something"
+    ],
+    "ex": [
+     "It took him weeks to get over the flu."
+    ]
+   },
+   {
+    "pv": "get along",
+    "gram": [
+     "I"
+    ],
+    "en": "to have a friendly relationship",
+    "pat": [
+     "get along (with somebody)"
+    ],
+    "ex": [
+     "The two new students get along really well."
+    ]
+   },
+   {
+    "pv": "get off",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to leave a bus, train or plane",
+    "pat": [
+     "get off (something)"
+    ],
+    "ex": [
+     "Get off at the third stop."
+    ]
+   }
+  ],
+  "idioms": [
+   {
+    "idiom": "have got",
+    "label": "BrE",
+    "en": "have; own",
+    "ex": [
+     "I've got two brothers.",
+     "Have you got a pen?"
+    ]
+   },
+   {
+    "idiom": "have got to do something",
+    "label": "informal",
+    "en": "must do something",
+    "ex": [
+     "I've got to finish this by Friday."
+    ]
+   },
+   {
+    "idiom": "get rid of something",
+    "label": "",
+    "en": "to throw away or remove something you do not want",
+    "ex": [
+     "We need to get rid of these old boxes."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "get-together",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "get + adjective",
+    "text": "Get with an adjective means 'start to be'. It is very common in speech.",
+    "right": [
+     "It's getting cold.",
+     "Don't get angry."
+    ]
+   },
+   {
+    "type": "british-american",
+    "title": "got or gotten?",
+    "text": "In British English the past participle of get is got: He has got much taller. American English also uses gotten in this meaning: He has gotten much taller."
+   }
+  ],
+  "mistake": {
+   "bad": "I get up at 7 o'clock yesterday.",
+   "good": "I got up at 7 o'clock yesterday.",
+   "why": "the past tense of get is got"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "give-v",
+  "hw": "give",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɡɪv",
+   "us": "ɡɪv"
+  },
+  "forms": [
+   "gives",
+   "gave",
+   "given",
+   "giving"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "hand",
+    "gram": [
+     "T"
+    ],
+    "en": "to put something into somebody's hand so they can take it or use it",
+    "pat": [
+     "give somebody something",
+     "give something to somebody"
+    ],
+    "ex": [
+     "Give me your bag and I'll carry it.",
+     "She gave the keys to her neighbour.",
+     "Can you give this letter to the manager?"
+    ],
+    "col": [
+     "give somebody a book",
+     "give somebody money"
+    ],
+    "syn": [
+     "hand",
+     "pass"
+    ],
+    "opp": [
+     "take"
+    ]
+   },
+   {
+    "sp": "present",
+    "gram": [
+     "T"
+    ],
+    "en": "to let somebody have something as a present",
+    "pat": [
+     "give somebody something",
+     "give something to somebody"
+    ],
+    "ex": [
+     "My parents gave me a bike for my birthday.",
+     "We give lucky money to children at Tet."
+    ],
+    "col": [
+     "give a present",
+     "give lucky money"
+    ]
+   },
+   {
+    "sp": "provide",
+    "gram": [
+     "T"
+    ],
+    "en": "to let somebody have something, such as help, advice or information",
+    "pat": [
+     "give somebody something",
+     "give something to somebody"
+    ],
+    "ex": [
+     "Can you give me some advice?",
+     "The teacher gave us a lot of homework.",
+     "The doctor gave her some medicine for her cough."
+    ],
+    "col": [
+     "give advice",
+     "give information",
+     "give help",
+     "give an example"
+    ],
+    "syn": [
+     "provide"
+    ]
+   },
+   {
+    "sp": "pay",
+    "gram": [
+     "T"
+    ],
+    "en": "to pay money for something",
+    "pat": [
+     "give somebody something for something",
+     "give something for something"
+    ],
+    "ex": [
+     "I gave him 200,000 dong for the old guitar.",
+     "How much did they give you for your car?"
+    ],
+    "col": [
+     "give money for"
+    ],
+    "syn": [
+     "pay"
+    ]
+   },
+   {
+    "sp": "do an action",
+    "gram": [
+     "T"
+    ],
+    "en": "used with a noun to show an action",
+    "pat": [
+     "give a smile/laugh/shout",
+     "give somebody a call/kiss/hug",
+     "give a talk/speech"
+    ],
+    "ex": [
+     "She gave me a big smile.",
+     "Give me a call when you arrive.",
+     "The headteacher gave a short speech."
+    ],
+    "col": [
+     "give a smile",
+     "give a call",
+     "give a talk",
+     "give a hug"
+    ]
+   },
+   {
+    "sp": "party/event",
+    "gram": [
+     "T"
+    ],
+    "en": "to have a party or an event and invite people to it",
+    "pat": [
+     "give something"
+    ],
+    "ex": [
+     "They're giving a party for their son's birthday.",
+     "The band gave a concert in the park."
+    ],
+    "col": [
+     "give a party",
+     "give a concert"
+    ],
+    "syn": [
+     "have",
+     "hold"
+    ]
+   },
+   {
+    "sp": "cause",
+    "gram": [
+     "T"
+    ],
+    "en": "to make somebody have a feeling or a problem",
+    "pat": [
+     "give somebody something"
+    ],
+    "ex": [
+     "Loud music gives me a headache.",
+     "The news gave us all a shock."
+    ],
+    "col": [
+     "give somebody a headache",
+     "give somebody a shock",
+     "give somebody hope"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "give up",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to stop doing or having something; to stop trying",
+    "pat": [
+     "give something up",
+     "give up doing something",
+     "give up"
+    ],
+    "ex": [
+     "My father gave up smoking last year.",
+     "Don't give up! You're almost there."
+    ]
+   },
+   {
+    "pv": "give back",
+    "gram": [
+     "T"
+    ],
+    "en": "to return something to its owner",
+    "pat": [
+     "give something back (to somebody)",
+     "give somebody something back"
+    ],
+    "ex": [
+     "Can you give me back my pen?"
+    ]
+   },
+   {
+    "pv": "give away",
+    "gram": [
+     "T"
+    ],
+    "en": "to give something as a present, without wanting money",
+    "pat": [
+     "give something away"
+    ],
+    "ex": [
+     "She gave away all her old toys to the children next door."
+    ]
+   },
+   {
+    "pv": "give in",
+    "gram": [
+     "I"
+    ],
+    "en": "to agree to do something you did not want to do",
+    "pat": [
+     "give in (to somebody/something)"
+    ],
+    "ex": [
+     "My mum finally gave in and let me go to the concert."
+    ]
+   },
+   {
+    "pv": "give out",
+    "gram": [
+     "T"
+    ],
+    "en": "to give something to many people",
+    "pat": [
+     "give something out"
+    ],
+    "ex": [
+     "The teacher gave out the test papers."
+    ]
+   }
+  ],
+  "idioms": [
+   {
+    "idiom": "give way",
+    "label": "",
+    "en": "(BrE) to let other cars go first; to break because something is too heavy",
+    "ex": [
+     "Give way to buses at the roundabout.",
+     "The old bridge gave way under the heavy lorry."
+    ]
+   },
+   {
+    "idiom": "give somebody a hand",
+    "label": "informal",
+    "en": "to help somebody",
+    "ex": [
+     "Can you give me a hand with these boxes?"
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "gift",
+    "pos": "noun"
+   },
+   {
+    "w": "giver",
+    "pos": "noun"
+   },
+   {
+    "w": "given",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "give somebody something / give something to somebody",
+    "text": "Both patterns are fine. Use to when the thing comes first, especially when it is it or them.",
+    "right": [
+     "Give me the book.",
+     "Give it to me."
+    ],
+    "wrong": [
+     "Give to me the book."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "He gave to me a present.",
+   "good": "He gave me a present.",
+   "why": "say give somebody something or give something to somebody"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "go-v",
+  "hw": "go",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɡəʊ",
+   "us": "ɡoʊ"
+  },
+  "forms": [
+   "goes",
+   "went",
+   "gone",
+   "going"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "move/travel",
+    "gram": [
+     "I"
+    ],
+    "en": "to move or travel from one place to another",
+    "pat": [
+     "go to somewhere",
+     "go by bus/car/plane",
+     "go + adverb/preposition"
+    ],
+    "ex": [
+     "We went to Da Lat last summer.",
+     "I go to work by motorbike.",
+     "Where are you going?"
+    ],
+    "col": [
+     "go home",
+     "go abroad",
+     "go by bus",
+     "go out"
+    ],
+    "opp": [
+     "come"
+    ]
+   },
+   {
+    "sp": "leave",
+    "gram": [
+     "I"
+    ],
+    "en": "to leave a place",
+    "pat": [
+     "go",
+     "have to go"
+    ],
+    "ex": [
+     "I have to go now. See you tomorrow.",
+     "What time does the last bus go?"
+    ],
+    "col": [
+     "have to go",
+     "must go"
+    ],
+    "syn": [
+     "leave"
+    ]
+   },
+   {
+    "sp": "regular visit",
+    "gram": [
+     "I"
+    ],
+    "en": "to be at a place often for a reason, for example to study or work",
+    "pat": [
+     "go to school/church/work",
+     "go to the doctor/dentist"
+    ],
+    "ex": [
+     "My little sister goes to school near our house.",
+     "I need to go to the dentist."
+    ],
+    "col": [
+     "go to school",
+     "go to the doctor",
+     "go to university"
+    ]
+   },
+   {
+    "sp": "activity",
+    "gram": [
+     "I"
+    ],
+    "en": "to leave a place to do something",
+    "pat": [
+     "go swimming/shopping/fishing",
+     "go for a walk/swim",
+     "go on holiday/a trip"
+    ],
+    "ex": [
+     "Let's go swimming this afternoon.",
+     "We went for a walk along the river.",
+     "They're going on holiday to Thailand."
+    ],
+    "col": [
+     "go shopping",
+     "go for a walk",
+     "go on holiday",
+     "go for a drink"
+    ]
+   },
+   {
+    "sp": "become",
+    "gram": [
+     "I"
+    ],
+    "en": "to become different, often worse",
+    "pat": [
+     "go + adjective"
+    ],
+    "ex": [
+     "The milk has gone bad.",
+     "My grandfather went deaf in his eighties.",
+     "Her face went red."
+    ],
+    "col": [
+     "go wrong",
+     "go bad",
+     "go red",
+     "go crazy"
+    ],
+    "syn": [
+     "become",
+     "get"
+    ]
+   },
+   {
+    "sp": "happen",
+    "gram": [
+     "I"
+    ],
+    "en": "used to say how something happens or how well it happens",
+    "pat": [
+     "go well/badly",
+     "how did … go?"
+    ],
+    "ex": [
+     "How did your interview go?",
+     "The party went really well."
+    ],
+    "col": [
+     "go well",
+     "go badly",
+     "go wrong"
+    ]
+   },
+   {
+    "sp": "belong",
+    "gram": [
+     "I"
+    ],
+    "en": "to belong in a place, or fit there",
+    "pat": [
+     "go in/on somewhere",
+     "something goes somewhere"
+    ],
+    "ex": [
+     "The plates go in the cupboard on the left.",
+     "Where does this box go?"
+    ],
+    "col": [
+     "go in",
+     "go on",
+     "go back"
+    ]
+   },
+   {
+    "sp": "lead",
+    "gram": [
+     "I"
+    ],
+    "en": "if a road or path goes somewhere, it leads there",
+    "pat": [
+     "go to somewhere"
+    ],
+    "ex": [
+     "Does this road go to the airport?",
+     "The path goes along the beach."
+    ],
+    "col": [
+     "go to",
+     "go through"
+    ],
+    "syn": [
+     "lead"
+    ]
+   },
+   {
+    "sp": "work",
+    "gram": [
+     "I"
+    ],
+    "en": "if a machine goes, it works",
+    "pat": [
+     "something goes"
+    ],
+    "ex": [
+     "My old car still goes well.",
+     "The clock isn't going. It needs a new battery."
+    ],
+    "col": [
+     "still go",
+     "keep going"
+    ],
+    "syn": [
+     "work",
+     "run"
+    ]
+   },
+   {
+    "sp": "future",
+    "gram": [
+     "I"
+    ],
+    "en": "used with be and to do something to talk about plans, or about things that you think will happen soon",
+    "pat": [
+     "be going to do something"
+    ],
+    "ex": [
+     "I'm going to visit my grandparents at the weekend.",
+     "Look at those clouds. It's going to rain."
+    ],
+    "col": [
+     "be going to"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "go on",
+    "gram": [
+     "I"
+    ],
+    "en": "to continue; to happen",
+    "pat": [
+     "go on (doing something)",
+     "go on with something",
+     "what's going on?"
+    ],
+    "ex": [
+     "Go on, I'm listening.",
+     "What's going on outside?"
+    ]
+   },
+   {
+    "pv": "go out",
+    "gram": [
+     "I"
+    ],
+    "en": "to leave home to go somewhere to enjoy yourself; (of a light or fire) to stop shining or burning",
+    "pat": [
+     "go out (for something)",
+     "go out with somebody"
+    ],
+    "ex": [
+     "Shall we go out for dinner?",
+     "The lights went out in the storm."
+    ]
+   },
+   {
+    "pv": "go back",
+    "gram": [
+     "I"
+    ],
+    "en": "to return to a place",
+    "pat": [
+     "go back (to somewhere)"
+    ],
+    "ex": [
+     "I want to go back to Hoi An one day."
+    ]
+   },
+   {
+    "pv": "go up/down",
+    "gram": [
+     "I"
+    ],
+    "en": "to increase or decrease",
+    "pat": [
+     "something goes up/down"
+    ],
+    "ex": [
+     "Petrol prices went up again this month."
+    ]
+   },
+   {
+    "pv": "go off",
+    "gram": [
+     "I"
+    ],
+    "en": "(of an alarm) to ring; (of a bomb) to explode; (BrE, of food) to become bad",
+    "pat": [
+     "something goes off"
+    ],
+    "ex": [
+     "My alarm went off at five.",
+     "This fish has gone off."
+    ]
+   },
+   {
+    "pv": "go with something",
+    "gram": [
+     "T"
+    ],
+    "en": "to look or taste good with something",
+    "pat": [
+     "go with something"
+    ],
+    "ex": [
+     "Does this tie go with my shirt?"
+    ]
+   }
+  ],
+  "idioms": [
+   {
+    "idiom": "let's go",
+    "label": "",
+    "en": "used to say that it is time to leave or start",
+    "ex": [
+     "Is everyone ready? Let's go!"
+    ]
+   },
+   {
+    "idiom": "have a go (at something)",
+    "label": "BrE",
+    "en": "to try to do something",
+    "ex": [
+     "I've never played this game, but I'll have a go."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "going",
+    "pos": "noun"
+   },
+   {
+    "w": "outgoing",
+    "pos": "adjective"
+   },
+   {
+    "w": "ongoing",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "been or gone?",
+    "text": "Been means somebody went and came back. Gone means somebody went and is still there.",
+    "right": [
+     "She's been to Japan twice.",
+     "She's gone to Japan. She'll be back in May."
+    ]
+   },
+   {
+    "type": "grammar",
+    "title": "go + -ing",
+    "text": "Use go + -ing for sports and free-time activities, with no to.",
+    "right": [
+     "We went swimming."
+    ],
+    "wrong": [
+     "We went to swimming."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I go to home at five.",
+   "good": "I go home at five.",
+   "why": "there is no to before home"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "greet-v",
+  "hw": "greet",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɡriːt",
+   "us": "ɡriːt"
+  },
+  "forms": [
+   "greets",
+   "greeted",
+   "greeting"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "say hello",
+    "gram": [
+     "T"
+    ],
+    "en": "to say hello to somebody or welcome them when you meet them",
+    "pat": [
+     "greet somebody",
+     "greet somebody with something"
+    ],
+    "ex": [
+     "She greeted us at the door with a big smile.",
+     "In Vietnam, younger people usually greet older people first.",
+     "The teacher greets each student by name."
+    ],
+    "col": [
+     "greet somebody warmly",
+     "greet guests",
+     "greet each other"
+    ],
+    "syn": [
+     "welcome",
+     "say hello to"
+    ]
+   },
+   {
+    "sp": "react",
+    "gram": [
+     "T",
+     "usually passive"
+    ],
+    "en": "to show a feeling about news or an idea in a certain way, for example by shouting or by saying nothing",
+    "pat": [
+     "be greeted with/by something",
+     "greet something with something"
+    ],
+    "ex": [
+     "The news was greeted with cheers.",
+     "His idea was greeted by silence."
+    ],
+    "col": [
+     "be greeted with",
+     "greet something with"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "greeting",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "He greeted to me in English.",
+   "good": "He greeted me in English.",
+   "why": "greet takes a direct object, with no to"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "grow-v",
+  "hw": "grow",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɡrəʊ",
+   "us": "ɡroʊ"
+  },
+  "forms": [
+   "grows",
+   "grew",
+   "grown",
+   "growing"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "get bigger",
+    "gram": [
+     "I"
+    ],
+    "en": "to become bigger or taller over time",
+    "pat": [
+     "grow",
+     "grow + adjective"
+    ],
+    "ex": [
+     "Children grow very fast at this age.",
+     "My son has grown a lot this year.",
+     "The puppy grew into a big dog."
+    ],
+    "col": [
+     "grow fast",
+     "grow quickly",
+     "grow tall"
+    ]
+   },
+   {
+    "sp": "plants",
+    "gram": [
+     "I, T"
+    ],
+    "en": "if plants grow, they live and get bigger; if you grow plants, you plant them and look after them",
+    "pat": [
+     "something grows",
+     "grow something"
+    ],
+    "ex": [
+     "Rice grows well in the Mekong Delta.",
+     "My grandmother grows vegetables in her garden.",
+     "These trees only grow in cold places."
+    ],
+    "col": [
+     "grow rice",
+     "grow vegetables",
+     "grow well"
+    ]
+   },
+   {
+    "sp": "increase",
+    "gram": [
+     "I"
+    ],
+    "en": "to become bigger in number or size",
+    "pat": [
+     "something grows",
+     "grow by…",
+     "grow in something"
+    ],
+    "ex": [
+     "The population of the city is growing fast.",
+     "The company grew by twenty per cent last year."
+    ],
+    "col": [
+     "grow fast",
+     "grow steadily",
+     "grow in size"
+    ],
+    "syn": [
+     "increase"
+    ],
+    "opp": [
+     "fall",
+     "drop"
+    ]
+   },
+   {
+    "sp": "hair/nails",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to let your hair get longer, or let hair start on your face",
+    "pat": [
+     "grow something",
+     "something grows"
+    ],
+    "ex": [
+     "He's growing a beard.",
+     "Her hair grows really fast."
+    ],
+    "col": [
+     "grow a beard",
+     "grow your hair"
+    ]
+   },
+   {
+    "sp": "become",
+    "gram": [
+     "I"
+    ],
+    "en": "to slowly start to be something",
+    "pat": [
+     "grow + adjective",
+     "grow to do something"
+    ],
+    "ex": [
+     "The sky grew dark as the storm came.",
+     "I grew to love the city after a few months."
+    ],
+    "col": [
+     "grow old",
+     "grow dark",
+     "grow tired of"
+    ],
+    "syn": [
+     "become",
+     "get"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "grow up",
+    "gram": [
+     "I"
+    ],
+    "en": "to change from a child into an adult",
+    "pat": [
+     "grow up",
+     "grow up in somewhere"
+    ],
+    "ex": [
+     "I grew up in a small village near Hue.",
+     "What do you want to be when you grow up?"
+    ]
+   },
+   {
+    "pv": "grow out of something",
+    "gram": [
+     "T"
+    ],
+    "en": "to become too big for clothes; to stop doing something as you get older",
+    "pat": [
+     "grow out of something"
+    ],
+    "ex": [
+     "My son has grown out of all his shoes."
+    ]
+   }
+  ],
+  "idioms": [],
+  "family": [
+   {
+    "w": "growth",
+    "pos": "noun"
+   },
+   {
+    "w": "grown-up",
+    "pos": "noun"
+   },
+   {
+    "w": "grower",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I was grown up in Hanoi.",
+   "good": "I grew up in Hanoi.",
+   "why": "grow up is not used in the passive"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "guess-v",
+  "hw": "guess",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɡes",
+   "us": "ɡes"
+  },
+  "forms": [
+   "guesses",
+   "guessed",
+   "guessing"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "try answer",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to try to give an answer when you do not know all the facts",
+    "pat": [
+     "guess something",
+     "guess (that)…",
+     "guess wh-…",
+     "guess at something"
+    ],
+    "ex": [
+     "Can you guess how old she is?",
+     "I guessed that the answer was B.",
+     "If you don't know the word, try to guess its meaning."
+    ],
+    "col": [
+     "guess correctly",
+     "guess right",
+     "guess wrong",
+     "just guess"
+    ]
+   },
+   {
+    "sp": "get right",
+    "gram": [
+     "T"
+    ],
+    "en": "to find the right answer when you did not know it before",
+    "pat": [
+     "guess something",
+     "guess wh-…"
+    ],
+    "ex": [
+     "You'll never guess who I saw today!",
+     "She guessed my secret immediately."
+    ],
+    "col": [
+     "guess the answer",
+     "guess somebody's secret"
+    ]
+   },
+   {
+    "sp": "think",
+    "gram": [
+     "T",
+     "informal",
+     "spoken"
+    ],
+    "en": "to think that something is true or likely",
+    "pat": [
+     "I guess (that)…",
+     "I guess so/not"
+    ],
+    "ex": [
+     "I guess we should leave now.",
+     "\"Are you coming?\" \"I guess so.\""
+    ],
+    "col": [
+     "I guess so",
+     "I guess not"
+    ],
+    "syn": [
+     "suppose",
+     "think"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "guess what?",
+    "label": "spoken",
+    "en": "used to say that you have some surprising news",
+    "ex": [
+     "Guess what? I passed my driving test!"
+    ]
+   },
+   {
+    "idiom": "keep somebody guessing",
+    "label": "",
+    "en": "to not tell somebody what is going to happen",
+    "ex": [
+     "The film keeps you guessing until the end."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "guess",
+    "pos": "noun"
+   },
+   {
+    "w": "guesswork",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "Guess what is my job.",
+   "good": "Guess what my job is.",
+   "why": "after guess + wh-word, use normal word order"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "happen-v",
+  "hw": "happen",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈhæpən",
+   "us": "ˈhæpən"
+  },
+  "forms": [
+   "happens",
+   "happened",
+   "happening"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "take place",
+    "gram": [
+     "I"
+    ],
+    "en": "to take place, usually without being planned",
+    "pat": [
+     "something happens",
+     "happen to somebody/something"
+    ],
+    "ex": [
+     "The accident happened on the way to work.",
+     "What happened to your arm?",
+     "Nobody knows what will happen next."
+    ],
+    "col": [
+     "happen suddenly",
+     "happen again",
+     "what happened?"
+    ],
+    "syn": [
+     "take place",
+     "occur"
+    ]
+   },
+   {
+    "sp": "by chance",
+    "gram": [
+     "I"
+    ],
+    "en": "to do or be something by chance",
+    "pat": [
+     "happen to do/be something",
+     "it (so) happens that…"
+    ],
+    "ex": [
+     "I happened to see your sister at the market.",
+     "If you happen to pass a chemist, can you buy some plasters?",
+     "It so happens that I know her brother."
+    ],
+    "col": [
+     "happen to see",
+     "happen to know",
+     "it so happens"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "as it happens",
+    "label": "",
+    "en": "used to say something surprising or that you did not expect",
+    "ex": [
+     "As it happens, I was going to call you."
+    ]
+   },
+   {
+    "idiom": "these things happen",
+    "label": "spoken",
+    "en": "used to tell somebody not to worry about a mistake or an accident",
+    "ex": [
+     "Don't worry about the broken cup. These things happen."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "happening",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "What was happened yesterday?",
+   "good": "What happened yesterday?",
+   "why": "happen is never used in the passive"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "hear-v",
+  "hw": "hear",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "hɪə",
+   "us": "hɪr"
+  },
+  "forms": [
+   "hears",
+   "heard",
+   "hearing"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "sounds",
+    "gram": [
+     "I, T",
+     "not used in the progressive"
+    ],
+    "en": "to notice sounds with your ears",
+    "pat": [
+     "hear something/somebody",
+     "hear somebody do/doing something",
+     "can hear"
+    ],
+    "ex": [
+     "Can you hear that strange noise?",
+     "I heard someone knocking on the door.",
+     "She can't hear very well in her left ear."
+    ],
+    "col": [
+     "hear a noise",
+     "hear a voice",
+     "hear clearly",
+     "can't hear"
+    ]
+   },
+   {
+    "sp": "listen",
+    "gram": [
+     "T"
+    ],
+    "en": "to listen to something, such as music or a talk",
+    "pat": [
+     "hear something"
+    ],
+    "ex": [
+     "We went to hear a famous singer at the opera house.",
+     "I heard an interesting talk on the radio about climate change."
+    ],
+    "col": [
+     "go to hear",
+     "hear a talk",
+     "hear somebody sing"
+    ],
+    "syn": [
+     "listen to"
+    ]
+   },
+   {
+    "sp": "be told",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to be told about something",
+    "pat": [
+     "hear (that)…",
+     "hear about something",
+     "hear something from somebody"
+    ],
+    "ex": [
+     "Have you heard the news? Lan is getting married!",
+     "I heard that the shop is closing.",
+     "We heard about the flood on the radio."
+    ],
+    "col": [
+     "hear the news",
+     "hear about",
+     "hear a story"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "hear from somebody",
+    "gram": [
+     "T"
+    ],
+    "en": "to get a letter, email or phone call from somebody",
+    "pat": [
+     "hear from somebody"
+    ],
+    "ex": [
+     "Have you heard from your brother in Australia?"
+    ]
+   },
+   {
+    "pv": "hear of somebody/something",
+    "gram": [
+     "T"
+    ],
+    "en": "to know that somebody or something exists",
+    "pat": [
+     "have heard of something"
+    ],
+    "ex": [
+     "I've never heard of that band."
+    ]
+   }
+  ],
+  "idioms": [
+   {
+    "idiom": "hear! hear!",
+    "label": "",
+    "en": "used to show that you agree with what somebody has said in a meeting",
+    "ex": [
+     "\"We need more parks.\" \"Hear! Hear!\""
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "hearing",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "hear or listen?",
+    "text": "Hear means sounds come to your ears, often without trying. Listen means you try to hear something: I heard a noise. Listen to me!"
+   }
+  ],
+  "mistake": {
+   "bad": "I am hearing music.",
+   "good": "I can hear music.",
+   "why": "hear is not usually used in the progressive; use can hear"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "help-v",
+  "hw": "help",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "help",
+   "us": "help"
+  },
+  "forms": [
+   "helps",
+   "helped",
+   "helping"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "make easier",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to make it less hard for somebody to do something, by doing part of it or giving them something they need",
+    "pat": [
+     "help somebody",
+     "help somebody (to) do something",
+     "help somebody with something",
+     "help (to) do something"
+    ],
+    "ex": [
+     "Can you help me with my homework?",
+     "My brother helped me move to my new flat.",
+     "Volunteers helped to clean up the beach."
+    ],
+    "col": [
+     "help a friend",
+     "help each other",
+     "really help",
+     "help with something"
+    ]
+   },
+   {
+    "sp": "make better",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to make a situation better or less difficult",
+    "pat": [
+     "help something",
+     "something helps",
+     "help (to) do something"
+    ],
+    "ex": [
+     "Drinking water helps when you have a headache.",
+     "A good night's sleep will help you feel better."
+    ],
+    "col": [
+     "help a lot",
+     "help a little",
+     "really help"
+    ]
+   },
+   {
+    "sp": "in danger",
+    "gram": [
+     "I"
+    ],
+    "en": "used to shout to people that you are in danger and need them",
+    "pat": [
+     "help!"
+    ],
+    "ex": [
+     "Help! I can't swim!",
+     "She shouted \"Help!\" as the boat turned over."
+    ],
+    "col": [
+     "shout for help"
+    ]
+   },
+   {
+    "sp": "food/drink",
+    "gram": [
+     "T"
+    ],
+    "en": "to take something, such as food, for yourself",
+    "pat": [
+     "help yourself (to something)"
+    ],
+    "ex": [
+     "Please help yourself to some fruit.",
+     "Help yourselves, there's plenty of rice."
+    ],
+    "col": [
+     "help yourself"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "help out",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to help somebody, often for a short time",
+    "pat": [
+     "help out",
+     "help somebody out"
+    ],
+    "ex": [
+     "My cousin helps out in the family restaurant at weekends."
+    ]
+   }
+  ],
+  "idioms": [
+   {
+    "idiom": "can't help (doing) something",
+    "label": "",
+    "en": "to not be able to stop yourself doing something",
+    "ex": [
+     "I couldn't help laughing when he fell in the pool."
+    ]
+   },
+   {
+    "idiom": "it can't be helped",
+    "label": "spoken",
+    "en": "used to say that nothing can be done about a bad situation",
+    "ex": [
+     "The flight is late, but it can't be helped."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "help",
+    "pos": "noun"
+   },
+   {
+    "w": "helpful",
+    "pos": "adjective"
+   },
+   {
+    "w": "helpless",
+    "pos": "adjective"
+   },
+   {
+    "w": "helper",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "help somebody (to) do something",
+    "text": "After help you can use the base form with or without to. Without to is more common.",
+    "right": [
+     "She helped me carry the bags.",
+     "She helped me to carry the bags."
+    ],
+    "wrong": [
+     "She helped me carrying the bags."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Can you help me for my homework?",
+   "good": "Can you help me with my homework?",
+   "why": "help somebody with something"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "hide-v",
+  "hw": "hide",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "haɪd",
+   "us": "haɪd"
+  },
+  "forms": [
+   "hides",
+   "hid",
+   "hidden",
+   "hiding"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "put away",
+    "gram": [
+     "T"
+    ],
+    "en": "to put something in a place where people can't see or find it",
+    "pat": [
+     "hide something",
+     "hide something from somebody",
+     "hide something in/under something"
+    ],
+    "ex": [
+     "She hid the present under the bed.",
+     "Where did you hide the key?",
+     "He hides his diary from his little sister."
+    ],
+    "col": [
+     "hide something carefully",
+     "hide money",
+     "hide a present"
+    ]
+   },
+   {
+    "sp": "go away",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to go somewhere where people can't see or find you",
+    "pat": [
+     "hide",
+     "hide from somebody",
+     "hide yourself"
+    ],
+    "ex": [
+     "The children hid behind the door.",
+     "The cat always hides when visitors come."
+    ],
+    "col": [
+     "hide behind",
+     "hide from",
+     "hide under"
+    ]
+   },
+   {
+    "sp": "feelings/facts",
+    "gram": [
+     "T"
+    ],
+    "en": "to not let people know how you feel or what is true",
+    "pat": [
+     "hide something",
+     "hide something from somebody"
+    ],
+    "ex": [
+     "She tried to hide her anger.",
+     "Don't hide the truth from me."
+    ],
+    "col": [
+     "hide your feelings",
+     "hide the truth",
+     "hide a secret"
+    ],
+    "opp": [
+     "show"
+    ]
+   },
+   {
+    "sp": "cover",
+    "gram": [
+     "T"
+    ],
+    "en": "to cover something so that people can't see it",
+    "pat": [
+     "hide something"
+    ],
+    "ex": [
+     "Clouds hid the top of the mountain.",
+     "He wore a hat to hide his new haircut."
+    ],
+    "col": [
+     "hide your face",
+     "hide the view"
+    ],
+    "syn": [
+     "cover"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "hidden",
+    "pos": "adjective"
+   },
+   {
+    "w": "hiding",
+    "pos": "noun"
+   },
+   {
+    "w": "hideout",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "He hided the money in a box.",
+   "good": "He hid the money in a box.",
+   "why": "the past tense is hid and the past participle is hidden"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "hurt-v",
+  "hw": "hurt",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "hɜːt",
+   "us": "hɜːrt"
+  },
+  "forms": [
+   "hurts",
+   "hurt",
+   "hurting"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "body",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to make a part of somebody's body feel bad, often by hitting or cutting it",
+    "pat": [
+     "hurt somebody/something",
+     "hurt yourself"
+    ],
+    "ex": [
+     "I hurt my back when I lifted the heavy box.",
+     "Did you hurt yourself when you fell?",
+     "Be careful with that knife, you'll hurt someone."
+    ],
+    "col": [
+     "hurt your back",
+     "hurt your leg",
+     "badly hurt",
+     "get hurt"
+    ],
+    "syn": [
+     "injure"
+    ]
+   },
+   {
+    "sp": "feel pain",
+    "gram": [
+     "I"
+    ],
+    "en": "if a part of your body hurts, it feels bad, for example after a fall or when you are ill",
+    "pat": [
+     "something hurts"
+    ],
+    "ex": [
+     "My feet hurt after the long walk.",
+     "Ouch! That really hurts!",
+     "Does it hurt when I touch here?"
+    ],
+    "col": [
+     "really hurt",
+     "hurt a lot"
+    ],
+    "syn": [
+     "ache"
+    ]
+   },
+   {
+    "sp": "feelings",
+    "gram": [
+     "T"
+    ],
+    "en": "to make somebody feel unhappy or upset",
+    "pat": [
+     "hurt somebody",
+     "hurt somebody's feelings"
+    ],
+    "ex": [
+     "I'm sorry. I didn't mean to hurt your feelings.",
+     "It hurt me when you didn't invite me."
+    ],
+    "col": [
+     "hurt somebody's feelings",
+     "deeply hurt"
+    ],
+    "syn": [
+     "upset"
+    ]
+   },
+   {
+    "sp": "damage",
+    "gram": [
+     "T"
+    ],
+    "en": "to have a bad effect on something",
+    "pat": [
+     "hurt something"
+    ],
+    "ex": [
+     "The bad weather has hurt the tourist season.",
+     "Low prices are hurting farmers in the region."
+    ],
+    "col": [
+     "hurt business",
+     "hurt sales",
+     "hurt your chances"
+    ],
+    "syn": [
+     "harm",
+     "damage"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "it won't/wouldn't hurt (somebody) to do something",
+    "label": "informal",
+    "en": "used to say that somebody should do something",
+    "ex": [
+     "It wouldn't hurt you to say sorry."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "hurt",
+    "pos": "adjective"
+   },
+   {
+    "w": "hurtful",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I hurted my knee playing football.",
+   "good": "I hurt my knee playing football.",
+   "why": "the past tense and past participle are hurt"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "imagine-v",
+  "hw": "imagine",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɪˈmædʒɪn",
+   "us": "ɪˈmædʒɪn"
+  },
+  "forms": [
+   "imagines",
+   "imagined",
+   "imagining"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "picture in mind",
+    "gram": [
+     "T"
+    ],
+    "en": "to make a picture of something in your mind",
+    "pat": [
+     "imagine something",
+     "imagine (that)…",
+     "imagine wh-…",
+     "imagine somebody doing something"
+    ],
+    "ex": [
+     "Imagine you're lying on a beach in Phu Quoc.",
+     "Can you imagine life without phones?",
+     "I can't imagine my grandfather dancing!"
+    ],
+    "col": [
+     "just imagine",
+     "hard to imagine",
+     "imagine life without"
+    ]
+   },
+   {
+    "sp": "not real",
+    "gram": [
+     "T"
+    ],
+    "en": "to think that something is happening or true when it is not",
+    "pat": [
+     "imagine something",
+     "imagine (that)…"
+    ],
+    "ex": [
+     "Nobody's at the door. You're imagining things.",
+     "I imagined that I heard someone calling my name."
+    ],
+    "col": [
+     "imagine things"
+    ]
+   },
+   {
+    "sp": "think",
+    "gram": [
+     "T"
+    ],
+    "en": "to think that something is probably true",
+    "pat": [
+     "imagine (that)…",
+     "I imagine so"
+    ],
+    "ex": [
+     "I imagine you're tired after your long flight.",
+     "\"Will they be late?\" \"I imagine so.\""
+    ],
+    "col": [
+     "I imagine so"
+    ],
+    "syn": [
+     "suppose",
+     "guess"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "imagination",
+    "pos": "noun"
+   },
+   {
+    "w": "imaginary",
+    "pos": "adjective"
+   },
+   {
+    "w": "imaginative",
+    "pos": "adjective"
+   },
+   {
+    "w": "imaginable",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I can't imagine to live there.",
+   "good": "I can't imagine living there.",
+   "why": "imagine is followed by -ing, not to"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "introduce-v",
+  "hw": "introduce",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˌɪntrəˈdjuːs",
+   "us": "ˌɪntrəˈduːs"
+  },
+  "forms": [
+   "introduces",
+   "introduced",
+   "introducing"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "people",
+    "gram": [
+     "T"
+    ],
+    "en": "to tell two people each other's names when they meet for the first time",
+    "pat": [
+     "introduce somebody (to somebody)",
+     "introduce yourself"
+    ],
+    "ex": [
+     "Let me introduce my friend Minh.",
+     "She introduced me to her parents.",
+     "Please stand up and introduce yourself to the class."
+    ],
+    "col": [
+     "introduce yourself",
+     "introduce somebody to somebody"
+    ]
+   },
+   {
+    "sp": "new thing",
+    "gram": [
+     "T"
+    ],
+    "en": "to bring something new, such as a law or a product, and start to use it",
+    "pat": [
+     "introduce something",
+     "introduce something into/to something"
+    ],
+    "ex": [
+     "The school introduced a new uniform this year.",
+     "The city plans to introduce electric buses."
+    ],
+    "col": [
+     "introduce a law",
+     "introduce a rule",
+     "introduce a system"
+    ],
+    "syn": [
+     "bring in"
+    ]
+   },
+   {
+    "sp": "first experience",
+    "gram": [
+     "T"
+    ],
+    "en": "to help somebody try something for the first time",
+    "pat": [
+     "introduce somebody to something"
+    ],
+    "ex": [
+     "My uncle introduced me to fishing when I was ten.",
+     "The course introduces students to basic coding."
+    ],
+    "col": [
+     "introduce somebody to something"
+    ]
+   },
+   {
+    "sp": "start",
+    "gram": [
+     "T"
+    ],
+    "en": "to say a few words at the start of a show or a talk to tell people what is coming",
+    "pat": [
+     "introduce something/somebody"
+    ],
+    "ex": [
+     "The head teacher introduced the next speaker.",
+     "She introduced the programme with a short video."
+    ],
+    "col": [
+     "introduce a speaker",
+     "introduce a show"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "introduction",
+    "pos": "noun"
+   },
+   {
+    "w": "introductory",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "Let me introduce you my brother.",
+   "good": "Let me introduce my brother to you.",
+   "why": "introduce somebody to somebody"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "join-v",
+  "hw": "join",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "dʒɔɪn",
+   "us": "dʒɔɪn"
+  },
+  "forms": [
+   "joins",
+   "joined",
+   "joining"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "become member",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to become a member of a group, club or company",
+    "pat": [
+     "join something"
+    ],
+    "ex": [
+     "I joined the school football team last year.",
+     "She joined the company in 2019.",
+     "Why don't you join our book club?"
+    ],
+    "col": [
+     "join a club",
+     "join a team",
+     "join a company",
+     "join the army"
+    ],
+    "opp": [
+     "leave"
+    ]
+   },
+   {
+    "sp": "do together",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to go somewhere or do something with somebody",
+    "pat": [
+     "join somebody",
+     "join somebody for something",
+     "join somebody in something"
+    ],
+    "ex": [
+     "Would you like to join us for dinner?",
+     "Do you mind if I join you? The other tables are full.",
+     "I'll join you at the café in ten minutes."
+    ],
+    "col": [
+     "join somebody for lunch",
+     "join somebody later"
+    ]
+   },
+   {
+    "sp": "connect",
+    "gram": [
+     "T"
+    ],
+    "en": "to fix two things together",
+    "pat": [
+     "join A and B (together)",
+     "join A to B"
+    ],
+    "ex": [
+     "Join the two pieces of wood with glue.",
+     "A long bridge joins the island to the city."
+    ],
+    "col": [
+     "join together",
+     "join two pieces"
+    ],
+    "syn": [
+     "connect"
+    ]
+   },
+   {
+    "sp": "meet",
+    "gram": [
+     "I, T"
+    ],
+    "en": "if two things join, they come together at a place",
+    "pat": [
+     "something joins something",
+     "A and B join"
+    ],
+    "ex": [
+     "The two rivers join just north of the city.",
+     "This road joins the motorway after five kilometres."
+    ],
+    "col": [
+     "rivers join",
+     "roads join"
+    ],
+    "syn": [
+     "meet"
+    ]
+   },
+   {
+    "sp": "line/queue",
+    "gram": [
+     "T"
+    ],
+    "en": "to go to the end of a line of people and wait",
+    "pat": [
+     "join something"
+    ],
+    "ex": [
+     "We joined the queue for tickets.",
+     "Please join the line on the left."
+    ],
+    "col": [
+     "join a queue",
+     "join a line"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "join in",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to take part in an activity with other people",
+    "pat": [
+     "join in (something)",
+     "join in with something"
+    ],
+    "ex": [
+     "The teacher asked the shy students to join in the game."
+    ]
+   },
+   {
+    "pv": "join up",
+    "gram": [
+     "I"
+    ],
+    "en": "to become a member of the army, navy, etc.; to meet and do something together",
+    "pat": [
+     "join up (with somebody)"
+    ],
+    "ex": [
+     "We'll join up with the others at the hotel."
+    ]
+   }
+  ],
+  "idioms": [],
+  "family": [
+   {
+    "w": "joint",
+    "pos": "noun"
+   },
+   {
+    "w": "joint",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I want to join to the club.",
+   "good": "I want to join the club.",
+   "why": "join takes a direct object, with no to"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "judge-v",
+  "hw": "judge",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "dʒʌdʒ",
+   "us": "dʒʌdʒ"
+  },
+  "forms": [
+   "judges",
+   "judged",
+   "judging"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "form opinion",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to have or give an opinion about somebody or something after thinking about it",
+    "pat": [
+     "judge somebody/something",
+     "judge somebody/something by something",
+     "judge wh-…",
+     "judge that…"
+    ],
+    "ex": [
+     "Don't judge people by their clothes.",
+     "It's hard to judge how long the journey will take.",
+     "The teacher judged that the class was ready for the test."
+    ],
+    "col": [
+     "judge fairly",
+     "judge somebody by",
+     "hard to judge"
+    ]
+   },
+   {
+    "sp": "competition",
+    "gram": [
+     "I, T"
+    ],
+    "en": "to decide the result of a competition",
+    "pat": [
+     "judge something"
+    ],
+    "ex": [
+     "Three famous chefs will judge the cooking competition.",
+     "Who is judging the singing contest this year?"
+    ],
+    "col": [
+     "judge a competition",
+     "judge a contest"
+    ]
+   },
+   {
+    "sp": "guess",
+    "gram": [
+     "T"
+    ],
+    "en": "to guess the size, speed, time, etc. of something",
+    "pat": [
+     "judge something",
+     "judge wh-…"
+    ],
+    "ex": [
+     "It's difficult to judge the distance in the dark.",
+     "She judged the speed of the car well and crossed safely."
+    ],
+    "col": [
+     "judge the distance",
+     "judge the speed"
+    ]
+   },
+   {
+    "sp": "criticise",
+    "gram": [
+     "I, T",
+     "disapproving"
+    ],
+    "en": "to say or think bad things about somebody, often without knowing them well",
+    "pat": [
+     "judge somebody"
+    ],
+    "ex": [
+     "We shouldn't judge her. We don't know her story.",
+     "I felt everyone was judging me when I arrived late."
+    ],
+    "col": [
+     "quick to judge",
+     "judge somebody harshly"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "judging by/from…",
+    "label": "",
+    "en": "used to say why you think something",
+    "ex": [
+     "Judging by the clouds, it's going to rain."
+    ]
+   },
+   {
+    "idiom": "don't judge a book by its cover",
+    "label": "saying",
+    "en": "you should not decide what somebody or something is like only from the way they look",
+    "ex": [
+     "The café looks old, but don't judge a book by its cover – the food is excellent."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "judge",
+    "pos": "noun"
+   },
+   {
+    "w": "judgement",
+    "pos": "noun"
+   },
+   {
+    "w": "judgemental",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "Don't judge people from their looks.",
+   "good": "Don't judge people by their looks.",
+   "why": "use judge somebody by something"
+  },
+  "batch": 107,
+  "rev": 2
+ },
+ {
+  "id": "jump-v",
+  "hw": "jump",
+  "pos": "verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "dʒʌmp",
+   "us": "dʒʌmp"
+  },
+  "forms": [
+   "jumps",
+   "jumped",
+   "jumping"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "off ground",
+    "gram": [
+     "I"
+    ],
+    "en": "to push yourself off the ground and into the air with your legs",
+    "pat": [
+     "jump",
+     "jump up/down",
+     "jump into/off/over something"
+    ],
+    "ex": [
+     "The children jumped up and down with excitement.",
+     "He jumped into the pool with all his clothes on.",
+     "The cat jumped off the table."
+    ],
+    "col": [
+     "jump high",
+     "jump into",
+     "jump off",
+     "jump up"
+    ]
+   },
+   {
+    "sp": "over",
+    "gram": [
+     "T"
+    ],
+    "en": "to go over something by pushing off the ground into the air",
+    "pat": [
+     "jump something"
+    ],
+    "ex": [
+     "The horse jumped the fence easily.",
+     "He jumped the wall and ran away."
+    ],
+    "col": [
+     "jump a fence",
+     "jump a wall"
+    ]
+   },
+   {
+    "sp": "move quickly",
+    "gram": [
+     "I"
+    ],
+    "en": "to move quickly and suddenly",
+    "pat": [
+     "jump up",
+     "jump into/out of something",
+     "jump to your feet"
+    ],
+    "ex": [
+     "She jumped up to answer the phone.",
+     "He jumped into a taxi and left.",
+     "I jumped out of bed when I heard the alarm."
+    ],
+    "col": [
+     "jump to your feet",
+     "jump out of bed",
+     "jump into a car"
+    ]
+   },
+   {
+    "sp": "surprise",
+    "gram": [
+     "I"
+    ],
+    "en": "to move your body suddenly because you are surprised or afraid",
+    "pat": [
+     "jump",
+     "make somebody jump"
+    ],
+    "ex": [
+     "The loud bang made me jump.",
+     "She jumped when I touched her shoulder."
+    ],
+    "col": [
+     "make somebody jump"
+    ]
+   },
+   {
+    "sp": "increase",
+    "gram": [
+     "I"
+    ],
+    "en": "to go up suddenly by a lot",
+    "pat": [
+     "jump (from A) to B",
+     "jump by…"
+    ],
+    "ex": [
+     "House prices jumped by fifteen per cent last year.",
+     "The number of tourists jumped to two million."
+    ],
+    "col": [
+     "prices jump",
+     "sales jump",
+     "jump sharply"
+    ],
+    "syn": [
+     "rise",
+     "go up"
+    ]
+   },
+   {
+    "sp": "queue",
+    "gram": [
+     "T",
+     "informal"
+    ],
+    "en": "to go in front of other people who are waiting",
+    "pat": [
+     "jump the queue"
+    ],
+    "ex": [
+     "It's rude to jump the queue.",
+     "A man tried to jump the queue at the ticket office."
+    ],
+    "col": [
+     "jump the queue"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "jump at something",
+    "gram": [
+     "T"
+    ],
+    "en": "to accept a chance very quickly because you want it",
+    "pat": [
+     "jump at something"
+    ],
+    "ex": [
+     "When they offered her a job in London, she jumped at it."
+    ]
+   },
+   {
+    "pv": "jump in",
+    "gram": [
+     "I"
+    ],
+    "en": "to start speaking or doing something quickly, often before others",
+    "pat": [
+     "jump in"
+    ],
+    "ex": [
+     "Sorry to jump in, but I have a question."
+    ]
+   }
+  ],
+  "idioms": [
+   {
+    "idiom": "jump to conclusions",
+    "label": "",
+    "en": "to decide something is true before you know all the facts",
+    "ex": [
+     "Don't jump to conclusions. Maybe his phone was off."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "jump",
+    "pos": "noun"
+   },
+   {
+    "w": "jumpy",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "He jumped in the water from the bridge.",
+   "good": "He jumped into the water from the bridge.",
+   "why": "use into for movement from outside to inside"
+  },
+  "batch": 107,
+  "rev": 2
+ }
+]

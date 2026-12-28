@@ -1,0 +1,873 @@
+[
+{
+"id": "pet-n",
+"hw": "pet",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a domesticated animal kept for companionship or amusement",
+"a special loved one",
+"a fit of petulance or sulkiness (especially at what is felt to be a slight)"
+],
+"ipa": {}
+},
+{
+"id": "phone-n",
+"hw": "phone",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"electronic equipment that converts sound into electrical signals that can be transmitted over distances and then converts received signals back into sounds",
+"(phonetics) an individual sound unit of speech without concern as to whether or not it is a phoneme of some language",
+"electro-acoustic transducer for converting electric signals into sounds; it is held over or inserted into the ear"
+],
+"ipa": {}
+},
+{
+"id": "photo-n",
+"hw": "photo",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a representation of a person or scene in the form of a print or transparent slide or in digital format"
+],
+"ipa": {
+"uk": "ˈfəʊtəʊ",
+"us": "ˈfoʊtoʊ"
+}
+},
+{
+"id": "piano-n",
+"hw": "piano",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a keyboard instrument that is played by depressing keys that cause hammers to strike tuned strings and produce sounds",
+"(music) low loudness"
+],
+"ipa": {}
+},
+{
+"id": "picnic-n",
+"hw": "picnic",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a day devoted to an outdoor social gathering",
+"any undertaking that is easy to do",
+"any informal meal eaten outside or on an excursion"
+],
+"ipa": {}
+},
+{
+"id": "picture-n",
+"hw": "picture",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a visual representation (of an object or scene or person or abstraction) produced on a surface",
+"graphic art consisting of an artistic composition made by applying paints to a surface",
+"a clear and telling mental image",
+"a situation treated as an observable object",
+"illustrations used to decorate or explain a text"
+],
+"ipa": {
+"uk": "ˈpɪktʃə",
+"us": "ˈpɪk(t)ʃər"
+}
+},
+{
+"id": "piece-n",
+"hw": "piece",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a separate part of a whole",
+"an item that is an instance of some type",
+"a portion of a natural object",
+"a musical work that has been created",
+"an instance of some kind"
+],
+"ipa": {}
+},
+{
+"id": "pig-n",
+"hw": "pig",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"domestic swine",
+"a coarse obnoxious person",
+"a person regarded as greedy and pig-like",
+"uncomplimentary terms for a policeman",
+"mold consisting of a bed of sand in which pig iron is cast"
+],
+"ipa": {}
+},
+{
+"id": "pizza-n",
+"hw": "pizza",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"Italian open pie made of thin bread dough spread with a spiced mixture of e.g. tomato sauce and cheese"
+],
+"ipa": {
+"uk": "ˈpiːtsə",
+"us": "ˈpitsə"
+}
+},
+{
+"id": "place-n",
+"hw": "place",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a point located with respect to surface features of some region",
+"any area set aside for a particular purpose",
+"an abstract mental location",
+"a general vicinity",
+"the post or function properly or customarily occupied or served by another"
+],
+"ipa": {}
+},
+{
+"id": "plan-n",
+"hw": "plan",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a series of steps to be carried out or goals to be accomplished",
+"an arrangement scheme",
+"scale drawing of a structure"
+],
+"ipa": {}
+},
+{
+"id": "plane-n",
+"hw": "plane",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an aircraft that has a fixed wing and is powered by propellers or jets",
+"(mathematics) an unbounded two-dimensional shape",
+"a level of existence or development",
+"a power tool for smoothing or shaping wood",
+"a carpenter's hand tool with an adjustable blade for smoothing or shaping wood"
+],
+"ipa": {}
+},
+{
+"id": "play-n",
+"hw": "play",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a dramatic work intended for performance by actors on a stage",
+"a theatrical performance of a drama",
+"a preset plan of action in team sports",
+"a deliberate coordinated movement requiring dexterity and skill",
+"a state in which action is feasible"
+],
+"ipa": {}
+},
+{
+"id": "player-n",
+"hw": "player",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a person who participates in or is skilled at some game",
+"someone who plays a music as a profession",
+"a theatrical performer",
+"a person who pursues a number of different social and sexual partners simultaneously",
+"someone who takes part in an activity"
+],
+"ipa": {
+"us": "ˈpleɪər",
+"uk": "ˈpleɪə(r)"
+}
+},
+{
+"id": "pleasure-n",
+"hw": "pleasure",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a fundamental feeling that is hard to define but that people desire to experience",
+"something or someone that provides a source of happiness",
+"a formal expression",
+"an activity that affords enjoyment",
+"sexual gratification"
+],
+"ipa": {
+"uk": "ˈpleʒə",
+"us": "ˈpleʒər"
+}
+},
+{
+"id": "pocket-n",
+"hw": "pocket",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a small pouch inside a garment for carrying small articles",
+"an enclosed space",
+"a supply of money",
+"(bowling) the space between the headpin and the pins behind it on the right or left",
+"a hollow concave shape made by removing something"
+],
+"ipa": {
+"us": "ˈpɑkɪt",
+"uk": "ˈpɒkɪt"
+}
+},
+{
+"id": "poem-n",
+"hw": "poem",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a composition written in metrical feet forming rhythmical lines"
+],
+"ipa": {
+"uk": "ˈpəʊ̯ɪm",
+"us": "ˈpoʊ̯əm"
+}
+},
+{
+"id": "point-n",
+"hw": "point",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a geometric element that has position but no extension",
+"the precise location of something; a spatially limited location",
+"a brief version of the essential meaning of something",
+"an isolated fact that is considered separately from the whole",
+"a specific identifiable position in a continuum or series or especially in a process"
+],
+"ipa": {}
+},
+{
+"id": "pollution-n",
+"hw": "pollution",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"undesirable state of the natural environment being contaminated with harmful substances as a consequence of human activities",
+"the state of being polluted",
+"the act of contaminating or polluting; including (either intentionally or accidentally) unwanted substances or factors"
+],
+"ipa": {
+"uk": "pəˈl(j)uːʃən",
+"us": "pəˈluʃən"
+}
+},
+{
+"id": "pool-n",
+"hw": "pool",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an excavation that is (usually) filled with water",
+"a small lake",
+"an organization of people or resources that can be shared",
+"an association of companies for some definite purpose",
+"any communal combination of funds"
+],
+"ipa": {}
+},
+{
+"id": "pop-n",
+"hw": "pop",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an informal term for a father; probably derived from baby talk",
+"a sweet drink containing carbonated water and flavoring",
+"a sharp explosive sound as from a gunshot or drawing a cork",
+"music of general appeal to teenagers; a bland watered-down version of rock'n'roll with more rhythm and harmony and an emphasis on romantic love"
+],
+"ipa": {}
+},
+{
+"id": "post-n",
+"hw": "post",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the position where someone (as a guard or sentry) stands or is assigned to stand",
+"military installation at which a body of troops is stationed",
+"a job in an organization",
+"an upright consisting of a piece of timber or metal fixed firmly in an upright position",
+"any particular collection of letters or packages that is delivered"
+],
+"ipa": {}
+},
+{
+"id": "poster-n",
+"hw": "poster",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a sign posted in a public place as an advertisement",
+"someone who pastes up bills or placards on walls or billboards",
+"a horse kept at an inn or post house for use by mail carriers or for rent to travelers"
+],
+"ipa": {}
+},
+{
+"id": "potato-n",
+"hw": "potato",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an edible tuber native to South America; a staple food of Ireland",
+"annual native to South America having underground stolons bearing edible starchy tubers; widely cultivated as a garden vegetable; vines are poisonous"
+],
+"ipa": {
+"uk": "pəˈteɪtəʊ",
+"us": "pəˈteɪtoʊ"
+}
+},
+{
+"id": "practice-n",
+"hw": "practice",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a customary way of operation or behavior",
+"systematic training by multiple repetitions",
+"translating an idea into action",
+"the exercise of a profession",
+"knowledge of how something is usually done"
+],
+"ipa": {}
+},
+{
+"id": "present-n",
+"hw": "present",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the period of time that is happening now; any continuous stretch of time including the moment of speech",
+"something presented as a gift",
+"a verb tense that expresses actions or states at the time of speaking"
+],
+"ipa": {}
+},
+{
+"id": "price-n",
+"hw": "price",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the property of having material worth (often indicated by the amount of money something would bring if sold)",
+"the amount of money needed to purchase something",
+"value measured by what must be given or done or undergone to obtain something",
+"the high value or worth of something",
+"a monetary reward for helping to catch a criminal"
+],
+"ipa": {}
+},
+{
+"id": "prince-n",
+"hw": "prince",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a male member of a royal family other than the sovereign (especially the son of a sovereign)"
+],
+"ipa": {}
+},
+{
+"id": "princess-n",
+"hw": "princess",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a female member of a royal family other than the queen (especially the daughter of a sovereign)"
+],
+"ipa": {
+"uk": "prɪnˈses",
+"us": "ˈprɪnses"
+}
+},
+{
+"id": "problem-n",
+"hw": "problem",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a state of difficulty that needs to be resolved",
+"a question raised for consideration or solution",
+"a source of difficulty"
+],
+"ipa": {
+"uk": "ˈprɒbləm",
+"us": "ˈprɑbləm"
+}
+},
+{
+"id": "program-n",
+"hw": "program",
+"pos": "noun",
+"cefr": "A1",
+"alts": [
+"programme"
+],
+"wordnet": [
+"a series of steps to be carried out or goals to be accomplished",
+"a system of projects or services intended to meet a public need",
+"a radio or television show",
+"a document stating the aims and principles of a political party",
+"an announcement of the events that will occur as part of a theatrical or sporting event"
+],
+"ipa": {
+"uk": "ˈprəʊɡræm",
+"us": "ˈproʊˌɡræm"
+}
+},
+{
+"id": "purple-n",
+"hw": "purple",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a color between red and blue",
+"(in ancient Rome) position of imperial status",
+"(Roman Catholic Church) official dress of a cardinal; so named after the Tyrial purple color of the robes"
+],
+"ipa": {
+"uk": "ˈpɜː(r)pəl",
+"us": "ˈpɜːrpəl"
+}
+},
+{
+"id": "quarter-n",
+"hw": "quarter",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"one of four equal parts",
+"a district of a city having some distinguishing character",
+"(football, professional basketball) one of four divisions into which some games are divided",
+"a unit of time equal to 15 minutes or a quarter of an hour",
+"one of four periods into which the school year is divided"
+],
+"ipa": {}
+},
+{
+"id": "question-n",
+"hw": "question",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an instance of questioning",
+"the subject matter at issue",
+"a sentence of inquiry that asks for a reply",
+"uncertainty about the truth or factuality or existence of something",
+"a formal proposal for action made to a deliberative assembly for discussion and vote"
+],
+"ipa": {}
+},
+{
+"id": "rabbit-n",
+"hw": "rabbit",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"any of various burrowing animals of the family Leporidae having long ears and short tails; some domesticated and raised for pets or food",
+"the fur of a rabbit",
+"flesh of any of various rabbits or hares (wild or domesticated) eaten as food"
+],
+"ipa": {}
+},
+{
+"id": "radio-n",
+"hw": "radio",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"medium for communication",
+"an electronic receiver that detects and demodulates and amplifies transmitted signals",
+"a communication system based on broadcasting electromagnetic waves"
+],
+"ipa": {
+"uk": "ˈreɪdiˌəʊ",
+"us": "ˈreɪdiˌoʊ"
+}
+},
+{
+"id": "rain-n",
+"hw": "rain",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"water falling in drops from vapor condensed in the atmosphere",
+"drops of fresh water that fall as precipitation from clouds",
+"anything happening rapidly or in quick successive"
+],
+"ipa": {}
+},
+{
+"id": "rat-n",
+"hw": "rat",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"any of various long-tailed rodents similar to but larger than a mouse",
+"someone who works (or provides workers) during a strike",
+"a person who is deemed to be despicable or contemptible",
+"one who reveals confidential information to the police or other authority",
+"a pad (usually made of hair) worn as part of a woman's coiffure"
+],
+"ipa": {}
+},
+{
+"id": "reader-n",
+"hw": "reader",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a person who enjoys reading",
+"someone who contracts to receive and pay for a service or a certain number of issues of a publication",
+"a person who can read; a literate person",
+"someone who reads manuscripts and judges their suitability for publication",
+"someone who reads proof in order to find errors and mark corrections"
+],
+"ipa": {
+"us": "ˈridər",
+"uk": "ˈriːdə"
+}
+},
+{
+"id": "reading-n",
+"hw": "reading",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the cognitive process of understanding a written linguistic message",
+"a particular interpretation or performance",
+"a datum about some physical state that is presented to a user by a meter or similar instrument",
+"written material intended to be read",
+"a mental representation of the meaning or significance of something"
+],
+"ipa": {}
+},
+{
+"id": "reason-n",
+"hw": "reason",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a rational motive for a belief or action",
+"an explanation of the cause of some phenomenon",
+"the capacity for rational thought or inference or discrimination",
+"the state of having good sense and sound judgment",
+"a justification for something existing or happening"
+],
+"ipa": {}
+},
+{
+"id": "reporter-n",
+"hw": "reporter",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a person who investigates and reports or edits news stories"
+],
+"ipa": {
+"us": "rɪˈpɔrtər",
+"uk": "rɪˈpɔːtə"
+}
+},
+{
+"id": "restaurant-n",
+"hw": "restaurant",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a building where people go to eat"
+],
+"ipa": {
+"uk": "ˈrest(ə)rɒ̃",
+"us": "ˈrest(ə)ˌrɑnt"
+}
+},
+{
+"id": "result-n",
+"hw": "result",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a phenomenon that follows and is caused by some previous phenomenon",
+"a statement that solves a problem or explains how to solve the problem",
+"something that results",
+"the semantic role of the noun phrase whose referent exists only by virtue of the activity denoted by the verb in the clause"
+],
+"ipa": {}
+},
+{
+"id": "review-n",
+"hw": "review",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a new appraisal or evaluation",
+"an essay or article that gives a critical evaluation (as of a book or play)",
+"a subsequent examination of a patient for the purpose of monitoring earlier treatment",
+"(accounting) a service (less exhaustive than an audit) that provides some assurance to interested parties as to the reliability of financial data",
+"a variety show with topical sketches and songs and dancing and comedians"
+],
+"ipa": {}
+},
+{
+"id": "ribbon-n",
+"hw": "ribbon",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"any long object resembling a thin line",
+"an award for winning a championship or commemorating some other event",
+"a long strip of inked material for making characters on paper with a typewriter",
+"notion consisting of a narrow strip of fine material used for trimming"
+],
+"ipa": {}
+},
+{
+"id": "rice-n",
+"hw": "rice",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"grains used as food either unpolished or more often polished",
+"annual or perennial rhizomatous marsh grasses; seed used for food; straw used for paper"
+],
+"ipa": {}
+},
+{
+"id": "ride-n",
+"hw": "ride",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a journey in a vehicle (usually an automobile)",
+"a mechanical device that you ride for amusement or excitement"
+],
+"ipa": {}
+},
+{
+"id": "river-n",
+"hw": "river",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a large natural stream of water (larger than a creek)"
+],
+"ipa": {}
+},
+{
+"id": "role-n",
+"hw": "role",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the actions and activities assigned to or required or expected of a person or group",
+"an actor's portrayal of someone in a play",
+"what something is used for",
+"normal or customary activity of a person in a particular social setting"
+],
+"ipa": {}
+},
+{
+"id": "room-n",
+"hw": "room",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an area within a building enclosed by walls and floor and ceiling",
+"space for movement",
+"opportunity for",
+"the people who are present in a room"
+],
+"ipa": {}
+},
+{
+"id": "rose-n",
+"hw": "rose",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"any of many shrubs of the genus Rosa that bear roses",
+"pinkish table wine from red grapes whose skins were removed after fermentation began",
+"a dusty pink color"
+],
+"ipa": {
+"uk": "rəʊz",
+"us": "roʊz"
+}
+},
+{
+"id": "row-n",
+"hw": "row",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "rule-n",
+"hw": "rule",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a principle or condition that customarily governs behavior",
+"something regarded as a normative example",
+"prescribed guide for conduct or action",
+"(linguistics) a rule describing (or prescribing) a linguistic practice",
+"a basic generalization that is accepted as true and that can be used as a basis for reasoning or conduct"
+],
+"ipa": {}
+},
+{
+"id": "ruler-n",
+"hw": "ruler",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a person who rules or commands",
+"measuring stick consisting of a strip of wood or metal or plastic with a straight edge that is used for drawing straight lines and measuring lengths"
+],
+"ipa": {
+"uk": "ˈruːlə(r)",
+"us": "ˈrulər"
+}
+},
+{
+"id": "run-n",
+"hw": "run",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a score in baseball made by a runner touching all four bases safely",
+"the act of testing something",
+"a race run on foot",
+"an unbroken series of events",
+"(American football) a play in which a player attempts to carry the ball through or past the opposing team"
+],
+"ipa": {}
+},
+{
+"id": "sailor-n",
+"hw": "sailor",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"any member of a ship's crew",
+"a serviceman in the navy",
+"a stiff hat made of straw with a flat crown"
+],
+"ipa": {
+"us": "ˈseɪlər",
+"uk": "ˈseɪlə"
+}
+},
+{
+"id": "salad-n",
+"hw": "salad",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"food mixtures either arranged on a plate or tossed and served with a moist dressing; usually consisting of or including greens"
+],
+"ipa": {}
+},
+{
+"id": "sale-n",
+"hw": "sale",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a particular instance of selling",
+"the general activity of selling",
+"an occasion (usually brief) for buying at specially reduced prices",
+"the state of being purchasable; offered or exhibited for selling",
+"an agreement (or contract) in which property is transferred from the seller (vendor) to the buyer (vendee) for a fixed price in money (paid or agreed to be paid by the buyer)"
+],
+"ipa": {}
+},
+{
+"id": "sandwich-n",
+"hw": "sandwich",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"two (or more) slices of bread with a filling between them"
+],
+"ipa": {
+"uk": "ˈsæn(d)wɪd͡ʒ",
+"us": "ˈsænˌ(d)wɪt͡ʃ"
+}
+}
+]

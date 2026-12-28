@@ -1,0 +1,847 @@
+[
+{
+"id": "jet-n",
+"hw": "jet",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an airplane powered by one or more jet engines",
+"the occurrence of a sudden discharge (as of liquid)",
+"a hard black form of lignite that takes a brilliant polish and is used in jewelry or ornamentation",
+"atmospheric discharges (lasting 10 msec) bursting from the tops of giant storm clouds in blue cones that widen as they flash upward",
+"street names for ketamine"
+],
+"ipa": {}
+},
+{
+"id": "jewelry-n",
+"hw": "jewelry",
+"pos": "noun",
+"cefr": "A1",
+"alts": [
+"jewellery"
+],
+"wordnet": [
+"an adornment (as a bracelet or ring or necklace) made of precious metals and set with gems (or imitation gems)"
+],
+"ipa": {}
+},
+{
+"id": "job-n",
+"hw": "job",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the principal activity in your life that you do to earn money",
+"a specific piece of work required to be done as a duty or for a specific fee",
+"a workplace; as in the expression ‘on the job’",
+"an object worked on; a result produced by working",
+"the responsibility to do something"
+],
+"ipa": {
+"uk": "d͡ʒɒb",
+"us": "d͡ʒɑb"
+}
+},
+{
+"id": "juice-n",
+"hw": "juice",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the liquid part that can be extracted from plant or animal tissue by squeezing or cooking",
+"energetic vitality",
+"electric current",
+"any of several liquids of the body"
+],
+"ipa": {
+"uk": "d͡ʒuːs",
+"us": "d͡ʒus"
+}
+},
+{
+"id": "july-n",
+"hw": "July",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the month following June and preceding August"
+],
+"ipa": {}
+},
+{
+"id": "june-n",
+"hw": "June",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the month following May and preceding July"
+],
+"ipa": {}
+},
+{
+"id": "key-n",
+"hw": "key",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"metal device shaped in such a way that when it is inserted into the appropriate lock the lock's mechanism can be rotated",
+"something crucial for explaining",
+"pitch of the voice",
+"any of 24 major or minor diatonic scales that provide the tonal framework for a piece of music",
+"a kilogram of a narcotic drug"
+],
+"ipa": {}
+},
+{
+"id": "kick-n",
+"hw": "kick",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the act of delivering a blow with the foot",
+"the swift release of a store of affective force",
+"the backward jerk of a gun when it is fired",
+"informal terms for objecting",
+"the sudden stimulation provided by strong drink (or certain drugs)"
+],
+"ipa": {}
+},
+{
+"id": "kid-n",
+"hw": "kid",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a young person of either sex",
+"soft smooth leather from the hide of a young goat",
+"a human offspring (son or daughter) of any age",
+"young goat"
+],
+"ipa": {}
+},
+{
+"id": "kind-n",
+"hw": "kind",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a category of things distinguished by some common characteristic or quality"
+],
+"ipa": {}
+},
+{
+"id": "king-n",
+"hw": "king",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a male sovereign; ruler of a kingdom",
+"a very wealthy or powerful businessperson",
+"preeminence in a particular category or group or field",
+"a checker that has been moved to the opponent's first row where it is promoted to a piece that is free to move either forward or backward",
+"one of the four playing cards in a deck bearing the picture of a king"
+],
+"ipa": {}
+},
+{
+"id": "kiss-n",
+"hw": "kiss",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the act of caressing with the lips (or an instance thereof)",
+"a cookie made of egg whites and sugar",
+"any of several bite-sized candies",
+"a light glancing touch"
+],
+"ipa": {}
+},
+{
+"id": "kitchen-n",
+"hw": "kitchen",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a room equipped for preparing meals"
+],
+"ipa": {}
+},
+{
+"id": "kite-n",
+"hw": "kite",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a bank check that has been fraudulently altered to increase its face value",
+"a bank check drawn on insufficient funds at another bank in order to take advantage of the float",
+"plaything consisting of a light frame covered with tissue paper; flown in wind at end of a string",
+"any of several small graceful hawks of the family Accipitridae having long pointed wings and feeding on insects and small animals"
+],
+"ipa": {}
+},
+{
+"id": "knee-n",
+"hw": "knee",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"hinge joint in the human leg connecting the tibia and fibula with the femur and protected in front by the patella",
+"joint between the femur and tibia in a quadruped; corresponds to the human knee",
+"the part of a trouser leg that provides the cloth covering for the knee"
+],
+"ipa": {
+"uk": "niː",
+"us": "ni"
+}
+},
+{
+"id": "knife-n",
+"hw": "knife",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"edge tool used as a cutting instrument; has a pointed blade with a sharp edge and a handle",
+"a weapon with a handle and blade with a sharp point",
+"any long thin projection that is transient"
+],
+"ipa": {}
+},
+{
+"id": "lady-n",
+"hw": "lady",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a polite name for any woman",
+"a woman of refinement",
+"a woman of the peerage in Britain"
+],
+"ipa": {}
+},
+{
+"id": "language-n",
+"hw": "language",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a systematic means of communicating by the use of sounds or conventional symbols",
+"(language) communication by word of mouth",
+"the text of a popular song or musical-comedy number",
+"the cognitive processes involved in producing and understanding linguistic communication",
+"the mental faculty or power of vocal communication"
+],
+"ipa": {}
+},
+{
+"id": "last-name-n",
+"hw": "last name",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the name used to identify the members of a family (as distinguished from each member's given name)"
+],
+"ipa": {}
+},
+{
+"id": "leader-n",
+"hw": "leader",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a person who rules or guides or inspires others",
+"a featured article of merchandise sold at a loss in order to draw customers"
+],
+"ipa": {
+"uk": "ˈliːdə(r)",
+"us": "ˈlidər"
+}
+},
+{
+"id": "leaf-n",
+"hw": "leaf",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the main organ of photosynthesis and transpiration in higher plants",
+"a sheet of any written or printed material (especially in a manuscript or book)",
+"hinged or detachable flat section (as of a table or door)"
+],
+"ipa": {}
+},
+{
+"id": "leg-n",
+"hw": "leg",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a human limb; commonly used to refer to a whole limb but technically only the part of the limb between the knee and ankle",
+"a structure in animals that is similar to a human leg and used for locomotion",
+"one of the supports for a piece of furniture",
+"a part of a forked or branching shape",
+"the limb of an animal used for food"
+],
+"ipa": {}
+},
+{
+"id": "lesson-n",
+"hw": "lesson",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a unit of instruction",
+"punishment intended as a warning to others",
+"the significance of a story or event",
+"a task assigned for individual study"
+],
+"ipa": {}
+},
+{
+"id": "letter-n",
+"hw": "letter",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a written message addressed to a person or organization",
+"the conventional characters of the alphabet used to represent speech",
+"owner who lets another person use something (housing usually) for hire",
+"a strictly literal interpretation (as distinct from the intention)",
+"an award earned by participation in a school sport"
+],
+"ipa": {}
+},
+{
+"id": "library-n",
+"hw": "library",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a room where books are kept",
+"a collection of literary documents or records kept for reference or borrowing",
+"a depository built to contain books and other materials for reading and study",
+"(computing) a collection of standard programs and subroutines that are stored and available for immediate use",
+"a building that houses a collection of books and other materials"
+],
+"ipa": {
+"uk": "ˈlaɪbri",
+"us": "ˈlaɪˌbreri"
+}
+},
+{
+"id": "life-n",
+"hw": "life",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a characteristic state or mode of living",
+"the experience of being alive; the course of human events and activities",
+"the course of existence of an individual; the actions and events that occur in living",
+"the condition of living or the state of being alive",
+"the period during which something is functional (as between birth and death)"
+],
+"ipa": {}
+},
+{
+"id": "light-n",
+"hw": "light",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"(physics) electromagnetic radiation that can produce a visual sensation",
+"any device serving as a source of illumination",
+"a particular perspective or aspect of a situation",
+"the quality of being luminous; emitting or reflecting light",
+"an illuminated area"
+],
+"ipa": {}
+},
+{
+"id": "lily-n",
+"hw": "lily",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"any liliaceous plant of the genus Lilium having showy pendulous flowers"
+],
+"ipa": {}
+},
+{
+"id": "line-n",
+"hw": "line",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a formation of people or things one beside another",
+"a mark that is long relative to its width",
+"a formation of people or things one behind another",
+"a length (straight or curved) without breadth or thickness; the trace of a moving point",
+"text consisting of a row of words written across a page or computer screen"
+],
+"ipa": {}
+},
+{
+"id": "lion-n",
+"hw": "lion",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"large gregarious predatory feline of Africa and India having a tawny coat with a shaggy mane in the male",
+"a celebrity who is lionized (much sought after)"
+],
+"ipa": {}
+},
+{
+"id": "list-n",
+"hw": "list",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a database containing an ordered array of items (names or topics)",
+"the property possessed by a line or surface that departs from the vertical"
+],
+"ipa": {}
+},
+{
+"id": "living-room-n",
+"hw": "living room",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a room in a private house or establishment where people can sit and talk and relax"
+],
+"ipa": {}
+},
+{
+"id": "look-n",
+"hw": "look",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the feelings expressed on a person's face",
+"the act of directing the eyes toward something and perceiving it visually; look",
+"physical appearance",
+"the general atmosphere of a place or situation and the effect that it has on people"
+],
+"ipa": {}
+},
+{
+"id": "love-n",
+"hw": "love",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a strong positive emotion of regard and affection",
+"any object of warm affection or devotion",
+"a beloved person; used as terms of endearment",
+"a deep feeling of sexual desire and attraction",
+"a score of zero in tennis or squash"
+],
+"ipa": {}
+},
+{
+"id": "luck-n",
+"hw": "luck",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"your overall circumstances or condition in life (including everything that happens to you)",
+"an unknown and unpredictable phenomenon that causes an event to result one way rather than another",
+"an unknown and unpredictable phenomenon that leads to a favorable outcome"
+],
+"ipa": {
+"uk": "lʌk",
+"us": "lʌk"
+}
+},
+{
+"id": "lunch-n",
+"hw": "lunch",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a midday meal"
+],
+"ipa": {}
+},
+{
+"id": "machine-n",
+"hw": "machine",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"any mechanical or electrical device that transmits or modifies energy to perform or assist in the performance of human tasks",
+"an efficient person",
+"an intricate organization that accomplishes its goals efficiently",
+"a device for overcoming resistance at one point by applying force at some other point",
+"a group that controls the activities of a political party"
+],
+"ipa": {
+"us": "məˈʃin"
+}
+},
+{
+"id": "magazine-n",
+"hw": "magazine",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a periodic publication containing pictures and stories and articles of interest to those who purchase it or subscribe to it",
+"product consisting of a paperback periodic publication as a physical object",
+"a business firm that publishes magazines",
+"a light-tight supply chamber holding the film and supplying it for exposure as required",
+"a storehouse (as a compartment on a warship) where weapons and ammunition are stored"
+],
+"ipa": {
+"uk": "mæɡəˈziːn",
+"us": "mæɡəˈzin"
+}
+},
+{
+"id": "mail-n",
+"hw": "mail",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the bags of letters and packages that are transported by the postal service",
+"the system whereby messages are transmitted via the post office",
+"a conveyance that transports the letters and packages that are conveyed by the postal system",
+"any particular collection of letters or packages that is delivered",
+"(Middle Ages) flexible armor made of interlinked metal rings"
+],
+"ipa": {}
+},
+{
+"id": "man-n",
+"hw": "man",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an adult person who is male (as opposed to a woman)",
+"the generic use of the word to refer to any human being",
+"any living or extinct member of the family Hominidae characterized by superior intelligence, articulate speech, and erect carriage",
+"a male subordinate",
+"an adult male person who has a manly character (virile and courageous competent)"
+],
+"ipa": {}
+},
+{
+"id": "map-n",
+"hw": "map",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a diagrammatic representation of the earth's surface (or part of it)",
+"(mathematics) a mathematical relation such that each element of a given set (the domain of the function) is associated with an element of another set (the range of the function)"
+],
+"ipa": {}
+},
+{
+"id": "march-n",
+"hw": "March",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the act of marching; walking with regular steps (especially in a procession of some kind)",
+"a steady advance",
+"a procession of people walking together",
+"district consisting of the area on either side of a border or boundary of a country or an area",
+"genre of music written for marching"
+],
+"ipa": {}
+},
+{
+"id": "match-n",
+"hw": "match",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"lighter consisting of a thin piece of wood or cardboard tipped with combustible chemical; ignites with friction",
+"a formal contest in which two or more persons or teams compete",
+"a burning piece of wood or cardboard",
+"an exact duplicate",
+"the score needed to win a match"
+],
+"ipa": {}
+},
+{
+"id": "math-n",
+"hw": "math",
+"pos": "noun",
+"cefr": "A1",
+"alts": [
+"maths"
+],
+"wordnet": [
+"a science (or group of related sciences) dealing with the logic of quantity and shape and arrangement"
+],
+"ipa": {}
+},
+{
+"id": "matter-n",
+"hw": "matter",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a vaguely specified concern",
+"some situation or event that is thought about",
+"that which has mass and occupies space",
+"a problem",
+"(used with negation) having consequence"
+],
+"ipa": {
+"uk": "ˈmætə",
+"us": "ˈmætər"
+}
+},
+{
+"id": "may-n",
+"hw": "May",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"thorny Eurasian shrub of small tree having dense clusters of white to scarlet flowers followed by deep red berries; established as an escape in eastern North America"
+],
+"ipa": {}
+},
+{
+"id": "meal-n",
+"hw": "meal",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the food served and eaten at one time",
+"any of the occasions for eating food that occur by custom or habit at more or less fixed times",
+"coarsely ground foodstuff; especially seeds of various cereal grasses or pulse"
+],
+"ipa": {}
+},
+{
+"id": "meat-n",
+"hw": "meat",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the flesh of animals (including fishes and birds and snails) used as food",
+"the inner and usually edible part of a seed or grain or nut or fruit stone",
+"the choicest or most essential or most vital part of some idea or experience"
+],
+"ipa": {}
+},
+{
+"id": "medicine-n",
+"hw": "medicine",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the branches of medical science that deal with nonsurgical techniques",
+"(medicine) something that treats or prevents or alleviates the symptoms of disease",
+"the learned profession that is mastered by graduate training in a medical school and that is devoted to preventing or alleviating or curing diseases and injuries",
+"punishment for one's actions"
+],
+"ipa": {
+"uk": "ˈmed(ɪ)sɪn",
+"us": "ˈmedɪsɪn"
+}
+},
+{
+"id": "meeting-n",
+"hw": "meeting",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a formally arranged gathering",
+"a small informal social gathering",
+"a casual or unexpected convergence",
+"the social act of assembling for some common purpose",
+"the act of joining together as one"
+],
+"ipa": {}
+},
+{
+"id": "memory-n",
+"hw": "memory",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"something that is remembered",
+"the cognitive processes whereby past experience is remembered",
+"the power of retaining and recalling past experience",
+"an electronic memory device",
+"the area of cognitive psychology that studies memory processes"
+],
+"ipa": {}
+},
+{
+"id": "message-n",
+"hw": "message",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a communication (usually brief) that is written or spoken or signaled",
+"content communicating a message; what something is about"
+],
+"ipa": {}
+},
+{
+"id": "milk-n",
+"hw": "milk",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a white nutritious liquid secreted by mammals and used as food by human beings",
+"produced by mammary glands of female mammals for feeding their young",
+"any of several nutritive milklike liquids"
+],
+"ipa": {}
+},
+{
+"id": "mind-n",
+"hw": "mind",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"that which is responsible for one's thoughts, feelings, and conscious brain functions; the seat of the faculty of reason",
+"recall or remembrance",
+"an opinion formed by judging something",
+"an important intellectual",
+"attention"
+],
+"ipa": {}
+},
+{
+"id": "minute-n",
+"hw": "minute",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a unit of time equal to 60 seconds or 1/60th of an hour",
+"an indefinitely short time",
+"a particular point in time",
+"a unit of angular distance equal to a 60th of a degree",
+"a short note"
+],
+"ipa": {}
+},
+{
+"id": "miss-n",
+"hw": "Miss",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a young female",
+"a failure to hit (or meet or find etc.)"
+],
+"ipa": {}
+},
+{
+"id": "mobile-n",
+"hw": "mobile",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"sculpture suspended in midair whose delicately balanced parts can be set in motion by air currents"
+],
+"ipa": {
+"uk": "ˈməʊbaɪl",
+"us": "ˈmoʊbil"
+}
+},
+{
+"id": "mobile-phone-n",
+"hw": "mobile phone",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a hand-held mobile radiotelephone for use in an area divided into small sections, each with its own short-range transmitter/receiver"
+],
+"ipa": {}
+},
+{
+"id": "mom-n",
+"hw": "mom",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"informal terms for a mother"
+],
+"ipa": {
+"uk": "mɒm",
+"us": "mɑm"
+}
+},
+{
+"id": "moment-n",
+"hw": "moment",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a particular point in time",
+"an indefinitely short time",
+"at this time",
+"having important effects or influence",
+"a turning force produced by an object acting at a distance (or a measure of that force)"
+],
+"ipa": {
+"uk": "ˈməʊmənt",
+"us": "ˈmoʊmənt"
+}
+}
+]

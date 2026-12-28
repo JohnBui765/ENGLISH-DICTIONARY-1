@@ -1,0 +1,272 @@
+[
+{
+"id": "good-night-interjection",
+"hw": "good night",
+"pos": "interjection",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "had-haveverb",
+"hw": "had",
+"pos": "have-verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "has-haveverb",
+"hw": "has",
+"pos": "have-verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "have-haveverb",
+"hw": "have",
+"pos": "have-verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "have-to-modalauxiliary",
+"hw": "have to",
+"pos": "modal auxiliary",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "he-pron",
+"hw": "he",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "her-det",
+"hw": "her",
+"pos": "determiner",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "her-pron",
+"hw": "her",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "hers-pron",
+"hw": "hers",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "hi-interjection",
+"hw": "hi",
+"pos": "interjection",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "him-pron",
+"hw": "him",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "his-det",
+"hw": "his",
+"pos": "determiner",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "his-pron",
+"hw": "his",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "i-pron",
+"hw": "I",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "if-conj",
+"hw": "if",
+"pos": "conjunction",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "in-prep",
+"hw": "in",
+"pos": "preposition",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "inside-prep",
+"hw": "inside",
+"pos": "preposition",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "into-prep",
+"hw": "into",
+"pos": "preposition",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "is-beverb",
+"hw": "is",
+"pos": "be-verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "it-pron",
+"hw": "it",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "its-det",
+"hw": "its",
+"pos": "determiner",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "its-pron",
+"hw": "its",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "like-prep",
+"hw": "like",
+"pos": "preposition",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "lot-pron",
+"hw": "lot",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "many-det",
+"hw": "many",
+"pos": "determiner",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "many-pron",
+"hw": "many",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "may-modalauxiliary",
+"hw": "may",
+"pos": "modal auxiliary",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "me-pron",
+"hw": "me",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "mine-pron",
+"hw": "mine",
+"pos": "pronoun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "more-det",
+"hw": "more",
+"pos": "determiner",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+}
+]

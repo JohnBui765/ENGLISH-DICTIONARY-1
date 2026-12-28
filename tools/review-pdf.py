@@ -4,8 +4,8 @@
 
 Default: 20 entries, the 10 with the most flags and 10 others picked at random
 (seed = batch number, so the pick can be repeated). --all puts every entry in,
-most-flagged first. Needs reportlab and the GNU FreeSans fonts (for IPA and
-Vietnamese); set DICT_FONT_DIR if they live elsewhere.
+most-flagged first. Needs reportlab and the GNU FreeSans fonts (for the IPA
+symbols); set DICT_FONT_DIR if they live elsewhere.
 """
 import json, os, random, sys
 from html import escape
@@ -30,6 +30,16 @@ S = {'h': st(fontSize=15, leading=19, fontName='D-B'), 'flag': st(textColor=RED,
 E = lambda s: escape(str(s or ''))
 
 
+ex_of = lambda x: x if isinstance(x, str) else (x or {}).get('en', '')
+BOX = {'grammar': 'Grammar point', 'synonyms': 'Synonyms', 'which': 'Which word?', 'collocations': 'Collocations',
+       'british-american': 'British / American'}
+
+
+def examples(xs, out):
+    for x in xs or []:
+        out.append(Paragraph('<i>' + E(ex_of(x)) + '</i>', S['ex']))
+
+
 def entry_flow(n, e, flags):
     out = [Paragraph(f'<font color="#4b49c4">R{n}</font>  <b>{E(e["hw"])}</b> <i><font color="#6b6b73">{E(e["pos"])}</font></i>  '
                      f'<font size="9" color="#4b49c4">{E(e["cefr"])}</font>', S['h'])]
@@ -43,24 +53,39 @@ def entry_flow(n, e, flags):
         out.append(Paragraph('<i>' + E(e['note']) + '</i>', S['grey']))
     for i, s in enumerate(e.get('senses') or [], 1):
         gram = ' '.join(f'[{E(g)}]' for g in s.get('gram') or [])
+        sp = f' <font color="#6b6b73">{E(s["sp"]).upper()}</font>' if s.get('sp') else ''
         out.append(Spacer(1, 3))
-        out.append(Paragraph(f'<b><font color="#4b49c4">{i}</font></b> <font color="#6b6b73">{E(s.get("gw"))}</font> {gram}', S['p']))
+        out.append(Paragraph(f'<b><font color="#4b49c4">{i}</font></b>{sp} {gram}', S['p']))
         out.append(Paragraph(E(s.get('en')), S['p']))
-        out.append(Paragraph('| ' + E(s.get('vi')), S['vi']))
         for p in s.get('pat') or []:
             out.append(Paragraph('▸ <b>' + E(p) + '</b>', S['p']))
-        for x in s.get('ex') or []:
-            out.append(Paragraph('<i>' + E(x.get('en')) + '</i>', S['ex']))
-            out.append(Paragraph(E(x.get('vi')), S['exvi']))
-        if s.get('col'):
-            out.append(Paragraph('<font color="#6b6b73">Collocations:</font> ' + E(' · '.join(s['col'])), S['p']))
-    for ph in e.get('phrases') or []:
-        out.append(Paragraph('Phrase', S['cap']))
-        lab = f' <font color="#6b6b73">({E(ph["label"])})</font>' if ph.get('label') else ''
-        out.append(Paragraph(f'<b>{E(ph.get("phrase"))}</b>{lab}: {E(ph.get("en"))} | {E(ph.get("vi"))}', S['p']))
-        for x in ph.get('ex') or []:
-            out.append(Paragraph('<i>' + E(x.get('en')) + '</i>', S['ex']))
-            out.append(Paragraph(E(x.get('vi')), S['exvi']))
+        examples(s.get('ex'), out)
+        for k, label in (('syn', 'Synonyms'), ('opp', 'Opposites'), ('col', 'Collocations')):
+            if s.get(k):
+                out.append(Paragraph(f'<font color="#6b6b73">{label}:</font> ' + E(' · '.join(s[k])), S['p']))
+    for pv in e.get('phrasal') or []:
+        out.append(Paragraph('Phrasal verb', S['cap']))
+        out.append(Paragraph(f'<b>{E(pv.get("pv"))}</b> {" ".join("[" + E(g) + "]" for g in pv.get("gram") or [])}: {E(pv.get("en"))}', S['p']))
+        for p in pv.get('pat') or []:
+            out.append(Paragraph('▸ <b>' + E(p) + '</b>', S['p']))
+        examples(pv.get('ex'), out)
+    for idm in e.get('idioms') or []:
+        out.append(Paragraph('Idiom', S['cap']))
+        lab = f' <font color="#6b6b73">({E(idm["label"])})</font>' if idm.get('label') else ''
+        out.append(Paragraph(f'<b>{E(idm.get("idiom"))}</b>{lab}: {E(idm.get("en"))}', S['p']))
+        examples(idm.get('ex'), out)
+    for b in e.get('boxes') or []:
+        out.append(Paragraph(BOX.get(b.get('type'), 'Note') + (': ' + E(b['title']) if b.get('title') else ''), S['cap']))
+        if b.get('text'):
+            out.append(Paragraph(E(b['text']), S['p']))
+        for it in b.get('items') or []:
+            out.append(Paragraph(f'<b>{E(it.get("w"))}</b> {E(it.get("text"))}', S['p']))
+        for g in b.get('groups') or []:
+            out.append(Paragraph(f'<font color="#6b6b73">{E(g.get("label"))}:</font> ' + E(' · '.join(g.get('items') or [])), S['p']))
+        for r in b.get('right') or []:
+            out.append(Paragraph('<font color="#1f7a37">Right:</font> ' + E(r), S['p']))
+        for r in b.get('wrong') or []:
+            out.append(Paragraph('<font color="#c62828">Wrong:</font> ' + E(r), S['p']))
     if e.get('family'):
         out.append(Paragraph('<font color="#6b6b73">Word family:</font> ' + E(', '.join(f'{f["w"]} ({f["pos"]})' for f in e['family'])), S['p']))
     m = e.get('mistake')
@@ -95,11 +120,12 @@ def main():
             Paragraph(f'{len(picked)} of {len(entries)} entries. Flagged entries come first; red “Check:” lines are what the automatic checks found.', S['p']),
             Spacer(1, 6),
             Paragraph('How to answer: write back with the R number, the sense and the change, for example '
-                      '“R12 sense 2: the Vietnamese should be …”, or “R12 OK”. One message for the whole sheet is fine. '
+                      '“R12 sense 2: the second example sounds unnatural”, or “R12 OK”. One message for the whole sheet is fine. '
                       'Each correction becomes a rule for every later batch.', S['p']),
             Spacer(1, 6),
-            Paragraph('What to look at: Is the first meaning the one students meet most? Is the English definition easy? '
-                      'Is the Vietnamese natural? Are the examples natural and right for your students? Are the grammar labels and patterns right?', S['grey']),
+            Paragraph('What to look at: Is the first meaning the one students meet most? Is the definition easy? '
+                      'Are the examples natural and right for your students? Are the grammar labels, patterns, synonyms and notes right? '
+                      'Is anything missing that a learner would need?', S['grey']),
             PageBreak()]
     for n, e in enumerate(picked, 1):
         flow.append(KeepTogether(entry_flow(n, e, report.get(e['id'], []))))

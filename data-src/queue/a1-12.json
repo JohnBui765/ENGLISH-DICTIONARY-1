@@ -1,0 +1,894 @@
+[
+{
+"id": "dream-n",
+"hw": "dream",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a series of mental images and emotions occurring during sleep",
+"imaginative thoughts indulged in while awake",
+"a cherished desire",
+"a fantastic but vain hope (from fantasies induced by the opium pipe)",
+"a state of mind characterized by abstraction and release from reality"
+],
+"ipa": {
+"uk": "driːm",
+"us": "drim"
+}
+},
+{
+"id": "dress-n",
+"hw": "dress",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a one-piece garment for a woman; has skirt and bodice",
+"clothing of a distinctive style or for a particular occasion",
+"clothing in general"
+],
+"ipa": {}
+},
+{
+"id": "drink-n",
+"hw": "drink",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a single serving of a beverage",
+"the act of drinking alcoholic beverages to excess",
+"any liquid suitable for drinking",
+"any large deep body of water",
+"the act of swallowing"
+],
+"ipa": {}
+},
+{
+"id": "drive-n",
+"hw": "drive",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the act of applying force to propel something",
+"a mechanism by which force or power is transmitted in a machine",
+"a series of actions advancing a principle or tending toward a particular end",
+"a road leading up to a private house",
+"the trait of being highly motivated"
+],
+"ipa": {}
+},
+{
+"id": "driver-n",
+"hw": "driver",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the operator of a motor vehicle",
+"someone who drives animals that pull a vehicle",
+"a golfer who hits the golf ball with a driver",
+"(computer science) a program that determines how a computer will communicate with a peripheral device",
+"a golf club (a wood) with a near vertical face that is used for hitting long shots from the tee"
+],
+"ipa": {
+"uk": "ˈdraɪvə(r)",
+"us": "ˈdraɪvər"
+}
+},
+{
+"id": "drum-n",
+"hw": "drum",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a musical percussion instrument; usually consists of a hollow cylinder with a membrane stretched across each end",
+"the sound of a drum",
+"a bulging cylindrical shape; hollow with flat ends",
+"a cylindrical metal container, commonly used for shipping or storage of liquids",
+"a hollow cast iron cylinder attached to the wheel that forms part of the brakes"
+],
+"ipa": {}
+},
+{
+"id": "dvd-n",
+"hw": "DVD",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a digital recording (as of a movie) on an optical disk that can be played on a computer or a television set"
+],
+"ipa": {
+"uk": "diː viː diː",
+"us": "di vi di"
+}
+},
+{
+"id": "ear-n",
+"hw": "ear",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the sense organ for hearing and equilibrium",
+"good hearing",
+"the externally visible cartilaginous structure of the external ear",
+"attention to what is said",
+"fruiting spike of a cereal plant especially corn"
+],
+"ipa": {}
+},
+{
+"id": "egg-n",
+"hw": "egg",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"animal reproductive body consisting of an ovum or embryo together with nutritive and protective envelopes; especially the thin-shelled reproductive body laid by e.g. female birds",
+"oval reproductive body of a fowl (especially a hen) used as food",
+"one of the two male reproductive glands that produce spermatozoa and secrete androgens"
+],
+"ipa": {}
+},
+{
+"id": "email-n",
+"hw": "email",
+"pos": "noun",
+"cefr": "A1",
+"alts": [
+"e-mail",
+"E-mail"
+],
+"wordnet": [
+"(computer science) a system of world-wide electronic communication in which a computer user can compose a message at one terminal that can be regenerated at the recipient's terminal when the recipient logs in",
+"a message sent over the internet via the email system",
+"an identifier that a person uses as their identity to communicate on the email system"
+],
+"ipa": {}
+},
+{
+"id": "end-n",
+"hw": "end",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"either extremity of something that has length",
+"the point in time at which something ends",
+"the final stage or concluding parts of an event or occurrence",
+"the state of affairs that a plan is intended to achieve and that (when achieved) terminates behavior intended to achieve it",
+"a final part or section"
+],
+"ipa": {}
+},
+{
+"id": "engineer-n",
+"hw": "engineer",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a person who uses scientific knowledge to solve practical problems",
+"the operator of a railway locomotive"
+],
+"ipa": {
+"us": "ˌend͡ʒɪˈnɪr",
+"uk": "ˌend͡ʒɪˈnɪə"
+}
+},
+{
+"id": "evening-n",
+"hw": "evening",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the latter part of the day (the period of decreasing daylight from late afternoon until nightfall)",
+"a later concluding time period",
+"the early part of night (from dinner until bedtime) spent in a special way",
+"a conventional expression of greeting or farewell, used to wish someone a good evening"
+],
+"ipa": {}
+},
+{
+"id": "event-n",
+"hw": "event",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"something that happens at a given place and time",
+"a special set of circumstances",
+"a phenomenon located at a single point in space-time; the fundamental observational entity in relativity theory",
+"a phenomenon that follows and is caused by some previous phenomenon"
+],
+"ipa": {}
+},
+{
+"id": "example-n",
+"hw": "example",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an item of information that is typical of a class or group",
+"a representative form or pattern",
+"something to be imitated",
+"punishment intended as a warning to others",
+"an occurrence of something"
+],
+"ipa": {
+"uk": "ɪɡˈzɑːmpl",
+"us": "əɡˈzæmpl"
+}
+},
+{
+"id": "excuse-n",
+"hw": "excuse",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a defense of some offensive behavior or some failure to keep a promise etc.",
+"a note explaining an absence",
+"a poor example"
+],
+"ipa": {
+"uk": "ɪkˈskjuːz",
+"us": "ɪksˈkjuz"
+}
+},
+{
+"id": "eye-n",
+"hw": "eye",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the organ of sight",
+"good discernment (either visually or as if visually)",
+"attention to what is seen",
+"an area that is approximately central within some larger region",
+"a small hole or loop (as in a needle)"
+],
+"ipa": {}
+},
+{
+"id": "face-n",
+"hw": "face",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the front of the human head from the forehead to the chin and ear to ear",
+"the feelings expressed on a person's face",
+"the general outward appearance of something",
+"the striking or working surface of an implement",
+"a part of a person that is used to refer to a person"
+],
+"ipa": {}
+},
+{
+"id": "factory-n",
+"hw": "factory",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a plant consisting of one or more buildings with facilities for manufacturing"
+],
+"ipa": {}
+},
+{
+"id": "fairy-n",
+"hw": "fairy",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a small being, human in form, playful and having magical powers",
+"offensive term for a homosexual man"
+],
+"ipa": {
+"uk": "ˈfeə̯ri"
+}
+},
+{
+"id": "family-n",
+"hw": "family",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a social unit living together",
+"primary social group; parents and children",
+"a collection of things sharing a common attribute",
+"people descended from a common ancestor",
+"a person having kinship with another or others"
+],
+"ipa": {
+"uk": "ˈfæm(ɪ)li",
+"us": "ˈfæm(ə)li"
+}
+},
+{
+"id": "fan-n",
+"hw": "fan",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a device for creating a current of air by movement of a surface or surfaces",
+"an enthusiastic devotee of sports",
+"an ardent follower and admirer"
+],
+"ipa": {}
+},
+{
+"id": "farm-n",
+"hw": "farm",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"workplace consisting of farm buildings and cultivated land as a unit"
+],
+"ipa": {}
+},
+{
+"id": "farmer-n",
+"hw": "farmer",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a person who operates a farm"
+],
+"ipa": {
+"us": "fɑrmər",
+"uk": "fɑːmə"
+}
+},
+{
+"id": "father-n",
+"hw": "father",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a male parent (also used as a term of address to your father)",
+"the founder of a family",
+"a person who holds an important or distinguished position in some organization",
+"a person who founds or establishes some institution",
+"the head of an organized crime family"
+],
+"ipa": {
+"uk": "ˈfɑːðə(r)",
+"us": "ˈfɑðər"
+}
+},
+{
+"id": "favorite-n",
+"hw": "favorite",
+"pos": "noun",
+"cefr": "A1",
+"alts": [
+"favourite"
+],
+"wordnet": [
+"something regarded with special favor or liking",
+"a special loved one",
+"a competitor thought likely to win"
+],
+"ipa": {}
+},
+{
+"id": "february-n",
+"hw": "February",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the month following January and preceding March"
+],
+"ipa": {}
+},
+{
+"id": "feed-n",
+"hw": "feed",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"food for domestic livestock"
+],
+"ipa": {}
+},
+{
+"id": "feeling-n",
+"hw": "feeling",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the experiencing of affective and emotional states",
+"a vague idea in which some confidence is placed",
+"the general atmosphere of a place or situation and the effect that it has on people",
+"a physical sensation that you experience",
+"the sensation produced by pressure receptors in the skin"
+],
+"ipa": {
+"uk": "ˈfiːlɪŋ",
+"us": "ˈfilɪŋ"
+}
+},
+{
+"id": "festival-n",
+"hw": "festival",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a day or period of time set aside for feasting and celebration",
+"an organized series of acts and performances (usually in one place)"
+],
+"ipa": {}
+},
+{
+"id": "fever-n",
+"hw": "fever",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a rise in the temperature of the body; frequently a symptom of infection",
+"a state of nervous excitement"
+],
+"ipa": {
+"uk": "ˈfiːvə",
+"us": "ˈfivər"
+}
+},
+{
+"id": "field-n",
+"hw": "field",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a piece of land cleared of trees and usually enclosed",
+"a region where a battle is being (or has been) fought",
+"somewhere (away from a studio or office or library or laboratory) where practical work is done or data is collected",
+"a branch of knowledge",
+"the space around a radiating body within which its electromagnetic oscillations can exert force on another similar body not in contact with it"
+],
+"ipa": {
+"uk": "fiːld",
+"us": "fild"
+}
+},
+{
+"id": "fight-n",
+"hw": "fight",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a hostile meeting of opposing military forces in the course of a war",
+"the act of fighting; any contest or struggle",
+"an aggressive willingness to compete",
+"an intense verbal dispute",
+"a boxing or wrestling match"
+],
+"ipa": {}
+},
+{
+"id": "file-n",
+"hw": "file",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a set of related records (either written or electronic) kept together",
+"a line of persons or things ranged one behind the other",
+"office furniture consisting of a container for keeping papers in order",
+"a steel hand tool with small sharp teeth on some or all of its surfaces; used for smoothing wood or metal"
+],
+"ipa": {}
+},
+{
+"id": "finish-n",
+"hw": "finish",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a decorative texture or appearance of a surface (or the substance that gives it that appearance)",
+"the temporal end; the concluding time",
+"a highly developed state of perfection; having a flawless or impeccable quality",
+"the place designated as the end (as of a race or journey)",
+"designated event that concludes a contest (especially a race)"
+],
+"ipa": {}
+},
+{
+"id": "fire-n",
+"hw": "fire",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the event of something burning (often destructive)",
+"the act of firing weapons or artillery at an enemy",
+"the process of combustion of inflammable materials producing heat and light and (often) smoke",
+"a fireplace in which a relatively small fire is burning",
+"once thought to be one of four elements composing the universe (Empedocles), associated with the humour bile"
+],
+"ipa": {}
+},
+{
+"id": "fish-n",
+"hw": "fish",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"any of various mostly cold-blooded aquatic vertebrates usually having scales and breathing through gills",
+"the flesh of fish used as food"
+],
+"ipa": {}
+},
+{
+"id": "fishing-n",
+"hw": "fishing",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the act of someone who fishes as a diversion",
+"the occupation of catching fish for a living"
+],
+"ipa": {}
+},
+{
+"id": "flag-n",
+"hw": "flag",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"emblem usually consisting of a rectangular piece of cloth of distinctive design",
+"a listing printed in all issues of a newspaper or magazine (usually on the editorial page) that gives the name of the publication and the names of the editorial staff, etc.",
+"plants with sword-shaped leaves and erect stalks bearing bright-colored flowers composed of three petals and three drooping sepals",
+"a rectangular piece of fabric used as a signalling device",
+"flagpole used to mark the position of the hole on a golf green"
+],
+"ipa": {}
+},
+{
+"id": "flat-n",
+"hw": "flat",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a level tract of land",
+"a shallow box in which seedlings are started",
+"a musical notation indicating one half step lower than the note named",
+"freight car without permanent sides or roof",
+"a deflated pneumatic tire"
+],
+"ipa": {}
+},
+{
+"id": "floor-n",
+"hw": "floor",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the inside lower horizontal surface (as of a room, hallway, tent, or other structure)",
+"a structure consisting of a room or set of rooms at a single position along a vertical scale",
+"a lower limit",
+"the ground on which people and animals move about",
+"the bottom surface of any lake or other body of water"
+],
+"ipa": {
+"uk": "flɔː",
+"us": "flɔr"
+}
+},
+{
+"id": "flower-n",
+"hw": "flower",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a plant cultivated for its blooms or blossoms",
+"reproductive organ of angiosperm plants especially one having showy or colorful parts",
+"the period of greatest prosperity or productivity"
+],
+"ipa": {
+"uk": "ˈfləʊə",
+"us": "ˈfloʊər"
+}
+},
+{
+"id": "fly-n",
+"hw": "fly",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"two-winged insects characterized by active flight",
+"flap consisting of a piece of canvas that can be drawn back to provide entrance to a tent",
+"an opening in a garment that is closed by a zipper or by buttons concealed under a fold of cloth",
+"(baseball) a hit that flies up in the air",
+"fisherman's lure consisting of a fishhook decorated to look like an insect"
+],
+"ipa": {}
+},
+{
+"id": "food-n",
+"hw": "food",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"any substance that can be metabolized by an animal to give energy and build tissue",
+"anything that provides mental stimulus for thinking"
+],
+"ipa": {
+"uk": "fuːd",
+"us": "fud"
+}
+},
+{
+"id": "football-n",
+"hw": "football",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"any of various games played with a ball (round or oval) in which two teams try to kick or carry or propel the ball into each other's goal",
+"the inflated oblong ball used in playing American football"
+],
+"ipa": {
+"us": "ˈfʊtbɔl",
+"uk": "ˈfʊtbɔːl"
+}
+},
+{
+"id": "foreigner-n",
+"hw": "foreigner",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a person who comes from a foreign country; someone who does not owe allegiance to your country",
+"someone who is excluded from or is not a member of a group"
+],
+"ipa": {
+"uk": "ˈfɒrɪnə(r)",
+"us": "ˈfɔrɪnər"
+}
+},
+{
+"id": "form-n",
+"hw": "form",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the phonological or orthographic sound or appearance of a word that can be used to describe or identify something",
+"a category of things distinguished by some common characteristic or quality",
+"a perceptual structure",
+"any spatial attributes (especially as defined by outline)",
+"alternative names for the body of a human being"
+],
+"ipa": {
+"uk": "fɔːm",
+"us": "fɔrm"
+}
+},
+{
+"id": "friday-n",
+"hw": "Friday",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the sixth day of the week; the fifth working day"
+],
+"ipa": {}
+},
+{
+"id": "friend-n",
+"hw": "friend",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a person you know well and regard with affection and trust",
+"an associate who provides cooperation or assistance",
+"a person with whom you are acquainted",
+"a person who backs a politician or a team etc."
+],
+"ipa": {}
+},
+{
+"id": "frog-n",
+"hw": "frog",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"any of various tailless stout-bodied amphibians with long hind limbs for leaping; semiaquatic and terrestrial species",
+"a person of French descent",
+"a decorative loop of braid or cord"
+],
+"ipa": {}
+},
+{
+"id": "fruit-n",
+"hw": "fruit",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the ripened reproductive body of a seed plant",
+"an amount of a product",
+"the consequence of some effort or action"
+],
+"ipa": {
+"uk": "fruːt",
+"us": "frut"
+}
+},
+{
+"id": "fun-n",
+"hw": "fun",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"activities that are enjoyable or amusing",
+"verbal wit or mockery (often at another's expense but not to be taken seriously)",
+"violent and excited activity",
+"a disposition to find (or make) causes for amusement"
+],
+"ipa": {}
+},
+{
+"id": "future-n",
+"hw": "future",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the time yet to come",
+"a verb tense that expresses actions or states in the future",
+"bulk commodities bought or sold at an agreed price for delivery at a specified future date"
+],
+"ipa": {
+"uk": "ˈfjuːt͡ʃə",
+"us": "ˈfjuːt͡ʃər"
+}
+},
+{
+"id": "game-n",
+"hw": "game",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a contest with rules to determine a winner",
+"a single play of a sport or other contest",
+"an amusement or pastime",
+"animal hunted for food or sport",
+"(tennis) a division of play during which one player serves"
+],
+"ipa": {}
+},
+{
+"id": "garbage-n",
+"hw": "garbage",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"food that is discarded (as from a kitchen)",
+"a worthless message",
+"a receptacle where waste can be discarded"
+],
+"ipa": {
+"us": "ˈɡɑrbɪd͡ʒ",
+"uk": "ˈɡɑːbɪd͡ʒ"
+}
+},
+{
+"id": "garden-n",
+"hw": "garden",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a plot of ground where plants are cultivated",
+"the flowers or vegetables or fruits or herbs that are cultivated in a garden",
+"a yard or lawn adjoining a house"
+],
+"ipa": {
+"uk": "ˈɡɑːdn",
+"us": "ˈɡɑrdən"
+}
+},
+{
+"id": "ghost-n",
+"hw": "ghost",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a mental representation of some haunting experience",
+"a writer who gives the credit of authorship to someone else",
+"the visible disembodied soul of a dead person",
+"a suggestion of some quality"
+],
+"ipa": {
+"uk": "ɡəʊst",
+"us": "ɡoʊst"
+}
+},
+{
+"id": "gift-n",
+"hw": "gift",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"something acquired without compensation",
+"natural abilities or qualities",
+"the act of giving"
+],
+"ipa": {}
+},
+{
+"id": "girl-n",
+"hw": "girl",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a young female",
+"a youthful female person",
+"a female human offspring",
+"a girl or young woman with whom a man is romantically involved",
+"a friendly informal reference to a grown woman"
+],
+"ipa": {
+"uk": "ɡɜːl",
+"us": "ɡɜːrl"
+}
+},
+{
+"id": "girlfriend-n",
+"hw": "girlfriend",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"any female friend",
+"a girl or young woman with whom a man is romantically involved"
+],
+"ipa": {
+"us": "ˈɡɜːrlfrend",
+"uk": "ˈɡɜːlfrend"
+}
+}
+]

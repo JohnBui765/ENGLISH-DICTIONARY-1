@@ -13,7 +13,7 @@ const walk = (d) => readdirSync(join(root, d)).flatMap((f) => {
 });
 export function precacheList() {
   const files = ['index.html', 'manifest.webmanifest', 'data/index.json', 'data/manifest.json',
-    ...walk('css'), ...walk('js'), ...walk('icons'), ...walk('data/open').filter((f) => f.endsWith('.json'))];
+    ...walk('css'), ...walk('js'), ...walk('icons'), ...readdirSync(join(root, 'data/open')).filter((f) => f.endsWith('.json')).map((f) => `data/open/${f}`)];
   return ['./', ...[...new Set(files)].map((f) => f.split('\\').join('/')).sort()];
 }
 export function version(list) {

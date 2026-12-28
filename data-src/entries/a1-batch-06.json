@@ -1,0 +1,2778 @@
+[
+ {
+  "id": "twenty-number",
+  "hw": "twenty",
+  "pos": "number",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈtwenti",
+   "us": "ˈtwenti"
+  },
+  "forms": [
+   "twenties"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the number 20",
+    "pat": [
+     "twenty + plural noun",
+     "twenty of …",
+     "twenty-one, twenty-two …"
+    ],
+    "ex": [
+     "There are twenty students in my speaking class.",
+     "The market is about twenty minutes from the hotel by taxi.",
+     "Twenty of the guests stayed and danced until midnight.",
+     "My grandmother has twenty-five grandchildren!"
+    ],
+    "col": []
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "20 years old",
+    "pat": [
+     "be twenty",
+     "at twenty",
+     "a twenty-year-old"
+    ],
+    "ex": [
+     "My sister is twenty and studies medicine in Hue.",
+     "He moved to the city at twenty to find work."
+    ],
+    "col": []
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "in your twenties",
+    "label": "",
+    "en": "between the ages of 20 and 29",
+    "ex": [
+     "Most of the people in our office are in their twenties."
+    ]
+   },
+   {
+    "idiom": "the twenties",
+    "label": "",
+    "en": "the years from 1920 to 1929, or from 2020 to 2029",
+    "ex": [
+     "My great-grandparents got married in the twenties."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "twentieth",
+    "pos": "number"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "She is twenty five years old.",
+   "good": "She is twenty-five years old.",
+   "why": "write the numbers from 21 to 99 with -"
+  },
+  "batch": 106,
+  "rev": 2
+ },
+ {
+  "id": "two-number",
+  "hw": "two",
+  "pos": "number",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "tuː",
+   "us": "tuː"
+  },
+  "forms": [
+   "twos"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the number 2",
+    "pat": [
+     "two + plural noun",
+     "two of …",
+     "every two …"
+    ],
+    "ex": [
+     "We have two cats and a dog.",
+     "The bus comes every two hours on Sundays.",
+     "Two of my friends are coming to dinner.",
+     "Cut the bread into two pieces."
+    ],
+    "col": []
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "2 years old, or 2 o'clock",
+    "pat": [
+     "be two",
+     "at two"
+    ],
+    "ex": [
+     "Our son is two and talks all the time.",
+     "The lesson finishes at two, so let's have lunch after that."
+    ],
+    "col": []
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "in two",
+    "label": "",
+    "en": "into two pieces or parts",
+    "ex": [
+     "She broke the chocolate bar in two and gave me half."
+    ]
+   },
+   {
+    "idiom": "in twos",
+    "label": "",
+    "en": "in groups of two people or things",
+    "ex": [
+     "Please work in twos and check each other's answers."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "second",
+    "pos": "number"
+   },
+   {
+    "w": "twice",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "two, too or to?",
+    "text": "These three words can sound the same. Two is the number 2. Too means 'also' or 'more than is good': It's too hot. To is used before a place or a verb: I want to go to Hue."
+   }
+  ],
+  "mistake": {
+   "bad": "I missed the two first lessons.",
+   "good": "I missed the first two lessons.",
+   "why": "put first, last or next before two"
+  },
+  "batch": 106,
+  "rev": 2
+ },
+ {
+  "id": "under-prep",
+  "hw": "under",
+  "pos": "preposition",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈʌndə",
+   "us": "ˈʌndər"
+  },
+  "forms": [],
+  "note": "under is also an adverb: The boat hit a rock and went under.",
+  "senses": [
+   {
+    "sp": "below",
+    "gram": [],
+    "en": "in or to a place that is lower than something else, often so that it is covered by it",
+    "pat": [
+     "under + noun",
+     "from under something"
+    ],
+    "ex": [
+     "The cat is sleeping under the table.",
+     "I found my keys under a pile of books.",
+     "We sat under a big tree to get out of the sun.",
+     "She wore a warm jumper under her coat."
+    ],
+    "col": [
+     "under the table",
+     "under the bed",
+     "under the water",
+     "under a tree"
+    ],
+    "opp": [
+     "over",
+     "above"
+    ]
+   },
+   {
+    "sp": "less than",
+    "gram": [],
+    "en": "less than a number, price, age or time",
+    "pat": [
+     "under + number/age",
+     "in under + time"
+    ],
+    "ex": [
+     "Children under six travel free on the bus.",
+     "We got to the airport in under an hour.",
+     "You can buy a good bike for under two million dong."
+    ],
+    "col": [
+     "under 18",
+     "under an hour",
+     "just under",
+     "well under"
+    ],
+    "opp": [
+     "over"
+    ]
+   },
+   {
+    "sp": "led by",
+    "gram": [],
+    "en": "with somebody as the leader or the person who controls something",
+    "pat": [
+     "under + person/leader"
+    ],
+    "ex": [
+     "The team has played much better under its new coach.",
+     "I worked under a very kind manager in my first job.",
+     "The city grew very fast under the old mayor."
+    ],
+    "col": [
+     "under the leadership of",
+     "work under somebody"
+    ]
+   },
+   {
+    "sp": "situation",
+    "gram": [],
+    "en": "used to say what kind of situation somebody or something is in",
+    "pat": [
+     "under + noun"
+    ],
+    "ex": [
+     "She does her best work under pressure.",
+     "Don't worry – everything is under control.",
+     "Plants grow very slowly under these conditions."
+    ],
+    "col": [
+     "under pressure",
+     "under control",
+     "under attack",
+     "under these conditions"
+    ]
+   },
+   {
+    "sp": "being done",
+    "gram": [],
+    "en": "used to say that something is happening to something at this time, for example that it is being built, fixed or talked about",
+    "pat": [
+     "under + noun"
+    ],
+    "ex": [
+     "The new bridge is still under construction.",
+     "The lift is under repair, so please use the stairs.",
+     "The plan is under discussion at the moment."
+    ],
+    "col": [
+     "under construction",
+     "under repair",
+     "under discussion"
+    ]
+   },
+   {
+    "sp": "following a rule",
+    "gram": [],
+    "en": "following what a law or a rule says",
+    "pat": [
+     "under + the law/rules/agreement"
+    ],
+    "ex": [
+     "Under the new rules, shops must close at ten.",
+     "Under the law, drivers must carry their licence."
+    ],
+    "col": [
+     "under the law",
+     "under the rules",
+     "under the agreement"
+    ]
+   },
+   {
+    "sp": "name",
+    "gram": [],
+    "en": "using a name, especially one that is not your real name",
+    "pat": [
+     "under the name …",
+     "under a name"
+    ],
+    "ex": [
+     "I've booked a table under the name Lan.",
+     "She writes her stories under a different name."
+    ],
+    "col": [
+     "under the name",
+     "under a different name"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "under",
+    "pos": "adverb"
+   },
+   {
+    "w": "underneath",
+    "pos": "preposition"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "under or below?",
+    "text": "Use under when one thing is straight below another thing, often touching it or covered by it: under the bed. Use below for a lower place that is not straight under, and for levels and numbers on a scale: below the window, below zero. For ages and prices, use under: under 18."
+   }
+  ],
+  "mistake": {
+   "bad": "The shoes are under of the bed.",
+   "good": "The shoes are under the bed.",
+   "why": "don't use of after under"
+  },
+  "batch": 106,
+  "rev": 2
+ },
+ {
+  "id": "until-prep",
+  "hw": "until",
+  "pos": "preposition",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ənˈtɪl, ʌnˈtɪl",
+   "us": "ənˈtɪl, ʌnˈtɪl"
+  },
+  "forms": [],
+  "note": "also a conjunction: Wait until I get back. Till means the same and is more informal.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "up to a certain time, and then stopping",
+    "pat": [
+     "until + time/day",
+     "from … until …",
+     "up until …"
+    ],
+    "ex": [
+     "The library is open until nine in the evening.",
+     "I'll be in Da Nang until Friday.",
+     "We waited until midnight, but the bus never came.",
+     "From Monday until Thursday I work at home."
+    ],
+    "col": [
+     "until now",
+     "until then",
+     "until late",
+     "until further notice"
+    ],
+    "syn": [
+     "till"
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used after a negative verb to say that something does not happen before a certain time",
+    "pat": [
+     "not … until + time",
+     "not until + time"
+    ],
+    "ex": [
+     "The film doesn't start until eight.",
+     "I didn't learn to drive until I was in my thirties.",
+     "The results won't be ready until next week."
+    ],
+    "col": [
+     "not until",
+     "won't … until"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "until",
+    "pos": "conjunction"
+   },
+   {
+    "w": "till",
+    "pos": "preposition"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "until or by?",
+    "text": "Use until when something goes on up to a time and then stops. Use by when something happens at or before a time, but not later.",
+    "right": [
+     "I'll stay at the office until five.",
+     "Please send the report by Friday."
+    ],
+    "wrong": [
+     "Please send the report until Friday."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I will finish my homework until Monday.",
+   "good": "I will finish my homework by Monday.",
+   "why": "use by for the last time something can happen"
+  },
+  "batch": 106,
+  "rev": 2
+ },
+ {
+  "id": "up-prep",
+  "hw": "up",
+  "pos": "preposition",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ʌp",
+   "us": "ʌp"
+  },
+  "forms": [],
+  "note": "up is very often an adverb (Stand up. Look up.) and is part of many phrasal verbs; this entry shows up before a noun",
+  "senses": [
+   {
+    "sp": "higher",
+    "gram": [],
+    "en": "to or in a higher place on something",
+    "pat": [
+     "go/walk/climb + up + something",
+     "up the stairs"
+    ],
+    "ex": [
+     "We walked up the hill to watch the sunrise.",
+     "The monkey ran up the tree with my banana.",
+     "Her office is up the stairs on the left.",
+     "It took us four hours to climb up the mountain."
+    ],
+    "col": [
+     "up the stairs",
+     "up the hill",
+     "climb up",
+     "run up"
+    ],
+    "opp": [
+     "down"
+    ]
+   },
+   {
+    "sp": "along",
+    "gram": [],
+    "en": "along a road, river, etc., often away from the person speaking",
+    "pat": [
+     "up + the road/street/river"
+    ],
+    "ex": [
+     "Go up this street and turn left at the bank.",
+     "There's a good noodle shop just up the road.",
+     "We took a small boat up the river to the village."
+    ],
+    "col": [
+     "up the road",
+     "up the street",
+     "up the river",
+     "just up"
+    ],
+    "opp": [
+     "down"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "up and down (something)",
+    "label": "",
+    "en": "moving from one end of something to the other again and again",
+    "ex": [
+     "He walked up and down the room, waiting for the phone to ring."
+    ]
+   },
+   {
+    "idiom": "be up to somebody",
+    "label": "",
+    "en": "if something is up to you, you can decide about it",
+    "ex": [
+     "We can eat Thai or Japanese food – it's up to you."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "up",
+    "pos": "adverb"
+   },
+   {
+    "w": "upstairs",
+    "pos": "adverb"
+   },
+   {
+    "w": "upper",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "up + noun, or up alone",
+    "text": "As a preposition, up comes before a noun: up the hill. As an adverb, up comes alone, often after a verb: Please stand up.",
+    "right": [
+     "She ran up the stairs.",
+     "She stood up."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "She went up to the stairs to her room.",
+   "good": "She went up the stairs to her room.",
+   "why": "after up, put the noun straight after it: up the stairs"
+  },
+  "batch": 106,
+  "rev": 2
+ },
+ {
+  "id": "us-pron",
+  "hw": "us",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "əs, ʌs",
+   "us": "əs, ʌs"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used after a verb or after a word such as with, for or to when you mean yourself and one or more other people",
+    "pat": [
+     "verb + us",
+     "with/for/to + us",
+     "all/both/some of us"
+    ],
+    "ex": [
+     "Our teacher gave us extra homework again.",
+     "Can you come to the market with us?",
+     "Wait for us! We're nearly ready.",
+     "Neither of us knew the answer."
+    ],
+    "col": [
+     "all of us",
+     "both of us",
+     "with us",
+     "for us",
+     "tell us"
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used after be, than or as, or alone in a short answer",
+    "pat": [
+     "It's us.",
+     "than us",
+     "as … as us"
+    ],
+    "ex": [
+     "'Who's at the door?' 'It's us – open up!'",
+     "They've lived here longer than us.",
+     "'Who wants ice cream?' 'Us!'"
+    ],
+    "col": []
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "we",
+    "pos": "pronoun"
+   },
+   {
+    "w": "our",
+    "pos": "determiner"
+   },
+   {
+    "w": "ours",
+    "pos": "pronoun"
+   },
+   {
+    "w": "ourselves",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "we or us?",
+    "text": "Use we as the subject, before the verb. Use us as the object, after the verb or after a word such as with or for.",
+    "right": [
+     "We are late.",
+     "They invited us to the wedding."
+    ],
+    "wrong": [
+     "Us are late.",
+     "They invited we to the wedding."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "The guide told we to wait here.",
+   "good": "The guide told us to wait here.",
+   "why": "after a verb, use us, not we"
+  },
+  "batch": 106,
+  "rev": 2
+ },
+ {
+  "id": "was-beverb",
+  "hw": "was",
+  "pos": "be-verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "wəz, wɒz",
+   "us": "wəz, wʌz"
+  },
+  "forms": [
+   "wasn't"
+  ],
+  "note": "The negative short form is wasn't. In if and wish sentences, were is often used instead (If I were you…). See be.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the form of the verb be used with I, he, she, it and singular nouns to talk about the past",
+    "pat": [
+     "I/he/she/it was + adjective/noun",
+     "was + place",
+     "there was …",
+     "was he/she/it…?"
+    ],
+    "ex": [
+     "I was very tired after the long flight.",
+     "The weather was perfect for the beach.",
+     "Where was your brother last night?",
+     "There was a big storm in Can Tho yesterday."
+    ],
+    "col": [
+     "there was",
+     "it was",
+     "was born",
+     "was it"
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used with forms such as reading or waiting for an action that went on in the past, and with forms such as made or built to say what happened to somebody or something",
+    "pat": [
+     "was + -ing",
+     "was + past participle",
+     "was going to + verb"
+    ],
+    "ex": [
+     "I was reading when the lights went out.",
+     "This bridge was built over a hundred years ago.",
+     "She was going to call you, but she forgot."
+    ],
+    "col": [
+     "was going to",
+     "was made",
+     "was called"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "be",
+    "pos": "be-verb"
+   },
+   {
+    "w": "were",
+    "pos": "be-verb"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "They was at home all day.",
+   "good": "They were at home all day.",
+   "why": "use were, not was, with they, we, you and plural nouns"
+  },
+  "batch": 106,
+  "rev": 2
+ },
+ {
+  "id": "we-pron",
+  "hw": "we",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "wi, wiː",
+   "us": "wi, wiː"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "me and others",
+    "gram": [],
+    "en": "used as the subject of a verb when you mean yourself and one or more other people",
+    "pat": [
+     "we + verb",
+     "we all/both …",
+     "Shall we …?"
+    ],
+    "ex": [
+     "We're going to the beach on Sunday.",
+     "My brother and I are twins – we were born in Hue.",
+     "Should we take a taxi or walk?",
+     "We've lived in this flat for six years."
+    ],
+    "col": [
+     "we all",
+     "we both",
+     "shall we",
+     "we'd better"
+    ]
+   },
+   {
+    "sp": "people",
+    "gram": [],
+    "en": "people in general, including the person who is speaking",
+    "pat": [
+     "we + verb"
+    ],
+    "ex": [
+     "We should all drink more water when it's hot.",
+     "Today we use our phones for almost everything.",
+     "In Vietnam, we celebrate Tet in January or February."
+    ],
+    "col": [
+     "we all know",
+     "we need to"
+    ]
+   },
+   {
+    "sp": "a company",
+    "gram": [],
+    "en": "used by a shop, company or other group when it talks about itself",
+    "pat": [
+     "we + verb"
+    ],
+    "ex": [
+     "We are sorry for the delay to your order.",
+     "We're open seven days a week, from eight till ten."
+    ],
+    "col": [
+     "we are sorry",
+     "we are open"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "us",
+    "pos": "pronoun"
+   },
+   {
+    "w": "our",
+    "pos": "determiner"
+   },
+   {
+    "w": "ours",
+    "pos": "pronoun"
+   },
+   {
+    "w": "ourselves",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "Shall we …? and Let's …",
+    "text": "To suggest doing something together, use Shall we + verb? or Let's + verb. Both are followed by the verb without to.",
+    "right": [
+     "Shall we go for a walk?",
+     "Let's go for a walk."
+    ],
+    "wrong": [
+     "Shall we to go for a walk?"
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "My friends and me, we went to the zoo.",
+   "good": "My friends and I went to the zoo.",
+   "why": "don't say the subject twice; use my friends and I, or we"
+  },
+  "batch": 106,
+  "rev": 2
+ },
+ {
+  "id": "welcome-interjection",
+  "hw": "welcome",
+  "pos": "interjection",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈwelkəm",
+   "us": "ˈwelkəm"
+  },
+  "forms": [],
+  "note": "welcome is also a verb (They welcomed us), a noun (a warm welcome) and an adjective (You're welcome)",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used to greet somebody in a friendly way when they arrive at a place",
+    "pat": [
+     "Welcome!",
+     "Welcome to + place/event",
+     "Welcome back/home"
+    ],
+    "ex": [
+     "Welcome to Ho Chi Minh City! Is this your first visit?",
+     "Welcome back! How was your holiday?",
+     "Welcome home, Mum – we missed you.",
+     "Welcome, everyone, to our first lesson of the year."
+    ],
+    "col": [
+     "welcome to",
+     "welcome back",
+     "welcome home",
+     "welcome aboard"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "you're welcome",
+    "label": "",
+    "en": "used as a polite answer when somebody thanks you",
+    "ex": [
+     "'Thanks for the lift.' 'You're welcome.'"
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "welcome",
+    "pos": "verb"
+   },
+   {
+    "w": "welcome",
+    "pos": "noun"
+   },
+   {
+    "w": "welcome",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "welcome to … and welcome home",
+    "text": "Use welcome to before a place or an event. Use welcome home and welcome back without to.",
+    "right": [
+     "Welcome to our school!",
+     "Welcome home!"
+    ],
+    "wrong": [
+     "Welcome to home!"
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Welcome in our school!",
+   "good": "Welcome to our school!",
+   "why": "say welcome to + place"
+  },
+  "batch": 106,
+  "rev": 2
+ },
+ {
+  "id": "were-beverb",
+  "hw": "were",
+  "pos": "be-verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "wə, wɜː",
+   "us": "wər, wɜːr"
+  },
+  "forms": [
+   "weren't"
+  ],
+  "note": "The negative short form is weren't. See be.",
+  "senses": [
+   {
+    "sp": "past of be",
+    "gram": [],
+    "en": "the form of the verb be used with you, we, they and plural nouns to talk about the past",
+    "pat": [
+     "you/we/they were + adjective/noun",
+     "there were …",
+     "were you/they…?"
+    ],
+    "ex": [
+     "We were at the cinema when you called.",
+     "Were you nervous before the interview?",
+     "The shops were closed because of the holiday.",
+     "There were about fifty people at the wedding."
+    ],
+    "col": [
+     "there were",
+     "we were",
+     "were you",
+     "were born"
+    ]
+   },
+   {
+    "sp": "-ing / passive",
+    "gram": [],
+    "en": "used with forms such as sleeping or talking for actions that went on in the past, and with forms such as made or sent to say what happened to people or things",
+    "pat": [
+     "were + -ing",
+     "were + past participle",
+     "were going to + verb"
+    ],
+    "ex": [
+     "The children were sleeping when we got home.",
+     "Most of the photos were taken in Sa Pa.",
+     "We were going to go out, but it started to rain."
+    ],
+    "col": [
+     "were going to",
+     "were made",
+     "were told"
+    ]
+   },
+   {
+    "sp": "not real",
+    "gram": [],
+    "en": "used instead of was after if and wish, to talk about things that are not real or not true now",
+    "pat": [
+     "If I/he/she/it were …",
+     "wish … were …"
+    ],
+    "ex": [
+     "If I were you, I'd take the job.",
+     "I wish it were the weekend already.",
+     "If she were here, she'd know what to do."
+    ],
+    "col": [
+     "if I were you",
+     "as if it were"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "be",
+    "pos": "be-verb"
+   },
+   {
+    "w": "was",
+    "pos": "be-verb"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "was or were?",
+    "text": "Use was with I, he, she, it and singular nouns. Use were with you, we, they and plural nouns. After if and wish, you can use were with every subject.",
+    "right": [
+     "We were tired.",
+     "If I were rich, I'd travel."
+    ],
+    "wrong": [
+     "We was tired."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "You was right about the weather.",
+   "good": "You were right about the weather.",
+   "why": "use were with you, even for one person"
+  },
+  "batch": 106,
+  "rev": 2
+ },
+ {
+  "id": "what-det",
+  "hw": "what",
+  "pos": "determiner",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "wɒt",
+   "us": "wɑːt, wʌt"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "asking",
+    "gram": [],
+    "en": "used in questions before a noun to ask about one thing or more from many possible ones",
+    "pat": [
+     "What + noun + …?",
+     "What kind/sort of …?",
+     "What time …?"
+    ],
+    "ex": [
+     "What colour is your new motorbike?",
+     "What time does the train leave?",
+     "What kind of music do you like?",
+     "What size shoes do you wear?"
+    ],
+    "col": [
+     "what time",
+     "what kind of",
+     "what colour",
+     "what size",
+     "what day"
+    ]
+   },
+   {
+    "sp": "reporting",
+    "gram": [],
+    "en": "used before a noun when you talk about a question without asking it directly",
+    "pat": [
+     "know/ask/tell + what + noun …"
+    ],
+    "ex": [
+     "I don't know what time the shop closes.",
+     "I'm not sure what size I need, so I'll try both.",
+     "Can you tell me what day the market is on?"
+    ],
+    "col": [
+     "know what time",
+     "not sure what size",
+     "ask what kind"
+    ]
+   },
+   {
+    "sp": "strong feeling",
+    "gram": [],
+    "en": "used to show a strong feeling, such as surprise or happiness, about something",
+    "pat": [
+     "What a/an + (adjective) + singular noun!",
+     "What + (adjective) + plural/uncountable noun!"
+    ],
+    "ex": [
+     "What a beautiful view!",
+     "What a shame you can't come to the party!",
+     "What lovely weather we're having!"
+    ],
+    "col": [
+     "what a shame",
+     "what a pity",
+     "what a surprise",
+     "what a mess"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "what",
+    "pos": "pronoun"
+   },
+   {
+    "w": "whatever",
+    "pos": "determiner"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "what or which?",
+    "text": "Use which when there are only a few things to choose from: Which hand do you write with? Use what when the choice is open: What job do you do?"
+   }
+  ],
+  "mistake": {
+   "bad": "What a nice weather!",
+   "good": "What nice weather!",
+   "why": "don't use a before an uncountable noun such as weather or news"
+  },
+  "batch": 106,
+  "rev": 2
+ },
+ {
+  "id": "what-pron",
+  "hw": "what",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "wɒt",
+   "us": "wɑːt, wʌt"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "asking",
+    "gram": [],
+    "en": "used in questions to ask about a thing, an action or a piece of information",
+    "pat": [
+     "What + be/do/did …?",
+     "What happened?",
+     "What is … about?"
+    ],
+    "ex": [
+     "What's your name?",
+     "What are you doing this weekend?",
+     "What happened at the meeting?",
+     "What's the new film about?"
+    ],
+    "col": [
+     "what happened",
+     "what's wrong",
+     "what's the matter",
+     "what's up"
+    ]
+   },
+   {
+    "sp": "reporting",
+    "gram": [],
+    "en": "used to talk about a question without asking it directly",
+    "pat": [
+     "know/ask/wonder + what …",
+     "what to do"
+    ],
+    "ex": [
+     "I don't know what to do next.",
+     "She asked me what I wanted for dinner.",
+     "Can you remember what he said?"
+    ],
+    "col": [
+     "know what to do",
+     "wonder what"
+    ]
+   },
+   {
+    "sp": "the thing that",
+    "gram": [],
+    "en": "the thing or things that",
+    "pat": [
+     "What … is …",
+     "verb + what …"
+    ],
+    "ex": [
+     "What I need now is a cup of coffee.",
+     "Show me what you bought at the market.",
+     "I didn't understand what she said."
+    ],
+    "col": [
+     "what I mean",
+     "what you need"
+    ]
+   },
+   {
+    "sp": "surprise",
+    "gram": [
+     "spoken"
+    ],
+    "en": "used when you did not hear something, or to show that you are surprised",
+    "pat": [
+     "What?"
+    ],
+    "ex": [
+     "What? Sorry, I can't hear you.",
+     "'I'm moving to Canada.' 'What? When?'"
+    ],
+    "col": []
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "what about …?",
+    "label": "",
+    "en": "used to make a suggestion, or to ask somebody's opinion",
+    "ex": [
+     "What about going to the night market after dinner?"
+    ]
+   },
+   {
+    "idiom": "what if …?",
+    "label": "",
+    "en": "used to ask what would happen in a situation, often one you are worried about",
+    "ex": [
+     "What if it rains on the day of the picnic?"
+    ]
+   },
+   {
+    "idiom": "what … for?",
+    "label": "",
+    "en": "used to ask why somebody does something",
+    "ex": [
+     "What did you buy another phone for?"
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "what",
+    "pos": "determiner"
+   },
+   {
+    "w": "whatever",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "What … like?",
+    "text": "Use What is/are … like? to ask somebody to describe a person, place or thing. Don't use how with like.",
+    "right": [
+     "What's your new teacher like?"
+    ],
+    "wrong": [
+     "How is your new teacher like?"
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I don't know what is his name.",
+   "good": "I don't know what his name is.",
+   "why": "when you talk about a question, the verb comes after the subject"
+  },
+  "batch": 106,
+  "rev": 2
+ },
+ {
+  "id": "when-conj",
+  "hw": "when",
+  "pos": "conjunction",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "wen",
+   "us": "wen"
+  },
+  "forms": [],
+  "note": "for questions such as When is your birthday?, see when (adverb)",
+  "senses": [
+   {
+    "sp": "at the time",
+    "gram": [],
+    "en": "at or during the time that something happens",
+    "pat": [
+     "when + subject + verb",
+     "When …, …"
+    ],
+    "ex": [
+     "Call me when you get to the airport.",
+     "When I was a child, I lived near the sea.",
+     "She was cooking dinner when the lights went out.",
+     "When you finish the test, bring it to my desk."
+    ],
+    "col": [
+     "when I was young",
+     "when I was a child",
+     "just when"
+    ]
+   },
+   {
+    "sp": "every time",
+    "gram": [],
+    "en": "each time that something happens",
+    "pat": [
+     "when + present simple"
+    ],
+    "ex": [
+     "When it rains hard, the streets near my house flood.",
+     "I always feel sleepy when I eat a big lunch.",
+     "My dog barks when somebody rings the doorbell."
+    ],
+    "col": [
+     "always … when",
+     "usually … when"
+    ],
+    "syn": [
+     "whenever"
+    ]
+   },
+   {
+    "sp": "even though",
+    "gram": [],
+    "en": "used to say that one thing is strange or wrong because another thing is true",
+    "pat": [
+     "Why …, when …?",
+     "How can …, when …?"
+    ],
+    "ex": [
+     "Why take a taxi when the station is so close?",
+     "How can I relax when there's so much work to do?"
+    ],
+    "col": []
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "when",
+    "pos": "adverb"
+   },
+   {
+    "w": "whenever",
+    "pos": "conjunction"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "when or if?",
+    "text": "Use when for something that you are sure will happen: When I get home, I'll call you. Use if for something that may or may not happen: If I pass the exam, I'll have a party."
+   }
+  ],
+  "mistake": {
+   "bad": "When I will finish school, I will travel.",
+   "good": "When I finish school, I will travel.",
+   "why": "after when, use the present simple for the future, not will"
+  },
+  "batch": 106,
+  "rev": 2
+ },
+ {
+  "id": "where-conj",
+  "hw": "where",
+  "pos": "conjunction",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "weə",
+   "us": "wer"
+  },
+  "forms": [],
+  "note": "for questions such as Where do you live?, see where (adverb)",
+  "senses": [
+   {
+    "sp": "the place that",
+    "gram": [],
+    "en": "in, at or to the place that",
+    "pat": [
+     "verb + where + subject + verb"
+    ],
+    "ex": [
+     "Put your keys where you can find them easily.",
+     "Stay where you are – I'm coming to get you.",
+     "We camped where the river meets the sea."
+    ],
+    "col": [
+     "stay where",
+     "go where"
+    ]
+   },
+   {
+    "sp": "reporting",
+    "gram": [],
+    "en": "used to talk about the place in a question without asking it directly",
+    "pat": [
+     "know/ask/remember + where …"
+    ],
+    "ex": [
+     "Do you know where the post office is?",
+     "I can't remember where I parked the car.",
+     "She didn't tell anyone where she was going."
+    ],
+    "col": [
+     "know where",
+     "ask where",
+     "find out where"
+    ]
+   },
+   {
+    "sp": "after a noun",
+    "gram": [],
+    "en": "used after a noun to say what happens or happened in that place",
+    "pat": [
+     "noun + where + subject + verb"
+    ],
+    "ex": [
+     "This is the café where we first met.",
+     "I'd love to visit the village where my mother grew up.",
+     "Is there a room where I can study quietly?"
+    ],
+    "col": [
+     "the place where",
+     "the town where",
+     "the room where"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "where",
+    "pos": "adverb"
+   },
+   {
+    "w": "wherever",
+    "pos": "conjunction"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "Do you know where … is?",
+    "text": "When a question with where is inside another sentence, the subject comes before the verb.",
+    "right": [
+     "Do you know where the bank is?"
+    ],
+    "wrong": [
+     "Do you know where is the bank?"
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "This is the house where I was born in.",
+   "good": "This is the house where I was born.",
+   "why": "don't add in at the end after where"
+  },
+  "batch": 106,
+  "rev": 2
+ },
+ {
+  "id": "which-det",
+  "hw": "which",
+  "pos": "determiner",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "wɪtʃ",
+   "us": "wɪtʃ"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used in questions before a noun when there are only a few people or things to choose from",
+    "pat": [
+     "Which + noun …?",
+     "Which + noun, A or B?"
+    ],
+    "ex": [
+     "Which bus goes to the airport?",
+     "Which colour do you prefer, red or blue?",
+     "Which floor is your office on?",
+     "Which hand do you write with?"
+    ],
+    "col": [
+     "which one",
+     "which way",
+     "which day",
+     "which part"
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used before a noun when you talk about a choice without asking about it directly",
+    "pat": [
+     "know/decide/tell + which + noun …",
+     "which + noun + to do"
+    ],
+    "ex": [
+     "I can't decide which dress to wear.",
+     "Tell me which seat is yours.",
+     "Do you know which platform the train leaves from?"
+    ],
+    "col": [
+     "decide which",
+     "know which",
+     "not sure which"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "which",
+    "pos": "pronoun"
+   },
+   {
+    "w": "whichever",
+    "pos": "determiner"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "which + noun, or which one?",
+    "text": "You can use which + noun, or which one/which ones when it is clear what you are talking about.",
+    "right": [
+     "Which jacket is yours?",
+     "Which one is yours?"
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Which colour you like?",
+   "good": "Which colour do you like?",
+   "why": "in a question, put do, does or did before the subject"
+  },
+  "batch": 106,
+  "rev": 2
+ },
+ {
+  "id": "which-pron",
+  "hw": "which",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "wɪtʃ",
+   "us": "wɪtʃ"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "asking",
+    "gram": [],
+    "en": "used in questions to ask about one or more people or things from a small group",
+    "pat": [
+     "Which …?",
+     "Which of + the/these/you …?"
+    ],
+    "ex": [
+     "Which is your house – the blue one or the white one?",
+     "Which of these phones is cheaper?",
+     "There are two flights. Which would you like?"
+    ],
+    "col": [
+     "which of",
+     "which is better",
+     "which is which"
+    ]
+   },
+   {
+    "sp": "which thing",
+    "gram": [],
+    "en": "used after a noun to show the thing or things you mean",
+    "pat": [
+     "noun + which + verb",
+     "noun + which + subject + verb"
+    ],
+    "ex": [
+     "The phone which I bought last week has stopped working.",
+     "This is the bus which goes to the beach.",
+     "Did you get the email which I sent you?"
+    ],
+    "col": [],
+    "syn": [
+     "that"
+    ]
+   },
+   {
+    "sp": "adding facts",
+    "gram": [],
+    "en": "used after a comma to add more facts about a thing, or about the whole of what you have just said",
+    "pat": [
+     "…, which …"
+    ],
+    "ex": [
+     "My flat, which is on the tenth floor, has a great view.",
+     "We missed the train, which meant we were late for the wedding."
+    ],
+    "col": [
+     "which means",
+     "which is why"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "which",
+    "pos": "determiner"
+   },
+   {
+    "w": "whichever",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "which, that or who?",
+    "text": "Use who for people and which or that for things. After a comma, use which for things, not that.",
+    "right": [
+     "The woman who called you is here.",
+     "My bike, which is very old, still works well."
+    ],
+    "wrong": [
+     "My bike, that is very old, still works well."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "The woman which lives next door is a nurse.",
+   "good": "The woman who lives next door is a nurse.",
+   "why": "use who, not which, for people"
+  },
+  "batch": 106,
+  "rev": 2
+ },
+ {
+  "id": "who-pron",
+  "hw": "who",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "huː",
+   "us": "huː"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "asking",
+    "gram": [],
+    "en": "used in questions to ask which person or people",
+    "pat": [
+     "Who + verb …?",
+     "Who + do/did + subject + verb …?",
+     "Who … with/to/for?"
+    ],
+    "ex": [
+     "Who is that man in the photo?",
+     "Who did you go to the cinema with?",
+     "Who wants more rice?",
+     "Who are you talking to?"
+    ],
+    "col": [
+     "who else",
+     "who is it",
+     "who knows"
+    ]
+   },
+   {
+    "sp": "reporting",
+    "gram": [],
+    "en": "used to talk about a person in a question without asking it directly",
+    "pat": [
+     "know/ask/find out + who …"
+    ],
+    "ex": [
+     "I don't know who left the door open.",
+     "Can you find out who is in charge here?",
+     "Guess who I saw at the airport!"
+    ],
+    "col": [
+     "know who",
+     "find out who",
+     "guess who"
+    ]
+   },
+   {
+    "sp": "which person",
+    "gram": [],
+    "en": "used after a noun to show which person or people you mean",
+    "pat": [
+     "noun + who + verb"
+    ],
+    "ex": [
+     "The girl who sits next to me is from Da Nang.",
+     "People who exercise every day often sleep better.",
+     "Is there anyone here who speaks Korean?"
+    ],
+    "col": [
+     "people who",
+     "anyone who",
+     "someone who"
+    ],
+    "syn": [
+     "that"
+    ]
+   },
+   {
+    "sp": "adding facts",
+    "gram": [],
+    "en": "used after a comma to add more facts about a person",
+    "pat": [
+     "noun, who …,"
+    ],
+    "ex": [
+     "My uncle, who is a doctor, works in Can Tho.",
+     "Ms Hoa, who teaches us maths, is leaving next month."
+    ],
+    "col": []
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "whom",
+    "pos": "pronoun"
+   },
+   {
+    "w": "whose",
+    "pos": "determiner"
+   },
+   {
+    "w": "whoever",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "who or whom?",
+    "text": "Whom is very formal and is used mostly in writing, after words such as to or with. In everyday English, people use who for both the subject and the object.",
+    "right": [
+     "Who did you meet?",
+     "To whom should I send this letter? (formal)"
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Who did call you this morning?",
+   "good": "Who called you this morning?",
+   "why": "when who is the subject, don't add do, does or did"
+  },
+  "batch": 106,
+  "rev": 2
+ },
+ {
+  "id": "whose-det",
+  "hw": "whose",
+  "pos": "determiner",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "huːz",
+   "us": "huːz"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used in questions before a noun to ask which person something belongs to",
+    "pat": [
+     "Whose + noun + is/was …?"
+    ],
+    "ex": [
+     "Whose bag is this on the chair?",
+     "Whose idea was it to come here?",
+     "Whose turn is it to cook tonight?"
+    ],
+    "col": [
+     "whose turn",
+     "whose idea",
+     "whose fault"
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used after a noun to say that something belongs to the person or thing you have just talked about, or is part of them",
+    "pat": [
+     "noun + whose + noun …"
+    ],
+    "ex": [
+     "I have a friend whose father owns a restaurant.",
+     "That's the student whose essay won the prize.",
+     "It's a city whose streets are full of motorbikes."
+    ],
+    "col": []
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "whose",
+    "pos": "pronoun"
+   },
+   {
+    "w": "who",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "whose or who's?",
+    "text": "They sound the same. Whose asks or tells who owns something. Who's is the short form of who is or who has.",
+    "right": [
+     "Whose phone is ringing?",
+     "Who's calling?"
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Who's book is this?",
+   "good": "Whose book is this?",
+   "why": "who's means who is or who has"
+  },
+  "batch": 106,
+  "rev": 2
+ },
+ {
+  "id": "whose-pron",
+  "hw": "whose",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "huːz",
+   "us": "huːz"
+  },
+  "forms": [],
+  "note": "see also whose (determiner): Whose bag is this?",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used without a noun after it to ask which person something belongs to",
+    "pat": [
+     "Whose is/are + noun?",
+     "Whose is it?",
+     "know whose …"
+    ],
+    "ex": [
+     "Whose is this umbrella?",
+     "This coat isn't mine. Whose is it?",
+     "I found some keys – do you know whose they are?"
+    ],
+    "col": [
+     "whose is it",
+     "whose are these"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "whose",
+    "pos": "determiner"
+   },
+   {
+    "w": "who",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "Who is this bag?",
+   "good": "Whose is this bag?",
+   "why": "to ask about the owner, use whose, not who"
+  },
+  "batch": 106,
+  "rev": 2
+ },
+ {
+  "id": "will-modalauxiliary",
+  "hw": "will",
+  "pos": "modal auxiliary",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "əl, wɪl",
+   "us": "əl, wɪl"
+  },
+  "forms": [
+   "won't",
+   "'ll"
+  ],
+  "note": "a modal verb: followed by a verb without to; short forms 'll and won't (will not)",
+  "senses": [
+   {
+    "sp": "future",
+    "gram": [],
+    "en": "used to talk about things in the future, or to say what you think is going to happen",
+    "pat": [
+     "will + verb",
+     "I think … will …",
+     "will probably …"
+    ],
+    "ex": [
+     "I'll be twenty next month.",
+     "It will probably rain this afternoon.",
+     "Do you think she'll pass the exam?",
+     "The new metro line will open next year."
+    ],
+    "col": [
+     "will probably",
+     "will soon",
+     "will never",
+     "I think … will"
+    ]
+   },
+   {
+    "sp": "deciding now",
+    "gram": [],
+    "en": "used when you decide to do something at the moment you are speaking",
+    "pat": [
+     "I'll + verb",
+     "I think I'll …"
+    ],
+    "ex": [
+     "I'm really tired. I think I'll go to bed.",
+     "'The phone's ringing.' 'Don't worry, I'll get it.'"
+    ],
+    "col": []
+   },
+   {
+    "sp": "offer/promise",
+    "gram": [],
+    "en": "used to offer to do something, or to promise something",
+    "pat": [
+     "I'll + verb",
+     "I won't + verb"
+    ],
+    "ex": [
+     "I'll carry that bag for you.",
+     "I won't tell anyone, I promise.",
+     "I'll call you as soon as I land."
+    ],
+    "col": [
+     "I'll help",
+     "I promise I'll"
+    ]
+   },
+   {
+    "sp": "asking",
+    "gram": [],
+    "en": "used to ask somebody to do something",
+    "pat": [
+     "Will you …?",
+     "Will you …, please?"
+    ],
+    "ex": [
+     "Will you close the window, please?",
+     "Will you help me move this box?"
+    ],
+    "col": []
+   },
+   {
+    "sp": "refusing",
+    "gram": [
+     "usually negative"
+    ],
+    "en": "used in the form won't to say that somebody does not agree to do something, or that something does not work",
+    "pat": [
+     "won't + verb"
+    ],
+    "ex": [
+     "My son won't eat any vegetables.",
+     "The car won't start this morning."
+    ],
+    "col": []
+   },
+   {
+    "sp": "result",
+    "gram": [],
+    "en": "used with if to say what happens as a result of something",
+    "pat": [
+     "If + present, … will …"
+    ],
+    "ex": [
+     "If you leave now, you'll catch the last bus.",
+     "If it rains, the match will be cancelled."
+    ],
+    "col": []
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "will do",
+    "label": "spoken",
+    "en": "used to say that you will do what somebody has asked",
+    "ex": [
+     "'Can you lock the door when you leave?' 'Will do.'"
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "would",
+    "pos": "modal auxiliary"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "will or going to?",
+    "text": "Use will for decisions you make at the moment of speaking, for offers and for what you think will happen. Use be going to for plans you made before and for things you can see are about to happen.",
+    "right": [
+     "'We need milk.' 'I'll buy some.'",
+     "I'm going to visit my aunt next week – I booked the ticket yesterday."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "If it will rain, we will stay at home.",
+   "good": "If it rains, we will stay at home.",
+   "why": "after if, use the present simple, not will"
+  },
+  "batch": 106,
+  "rev": 2
+ },
+ {
+  "id": "with-prep",
+  "hw": "with",
+  "pos": "preposition",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "wɪð",
+   "us": "wɪð, wɪθ"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "together",
+    "gram": [],
+    "en": "in the same place as somebody or something, or doing the same thing together",
+    "pat": [
+     "with + somebody/something",
+     "go/come/live/stay + with …"
+    ],
+    "ex": [
+     "I live with my parents and my grandmother.",
+     "Do you want to come to the cinema with us?",
+     "She's in a meeting with the manager.",
+     "Put the plates with the other dishes."
+    ],
+    "col": [
+     "live with",
+     "go with",
+     "stay with",
+     "together with"
+    ],
+    "opp": [
+     "without"
+    ]
+   },
+   {
+    "sp": "having",
+    "gram": [],
+    "en": "having or carrying something, or including something as a part",
+    "pat": [
+     "noun + with + noun"
+    ],
+    "ex": [
+     "Who's that girl with long hair?",
+     "We stayed in a room with a view of the sea.",
+     "I'll have a coffee with milk, please.",
+     "Breakfast comes with the room."
+    ],
+    "col": [
+     "with a view",
+     "with milk",
+     "a man with",
+     "come with"
+    ],
+    "opp": [
+     "without"
+    ]
+   },
+   {
+    "sp": "using",
+    "gram": [],
+    "en": "using something",
+    "pat": [
+     "verb + something + with + something"
+    ],
+    "ex": [
+     "She cut the cake with a big knife.",
+     "Fill the bottle with cold water.",
+     "Write your name with a pen, not a pencil."
+    ],
+    "col": [
+     "fill with",
+     "cover with",
+     "cut with"
+    ]
+   },
+   {
+    "sp": "how",
+    "gram": [],
+    "en": "used to say how somebody does something or how they feel",
+    "pat": [
+     "with + noun"
+    ],
+    "ex": [
+     "She welcomed us with a big smile.",
+     "Please carry this box with care.",
+     "The children were jumping with excitement."
+    ],
+    "col": [
+     "with a smile",
+     "with care",
+     "with pleasure",
+     "with interest"
+    ]
+   },
+   {
+    "sp": "connected",
+    "gram": [],
+    "en": "used to say who or what a feeling, an action or a problem is about",
+    "pat": [
+     "adjective + with",
+     "help somebody with something",
+     "What's wrong with …?"
+    ],
+    "ex": [
+     "What's wrong with your phone?",
+     "Be careful with that glass – it's hot.",
+     "I'm very happy with my new job.",
+     "Can you help me with my homework?"
+    ],
+    "col": [
+     "wrong with",
+     "careful with",
+     "happy with",
+     "help with",
+     "agree with"
+    ]
+   },
+   {
+    "sp": "against",
+    "gram": [],
+    "en": "against somebody, in a fight, an argument or a game",
+    "pat": [
+     "argue/fight + with + somebody"
+    ],
+    "ex": [
+     "My brother is always arguing with me.",
+     "Vietnam drew with Thailand last night.",
+     "I had a fight with my best friend."
+    ],
+    "col": [
+     "argue with",
+     "fight with",
+     "a fight with"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "without",
+    "pos": "preposition"
+   },
+   {
+    "w": "within",
+    "pos": "preposition"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "with or by?",
+    "text": "Use with for the tool or thing you use: with a key. Use by for how you travel, and for the person who does something in passive sentences: by bus; written by a student.",
+    "right": [
+     "She opened the door with a key.",
+     "We went to Hue by train."
+    ],
+    "wrong": [
+     "We went to Hue with train."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "My cousin is married with a teacher.",
+   "good": "My cousin is married to a teacher.",
+   "why": "say married to somebody"
+  },
+  "batch": 106,
+  "rev": 2
+ },
+ {
+  "id": "would-modalauxiliary",
+  "hw": "would",
+  "pos": "modal auxiliary",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "wəd, wʊd",
+   "us": "wəd, wʊd"
+  },
+  "forms": [
+   "wouldn't",
+   "'d"
+  ],
+  "note": "a modal verb: followed by a verb without to; short forms 'd and wouldn't (would not)",
+  "senses": [
+   {
+    "sp": "wanting",
+    "gram": [],
+    "en": "used with like, love or prefer to say politely what you want, or to offer something",
+    "pat": [
+     "would like + noun",
+     "would like to + verb",
+     "Would you like …?"
+    ],
+    "ex": [
+     "I'd like a glass of water, please.",
+     "Would you like some more tea?",
+     "We would love to visit Hue one day.",
+     "I'd prefer to sit by the window."
+    ],
+    "col": [
+     "would like",
+     "would love",
+     "would prefer"
+    ]
+   },
+   {
+    "sp": "asking",
+    "gram": [],
+    "en": "used to ask somebody politely to do something",
+    "pat": [
+     "Would you …?",
+     "Would you mind + -ing?"
+    ],
+    "ex": [
+     "Would you open the door for me, please?",
+     "Would you mind waiting for a moment?"
+    ],
+    "col": [
+     "would you mind",
+     "would you please"
+    ]
+   },
+   {
+    "sp": "not real",
+    "gram": [],
+    "en": "used to talk about the result of something that is not real or not true now",
+    "pat": [
+     "If + past, … would …",
+     "It would be + adjective"
+    ],
+    "ex": [
+     "If I had a car, I would drive to work.",
+     "If I lived nearer, I would visit you more often.",
+     "It would be great to see you again."
+    ],
+    "col": [
+     "it would be nice",
+     "I'd be happy"
+    ]
+   },
+   {
+    "sp": "past of will",
+    "gram": [],
+    "en": "used as the past of will, when you say what somebody said or thought",
+    "pat": [
+     "said/knew/thought (that) … would …"
+    ],
+    "ex": [
+     "He said he would call me later.",
+     "I knew she would love the present."
+    ],
+    "col": []
+   },
+   {
+    "sp": "past habit",
+    "gram": [],
+    "en": "used to talk about things that happened often in the past",
+    "pat": [
+     "would + verb"
+    ],
+    "ex": [
+     "My grandmother would tell me a story every night.",
+     "Every summer, we would swim in the river near our village."
+    ],
+    "col": [],
+    "syn": [
+     "used to"
+    ]
+   },
+   {
+    "sp": "refusing",
+    "gram": [
+     "usually negative"
+    ],
+    "en": "used in the form wouldn't to say that somebody did not agree to do something, or that something did not work",
+    "pat": [
+     "wouldn't + verb"
+    ],
+    "ex": [
+     "The baby wouldn't stop crying.",
+     "The door wouldn't open, so we climbed through the window."
+    ],
+    "col": []
+   },
+   {
+    "sp": "past not real",
+    "gram": [],
+    "en": "used with have to talk about something that did not happen in the past",
+    "pat": [
+     "would have + past participle"
+    ],
+    "ex": [
+     "I would have helped you if you'd asked.",
+     "It would have been faster to take the train."
+    ],
+    "col": [
+     "would have liked",
+     "would have been"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "would rather",
+    "label": "",
+    "en": "used to say what you prefer to do or to have",
+    "ex": [
+     "I'd rather stay at home tonight – I'm tired."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "will",
+    "pos": "modal auxiliary"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "would like, want or do you like?",
+    "text": "Would like is more polite than want, especially when you ask for something or offer something. Do you like…? asks about what somebody enjoys in general, so don't use it to offer something.",
+    "right": [
+     "I'd like a coffee, please.",
+     "Would you like a coffee?"
+    ],
+    "wrong": [
+     "Do you like a coffee? (when you are offering one)"
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "If I would have time, I would help you.",
+   "good": "If I had time, I would help you.",
+   "why": "don't use would in the if part of the sentence"
+  },
+  "batch": 106,
+  "rev": 2
+ },
+ {
+  "id": "you-pron",
+  "hw": "you",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ju, juː",
+   "us": "ju, juː"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "person spoken to",
+    "gram": [],
+    "en": "used for the person or people that somebody is speaking to, before or after a verb, or after a word such as with or for",
+    "pat": [
+     "you + verb",
+     "verb + you",
+     "for/with/to + you",
+     "you all/both/two"
+    ],
+    "ex": [
+     "Are you hungry?",
+     "I'll send you the photos tonight.",
+     "Thank you all for coming today.",
+     "This present is for you."
+    ],
+    "col": [
+     "thank you",
+     "you all",
+     "both of you",
+     "see you"
+    ]
+   },
+   {
+    "sp": "people",
+    "gram": [],
+    "en": "any person; all people",
+    "pat": [
+     "you + verb"
+    ],
+    "ex": [
+     "You can buy fresh fruit at the market every morning.",
+     "You should always wear a helmet on a motorbike.",
+     "You never know what will happen."
+    ],
+    "col": [],
+    "syn": [
+     "one (formal)"
+    ]
+   },
+   {
+    "sp": "calling",
+    "gram": [
+     "informal"
+    ],
+    "en": "used before a noun or adjective when speaking to somebody, often to show a strong feeling",
+    "pat": [
+     "you + adjective + noun!",
+     "you + noun",
+     "you guys"
+    ],
+    "ex": [
+     "You poor thing! Are you feeling better now?",
+     "Are you guys coming to the party?",
+     "You two, come here for a minute."
+    ],
+    "col": []
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "your",
+    "pos": "determiner"
+   },
+   {
+    "w": "yours",
+    "pos": "pronoun"
+   },
+   {
+    "w": "yourself",
+    "pos": "pronoun"
+   },
+   {
+    "w": "yourselves",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "you for one person or many",
+    "text": "You is the same for one person and for more than one, and it always takes a plural verb: you are, you were. To make it clear that you mean a group, people often say you all, you two or, informally, you guys."
+   }
+  ],
+  "mistake": {
+   "bad": "You is my best friend.",
+   "good": "You are my best friend.",
+   "why": "use are with you, even for one person"
+  },
+  "batch": 106,
+  "rev": 2
+ },
+ {
+  "id": "your-det",
+  "hw": "your",
+  "pos": "determiner",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "jə, jɔː",
+   "us": "jər, jʊr"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "belonging to the person or people that somebody is speaking to",
+    "pat": [
+     "your + noun",
+     "your own + noun"
+    ],
+    "ex": [
+     "Is this your phone?",
+     "What's your favourite food?",
+     "Please write your names at the top of the page.",
+     "How was your trip to Phu Quoc?"
+    ],
+    "col": [
+     "your own",
+     "your name",
+     "your family"
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "belonging to any person; people's",
+    "pat": [
+     "your + noun"
+    ],
+    "ex": [
+     "Exercise is good for your heart.",
+     "You should wash your hands before you eat.",
+     "Learning a language can change your life."
+    ],
+    "col": []
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "you",
+    "pos": "pronoun"
+   },
+   {
+    "w": "yours",
+    "pos": "pronoun"
+   },
+   {
+    "w": "yourself",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "your or you're?",
+    "text": "They sound the same. Your shows that something belongs to somebody: your bag. You're is the short form of you are: You're late.",
+    "right": [
+     "Your bag is here.",
+     "You're welcome."
+    ],
+    "wrong": [
+     "Your welcome."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Please open the your books.",
+   "good": "Please open your books.",
+   "why": "don't use the or a with your"
+  },
+  "batch": 106,
+  "rev": 2
+ },
+ {
+  "id": "yours-pron",
+  "hw": "yours",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "jɔːz",
+   "us": "jʊrz, jɔːrz"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used for a thing that belongs to the person or people that somebody is speaking to",
+    "pat": [
+     "be yours",
+     "noun + is/are yours",
+     "a friend of yours"
+    ],
+    "ex": [
+     "Is this umbrella yours?",
+     "My bag is smaller than yours.",
+     "Is she a friend of yours?",
+     "We've finished our work. How about yours?"
+    ],
+    "col": [
+     "a friend of yours",
+     "is it yours",
+     "than yours"
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [
+     "BrE"
+    ],
+    "en": "used at the end of a letter or email, before the name of the person writing",
+    "pat": [
+     "Yours sincerely",
+     "Yours faithfully",
+     "Yours"
+    ],
+    "ex": [
+     "I always end formal letters with 'Yours sincerely'.",
+     "Write 'Yours faithfully' if you don't know the person's name."
+    ],
+    "col": [
+     "Yours sincerely",
+     "Yours faithfully"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "you",
+    "pos": "pronoun"
+   },
+   {
+    "w": "your",
+    "pos": "determiner"
+   },
+   {
+    "w": "yourself",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "british-american",
+    "title": "ending a formal letter",
+    "text": "In British English, end a formal letter with Yours sincerely if you began with the person's name (Dear Mr Tran) and Yours faithfully if you began with Dear Sir or Madam. In American English, Sincerely or Sincerely yours is usual."
+   }
+  ],
+  "mistake": {
+   "bad": "Is this book your's?",
+   "good": "Is this book yours?",
+   "why": "yours never has an apostrophe"
+  },
+  "batch": 106,
+  "rev": 2
+ },
+ {
+  "id": "yourself-pron",
+  "hw": "yourself",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "jɔːˈself, jəˈself",
+   "us": "jʊrˈself, jərˈself"
+  },
+  "forms": [
+   "yourselves"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used after a verb or after a word such as for or with, when the person that somebody is talking to does something to or for themselves",
+    "pat": [
+     "verb + yourself",
+     "for/with/to + yourself"
+    ],
+    "ex": [
+     "Be careful with that knife – don't cut yourself.",
+     "Did you enjoy yourself at the party?",
+     "Look at yourself in the mirror!",
+     "You should buy yourself a new pair of shoes."
+    ],
+    "col": [
+     "enjoy yourself",
+     "hurt yourself",
+     "look after yourself",
+     "take care of yourself"
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used to show that the person that somebody is talking to, and nobody else, did something, often without help",
+    "pat": [
+     "you + verb + yourself",
+     "you yourself"
+    ],
+    "ex": [
+     "Did you make this cake yourself?",
+     "You said it yourself – the plan won't work."
+    ],
+    "col": []
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "by yourself",
+    "label": "",
+    "en": "alone, or without help",
+    "ex": [
+     "Did you travel around Vietnam by yourself?"
+    ]
+   },
+   {
+    "idiom": "help yourself (to something)",
+    "label": "",
+    "en": "used to tell somebody that they can take something, especially food or drink",
+    "ex": [
+     "Please help yourself to some fruit."
+    ]
+   },
+   {
+    "idiom": "be yourself",
+    "label": "",
+    "en": "to act in your usual way, without trying to be different",
+    "ex": [
+     "Don't be nervous at the interview – just be yourself."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "you",
+    "pos": "pronoun"
+   },
+   {
+    "w": "your",
+    "pos": "determiner"
+   },
+   {
+    "w": "yours",
+    "pos": "pronoun"
+   },
+   {
+    "w": "yourselves",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "yourself or yourselves?",
+    "text": "Use yourself when you talk to one person. Use yourselves when you talk to more than one person.",
+    "right": [
+     "Take care of yourself, Mai.",
+     "Children, please help yourselves to the cake."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Did you enjoy at the party?",
+   "good": "Did you enjoy yourself at the party?",
+   "why": "enjoy needs an object here; say enjoy yourself"
+  },
+  "batch": 106,
+  "rev": 2
+ }
+]

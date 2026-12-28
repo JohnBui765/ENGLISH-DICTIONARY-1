@@ -1,11 +1,19 @@
-Files in this folder (data/open/) are under the Creative Commons Attribution-ShareAlike 4.0
-International licence: https://creativecommons.org/licenses/by-sa/4.0/
+Files in this folder (data/open/) are not under the "all rights reserved" terms of the
+LICENSE at the top of the repository. Each keeps the licence of its source:
 
-levels-c1c2.json
+levels-c1c2.json — Creative Commons Attribution-ShareAlike 4.0 International
+  https://creativecommons.org/licenses/by-sa/4.0/
   Source: Octanove Vocabulary Profile C1/C2, version 1.0, Open Language Profiles
   (https://github.com/openlanguageprofiles/olp-en-cefrj).
   Changes: turned into JSON; headwords with several spellings split into a headword and its
-  alternatives; rows already in the CEFR-J list left out; one part of speech typo ("vern")
-  read as "verb".
+  alternatives; rows already in the CEFR-J list left out; one part-of-speech typo ("vern") read
+  as "verb".
 
-The rest of this repository is not under this licence (see LICENSE at the top).
+basic/*.json — Creative Commons Attribution 4.0 International
+  https://creativecommons.org/licenses/by/4.0/
+  Source: Open English WordNet 2026, the Open English WordNet team
+  (https://github.com/globalwordnet/english-wordnet), derived from Princeton WordNet 3.0
+  (WordNet 3.0 Copyright 2006 by Princeton University. All rights reserved. Used under the
+  WordNet licence: https://wordnet.princeton.edu/license-and-commercial-use).
+  Changes: up to 5 senses per word chosen in WordNet's order; up to 2 examples and 4 synonyms
+  per sense; pronunciations converted to the dictionary's IPA notation; JSON by level.

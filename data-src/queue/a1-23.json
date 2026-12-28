@@ -1,0 +1,366 @@
+[
+{
+"id": "outside-adv",
+"hw": "outside",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"outside a building",
+"on the outside"
+],
+"ipa": {}
+},
+{
+"id": "p.m.-adv",
+"hw": "p.m.",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [
+"pm",
+"PM"
+],
+"wordnet": [
+"between noon and midnight"
+],
+"ipa": {}
+},
+{
+"id": "past-adv",
+"hw": "past",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"so as to pass a given point"
+],
+"ipa": {
+"uk": "pɑːst",
+"us": "pæst"
+}
+},
+{
+"id": "please-adv",
+"hw": "please",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"used in polite request"
+],
+"ipa": {}
+},
+{
+"id": "quickly-adv",
+"hw": "quickly",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"with speed",
+"with little or no delay",
+"without taking pains"
+],
+"ipa": {}
+},
+{
+"id": "real-adv",
+"hw": "real",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"used to give emphasis"
+],
+"ipa": {}
+},
+{
+"id": "really-adv",
+"hw": "really",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"in accordance with truth or fact or reality",
+"in actual fact",
+"in fact (used as intensifiers or sentence modifiers)",
+"used to give emphasis"
+],
+"ipa": {
+"uk": "ˈrɪəlɪ",
+"us": "ˈrɪli"
+}
+},
+{
+"id": "right-adv",
+"hw": "right",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"precisely, exactly",
+"immediately",
+"in a face down manner",
+"toward or on the right; also used figuratively",
+"in the right manner; correctly; suitably"
+],
+"ipa": {}
+},
+{
+"id": "same-adv",
+"hw": "same",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "short-adv",
+"hw": "short",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"clean across",
+"without possessing something at the time it is contractually sold",
+"at some point or distance before a goal is reached",
+"so as to interrupt",
+"at a disadvantage"
+],
+"ipa": {
+"uk": "ʃɔːt",
+"us": "ʃɔrt"
+}
+},
+{
+"id": "soon-adv",
+"hw": "soon",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"in the near future"
+],
+"ipa": {}
+},
+{
+"id": "straight-adv",
+"hw": "straight",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"without deviation",
+"in a forthright manner; candidly or frankly",
+"in a straight line; in a direct course"
+],
+"ipa": {}
+},
+{
+"id": "then-adv",
+"hw": "then",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"subsequently or soon afterward (often used as sentence connectors)",
+"in that case or as a consequence",
+"at that time"
+],
+"ipa": {}
+},
+{
+"id": "there-adv",
+"hw": "there",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"in or at that place or location",
+"in that matter; in that respect; on that point",
+"to or toward that place; away from the speaker"
+],
+"ipa": {
+"uk": "ðeə(r)",
+"us": "ðeər"
+}
+},
+{
+"id": "today-adv",
+"hw": "today",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"in these times",
+"on this day as distinct from yesterday or tomorrow"
+],
+"ipa": {
+"uk": "təˈdeɪ",
+"us": "təˈdeɪ"
+}
+},
+{
+"id": "together-adv",
+"hw": "together",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"in contact with each other or in proximity",
+"assembled in one place",
+"in each other's company",
+"at the same time",
+"with cooperation and interchange"
+],
+"ipa": {
+"uk": "tʊˈɡeðə(r)",
+"us": "tʊˈɡeðər"
+}
+},
+{
+"id": "tomorrow-adv",
+"hw": "tomorrow",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the next day, the day after, following the present day"
+],
+"ipa": {
+"uk": "təˈmɒrəʊ",
+"us": "təˈmɑroʊ"
+}
+},
+{
+"id": "tonight-adv",
+"hw": "tonight",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"during the night of the present day"
+],
+"ipa": {}
+},
+{
+"id": "too-adv",
+"hw": "too",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"to a degree exceeding normal or proper limits",
+"in addition"
+],
+"ipa": {
+"uk": "tuː",
+"us": "tu"
+}
+},
+{
+"id": "usually-adv",
+"hw": "usually",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"under normal conditions"
+],
+"ipa": {}
+},
+{
+"id": "very-adv",
+"hw": "very",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"used to give emphasis",
+"precisely so"
+],
+"ipa": {}
+},
+{
+"id": "well-adv",
+"hw": "well",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"(often used as a combining form) in a good or proper or satisfactory manner or to a high standard (‘good’ is a nonstandard dialectal variant for ‘well’)",
+"thoroughly or completely; fully; often used as a combining form",
+"indicating high probability; in all likelihood",
+"(used for emphasis or as an intensifier) entirely or fully",
+"to a suitable or appropriate extent or degree"
+],
+"ipa": {}
+},
+{
+"id": "when-adv",
+"hw": "when",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "where-adv",
+"hw": "where",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "why-adv",
+"hw": "why",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "yes-adv",
+"hw": "yes",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "yesterday-adv",
+"hw": "yesterday",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"on the day preceding today",
+"in the recent past; only a short time ago"
+],
+"ipa": {
+"uk": "ˈjestədeɪ",
+"us": "ˈjestərdeɪ"
+}
+},
+{
+"id": "yet-adv",
+"hw": "yet",
+"pos": "adverb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"up to the present time",
+"used in negative statement to describe a situation that has existed up to this point or up to the present time",
+"to a greater degree or extent; used with comparisons",
+"within an indefinite time or at an unspecified future time",
+"used after a superlative"
+],
+"ipa": {}
+}
+]

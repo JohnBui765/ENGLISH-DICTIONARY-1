@@ -78,16 +78,36 @@ def main():
         ver = hashlib.sha256(body.encode()).hexdigest()[:10]
         text = dump(P(file), {'pack': lv, 'version': ver, 'entries': group})
         b = text.encode('utf-8')
-        packs.append({'id': lv, 'level': lv, 'file': file, 'count': len(group), 'bytes': len(b),
+        packs.append({'id': lv, 'kind': 'learner', 'level': lv, 'file': file, 'count': len(group), 'bytes': len(b),
                       'sha256': hashlib.sha256(b).hexdigest(), 'version': ver,
                       'words': [[e['id'], e['hw'], e['pos']] for e in group]})
-    for f in glob.glob(P('data/packs/*.json')):
+    # Basic entries (Open English WordNet, CC BY 4.0) for every word, per level.
+    written = {e['id'] for e in entries}
+    for lv in ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']:
+        src = P(f'data-src/basic/basic-{lv.lower()}.json')
+        if not os.path.exists(src):
+            continue
+        group = []
+        for r in json.load(open(src, encoding='utf-8')):
+            if r['id'] in written:
+                continue  # the learner entry replaces it
+            group.append({**r, 'id': 'basic:' + r['id']})
+        file = f'data/open/basic/{lv.lower()}.json'
+        body = json.dumps(group, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
+        ver = hashlib.sha256(body.encode()).hexdigest()[:10]
+        text = dump(P(file), {'pack': 'basic-' + lv, 'version': ver,
+                              'source': 'Open English WordNet 2026 (CC BY 4.0, https://en-word.net), derived from Princeton WordNet. Definitions, examples, synonyms and pronunciations selected per word; IPA symbols normalised.',
+                              'entries': group})
+        b = text.encode('utf-8')
+        packs.append({'id': 'basic-' + lv, 'kind': 'basic', 'level': lv, 'file': file, 'count': len(group), 'bytes': len(b),
+                      'sha256': hashlib.sha256(b).hexdigest(), 'version': ver})
+    for f in glob.glob(P('data/packs/*.json')) + glob.glob(P('data/open/basic/*.json')):
         if os.path.relpath(f, ROOT).replace(os.sep, '/') not in {p['file'] for p in packs}:
             os.remove(f)
     dump(P('data/manifest.json'), {'format': 1, 'built': datetime.date.today().isoformat(), 'packs': packs})
     print(f'index: {len(cefrj)} CEFR-J rows + {len(octa)} Octanove rows; entries: {len(entries)} in {len(packs)} pack(s)')
     for p in packs:
-        print(f"  {p['level']}: {p['count']} entries, {p['bytes']:,} bytes")
+        print(f"  {p['id']}: {p['count']} entries, {p['bytes']:,} bytes")
 
 
 if __name__ == '__main__':

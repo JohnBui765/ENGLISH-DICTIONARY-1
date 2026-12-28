@@ -1,0 +1,931 @@
+[
+{
+"id": "add-v",
+"hw": "add",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"make an addition (to); join or combine or unite with others; increase the quality, quantity, size or scope of",
+"state or say further",
+"bestow a quality on",
+"make an addition by combining numbers",
+"determine the sum of"
+],
+"ipa": {}
+},
+{
+"id": "agree-v",
+"hw": "agree",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"be in accord; be in agreement",
+"consent or assent to a condition, or agree to do something",
+"be compatible, similar or consistent; coincide in their characteristics",
+"go together",
+"show grammatical agreement"
+],
+"ipa": {}
+},
+{
+"id": "answer-v",
+"hw": "answer",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"react verbally",
+"respond to a signal",
+"give the correct answer or solution to",
+"understand the meaning of",
+"give a defence or refutation of (a charge) or in (an argument)"
+],
+"ipa": {}
+},
+{
+"id": "arrive-v",
+"hw": "arrive",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"reach a destination; arrive by movement or progress",
+"succeed in a big way; get to the top"
+],
+"ipa": {}
+},
+{
+"id": "ask-v",
+"hw": "ask",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"make a request or demand for something to somebody",
+"direct or put; seek an answer to",
+"consider obligatory; request and expect",
+"address a question to and expect an answer from",
+"require as useful, just, or proper"
+],
+"ipa": {}
+},
+{
+"id": "become-v",
+"hw": "become",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"enter or assume a certain state or condition",
+"undergo a change or development",
+"come into existence",
+"enhance the appearance of"
+],
+"ipa": {
+"uk": "bɪˈkʌm",
+"us": "bəˈkʌm"
+}
+},
+{
+"id": "begin-v",
+"hw": "begin",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"take the first step or steps in carrying out an action",
+"have a beginning, in a temporal, spatial, or evaluative sense",
+"set in motion, cause to start",
+"begin to speak or say",
+"be the first item or point, constitute the beginning or start, come first in a series"
+],
+"ipa": {}
+},
+{
+"id": "believe-v",
+"hw": "believe",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"accept as true; take to be true",
+"judge or regard; look upon; judge",
+"be confident about something",
+"follow a credo; have a faith; be a believer",
+"credit with veracity"
+],
+"ipa": {
+"uk": "bɪˈliːv",
+"us": "bɪˈliv"
+}
+},
+{
+"id": "blow-v",
+"hw": "blow",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"exhale hard",
+"be blowing or storming",
+"free of obstruction by blowing air through",
+"be in motion due to some air or water current",
+"make a sound as if blown"
+],
+"ipa": {}
+},
+{
+"id": "borrow-v",
+"hw": "borrow",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"get temporarily",
+"take up and practice as one's own"
+],
+"ipa": {}
+},
+{
+"id": "break-v",
+"hw": "break",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"terminate or end",
+"become separated into pieces or fragments",
+"render inoperable or ineffective",
+"ruin completely",
+"destroy the integrity of; usually by force; cause to separate into pieces or fragments"
+],
+"ipa": {}
+},
+{
+"id": "breathe-v",
+"hw": "breathe",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"draw air into, and expel out of, the lungs",
+"be alive",
+"impart as if by breathing",
+"allow the passage of air through",
+"utter or tell"
+],
+"ipa": {
+"uk": "briːð",
+"us": "brið"
+}
+},
+{
+"id": "bring-v",
+"hw": "bring",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"take something or somebody with oneself somewhere",
+"cause to come into a particular state or condition",
+"cause to happen or to occur as a consequence",
+"go or come after and bring or take back",
+"bring into a different state"
+],
+"ipa": {}
+},
+{
+"id": "brush-v",
+"hw": "brush",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"rub with a brush, or as if with a brush",
+"touch lightly and briefly",
+"clean with a brush",
+"sweep across or over",
+"remove with or as if with a brush"
+],
+"ipa": {}
+},
+{
+"id": "build-v",
+"hw": "build",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"make by combining materials and parts",
+"form or accumulate steadily",
+"build or establish something abstract",
+"improve the cleansing action of",
+"order, supervise, or finance the construction of"
+],
+"ipa": {}
+},
+{
+"id": "buy-v",
+"hw": "buy",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"obtain by purchase; acquire by means of a financial transaction",
+"make illegal payments to in exchange for favors or influence",
+"be worth or be capable of buying",
+"acquire by trade or sacrifice or exchange",
+"accept as true"
+],
+"ipa": {}
+},
+{
+"id": "carry-v",
+"hw": "carry",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"move while supporting, either in a vehicle or in one's hands or on one's body",
+"have with oneself; have on one's person",
+"transmit or serve as the medium for transmission",
+"serve as a means for expressing something",
+"bear or be able to bear the weight, pressure,or responsibility of"
+],
+"ipa": {}
+},
+{
+"id": "catch-v",
+"hw": "catch",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"discover or come upon accidentally, suddenly, or unexpectedly; catch somebody doing something or in a certain state",
+"perceive with the senses quickly, suddenly, or momentarily",
+"reach with a blow or hit in a particular spot",
+"take hold of so as to seize or restrain or stop the motion of",
+"succeed in catching or seizing, especially after a chase"
+],
+"ipa": {}
+},
+{
+"id": "celebrate-v",
+"hw": "celebrate",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"behave as expected during holidays or rites",
+"have a celebration",
+"assign great social importance to"
+],
+"ipa": {}
+},
+{
+"id": "change-v",
+"hw": "change",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"cause to change; make different; cause a transformation",
+"undergo a change; become different in essence; losing one's or its original nature",
+"become different in some particular way, without permanently losing one's or its former characteristics or essence",
+"lay aside, abandon, or leave for another",
+"change clothes; put on different clothes"
+],
+"ipa": {}
+},
+{
+"id": "choose-v",
+"hw": "choose",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"pick out, select, or choose from a number of alternatives",
+"select as an alternative over another",
+"see fit or proper to act in a certain way; decide to act in a certain way"
+],
+"ipa": {}
+},
+{
+"id": "clean-v",
+"hw": "clean",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"make clean by removing dirt, filth, or unwanted substances from",
+"remove unwanted substances from, such as feathers or pits",
+"clean and tidy up the house",
+"clean one's body or parts thereof, as by washing",
+"be cleanable"
+],
+"ipa": {
+"uk": "kliːn",
+"us": "klin"
+}
+},
+{
+"id": "close-v",
+"hw": "close",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"move so that an opening or passage is obstructed; make shut",
+"become closed",
+"cease to operate or cause to cease operating",
+"finish or terminate (meetings, speeches, etc.)",
+"come to a close"
+],
+"ipa": {}
+},
+{
+"id": "collect-v",
+"hw": "collect",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"get or gather together",
+"call for and obtain payment of",
+"assemble or get together",
+"get or bring together",
+"gather or collect"
+],
+"ipa": {}
+},
+{
+"id": "color-v",
+"hw": "color",
+"pos": "verb",
+"cefr": "A1",
+"alts": [
+"colour"
+],
+"wordnet": [
+"add color to",
+"affect as in thought or feeling",
+"modify or bias",
+"decorate with colors",
+"give a deceptive explanation or excuse for"
+],
+"ipa": {
+"us": "ˈkʌlər",
+"uk": "ˈkʌlə(r)"
+}
+},
+{
+"id": "come-v",
+"hw": "come",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"move toward, travel toward something or somebody or approach something or somebody",
+"reach a destination; arrive by movement or progress",
+"come to pass; arrive, as in due course",
+"reach or enter a state, relation, condition, use, or position",
+"to be the product or result"
+],
+"ipa": {
+"uk": "kʌm",
+"us": "kʌm"
+}
+},
+{
+"id": "cook-v",
+"hw": "cook",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"prepare a hot meal",
+"prepare for eating by applying heat",
+"transform and make suitable for consumption by heating",
+"tamper, with the purpose of deception",
+"transform by heating"
+],
+"ipa": {}
+},
+{
+"id": "cut-v",
+"hw": "cut",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"separate with or as if with an instrument",
+"cut down on; make a reduction in",
+"turn sharply; change direction abruptly",
+"make an incision or separation",
+"discharge from a group"
+],
+"ipa": {}
+},
+{
+"id": "dance-v",
+"hw": "dance",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"move in a graceful and rhythmical way",
+"move in a pattern; usually to musical accompaniment; do or perform a dance",
+"skip, leap, or move up and down or sideways"
+],
+"ipa": {}
+},
+{
+"id": "describe-v",
+"hw": "describe",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"give a description of",
+"to give an account or representation of in words",
+"make a mark or lines on a surface",
+"identify as in botany or biology, for example"
+],
+"ipa": {}
+},
+{
+"id": "discuss-v",
+"hw": "discuss",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"to consider or examine in speech or writing",
+"speak with others about (something); talk (something) over in detail; have a discussion"
+],
+"ipa": {
+"uk": "dɪsˈkʌs",
+"us": "dɪsˈkʌs"
+}
+},
+{
+"id": "draw-v",
+"hw": "draw",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"cause to move by pulling",
+"get or derive",
+"make a mark or lines on a surface",
+"make, formulate, or derive in the mind",
+"bring, take, or pull out of a container or from under a cover"
+],
+"ipa": {
+"uk": "drɔː",
+"us": "drɔ"
+}
+},
+{
+"id": "drink-v",
+"hw": "drink",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"take in liquids",
+"consume alcohol",
+"propose a toast to",
+"be fascinated or spell-bound by; pay close attention to",
+"drink excessive amounts of alcohol; be an alcoholic"
+],
+"ipa": {}
+},
+{
+"id": "drop-v",
+"hw": "drop",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"let fall to the ground",
+"to fall vertically",
+"go down in value",
+"fall or descend to a lower place or level",
+"terminate an association with"
+],
+"ipa": {}
+},
+{
+"id": "eat-v",
+"hw": "eat",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"take in solid food",
+"eat a meal; take a meal",
+"take in food; used of animals only",
+"worry or cause anxiety in a persistent way",
+"use up (resources or materials)"
+],
+"ipa": {
+"uk": "iːt",
+"us": "it"
+}
+},
+{
+"id": "enjoy-v",
+"hw": "enjoy",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"derive or receive pleasure from; get enjoyment from; take pleasure in",
+"have benefit from",
+"get pleasure from",
+"have for one's benefit",
+"take delight in"
+],
+"ipa": {}
+},
+{
+"id": "exercise-v",
+"hw": "exercise",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"put to use",
+"carry out or practice; as of jobs and professions",
+"give a workout to",
+"do physical exercise",
+"learn by repetition"
+],
+"ipa": {
+"uk": "ˈeksəsaɪz",
+"us": "ˈeksərsaɪz"
+}
+},
+{
+"id": "feel-v",
+"hw": "feel",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"undergo an emotional sensation or be in a particular state of mind",
+"come to believe on the basis of emotion, intuitions, or indefinite grounds",
+"perceive by a physical sensation, e.g., coming from the skin or muscles",
+"be conscious of a physical, mental, or emotional state",
+"have a feeling or perception about oneself in reaction to someone's behavior or attitude"
+],
+"ipa": {}
+},
+{
+"id": "fill-v",
+"hw": "fill",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"make full, also in a metaphorical sense",
+"become full",
+"occupy the whole of",
+"assume, as of positions or roles",
+"fill, satisfy or meet a want or need or condition or restriction"
+],
+"ipa": {}
+},
+{
+"id": "find-v",
+"hw": "find",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"come upon, as if by accident; meet with",
+"discover or determine the existence, presence, or fact of",
+"come upon after searching; find the location of something that was missed or lost",
+"establish after a calculation, investigation, experiment, survey, or study",
+"come to believe on the basis of emotion, intuitions, or indefinite grounds"
+],
+"ipa": {}
+},
+{
+"id": "finish-v",
+"hw": "finish",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"come or bring to a finish or an end",
+"finally be or do something",
+"have an end, in a temporal, spatial, or quantitative sense; either spatial or metaphorical",
+"provide with a finish",
+"finish eating all the food on one's plate or on the table"
+],
+"ipa": {}
+},
+{
+"id": "fly-v",
+"hw": "fly",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"travel through the air; be airborne",
+"move quickly or suddenly",
+"operate an airplane",
+"transport by aeroplane",
+"cause to fly or float"
+],
+"ipa": {}
+},
+{
+"id": "focus-v",
+"hw": "focus",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"direct one's attention on something",
+"cause to converge on or toward a central point",
+"bring into focus or alignment; to converge or cause to converge; of ideas or emotions",
+"become focussed or come into focus",
+"put (an image) into focus"
+],
+"ipa": {
+"uk": "ˈfəʊkəs",
+"us": "ˈfoʊkəs"
+}
+},
+{
+"id": "forget-v",
+"hw": "forget",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"dismiss from the mind; stop remembering",
+"be unable to remember",
+"forget to do something",
+"leave behind unintentionally"
+],
+"ipa": {
+"uk": "fəˈɡet",
+"us": "fərˈɡet"
+}
+},
+{
+"id": "get-v",
+"hw": "get",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"come into the possession of something concrete or abstract",
+"enter or assume a certain state or condition",
+"cause to move; cause to be in a certain position or condition",
+"receive a specified treatment (abstract)",
+"reach a destination; arrive by movement or progress"
+],
+"ipa": {}
+},
+{
+"id": "give-v",
+"hw": "give",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"cause to have, in the abstract sense or physical sense",
+"be the cause or source of",
+"transfer possession of something concrete or abstract to somebody",
+"convey or reveal information",
+"convey, as of a compliment, regards, attention, etc.; bestow"
+],
+"ipa": {}
+},
+{
+"id": "go-v",
+"hw": "go",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"change location; move, travel, or proceed, also metaphorically",
+"follow a procedure or take a course",
+"move away from a place into another direction",
+"enter or assume a certain state or condition",
+"be awarded; be allotted"
+],
+"ipa": {
+"uk": "ɡəʊ",
+"us": "ɡoʊ"
+}
+},
+{
+"id": "greet-v",
+"hw": "greet",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"express greetings upon meeting someone",
+"send greetings to",
+"react to in a certain way",
+"be perceived by"
+],
+"ipa": {}
+},
+{
+"id": "grow-v",
+"hw": "grow",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"pass into a condition gradually, take on a specific property or attribute; become",
+"become larger, greater, or bigger; expand or gain",
+"increase in size by natural process",
+"cause to grow or develop",
+"develop and reach maturity; undergo maturation"
+],
+"ipa": {
+"uk": "ɡrəʊ",
+"us": "ɡroʊ"
+}
+},
+{
+"id": "guess-v",
+"hw": "guess",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"expect, believe, or suppose",
+"put forward, of a guess, in spite of possible refutation",
+"judge tentatively or form an estimate of (quantities or time)",
+"guess correctly; solve by guessing"
+],
+"ipa": {}
+},
+{
+"id": "happen-v",
+"hw": "happen",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"come to pass",
+"happen, occur, or be the case in the course of events or by chance",
+"chance to be or do something, without intention or causation",
+"come into being; become reality",
+"come upon, as if by accident; meet with"
+],
+"ipa": {}
+},
+{
+"id": "hear-v",
+"hw": "hear",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"perceive (sound) via the auditory sense",
+"get to know or become aware of, usually accidentally",
+"examine or hear (evidence or a case) by judicial process",
+"receive a communication from someone",
+"listen and pay attention"
+],
+"ipa": {
+"uk": "hɪə(r)",
+"us": "hɪr"
+}
+},
+{
+"id": "help-v",
+"hw": "help",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"give help or assistance; be of service",
+"improve the condition of",
+"be of use",
+"abstain from doing; always used with a negative",
+"help to some food; help with food or drink"
+],
+"ipa": {}
+},
+{
+"id": "hide-v",
+"hw": "hide",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"prevent from being seen or discovered",
+"be or go into hiding; keep out of sight, as for protection and safety",
+"cover as if with a shroud",
+"make undecipherable or imperceptible by obscuring or concealing"
+],
+"ipa": {}
+},
+{
+"id": "hurt-v",
+"hw": "hurt",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"be the source of pain",
+"give trouble or pain to",
+"cause emotional anguish or make miserable",
+"cause damage or affect negatively",
+"hurt the feelings of"
+],
+"ipa": {
+"uk": "hɜːt",
+"us": "hɜːrt"
+}
+},
+{
+"id": "imagine-v",
+"hw": "imagine",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"form a mental image of something that is not present or that is not the case",
+"expect, believe, or suppose"
+],
+"ipa": {}
+},
+{
+"id": "introduce-v",
+"hw": "introduce",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"cause to come to know personally",
+"bring something new to an environment",
+"place, fit, or thrust (something) into another thing",
+"bring in a new person or object into a familiar environment",
+"bring in or establish in a new place or environment"
+],
+"ipa": {
+"us": "ˌɪntrəˈdus",
+"uk": "ˌɪntrəˈdjuːs"
+}
+},
+{
+"id": "join-v",
+"hw": "join",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"become part of; become a member of a group or organization",
+"cause to become joined or linked",
+"come into the company of",
+"make contact or come together",
+"be or become joined or united or linked"
+],
+"ipa": {}
+},
+{
+"id": "judge-v",
+"hw": "judge",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"determine the result of (a competition)",
+"form a critical opinion of",
+"judge tentatively or form an estimate of (quantities or time)",
+"pronounce judgment on",
+"put on trial or hear a case and sit as the judge at the trial of"
+],
+"ipa": {}
+},
+{
+"id": "jump-v",
+"hw": "jump",
+"pos": "verb",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"move forward by leaps and bounds",
+"move or jump suddenly, as if in surprise or alarm",
+"make a sudden physical attack on",
+"increase suddenly and significantly",
+"be highly noticeable"
+],
+"ipa": {}
+}
+]

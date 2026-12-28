@@ -1,0 +1,3316 @@
+[
+ {
+  "id": "'m-beverb",
+  "hw": "'m",
+  "pos": "be-verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "m",
+   "us": "m"
+  },
+  "forms": [],
+  "note": "used in speech and informal writing; see be",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the short form of am, used after I",
+    "pat": [
+     "I'm + adjective/noun",
+     "I'm + -ing",
+     "I'm not"
+    ],
+    "ex": [
+     "I'm really tired after that long bus ride.",
+     "I'm not ready yet, so give me five more minutes.",
+     "Hi, I'm Linh. I'm in your English class."
+    ],
+    "col": [
+     "I'm sorry",
+     "I'm not sure",
+     "I'm fine"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "I'm not",
+    "text": "The negative of I'm is I'm not. There is no short form amn't in standard English; in questions people say aren't I? (Aren't I invited?).",
+    "right": [
+     "I'm not hungry."
+    ],
+    "wrong": [
+     "I amn't hungry."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I'm agree with you.",
+   "good": "I agree with you.",
+   "why": "agree is a verb, so it does not need am"
+  },
+  "batch": 101,
+  "rev": 2
+ },
+ {
+  "id": "'re-beverb",
+  "hw": "'re",
+  "pos": "be-verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ə",
+   "us": "ər"
+  },
+  "forms": [],
+  "note": "used in speech and informal writing; see be",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the short form of are, used after you, we, they and some question words",
+    "pat": [
+     "you're/we're/they're + adjective/noun",
+     "you're/we're/they're + -ing"
+    ],
+    "ex": [
+     "We're going to the beach on Sunday if the weather is good.",
+     "You're late again! The lesson started ten minutes ago.",
+     "They're my cousins from Da Nang."
+    ],
+    "col": [
+     "you're welcome",
+     "we're ready",
+     "they're late"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "they're, their or there? you're or your?",
+    "text": "They're means they are (They're at home). Their shows that something belongs to them (their house). There is for a place or with is/are (over there; There's a problem). In the same way, you're means you are (You're right), but your shows belonging (your bag)."
+   }
+  ],
+  "mistake": {
+   "bad": "Their coming to dinner at seven.",
+   "good": "They're coming to dinner at seven.",
+   "why": "they are → they're; their means 'belonging to them'"
+  },
+  "batch": 101,
+  "rev": 2
+ },
+ {
+  "id": "'s-beverb",
+  "hw": "'s",
+  "pos": "be-verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "z, s",
+   "us": "z, s"
+  },
+  "forms": [],
+  "note": "'s can also be the short form of has (She's got a cold; He's finished), and 's after a noun can show that something belongs to somebody (Lan's bike); see be",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the short form of is, used after he, she, it, nouns, names and question words",
+    "pat": [
+     "it's/she's/he's + adjective/noun",
+     "what's/where's/who's…?",
+     "there's + singular noun"
+    ],
+    "ex": [
+     "It's very hot in Ho Chi Minh City in April.",
+     "My sister's a nurse at the local hospital.",
+     "What's your phone number?",
+     "There's a bank opposite the station."
+    ],
+    "col": [
+     "it's time",
+     "there's no",
+     "what's wrong",
+     "that's right"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "it's or its?",
+    "text": "It's means it is or it has (It's raining; It's been a long day). Its shows that something belongs to it, and has no apostrophe (The cat hurt its leg).",
+    "right": [
+     "It's cold today.",
+     "The tree has lost its leaves."
+    ],
+    "wrong": [
+     "Its cold today.",
+     "The tree has lost it's leaves."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Its raining, so take an umbrella.",
+   "good": "It's raining, so take an umbrella.",
+   "why": "it is → it's, with an apostrophe"
+  },
+  "batch": 101,
+  "rev": 2
+ },
+ {
+  "id": "a-det",
+  "hw": "a",
+  "pos": "determiner",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ə, eɪ",
+   "us": "ə, eɪ"
+  },
+  "forms": [],
+  "note": "Use a before a consonant sound and an before a vowel sound (see an). The weak form ə is normal; eɪ is used only when the word is stressed.",
+  "senses": [
+   {
+    "sp": "one thing",
+    "gram": [],
+    "en": "used before singular nouns that you can count, when you mean one person or thing but not one special one, or when you talk about it for the first time",
+    "pat": [
+     "a + singular noun",
+     "a + adjective + noun",
+     "there's a…"
+    ],
+    "ex": [
+     "I've got a brother and two sisters.",
+     "There's a cat sleeping in our garden.",
+     "Can I have a glass of water, please?",
+     "She bought a beautiful silk dress in Hoi An."
+    ],
+    "col": [
+     "a lot of",
+     "a few",
+     "a little",
+     "a bit"
+    ]
+   },
+   {
+    "sp": "job/type",
+    "gram": [],
+    "en": "used to say what job somebody does, or what kind of person or thing somebody or something is",
+    "pat": [
+     "be + a + noun",
+     "be + a + adjective + noun"
+    ],
+    "ex": [
+     "My mother is a teacher at a primary school.",
+     "A tomato is a fruit, not a vegetable.",
+     "That was a really good film."
+    ],
+    "col": [
+     "be a doctor",
+     "be a student",
+     "be a good idea"
+    ]
+   },
+   {
+    "sp": "in general",
+    "gram": [],
+    "en": "used to talk about any person or thing of one kind, to say what is true of all of them",
+    "pat": [
+     "a + singular noun + verb"
+    ],
+    "ex": [
+     "A dog needs exercise every day.",
+     "A good friend always tells you the truth.",
+     "A smartphone can do the job of a camera, a map and a radio."
+    ],
+    "col": []
+   },
+   {
+    "sp": "per",
+    "gram": [],
+    "en": "used with prices, speeds and times to mean for every hour, day, kilo, week and so on",
+    "pat": [
+     "three times a week",
+     "price + a kilo/a day/a month"
+    ],
+    "ex": [
+     "I go swimming three times a week.",
+     "These mangoes cost 40,000 dong a kilo.",
+     "She earns about £2,000 a month."
+    ],
+    "col": [
+     "once a day",
+     "twice a year",
+     "a month",
+     "a week"
+    ],
+    "syn": [
+     "per"
+    ]
+   },
+   {
+    "sp": "number",
+    "gram": [],
+    "en": "used before some words for numbers, such as hundred, thousand, few and lot",
+    "pat": [
+     "a hundred/thousand/million",
+     "a few/a little/a lot of",
+     "half a…"
+    ],
+    "ex": [
+     "About a hundred people came to the meeting.",
+     "We only waited for a few minutes.",
+     "Could you get half a kilo of rice?"
+    ],
+    "col": [
+     "a hundred",
+     "a thousand",
+     "a dozen",
+     "half a"
+    ]
+   },
+   {
+    "sp": "one action",
+    "gram": [],
+    "en": "used before nouns for one action, often after have, take or give",
+    "pat": [
+     "have a + noun",
+     "take a + noun",
+     "give somebody a + noun"
+    ],
+    "ex": [
+     "Let's have a break and get some coffee.",
+     "Can I take a look at your photos?",
+     "He gave me a big smile."
+    ],
+    "col": [
+     "have a shower",
+     "have a rest",
+     "take a photo",
+     "give somebody a call"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "a or an?",
+    "text": "Choose by the first sound of the next word, not its first letter. Use a before a consonant sound, including the sound /j/ (a university, a European city) and /w/ (a one-way street). Use an before a vowel sound, including a silent h (an hour).",
+    "right": [
+     "a university",
+     "a uniform",
+     "an hour",
+     "an umbrella"
+    ],
+    "wrong": [
+     "an university",
+     "a hour"
+    ]
+   },
+   {
+    "type": "grammar",
+    "title": "no a with uncountable or plural nouns",
+    "text": "Do not use a with uncountable nouns (advice, information, money, furniture) or with plural nouns. Use some, no word at all, or a piece of.",
+    "right": [
+     "She gave me some good advice.",
+     "She gave me a piece of advice."
+    ],
+    "wrong": [
+     "She gave me a good advice."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "My father is teacher.",
+   "good": "My father is a teacher.",
+   "why": "use a or an before a singular job noun"
+  },
+  "batch": 101,
+  "rev": 2
+ },
+ {
+  "id": "about-prep",
+  "hw": "about",
+  "pos": "preposition",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "əˈbaʊt",
+   "us": "əˈbaʊt"
+  },
+  "forms": [],
+  "note": "For about meaning 'a little more or less than' (about ten people), see about (adverb).",
+  "senses": [
+   {
+    "sp": "subject",
+    "gram": [],
+    "en": "on the subject of somebody or something",
+    "pat": [
+     "about somebody/something",
+     "about doing something",
+     "about wh-…",
+     "talk/think/know about something"
+    ],
+    "ex": [
+     "We talked about our plans for the summer.",
+     "Have you read that book about street food in Vietnam?",
+     "I'm worried about my exam results.",
+     "She told me all about how she met her husband."
+    ],
+    "col": [
+     "talk about",
+     "think about",
+     "worried about",
+     "a book about",
+     "know about"
+    ]
+   },
+   {
+    "sp": "suggest/ask",
+    "gram": [],
+    "en": "used in questions with how or what to make a suggestion or to ask for somebody's opinion",
+    "pat": [
+     "how about + noun/-ing?",
+     "what about + noun/somebody?"
+    ],
+    "ex": [
+     "How about a walk by the river after dinner?",
+     "What about Sunday? Are you free then?",
+     "I'm going to have the noodles. What about you?"
+    ],
+    "col": [
+     "how about",
+     "what about"
+    ]
+   },
+   {
+    "sp": "quality",
+    "gram": [],
+    "en": "used to say what is special or important in somebody or something",
+    "pat": [
+     "something about somebody/something",
+     "what I like about…"
+    ],
+    "ex": [
+     "What I love about Hue is the food.",
+     "There's something strange about the way he looks at me."
+    ],
+    "col": [
+     "something about",
+     "the best thing about",
+     "what I like about"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "be about to do something",
+    "label": "",
+    "en": "to be going to do something very soon",
+    "ex": [
+     "Hurry up, the train is about to leave!",
+     "I was just about to call you."
+    ]
+   },
+   {
+    "idiom": "while you're about it",
+    "label": "BrE, informal",
+    "en": "used to ask somebody to do something extra while they are doing something else",
+    "ex": [
+     "You're going to the shop? Can you buy some bread while you're about it?"
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [
+   {
+    "type": "collocations",
+    "title": "words often followed by about",
+    "groups": [
+     {
+      "label": "verb + about",
+      "items": [
+       "talk about",
+       "think about",
+       "know about",
+       "hear about",
+       "worry about",
+       "dream about"
+      ]
+     },
+     {
+      "label": "adjective + about",
+      "items": [
+       "worried about",
+       "excited about",
+       "happy about",
+       "sorry about",
+       "sure about"
+      ]
+     },
+     {
+      "label": "noun + about",
+      "items": [
+       "a story about",
+       "a film about",
+       "information about",
+       "a question about"
+      ]
+     }
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "We discussed about the problem.",
+   "good": "We discussed the problem.",
+   "why": "discuss takes a direct object, with no about"
+  },
+  "batch": 101,
+  "rev": 2
+ },
+ {
+  "id": "above-prep",
+  "hw": "above",
+  "pos": "preposition",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "əˈbʌv",
+   "us": "əˈbʌv"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "higher place",
+    "gram": [],
+    "en": "in or to a higher place than somebody or something",
+    "pat": [
+     "above something",
+     "directly above something",
+     "high above something"
+    ],
+    "ex": [
+     "There's a small light above the front door.",
+     "Our flat is above a busy coffee shop.",
+     "The plane flew high above the clouds."
+    ],
+    "col": [
+     "directly above",
+     "high above",
+     "just above",
+     "above the door"
+    ],
+    "opp": [
+     "below"
+    ]
+   },
+   {
+    "sp": "more than",
+    "gram": [],
+    "en": "more than a number, price or level",
+    "pat": [
+     "above + number/level",
+     "above the age of…",
+     "above average"
+    ],
+    "ex": [
+     "In April the temperature is often above 35°C.",
+     "Children above the age of twelve must pay full price.",
+     "Her English is well above the level of her classmates."
+    ],
+    "col": [
+     "above average",
+     "above zero",
+     "well above",
+     "above sea level"
+    ],
+    "opp": [
+     "below"
+    ]
+   },
+   {
+    "sp": "more important",
+    "gram": [],
+    "en": "more important than somebody or something, or higher in position at work",
+    "pat": [
+     "put somebody/something above somebody/something"
+    ],
+    "ex": [
+     "She always puts her family above her job.",
+     "In our company, only the director is above my manager."
+    ],
+    "col": [
+     "put something above",
+     "rank above"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "above all",
+    "label": "",
+    "en": "most important of all",
+    "ex": [
+     "Above all, stay calm and don't run.",
+     "We want a flat that is cheap, near the bus stop and, above all, quiet."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "above or over?",
+    "text": "Both can mean 'higher than': There's a clock above/over the board. Use over, not above, when something covers or touches something (Put a towel over the bowl), or when you move from one side to the other (We walked over the bridge)."
+   }
+  ],
+  "mistake": {
+   "bad": "There is a picture above of the sofa.",
+   "good": "There is a picture above the sofa.",
+   "why": "above is followed directly by the noun, with no of"
+  },
+  "batch": 101,
+  "rev": 2
+ },
+ {
+  "id": "after-prep",
+  "hw": "after",
+  "pos": "preposition",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈɑːftə",
+   "us": "ˈæftər"
+  },
+  "forms": [],
+  "note": "For look after somebody, see look.",
+  "senses": [
+   {
+    "sp": "later time",
+    "gram": [],
+    "en": "later than something; when an event or time has finished",
+    "pat": [
+     "after something",
+     "after doing something",
+     "the day after tomorrow",
+     "soon after something"
+    ],
+    "ex": [
+     "Let's meet after school at the noodle shop.",
+     "I always feel sleepy after lunch.",
+     "We're flying back the day after tomorrow.",
+     "After finishing university, she moved to Singapore."
+    ],
+    "col": [
+     "after lunch",
+     "after work",
+     "soon after",
+     "the day after",
+     "after a while"
+    ],
+    "opp": [
+     "before"
+    ]
+   },
+   {
+    "sp": "order",
+    "gram": [],
+    "en": "following somebody or something in order or place; behind",
+    "pat": [
+     "after somebody/something",
+     "one after another"
+    ],
+    "ex": [
+     "Your name comes after mine on the list.",
+     "Please close the door after you.",
+     "Turn left just after the petrol station."
+    ],
+    "col": [
+     "come after",
+     "right after",
+     "just after"
+    ]
+   },
+   {
+    "sp": "repeated",
+    "gram": [],
+    "en": "used between two of the same noun to show that something happens again and again",
+    "pat": [
+     "day after day",
+     "time after time",
+     "noun + after + noun"
+    ],
+    "ex": [
+     "She practised the same song day after day.",
+     "Time after time, he forgot to bring his homework."
+    ],
+    "col": [
+     "day after day",
+     "year after year",
+     "time after time",
+     "one after another"
+    ]
+   },
+   {
+    "sp": "chase",
+    "gram": [],
+    "en": "following somebody or something because you want to catch them",
+    "pat": [
+     "run/go after somebody/something"
+    ],
+    "ex": [
+     "The police ran after the thief.",
+     "Our dog went after a cat in the park."
+    ],
+    "col": [
+     "run after",
+     "go after",
+     "chase after"
+    ]
+   },
+   {
+    "sp": "name",
+    "gram": [],
+    "en": "used to say whose name somebody or something was given",
+    "pat": [
+     "be named after somebody"
+    ],
+    "ex": [
+     "Our son is named after his grandfather.",
+     "The street was named after a famous poet."
+    ],
+    "col": [
+     "named after",
+     "called after"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "after you",
+    "label": "",
+    "en": "used to tell somebody politely to go first",
+    "ex": [
+     "'After you,' he said, holding the lift door open."
+    ]
+   },
+   {
+    "idiom": "after all",
+    "label": "",
+    "en": "used to say that something is true or happened even though you thought it would not",
+    "ex": [
+     "The rain stopped, so we went to the beach after all.",
+     "Don't be angry with him. He's only six, after all."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "afterwards",
+    "pos": "adverb"
+   },
+   {
+    "w": "afterward",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "british-american",
+    "title": "ten past six or ten after six?",
+    "text": "In British English we say ten past six for 6.10. In American English people also say ten after six."
+   },
+   {
+    "type": "which",
+    "title": "after or in?",
+    "text": "To talk about a time from now, use in, not after: I'll call you in five minutes. After is used when the starting time is another event: I'll call you after the meeting."
+   }
+  ],
+  "mistake": {
+   "bad": "I'll be ready after ten minutes.",
+   "good": "I'll be ready in ten minutes.",
+   "why": "for a time counted from now, use in"
+  },
+  "batch": 101,
+  "rev": 2
+ },
+ {
+  "id": "all-det",
+  "hw": "all",
+  "pos": "determiner",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɔːl",
+   "us": "ɔːl"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "every one",
+    "gram": [],
+    "en": "the whole number of people or things in a group; every one of",
+    "pat": [
+     "all + plural noun",
+     "all (of) the/my/these + plural noun"
+    ],
+    "ex": [
+     "All the students passed the test this term.",
+     "All children need love and attention.",
+     "I've invited all my friends from university."
+    ],
+    "col": [
+     "all the people",
+     "all my friends",
+     "all kinds of",
+     "all sorts of"
+    ],
+    "syn": [
+     "every"
+    ]
+   },
+   {
+    "sp": "whole amount",
+    "gram": [],
+    "en": "the whole of something, or the whole of a period of time",
+    "pat": [
+     "all + uncountable noun",
+     "all (of) the + noun",
+     "all day/night/week/year"
+    ],
+    "ex": [
+     "Who ate all the cake?",
+     "It rained all day, so we stayed inside.",
+     "I've been working on this report all morning."
+    ],
+    "col": [
+     "all day",
+     "all night",
+     "all the time",
+     "all year",
+     "all the money"
+    ],
+    "syn": [
+     "the whole"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "all day or every day?",
+    "text": "All day means the whole of one day, from morning to night (I was at home all day yesterday). Every day means each day, Monday, Tuesday and so on (I walk to work every day)."
+   },
+   {
+    "type": "grammar",
+    "title": "all, all the, all of the",
+    "text": "Use all + noun for people or things in general (All students need sleep). Use all the + noun or all of the + noun for a particular group (All the students in my class passed). Before a pronoun you must use of: all of them, all of us.",
+    "right": [
+     "All (of) the students were late.",
+     "All of them were late."
+    ],
+    "wrong": [
+     "All of students were late.",
+     "All them were late."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "All of students were late.",
+   "good": "All (of) the students were late.",
+   "why": "after all of, you need the, my, these, etc."
+  },
+  "batch": 101,
+  "rev": 2
+ },
+ {
+  "id": "all-pron",
+  "hw": "all",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɔːl",
+   "us": "ɔːl"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "every one",
+    "gram": [],
+    "en": "every person or thing in a group; everybody or everything",
+    "pat": [
+     "all of + pronoun/noun",
+     "we/they/you all",
+     "pronoun + all"
+    ],
+    "ex": [
+     "We all love Tet because the whole family comes home.",
+     "I've read all of her books.",
+     "Thanks for coming, all of you!",
+     "The cakes look great. I'd like to try them all."
+    ],
+    "col": [
+     "all of us",
+     "all of them",
+     "we all",
+     "they all"
+    ]
+   },
+   {
+    "sp": "whole amount",
+    "gram": [],
+    "en": "the whole of something; everything",
+    "pat": [
+     "all of + noun/pronoun",
+     "pronoun + all"
+    ],
+    "ex": [
+     "Don't eat it all! Leave some for your brother.",
+     "All of the money from the concert goes to the hospital.",
+     "I spent it all on clothes."
+    ],
+    "col": [
+     "all of it",
+     "spend it all",
+     "eat it all"
+    ]
+   },
+   {
+    "sp": "only thing",
+    "gram": [],
+    "en": "the only thing or things; everything that",
+    "pat": [
+     "all (that) + clause + is…"
+    ],
+    "ex": [
+     "All I want is a cup of tea and a quiet room.",
+     "All you need for the trip is a passport and a ticket.",
+     "That's all I know about it."
+    ],
+    "col": [
+     "all I want",
+     "all you need",
+     "that's all"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "at all",
+    "label": "",
+    "en": "used in negative sentences and questions to make them stronger",
+    "ex": [
+     "I didn't sleep at all last night.",
+     "Do you have any questions at all?"
+    ]
+   },
+   {
+    "idiom": "not at all",
+    "label": "",
+    "en": "used as a polite answer when somebody thanks you or asks if something is a problem",
+    "ex": [
+     "'Thanks for your help.' 'Not at all.'",
+     "'Do you mind if I open the window?' 'Not at all.'"
+    ]
+   },
+   {
+    "idiom": "in all",
+    "label": "",
+    "en": "as a total",
+    "ex": [
+     "We spent five days in all travelling around the north."
+    ]
+   },
+   {
+    "idiom": "all in all",
+    "label": "",
+    "en": "used when you think about everything together",
+    "ex": [
+     "All in all, it was a really good holiday."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "where to put all",
+    "text": "All often goes after the subject pronoun or noun: We all agreed. It goes after be and after the first helping verb: They are all here. They have all left. It comes before a main verb: We all like football.",
+    "right": [
+     "We all like football.",
+     "They have all gone home."
+    ],
+    "wrong": [
+     "All we like football."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "All we like football.",
+   "good": "We all like football.",
+   "why": "all goes after the pronoun we"
+  },
+  "batch": 101,
+  "rev": 2
+ },
+ {
+  "id": "am-beverb",
+  "hw": "am",
+  "pos": "be-verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "əm, æm",
+   "us": "əm, æm"
+  },
+  "forms": [],
+  "note": "The short form is I'm (see 'm). The weak form əm is normal; æm is used when the word is stressed (Yes, I am!). See be.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the form of the verb be that is used with I to talk about the present",
+    "pat": [
+     "I am + adjective/noun",
+     "I am + place",
+     "am I…?"
+    ],
+    "ex": [
+     "I am a student at the University of Da Lat.",
+     "I am not sure about the answer.",
+     "Am I too late for the lesson?"
+    ],
+    "col": [
+     "I am sure",
+     "I am sorry",
+     "am I right"
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used with the -ing form of a verb for actions that are happening now, and with forms such as made or paid to say what is done to you",
+    "pat": [
+     "I am + -ing",
+     "I am + past participle"
+    ],
+    "ex": [
+     "I am waiting for the bus outside the post office.",
+     "I am paid every Friday."
+    ],
+    "col": [
+     "I am going",
+     "I am looking for"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "I amn't ready yet.",
+   "good": "I'm not ready yet.",
+   "why": "there is no short form amn't; say I'm not or I am not"
+  },
+  "batch": 101,
+  "rev": 2
+ },
+ {
+  "id": "an-det",
+  "hw": "an",
+  "pos": "determiner",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ən, æn",
+   "us": "ən, æn"
+  },
+  "forms": [],
+  "note": "Use an before a vowel sound, not just a vowel letter (an hour, but a university). See a.",
+  "senses": [
+   {
+    "sp": "one thing",
+    "gram": [],
+    "en": "used instead of a when the next word starts with a vowel sound (as in apple, egg, hour or umbrella), to talk about one person or thing",
+    "pat": [
+     "an + singular noun",
+     "an + adjective + noun"
+    ],
+    "ex": [
+     "I need an umbrella today; it's going to rain.",
+     "She's waiting for an email from her boss.",
+     "We stayed in an old house near the river."
+    ],
+    "col": [
+     "an hour",
+     "an idea",
+     "an email",
+     "an apple"
+    ]
+   },
+   {
+    "sp": "job/type",
+    "gram": [],
+    "en": "used instead of a before a vowel sound, to say what job somebody does or what kind of thing something is",
+    "pat": [
+     "be + an + noun"
+    ],
+    "ex": [
+     "My aunt is an engineer in Hai Phong.",
+     "That's an interesting question."
+    ],
+    "col": [
+     "be an engineer",
+     "be an artist",
+     "be an only child"
+    ]
+   },
+   {
+    "sp": "per",
+    "gram": [],
+    "en": "used instead of a before a vowel sound, with prices and speeds, to mean for every hour, kilo and so on",
+    "pat": [
+     "price/speed + an hour"
+    ],
+    "ex": [
+     "Parking here costs 10,000 dong an hour.",
+     "The speed limit is 50 kilometres an hour."
+    ],
+    "col": [
+     "an hour",
+     "kilometres an hour"
+    ],
+    "syn": [
+     "per"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "an + letters",
+    "text": "Some letters start with a vowel sound when you say their names: F, H, L, M, N, R, S, X. So we say an MP3 file, an X-ray, an FAQ page. We say a USB cable, because U starts with the sound /j/.",
+    "right": [
+     "an X-ray",
+     "an MP3 file",
+     "an FAQ page"
+    ],
+    "wrong": [
+     "a X-ray",
+     "an USB cable"
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "He goes to an university in Hanoi.",
+   "good": "He goes to a university in Hanoi.",
+   "why": "university starts with the sound /j/, so it takes a"
+  },
+  "batch": 101,
+  "rev": 2
+ },
+ {
+  "id": "and-conj",
+  "hw": "and",
+  "pos": "conjunction",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ənd, ən, ænd",
+   "us": "ənd, ən, ænd"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "also",
+    "gram": [],
+    "en": "used to join two or more words or parts of a sentence; also",
+    "pat": [
+     "A and B",
+     "A, B and C",
+     "both A and B"
+    ],
+    "ex": [
+     "I'd like a coffee and a piece of cake, please.",
+     "She speaks English, French and Vietnamese.",
+     "The room was clean and quiet."
+    ],
+    "col": [
+     "and so on",
+     "both … and",
+     "and also"
+    ]
+   },
+   {
+    "sp": "then/result",
+    "gram": [],
+    "en": "used to show that one thing happens after another, or because of another",
+    "pat": [
+     "clause + and + clause",
+     "imperative + and + clause"
+    ],
+    "ex": [
+     "I got home and had a long shower.",
+     "Press this button and the door will open.",
+     "Study hard and you'll pass easily."
+    ],
+    "col": [
+     "and then",
+     "and so"
+    ]
+   },
+   {
+    "sp": "numbers",
+    "gram": [],
+    "en": "used in numbers after hundred or thousand; plus",
+    "pat": [
+     "hundred and + number",
+     "number + and + number"
+    ],
+    "ex": [
+     "Our school has six hundred and fifty students.",
+     "Two and three make five.",
+     "The film lasted two and a half hours."
+    ],
+    "col": [
+     "and a half",
+     "hundred and"
+    ]
+   },
+   {
+    "sp": "repeat",
+    "gram": [],
+    "en": "used between two of the same word to show that something continues or gets bigger",
+    "pat": [
+     "comparative + and + comparative",
+     "noun + and + noun"
+    ],
+    "ex": [
+     "The queue got longer and longer.",
+     "We waited for hours and hours at the airport."
+    ],
+    "col": [
+     "more and more",
+     "better and better",
+     "again and again"
+    ]
+   },
+   {
+    "sp": "instead of to",
+    "gram": [
+     "informal"
+    ],
+    "en": "used after go, come, try or stay instead of to, to show why you do something",
+    "pat": [
+     "go/come and do something",
+     "try and do something"
+    ],
+    "ex": [
+     "Come and see our new flat this weekend.",
+     "Go and ask your teacher if you don't understand.",
+     "Try and finish the report by Friday."
+    ],
+    "col": [
+     "come and see",
+     "go and get",
+     "try and"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "british-american",
+    "title": "numbers with and",
+    "text": "In British English, and is always used after hundred or thousand in a number: three hundred and twenty. In American English it is often left out: three hundred twenty."
+   }
+  ],
+  "mistake": {
+   "bad": "My brother and me went to the cinema.",
+   "good": "My brother and I went to the cinema.",
+   "why": "in the subject of a sentence, use I, not me"
+  },
+  "batch": 101,
+  "rev": 2
+ },
+ {
+  "id": "another-det",
+  "hw": "another",
+  "pos": "determiner",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "əˈnʌðə",
+   "us": "əˈnʌðər"
+  },
+  "forms": [],
+  "note": "Another is always written as one word.",
+  "senses": [
+   {
+    "sp": "one more",
+    "gram": [],
+    "en": "one more person or thing of the same kind",
+    "pat": [
+     "another + singular noun",
+     "another + number + plural noun"
+    ],
+    "ex": [
+     "Would you like another cup of tea?",
+     "Can I have another try? I almost got it right.",
+     "We need another two chairs for the guests."
+    ],
+    "col": [
+     "another chance",
+     "another try",
+     "another cup",
+     "yet another"
+    ],
+    "syn": [
+     "one more"
+    ]
+   },
+   {
+    "sp": "different",
+    "gram": [],
+    "en": "a different person or thing",
+    "pat": [
+     "another + singular noun",
+     "another one"
+    ],
+    "ex": [
+     "Let's do it another day; I'm too busy now.",
+     "This pen doesn't work. Have you got another one?",
+     "She moved to another city to find a better job."
+    ],
+    "col": [
+     "another day",
+     "another time",
+     "another way",
+     "another place"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "one after another",
+    "label": "",
+    "en": "first one, then the next, and so on, with no break",
+    "ex": [
+     "The buses arrived one after another, all full."
+    ]
+   },
+   {
+    "idiom": "one way or another",
+    "label": "",
+    "en": "in some way, even if you do not yet know how",
+    "ex": [
+     "One way or another, we'll finish this project on time."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "another, other or the other?",
+    "text": "Use another before a singular noun (another book). Use other before a plural noun (other books). Use the other for the last one of two (I have two brothers; one is a doctor and the other is a cook).",
+    "right": [
+     "I need another book.",
+     "I need other books."
+    ],
+    "wrong": [
+     "I need another books.",
+     "I need other book."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Do you have another colours?",
+   "good": "Do you have other colours?",
+   "why": "another goes with a singular noun; use other with plural nouns"
+  },
+  "batch": 101,
+  "rev": 2
+ },
+ {
+  "id": "any-det",
+  "hw": "any",
+  "pos": "determiner",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈeni",
+   "us": "ˈeni"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "some",
+    "gram": [],
+    "en": "used in negative sentences, in questions and after if to mean some, or even a small number or a little of something",
+    "pat": [
+     "any + plural noun",
+     "any + uncountable noun",
+     "not … any",
+     "if … any"
+    ],
+    "ex": [
+     "Have you got any brothers or sisters?",
+     "There isn't any milk left in the fridge.",
+     "If you have any questions, please send me an email."
+    ],
+    "col": [
+     "any questions",
+     "any help",
+     "any money",
+     "any problems"
+    ]
+   },
+   {
+    "sp": "not important which",
+    "gram": [],
+    "en": "used to say that it does not matter which person or thing you choose",
+    "pat": [
+     "any + singular noun",
+     "any day/time"
+    ],
+    "ex": [
+     "Come and visit any day next week.",
+     "Any bus from this stop goes to the city centre.",
+     "You can sit at any table you like."
+    ],
+    "col": [
+     "any time",
+     "any day",
+     "at any moment",
+     "any kind of"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "anybody",
+    "pos": "pronoun"
+   },
+   {
+    "w": "anyone",
+    "pos": "pronoun"
+   },
+   {
+    "w": "anything",
+    "pos": "pronoun"
+   },
+   {
+    "w": "anywhere",
+    "pos": "adverb"
+   },
+   {
+    "w": "anyway",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "some or any?",
+    "text": "Use some in positive sentences, and in offers and requests (Would you like some cake?). Use any in negative sentences and in most questions (We don't have any cake. Is there any cake?).",
+    "right": [
+     "We don't have any cake.",
+     "Would you like some cake?"
+    ],
+    "wrong": [
+     "We don't have some cake."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I haven't got no money.",
+   "good": "I haven't got any money.",
+   "why": "use any, not no, after a negative verb"
+  },
+  "batch": 101,
+  "rev": 2
+ },
+ {
+  "id": "any-pron",
+  "hw": "any",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈeni",
+   "us": "ˈeni"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "some",
+    "gram": [],
+    "en": "some, or even one, of a thing or a group, used in negative sentences and questions",
+    "pat": [
+     "any of + plural noun/pronoun",
+     "not … any"
+    ],
+    "ex": [
+     "I wanted some bread, but there wasn't any.",
+     "Did any of your friends come to the party?",
+     "We need eggs. Have we got any?"
+    ],
+    "col": [
+     "any of them",
+     "any of us",
+     "any left"
+    ]
+   },
+   {
+    "sp": "not important which",
+    "gram": [],
+    "en": "one or some of a group, when it does not matter which",
+    "pat": [
+     "any of + plural noun/pronoun"
+    ],
+    "ex": [
+     "Take any of these books; I've finished with them.",
+     "Any of these trains will take you to the airport."
+    ],
+    "col": [
+     "any of these",
+     "any of them"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "anybody",
+    "pos": "pronoun"
+   },
+   {
+    "w": "anyone",
+    "pos": "pronoun"
+   },
+   {
+    "w": "anything",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "not any = none",
+    "text": "Not … any has the same meaning as none: There isn't any left = There's none left. Do not start a sentence with Any … not; use None or No.",
+    "right": [
+     "None of them came."
+    ],
+    "wrong": [
+     "Any of them didn't come."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Any of them didn't come.",
+   "good": "None of them came.",
+   "why": "use none at the start of a negative sentence"
+  },
+  "batch": 101,
+  "rev": 2
+ },
+ {
+  "id": "anybody-pron",
+  "hw": "anybody",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈenibɒdi",
+   "us": "ˈenibɑːdi, ˈenibʌdi"
+  },
+  "forms": [],
+  "note": "Anybody means the same as anyone, but is a little more informal and more common in speech.",
+  "senses": [
+   {
+    "sp": "in questions",
+    "gram": [],
+    "en": "used instead of somebody in negative sentences, in questions and after if",
+    "pat": [
+     "not … anybody",
+     "Is/Has anybody…?",
+     "if anybody…"
+    ],
+    "ex": [
+     "Is anybody at home?",
+     "I didn't know anybody at the party, so I left early.",
+     "Has anybody seen my keys?",
+     "If anybody calls, tell them I'll be back at three."
+    ],
+    "col": [
+     "anybody else",
+     "hardly anybody",
+     "not … anybody"
+    ],
+    "syn": [
+     "anyone"
+    ]
+   },
+   {
+    "sp": "any person",
+    "gram": [],
+    "en": "used to say that it does not matter which person",
+    "pat": [
+     "anybody can/could…",
+     "anybody who…"
+    ],
+    "ex": [
+     "Anybody can learn to swim; it just takes practice.",
+     "Ask anybody in the village and they'll show you the way."
+    ],
+    "col": [
+     "just about anybody",
+     "anybody who"
+    ],
+    "syn": [
+     "anyone"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "any",
+    "pos": "determiner"
+   },
+   {
+    "w": "anyone",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "anybody + singular verb",
+    "text": "Anybody takes a singular verb (Is anybody there? Anybody is welcome). But we usually use they, them and their to talk about anybody again later in the sentence.",
+    "right": [
+     "If anybody needs help, they can ask me."
+    ],
+    "wrong": [
+     "Are anybody there?"
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Anybody doesn't know the answer.",
+   "good": "Nobody knows the answer.",
+   "why": "use nobody, not anybody … not, at the start of a sentence"
+  },
+  "batch": 101,
+  "rev": 2
+ },
+ {
+  "id": "anyone-pron",
+  "hw": "anyone",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈeniwʌn",
+   "us": "ˈeniwʌn"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "in questions",
+    "gram": [],
+    "en": "used instead of someone in negative sentences, in questions and after if",
+    "pat": [
+     "not … anyone",
+     "Does/Is anyone…?",
+     "if anyone…"
+    ],
+    "ex": [
+     "Does anyone want the last piece of pizza?",
+     "I haven't told anyone about the new job yet.",
+     "If anyone is interested, the meeting starts at ten."
+    ],
+    "col": [
+     "anyone else",
+     "hardly anyone",
+     "anyone at all"
+    ],
+    "syn": [
+     "anybody"
+    ]
+   },
+   {
+    "sp": "any person",
+    "gram": [],
+    "en": "used to say that it does not matter which person; every person",
+    "pat": [
+     "anyone can/could…",
+     "anyone who…"
+    ],
+    "ex": [
+     "Anyone who has a ticket can go in now.",
+     "This recipe is so easy that anyone could make it.",
+     "The library is open to anyone living in the district."
+    ],
+    "col": [
+     "anyone who",
+     "open to anyone",
+     "anyone can"
+    ],
+    "syn": [
+     "anybody"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "any",
+    "pos": "determiner"
+   },
+   {
+    "w": "anybody",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "anyone or any one?",
+    "text": "Anyone (one word) means any person: Can anyone help? Any one (two words) means any single person or thing from a group, and is often followed by of: You can choose any one of these three cakes.",
+    "right": [
+     "Any one of these phones would be fine."
+    ],
+    "wrong": [
+     "Anyone of these phones would be fine."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Anyone of you can answer.",
+   "good": "Any of you can answer.",
+   "why": "before of, use any or any one, not anyone"
+  },
+  "batch": 101,
+  "rev": 2
+ },
+ {
+  "id": "anything-pron",
+  "hw": "anything",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈeniθɪŋ",
+   "us": "ˈeniθɪŋ"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "in questions",
+    "gram": [],
+    "en": "used instead of something in negative sentences, in questions and after if",
+    "pat": [
+     "not … anything",
+     "Is there anything…?",
+     "anything + adjective",
+     "anything to do/eat/drink"
+    ],
+    "ex": [
+     "Do you want anything to drink?",
+     "I didn't buy anything at the market today.",
+     "Is there anything I can do to help?",
+     "Have you heard anything new about the exam?"
+    ],
+    "col": [
+     "anything else",
+     "anything to eat",
+     "anything new",
+     "hardly anything"
+    ]
+   },
+   {
+    "sp": "any thing",
+    "gram": [],
+    "en": "used to say that it does not matter which thing or what kind of thing",
+    "pat": [
+     "anything + clause",
+     "anything is…"
+    ],
+    "ex": [
+     "My little brother will eat anything with rice.",
+     "You can ask me anything; I won't be angry.",
+     "Anything is better than staying at home all weekend."
+    ],
+    "col": [
+     "anything at all",
+     "almost anything",
+     "do anything"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "anything but",
+    "label": "",
+    "en": "not at all; very far from",
+    "ex": [
+     "The hotel was anything but quiet; there was a karaoke bar next door."
+    ]
+   },
+   {
+    "idiom": "anything else?",
+    "label": "",
+    "en": "used, especially in shops and cafés, to ask if somebody wants more",
+    "ex": [
+     "'Two iced coffees, please.' 'Anything else?'"
+    ]
+   },
+   {
+    "idiom": "or anything",
+    "label": "spoken",
+    "en": "used at the end of a question or negative sentence to mean 'or something like that'",
+    "ex": [
+     "Do you want a sandwich or anything before we go?"
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "any",
+    "pos": "determiner"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I don't have nothing to do this weekend.",
+   "good": "I don't have anything to do this weekend.",
+   "why": "after a negative verb, use anything, not nothing"
+  },
+  "batch": 101,
+  "rev": 2
+ },
+ {
+  "id": "are-beverb",
+  "hw": "are",
+  "pos": "be-verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ə, ɑː",
+   "us": "ər, ɑːr"
+  },
+  "forms": [],
+  "note": "The short form is 're (see 're); the negative short form is aren't. The weak form is normal; the strong form is used when the word is stressed. See be.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the form of the verb be that is used with you, we, they and plural nouns to talk about the present",
+    "pat": [
+     "you/we/they are + adjective/noun",
+     "are you…?",
+     "plural noun + are"
+    ],
+    "ex": [
+     "You are my best friend.",
+     "We are from Can Tho, in the south of Vietnam.",
+     "Are your parents at home this evening?",
+     "The shops are closed on New Year's Day."
+    ],
+    "col": [
+     "are you sure",
+     "we are ready",
+     "there are"
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used with the -ing form of a verb for actions happening now, and with forms such as made or built to say what is done to people or things",
+    "pat": [
+     "are + -ing",
+     "are + past participle"
+    ],
+    "ex": [
+     "The children are playing football in the yard.",
+     "Most of these phones are made in Vietnam."
+    ],
+    "col": [
+     "are going to",
+     "are made"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "The people here is very friendly.",
+   "good": "The people here are very friendly.",
+   "why": "people is a plural noun, so it takes are"
+  },
+  "batch": 101,
+  "rev": 2
+ },
+ {
+  "id": "around-prep",
+  "hw": "around",
+  "pos": "preposition",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "əˈraʊnd",
+   "us": "əˈraʊnd"
+  },
+  "forms": [],
+  "note": "For around meaning 'about, a little more or less than' (around six o'clock), see around (adverb).",
+  "senses": [
+   {
+    "sp": "surrounding",
+    "gram": [],
+    "en": "on every side of somebody or something, so that they are in the middle",
+    "pat": [
+     "around something/somebody",
+     "sit around something"
+    ],
+    "ex": [
+     "We all sat around the table and played cards.",
+     "There's a tall wall around the old garden.",
+     "She wore a red scarf around her neck."
+    ],
+    "col": [
+     "sit around",
+     "a wall around",
+     "around your neck",
+     "around the table"
+    ]
+   },
+   {
+    "sp": "in a circle",
+    "gram": [],
+    "en": "moving in a circle with something in the middle",
+    "pat": [
+     "go/walk/run around something"
+    ],
+    "ex": [
+     "The earth goes around the sun.",
+     "We walked around the lake after breakfast.",
+     "The children ran around the tree, laughing."
+    ],
+    "col": [
+     "go around",
+     "walk around",
+     "fly around"
+    ]
+   },
+   {
+    "sp": "to many places",
+    "gram": [],
+    "en": "in or to many different parts of a place",
+    "pat": [
+     "travel around a place",
+     "show somebody around a place",
+     "all around something"
+    ],
+    "ex": [
+     "We travelled around Vietnam for a month.",
+     "Can you show me around the school?",
+     "There were toys all around the room."
+    ],
+    "col": [
+     "travel around",
+     "show somebody around",
+     "all around",
+     "walk around"
+    ]
+   },
+   {
+    "sp": "near",
+    "gram": [],
+    "en": "near a place; in the area of a place",
+    "pat": [
+     "around here",
+     "around + place"
+    ],
+    "ex": [
+     "Is there a pharmacy around here?",
+     "There are lots of cheap cafés around the university."
+    ],
+    "col": [
+     "around here",
+     "somewhere around"
+    ]
+   },
+   {
+    "sp": "other side",
+    "gram": [],
+    "en": "on or to the other side of something",
+    "pat": [
+     "around the corner",
+     "go around something"
+    ],
+    "ex": [
+     "The bus stop is just around the corner.",
+     "We had to drive around the fallen tree."
+    ],
+    "col": [
+     "around the corner",
+     "get around",
+     "go around"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "british-american",
+    "title": "around or round?",
+    "text": "In British English, round is often used instead of around, especially for movement in a circle (We walked round the lake). American English normally uses around."
+   }
+  ],
+  "mistake": {
+   "bad": "Let me show you around of the city.",
+   "good": "Let me show you around the city.",
+   "why": "around is followed directly by the noun, with no of"
+  },
+  "batch": 101,
+  "rev": 2
+ },
+ {
+  "id": "as-prep",
+  "hw": "as",
+  "pos": "preposition",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "əz, æz",
+   "us": "əz, æz"
+  },
+  "forms": [],
+  "note": "For as … as in comparisons (as tall as me) and as meaning 'because' or 'while', see as (adverb) and as (conjunction).",
+  "senses": [
+   {
+    "sp": "job/role",
+    "gram": [],
+    "en": "used to say what job, role or use somebody or something has",
+    "pat": [
+     "work as + a/an + job",
+     "use something as something",
+     "as + a/an + noun"
+    ],
+    "ex": [
+     "She works as a nurse at the city hospital.",
+     "I used my jacket as a pillow on the night bus.",
+     "As your teacher, I want you to do your best."
+    ],
+    "col": [
+     "work as",
+     "use something as",
+     "act as"
+    ]
+   },
+   {
+    "sp": "seen like",
+    "gram": [],
+    "en": "used to say how somebody or something is seen or thought of, or what they are dressed like",
+    "pat": [
+     "see/think of somebody as something",
+     "dressed as something"
+    ],
+    "ex": [
+     "Most people see her as a hero.",
+     "I think of my best friend as a sister.",
+     "He went to the party dressed as a pirate."
+    ],
+    "col": [
+     "see somebody as",
+     "think of somebody as",
+     "dressed as",
+     "known as"
+    ]
+   },
+   {
+    "sp": "at an age",
+    "gram": [],
+    "en": "when somebody was at a certain age or in a certain situation",
+    "pat": [
+     "as a child/student/teenager"
+    ],
+    "ex": [
+     "As a child, I lived in a small village near Hue.",
+     "As a student, he worked part-time in a coffee shop."
+    ],
+    "col": [
+     "as a child",
+     "as a student",
+     "as a teenager"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "as or like?",
+    "text": "As + noun means that somebody really has that job or role: She works as a waiter (she is a waiter). Like + noun means 'similar to': He swims like a fish (he is not a fish).",
+    "right": [
+     "She works as a waiter.",
+     "He swims like a fish."
+    ],
+    "wrong": [
+     "She works like a waiter."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "As me, I prefer the countryside.",
+   "good": "Personally, I prefer the countryside.",
+   "why": "as is not used alone before me; say personally or as for me"
+  },
+  "batch": 101,
+  "rev": 2
+ },
+ {
+  "id": "at-prep",
+  "hw": "at",
+  "pos": "preposition",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ət, æt",
+   "us": "ət, æt"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "place",
+    "gram": [],
+    "en": "used to say exactly where somebody or something is, or where something happens",
+    "pat": [
+     "at + place",
+     "at home/work/school",
+     "at the + building/event"
+    ],
+    "ex": [
+     "I'll meet you at the station at six.",
+     "She's still at work, so call her later.",
+     "There's somebody at the door.",
+     "We met at a friend's wedding."
+    ],
+    "col": [
+     "at home",
+     "at work",
+     "at school",
+     "at the door",
+     "at the bus stop"
+    ]
+   },
+   {
+    "sp": "time",
+    "gram": [],
+    "en": "used to say exactly when something happens",
+    "pat": [
+     "at + clock time",
+     "at night/the weekend",
+     "at the end/start of something"
+    ],
+    "ex": [
+     "The film starts at 7.30.",
+     "I like walking by the river at night.",
+     "We're going camping at the weekend.",
+     "Pay the rent at the end of the month."
+    ],
+    "col": [
+     "at night",
+     "at the weekend",
+     "at Christmas",
+     "at the moment",
+     "at the end of"
+    ]
+   },
+   {
+    "sp": "towards",
+    "gram": [],
+    "en": "in the direction of somebody or something",
+    "pat": [
+     "look/point/smile at somebody/something",
+     "shout/throw something at somebody"
+    ],
+    "ex": [
+     "Look at this photo of my grandparents!",
+     "Please don't shout at me.",
+     "The baby smiled at her mother."
+    ],
+    "col": [
+     "look at",
+     "smile at",
+     "point at",
+     "shout at",
+     "laugh at"
+    ]
+   },
+   {
+    "sp": "good/bad",
+    "gram": [],
+    "en": "used after adjectives such as good, bad or quick to say how well somebody does something",
+    "pat": [
+     "good/bad at something",
+     "good at doing something"
+    ],
+    "ex": [
+     "I'm not very good at maths.",
+     "She's brilliant at learning languages.",
+     "My dad is terrible at remembering names."
+    ],
+    "col": [
+     "good at",
+     "bad at",
+     "better at",
+     "brilliant at"
+    ]
+   },
+   {
+    "sp": "age/price/speed",
+    "gram": [],
+    "en": "used to give an age, a price, a speed or a temperature",
+    "pat": [
+     "at + age",
+     "at + speed/price/temperature"
+    ],
+    "ex": [
+     "She left school at sixteen and started working.",
+     "Water boils at 100°C.",
+     "We drove at about 80 kilometres an hour."
+    ],
+    "col": [
+     "at the age of",
+     "at a speed of",
+     "at a price of"
+    ]
+   },
+   {
+    "sp": "reason",
+    "gram": [],
+    "en": "used to show what makes somebody feel or do something",
+    "pat": [
+     "laugh at something",
+     "surprised/angry at something"
+    ],
+    "ex": [
+     "Everyone laughed at his joke.",
+     "We were surprised at how cheap the tickets were."
+    ],
+    "col": [
+     "surprised at",
+     "angry at",
+     "shocked at"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "at, on or in (time)?",
+    "text": "Use at for clock times and some fixed phrases (at 6 o'clock, at night, at the weekend). Use on for days and dates (on Monday, on 2 September). Use in for months, years, seasons and parts of the day (in July, in 2025, in the morning).",
+    "right": [
+     "at 6 o'clock",
+     "on Monday",
+     "in the morning"
+    ],
+    "wrong": [
+     "in Monday",
+     "at the morning"
+    ]
+   },
+   {
+    "type": "grammar",
+    "title": "at, on or in (place)?",
+    "text": "Use at for a point or a place where something happens (at the bus stop, at the cinema). Use in for a space with sides around it (in the kitchen, in Hanoi). Use on for a surface (on the wall, on the table).",
+    "right": [
+     "She's at the bus stop.",
+     "The keys are on the table."
+    ],
+    "wrong": [
+     "She's on the bus stop."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "We arrived to the airport at six.",
+   "good": "We arrived at the airport at six.",
+   "why": "use arrive at a place (or arrive in a city or country), never arrive to"
+  },
+  "batch": 101,
+  "rev": 2
+ },
+ {
+  "id": "be-beverb",
+  "hw": "be",
+  "pos": "be-verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "bi, biː",
+   "us": "bi, biː"
+  },
+  "forms": [
+   "am",
+   "is",
+   "are",
+   "was",
+   "were",
+   "been",
+   "being"
+  ],
+  "note": "Present: I am; you/we/they are; he/she/it is. Past: I/he/she/it was; you/we/they were. Short forms: I'm, you're, he's, she's, it's, we're, they're; negatives isn't, aren't, wasn't, weren't.",
+  "senses": [
+   {
+    "sp": "description",
+    "gram": [],
+    "en": "used to give the name, job or qualities of somebody or something, or to say how somebody feels",
+    "pat": [
+     "be + adjective",
+     "be + noun",
+     "be + name"
+    ],
+    "ex": [
+     "My name is Lan and I am from Hanoi.",
+     "The soup is too hot to eat.",
+     "Both her parents are doctors.",
+     "Don't be angry with him; he was only joking."
+    ],
+    "col": [
+     "be happy",
+     "be tired",
+     "be hungry",
+     "be careful",
+     "be late"
+    ]
+   },
+   {
+    "sp": "place",
+    "gram": [],
+    "en": "used to say where somebody or something is",
+    "pat": [
+     "be + place",
+     "be in/at/on…"
+    ],
+    "ex": [
+     "Where are my glasses?",
+     "The bank is next to the post office.",
+     "We will be in Da Lat next week."
+    ],
+    "col": [
+     "be at home",
+     "be here",
+     "be away"
+    ]
+   },
+   {
+    "sp": "there is/are",
+    "gram": [],
+    "en": "used with there to say that somebody or something exists, or that you can find them somewhere",
+    "pat": [
+     "there is + singular noun",
+     "there are + plural noun"
+    ],
+    "ex": [
+     "There is a good café near my office.",
+     "There were about fifty people at the meeting.",
+     "Is there a pharmacy on this street?"
+    ],
+    "col": [
+     "there is",
+     "there are",
+     "there was",
+     "there were"
+    ]
+   },
+   {
+    "sp": "happen",
+    "gram": [],
+    "en": "to happen at a certain time or place",
+    "pat": [
+     "be + time/day",
+     "be + place"
+    ],
+    "ex": [
+     "The concert is on Saturday night.",
+     "When is your birthday?",
+     "The meeting was in the big room upstairs."
+    ],
+    "col": [
+     "be on",
+     "be at"
+    ]
+   },
+   {
+    "sp": "age/price/size",
+    "gram": [],
+    "en": "used to give somebody's age, or the price, size or weight of something",
+    "pat": [
+     "be + age",
+     "be + price",
+     "be + number + long/high/wide"
+    ],
+    "ex": [
+     "I am twenty-five and my brother is nineteen.",
+     "How much are these shoes?",
+     "The Mekong River is more than 4,000 kilometres long."
+    ],
+    "col": [
+     "be … years old",
+     "be … long",
+     "be … tall",
+     "how much is/are"
+    ]
+   },
+   {
+    "sp": "with it",
+    "gram": [],
+    "en": "used with it to talk about time, the weather, how far away something is, or a situation",
+    "pat": [
+     "it is + time/day",
+     "it is + adjective (weather)",
+     "it is + distance"
+    ],
+    "ex": [
+     "It is half past ten already.",
+     "It was very windy at the beach yesterday.",
+     "It is only ten minutes to the station on foot."
+    ],
+    "col": [
+     "it is late",
+     "it is cold",
+     "it is time"
+    ]
+   },
+   {
+    "sp": "+ -ing",
+    "gram": [],
+    "en": "used with the -ing form of a verb to talk about an action that continues for a time",
+    "pat": [
+     "be + -ing"
+    ],
+    "ex": [
+     "I am reading a great book at the moment.",
+     "They were sleeping when the phone rang.",
+     "What will you be doing this time tomorrow?"
+    ],
+    "col": [
+     "be going to",
+     "be looking for",
+     "be waiting for"
+    ]
+   },
+   {
+    "sp": "passive",
+    "gram": [],
+    "en": "used with forms such as made, built or given to say what is done to somebody or something, often without saying who does it",
+    "pat": [
+     "be + past participle",
+     "be + past participle + by…"
+    ],
+    "ex": [
+     "The bridge was built in 1990.",
+     "English is spoken in many countries.",
+     "My phone was stolen on the bus."
+    ],
+    "col": [
+     "be made",
+     "be born",
+     "be called",
+     "be built"
+    ]
+   },
+   {
+    "sp": "visit",
+    "gram": [],
+    "en": "in the forms have been and has been, to go to a place and come back, or to visit it",
+    "pat": [
+     "have been to + place",
+     "have been there",
+     "has somebody been (yet)?"
+    ],
+    "ex": [
+     "Have you ever been to Hanoi?",
+     "I have been to the dentist three times this year.",
+     "Has the postman been yet?"
+    ],
+    "col": [
+     "have been to",
+     "have never been",
+     "have already been"
+    ]
+   },
+   {
+    "sp": "plan/order",
+    "gram": [
+     "formal"
+    ],
+    "en": "used with to do to say what is planned, or what somebody must do",
+    "pat": [
+     "be to do something"
+    ],
+    "ex": [
+     "The new hospital is to open next spring.",
+     "You are to stay here until your parents arrive."
+    ],
+    "col": [
+     "be to open",
+     "be to visit"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "be back",
+    "gram": [
+     "I"
+    ],
+    "en": "to return to a place after going away",
+    "pat": [
+     "be back"
+    ],
+    "ex": [
+     "Wait here. I'll be back in five minutes."
+    ]
+   },
+   {
+    "pv": "be over",
+    "gram": [
+     "I"
+    ],
+    "en": "to have finished",
+    "pat": [
+     "be over"
+    ],
+    "ex": [
+     "The rainy season will be over by December."
+    ]
+   },
+   {
+    "pv": "be up",
+    "gram": [
+     "I"
+    ],
+    "en": "to be out of bed and awake",
+    "pat": [
+     "be up"
+    ],
+    "ex": [
+     "Are you still up? It's after midnight!"
+    ]
+   },
+   {
+    "pv": "be out",
+    "gram": [
+     "I"
+    ],
+    "en": "to not be at home or at your place of work",
+    "pat": [
+     "be out"
+    ],
+    "ex": [
+     "Sorry, Mr Minh is out at the moment. Can I take a message?"
+    ]
+   }
+  ],
+  "idioms": [
+   {
+    "idiom": "if I were you",
+    "label": "",
+    "en": "used to give somebody advice",
+    "ex": [
+     "If I were you, I'd take the earlier train."
+    ]
+   },
+   {
+    "idiom": "be yourself",
+    "label": "",
+    "en": "to act in a natural way, without trying to be somebody else",
+    "ex": [
+     "Just be yourself at the interview and you'll be fine."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "have been to or have gone to?",
+    "text": "Have been to means somebody went to a place and has come back: She has been to Paris twice. Have gone to means somebody went there and is still there now: She has gone to Paris (she isn't here)."
+   },
+   {
+    "type": "grammar",
+    "title": "be before adjectives",
+    "text": "In English, an adjective after the subject needs a form of be: She is happy, not She happy. The same is true before a place or a noun: He is at home; It is a good idea.",
+    "right": [
+     "She is very happy today."
+    ],
+    "wrong": [
+     "She very happy today."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "She very happy today.",
+   "good": "She is very happy today.",
+   "why": "English needs a form of be before an adjective"
+  },
+  "batch": 101,
+  "rev": 2
+ },
+ {
+  "id": "because-conj",
+  "hw": "because",
+  "pos": "conjunction",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "bɪˈkəz, bɪˈkɒz",
+   "us": "bɪˈkəz, bɪˈkɔːz, bɪˈkʌz"
+  },
+  "forms": [],
+  "note": "In very informal writing because is sometimes written 'cos or 'cause.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "for the reason that; used to say why something happens or is true",
+    "pat": [
+     "clause + because + clause",
+     "because + clause, + clause",
+     "Why…? Because…"
+    ],
+    "ex": [
+     "I stayed at home because I felt ill.",
+     "Because it was raining, the match was cancelled.",
+     "'Why are you laughing?' 'Because you look so funny in that hat!'"
+    ],
+    "col": [
+     "just because",
+     "only because",
+     "mainly because",
+     "partly because"
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used to explain why you are saying or asking something",
+    "pat": [
+     "question/statement + because + clause"
+    ],
+    "ex": [
+     "Are you OK? Because you look a bit pale.",
+     "Bring a coat, because it gets cold at night in Sapa."
+    ],
+    "col": []
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "because of somebody/something",
+    "label": "",
+    "en": "as a result of somebody or something",
+    "ex": [
+     "Our flight was late because of the storm.",
+     "Because of the traffic, we missed the start of the film."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "because or because of?",
+    "text": "Because is followed by a clause, with a subject and a verb: We stayed in because it rained. Because of is followed by a noun or pronoun: We stayed in because of the rain.",
+    "right": [
+     "We stayed in because it rained.",
+     "We stayed in because of the rain."
+    ],
+    "wrong": [
+     "We stayed in because the rain."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Because I was tired, so I went to bed early.",
+   "good": "Because I was tired, I went to bed early.",
+   "why": "don't use because and so together; use one of them"
+  },
+  "batch": 101,
+  "rev": 2
+ },
+ {
+  "id": "before-prep",
+  "hw": "before",
+  "pos": "preposition",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "bɪˈfɔː",
+   "us": "bɪˈfɔːr"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "earlier",
+    "gram": [],
+    "en": "at a time that comes first, not after somebody or something",
+    "pat": [
+     "before something",
+     "before doing something",
+     "the day before yesterday",
+     "just before…"
+    ],
+    "ex": [
+     "Please arrive before nine o'clock.",
+     "Wash your hands before eating.",
+     "I saw him the day before yesterday.",
+     "We got to the cinema just before the film started."
+    ],
+    "col": [
+     "just before",
+     "long before",
+     "the day before",
+     "before long"
+    ],
+    "opp": [
+     "after"
+    ]
+   },
+   {
+    "sp": "in order",
+    "gram": [],
+    "en": "in front of somebody or something in an order or a list",
+    "pat": [
+     "before somebody/something"
+    ],
+    "ex": [
+     "B comes before C in the alphabet.",
+     "Turn right just before the bridge."
+    ],
+    "col": [
+     "come before",
+     "right before"
+    ]
+   },
+   {
+    "sp": "more important",
+    "gram": [],
+    "en": "thinking of somebody or something as more important than somebody or something else",
+    "pat": [
+     "put somebody/something before somebody/something"
+    ],
+    "ex": [
+     "She always puts her children before herself.",
+     "For our team, safety comes before speed."
+    ],
+    "col": [
+     "put something before",
+     "come before"
+    ]
+   },
+   {
+    "sp": "in front of",
+    "gram": [
+     "formal"
+    ],
+    "en": "in front of somebody, so that they can see or hear",
+    "pat": [
+     "before somebody"
+    ],
+    "ex": [
+     "She sang before an audience of five hundred people.",
+     "He had to stand before the judge."
+    ],
+    "col": [
+     "before an audience",
+     "before the court"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "beforehand",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "before or ago?",
+    "text": "Ago counts back from now and comes after the time: I met him two years ago. Before (as an adverb) counts back from a time in the past: I had met him two years before. Before + noun means earlier than that event: before the war.",
+    "right": [
+     "I met him two years ago."
+    ],
+    "wrong": [
+     "I met him before two years."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I met my best friend before five years.",
+   "good": "I met my best friend five years ago.",
+   "why": "to count back from now, use time + ago"
+  },
+  "batch": 101,
+  "rev": 2
+ },
+ {
+  "id": "behind-prep",
+  "hw": "behind",
+  "pos": "preposition",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "bɪˈhaɪnd",
+   "us": "bɪˈhaɪnd"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "at the back",
+    "gram": [],
+    "en": "at or to the back of somebody or something",
+    "pat": [
+     "behind somebody/something",
+     "just/right behind…"
+    ],
+    "ex": [
+     "There's a small garden behind the house.",
+     "Who's that standing behind you?",
+     "The sun went behind a cloud."
+    ],
+    "col": [
+     "right behind",
+     "just behind",
+     "behind the door",
+     "close behind"
+    ],
+    "opp": [
+     "in front of"
+    ]
+   },
+   {
+    "sp": "slower/later",
+    "gram": [],
+    "en": "less successful or less advanced than somebody or something, or later than planned",
+    "pat": [
+     "behind somebody/something",
+     "behind schedule"
+    ],
+    "ex": [
+     "Our team is two points behind the leaders.",
+     "The new metro line is a year behind schedule.",
+     "I was behind the rest of the class after I was ill."
+    ],
+    "col": [
+     "behind schedule",
+     "fall behind",
+     "points behind"
+    ]
+   },
+   {
+    "sp": "cause",
+    "gram": [],
+    "en": "being the cause of something, or the person who planned it",
+    "pat": [
+     "be behind something"
+    ],
+    "ex": [
+     "Who was behind the idea of a school garden?",
+     "Police think a local gang is behind the robberies."
+    ],
+    "col": [
+     "be behind",
+     "the reason behind",
+     "the idea behind"
+    ]
+   },
+   {
+    "sp": "support",
+    "gram": [],
+    "en": "giving help and support to somebody",
+    "pat": [
+     "be behind somebody"
+    ],
+    "ex": [
+     "Don't worry about the exam. We're all behind you.",
+     "The whole village was behind the plan to clean the river."
+    ],
+    "col": [
+     "be right behind",
+     "be behind somebody all the way"
+    ]
+   },
+   {
+    "sp": "in the past",
+    "gram": [],
+    "en": "in the past; no longer a problem for somebody",
+    "pat": [
+     "put something behind you",
+     "be behind somebody"
+    ],
+    "ex": [
+     "She put her problems behind her and started again.",
+     "That difficult year is behind us now."
+    ],
+    "col": [
+     "put something behind you",
+     "be behind us now"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "behind somebody's back",
+    "label": "",
+    "en": "without somebody knowing, often in an unkind way",
+    "ex": [
+     "I hate it when people talk about me behind my back."
+    ]
+   },
+   {
+    "idiom": "behind the scenes",
+    "label": "",
+    "en": "secretly or not seen by the public",
+    "ex": [
+     "A lot of people work behind the scenes to make the festival happen."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "The car park is behind of the hotel.",
+   "good": "The car park is behind the hotel.",
+   "why": "behind is followed directly by the noun, with no of"
+  },
+  "batch": 101,
+  "rev": 2
+ },
+ {
+  "id": "below-prep",
+  "hw": "below",
+  "pos": "preposition",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "bɪˈləʊ",
+   "us": "bɪˈloʊ"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "lower place",
+    "gram": [],
+    "en": "at or to a lower place than somebody or something",
+    "pat": [
+     "below something",
+     "directly below something",
+     "just below something"
+    ],
+    "ex": [
+     "The kitchen is directly below my bedroom.",
+     "Please write your answer below the line.",
+     "From the hill we could see the town far below us."
+    ],
+    "col": [
+     "directly below",
+     "just below",
+     "far below",
+     "below the surface"
+    ],
+    "opp": [
+     "above"
+    ]
+   },
+   {
+    "sp": "less than",
+    "gram": [],
+    "en": "less than a number, price or level",
+    "pat": [
+     "below + number/level",
+     "below the age of…",
+     "below average"
+    ],
+    "ex": [
+     "Last night the temperature fell below zero.",
+     "Children below the age of five travel free.",
+     "Her marks were below average this term."
+    ],
+    "col": [
+     "below zero",
+     "below average",
+     "below sea level",
+     "well below"
+    ],
+    "opp": [
+     "above"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "below or under?",
+    "text": "Under often means directly lower than something and covered by it or touching it: The cat is under the table. Below means at a lower level, not always directly: The sun went below the hills. For ages, under is more common: children under five."
+   }
+  ],
+  "mistake": {
+   "bad": "Look at the picture at below.",
+   "good": "Look at the picture below.",
+   "why": "below needs no at before it"
+  },
+  "batch": 101,
+  "rev": 2
+ },
+ {
+  "id": "beside-prep",
+  "hw": "beside",
+  "pos": "preposition",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "bɪˈsaɪd",
+   "us": "bɪˈsaɪd"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "next to",
+    "gram": [],
+    "en": "next to or at the side of somebody or something",
+    "pat": [
+     "beside somebody/something",
+     "right beside…"
+    ],
+    "ex": [
+     "Come and sit beside me.",
+     "There's a small lamp beside the bed.",
+     "We had a picnic beside the river."
+    ],
+    "col": [
+     "right beside",
+     "sit beside",
+     "stand beside",
+     "beside the road"
+    ],
+    "syn": [
+     "next to"
+    ]
+   },
+   {
+    "sp": "compared with",
+    "gram": [],
+    "en": "compared with somebody or something",
+    "pat": [
+     "beside somebody/something"
+    ],
+    "ex": [
+     "Beside her older sister, she seems very quiet.",
+     "My problems seem small beside yours."
+    ],
+    "col": [
+     "look small beside",
+     "seem … beside"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "beside the point",
+    "label": "",
+    "en": "not important, or not connected with what you are talking about",
+    "ex": [
+     "Whether it's expensive is beside the point; we need a new fridge."
+    ]
+   },
+   {
+    "idiom": "be beside yourself (with something)",
+    "label": "",
+    "en": "to be so upset or excited that you cannot control your feelings",
+    "ex": [
+     "She was beside herself with worry when her son didn't come home."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "besides",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "beside or besides?",
+    "text": "Beside means 'next to': She sat beside me. Besides means 'as well as' or 'also': Besides English, she speaks Korean.",
+    "right": [
+     "She sat beside me.",
+     "Besides English, she speaks Korean."
+    ],
+    "wrong": [
+     "Beside English, she speaks Korean."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Beside English, I also study Japanese.",
+   "good": "Besides English, I also study Japanese.",
+   "why": "for 'as well as', use besides, with an s"
+  },
+  "batch": 101,
+  "rev": 2
+ },
+ {
+  "id": "between-prep",
+  "hw": "between",
+  "pos": "preposition",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "bɪˈtwiːn",
+   "us": "bɪˈtwiːn"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "place",
+    "gram": [],
+    "en": "in the space that separates two people, places or things",
+    "pat": [
+     "between A and B",
+     "between two things"
+    ],
+    "ex": [
+     "The bank is between the bakery and the bookshop.",
+     "Hue is between Hanoi and Ho Chi Minh City, on the central coast.",
+     "She sat between her parents at dinner."
+    ],
+    "col": [
+     "halfway between",
+     "in between",
+     "the space between"
+    ]
+   },
+   {
+    "sp": "time",
+    "gram": [],
+    "en": "after one time and before another",
+    "pat": [
+     "between A and B",
+     "between meals"
+    ],
+    "ex": [
+     "The shop closes between twelve and two for lunch.",
+     "Try not to eat between meals.",
+     "I'll call you some time between six and seven."
+    ],
+    "col": [
+     "between meals",
+     "in between"
+    ]
+   },
+   {
+    "sp": "range",
+    "gram": [],
+    "en": "somewhere from one number, price or age to another",
+    "pat": [
+     "between + number + and + number"
+    ],
+    "ex": [
+     "The tickets cost between £20 and £40.",
+     "Most of the students are between fifteen and eighteen."
+    ],
+    "col": [
+     "between … and"
+    ]
+   },
+   {
+    "sp": "connection",
+    "gram": [],
+    "en": "used to say which two or more people or things a friendship, a difference or a game is about",
+    "pat": [
+     "between A and B",
+     "the difference between…",
+     "a match between…"
+    ],
+    "ex": [
+     "What's the difference between a frog and a toad?",
+     "There's a close friendship between the two families.",
+     "Tonight's match between Vietnam and Thailand starts at eight."
+    ],
+    "col": [
+     "the difference between",
+     "a match between",
+     "the link between",
+     "the relationship between"
+    ]
+   },
+   {
+    "sp": "sharing",
+    "gram": [],
+    "en": "shared by two or more people; by working together",
+    "pat": [
+     "share something between…",
+     "between us/them…"
+    ],
+    "ex": [
+     "We shared the pizza between the three of us.",
+     "Between us, we carried the sofa up four floors."
+    ],
+    "col": [
+     "share between",
+     "split between",
+     "between us"
+    ]
+   },
+   {
+    "sp": "choice",
+    "gram": [],
+    "en": "used when you choose one of two or more people or things",
+    "pat": [
+     "choose/decide between A and B"
+    ],
+    "ex": [
+     "You have to choose between the red one and the blue one.",
+     "I can't decide between the two jobs."
+    ],
+    "col": [
+     "choose between",
+     "decide between",
+     "a choice between"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "between you and me",
+    "label": "",
+    "en": "used before you tell somebody a secret",
+    "ex": [
+     "Between you and me, I don't think the new manager will stay long."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "between or among?",
+    "text": "Use between for two people or things, or for a few that you see as separate: She sat between Tom and Mai. Use among for somebody or something inside a group seen as a whole: She sat among the crowd."
+   }
+  ],
+  "mistake": {
+   "bad": "What's the difference between tea with coffee?",
+   "good": "What's the difference between tea and coffee?",
+   "why": "use between A and B, not between A with B"
+  },
+  "batch": 101,
+  "rev": 2
+ },
+ {
+  "id": "both-det",
+  "hw": "both",
+  "pos": "determiner",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "bəʊθ",
+   "us": "boʊθ"
+  },
+  "forms": [],
+  "note": "For both … and (She speaks both English and Chinese), both is used before the first of two words or phrases.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used to talk about two people or things together; the two, and not only one",
+    "pat": [
+     "both + plural noun",
+     "both (of) the/my + plural noun",
+     "both … and …"
+    ],
+    "ex": [
+     "Both my parents are teachers.",
+     "Hold the cup with both hands; it's very hot.",
+     "Both the buses were full, so we walked.",
+     "There are shops on both sides of the road."
+    ],
+    "col": [
+     "both hands",
+     "both sides",
+     "both parents",
+     "both ways"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "both, either or neither?",
+    "text": "Both means the two together (Both answers are right). Either means one or the other (You can take either bus). Neither means not one and not the other, and is used with a positive verb (Neither answer is right).",
+    "right": [
+     "Neither of them likes coffee."
+    ],
+    "wrong": [
+     "Both of them don't like coffee."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Both of my brothers doesn't like coffee.",
+   "good": "Neither of my brothers likes coffee.",
+   "why": "for 'not one and not the other', use neither, not both … not"
+  },
+  "batch": 101,
+  "rev": 2
+ }
+]

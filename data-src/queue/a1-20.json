@@ -1,0 +1,893 @@
+[
+{
+"id": "brown-adj",
+"hw": "brown",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"of a color similar to that of wood or earth",
+"(of skin) deeply suntanned"
+],
+"ipa": {}
+},
+{
+"id": "busy-adj",
+"hw": "busy",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"actively or fully engaged or occupied",
+"overcrowded or cluttered with detail",
+"intrusive in a meddling or offensive manner",
+"crowded with or characterized by much activity",
+"(of facilities such as telephones or lavatories) unavailable for use by anyone else or indicating unavailability; (‘engaged’ is a British term for a busy telephone line)"
+],
+"ipa": {}
+},
+{
+"id": "careful-adj",
+"hw": "careful",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"exercising caution or showing care or attention",
+"cautiously attentive",
+"unhurried and with care and dignity",
+"full of cares or anxiety",
+"mindful of the future in spending money"
+],
+"ipa": {
+"uk": "ˈkeːfəl",
+"us": "ˈke(ə)rfəl"
+}
+},
+{
+"id": "clean-adj",
+"hw": "clean",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"free from dirt or impurities; or having clean habits",
+"free of restrictions or qualifications",
+"(of sound or color) free from anything that dulls or dims",
+"free from impurities",
+"(of a record) having no marks of discredit or offense"
+],
+"ipa": {
+"uk": "kliːn",
+"us": "klin"
+}
+},
+{
+"id": "clever-adj",
+"hw": "clever",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"showing self-interest and shrewdness in dealing with others",
+"mentally quick and resourceful",
+"showing inventiveness and skill"
+],
+"ipa": {
+"us": "ˈklevər"
+}
+},
+{
+"id": "close-adj",
+"hw": "close",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"at or within a short distance in space or time or having elements near each other",
+"close in relevance or relationship",
+"not far distant in time or space or degree or circumstances",
+"rigorously attentive; strict and thorough",
+"marked by fidelity to an original"
+],
+"ipa": {
+"uk": "kləʊs",
+"us": "kloʊs"
+}
+},
+{
+"id": "closed-adj",
+"hw": "closed",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"not open or affording passage or access",
+"(set theory) of an interval that contains both its endpoints",
+"not open",
+"used especially of mouth or eyes",
+"requiring union membership"
+],
+"ipa": {
+"uk": "kləʊzd",
+"us": "kloʊzd"
+}
+},
+{
+"id": "cloudy-adj",
+"hw": "cloudy",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"lacking definite form or limits",
+"full of or covered with clouds",
+"(of liquids) clouded as with sediment"
+],
+"ipa": {
+"uk": "ˈklaʊdi",
+"us": "ˈklaʊdi"
+}
+},
+{
+"id": "cold-adj",
+"hw": "cold",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"having a low or inadequate temperature or feeling a sensation of coldness or having been made cold by e.g. ice or refrigeration",
+"extended meanings; especially of psychological coldness; without human warmth or emotion",
+"having lost freshness through passage of time",
+"(color) giving no sensation of warmth",
+"marked by errorless familiarity"
+],
+"ipa": {}
+},
+{
+"id": "cool-adj",
+"hw": "cool",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"neither warm nor very cold; giving relief from heat",
+"marked by calm self-control (especially in trying circumstances); unemotional",
+"inducing the impression of coolness; used especially of greens and blues and violets when referring to color",
+"psychologically cool and unenthusiastic; unfriendly or unresponsive or showing dislike",
+"being satisfactory or in satisfactory condition"
+],
+"ipa": {}
+},
+{
+"id": "correct-adj",
+"hw": "correct",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"free from error; especially conforming to fact or truth",
+"socially right or correct",
+"in accord with accepted standards of usage or procedure",
+"correct in opinion or judgment"
+],
+"ipa": {}
+},
+{
+"id": "cute-adj",
+"hw": "cute",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"attractive especially by means of smallness or prettiness or quaintness",
+"obviously contrived to charm"
+],
+"ipa": {}
+},
+{
+"id": "dark-adj",
+"hw": "dark",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"devoid of or deficient in light or brightness; shadowed or black",
+"(used of color) having a dark hue",
+"brunet (used of hair or skin or eyes)",
+"stemming from evil characteristics or forces; wicked or dishonorable",
+"secret"
+],
+"ipa": {}
+},
+{
+"id": "dear-adj",
+"hw": "dear",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"dearly loved",
+"with or in a close or intimate relationship",
+"sincerely earnest",
+"having a high price"
+],
+"ipa": {}
+},
+{
+"id": "delicious-adj",
+"hw": "delicious",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"greatly pleasing or entertaining",
+"extremely pleasing to the sense of taste"
+],
+"ipa": {
+"uk": "dɪˈlɪʃəs",
+"us": "dəˈlɪʃəs"
+}
+},
+{
+"id": "different-adj",
+"hw": "different",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"unlike in nature or quality or form or degree",
+"distinctly separate from the first",
+"differing from all others; not ordinary",
+"distinct or separate"
+],
+"ipa": {}
+},
+{
+"id": "difficult-adj",
+"hw": "difficult",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"not easy; requiring great physical or mental effort to accomplish or comprehend or endure",
+"hard to control"
+],
+"ipa": {}
+},
+{
+"id": "dirty-adj",
+"hw": "dirty",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"soiled or likely to soil with dirt or grime",
+"(of behavior or especially language) characterized by obscenity or indecency",
+"vile; despicable",
+"spreading pollution or contamination; especially radioactive contamination",
+"contaminated with infecting organisms"
+],
+"ipa": {
+"uk": "ˈdɜːti",
+"us": "ˈdɜːrti"
+}
+},
+{
+"id": "dry-adj",
+"hw": "dry",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"free from liquid or moisture; lacking natural or normal moisture or depleted of water; or no longer wet",
+"humorously sarcastic or mocking",
+"lacking moisture or volatile components",
+"opposed to or prohibiting the production and sale of alcoholic beverages",
+"not producing milk"
+],
+"ipa": {}
+},
+{
+"id": "due-adj",
+"hw": "due",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"owed and payable immediately or on demand",
+"scheduled to arrive",
+"suitable to or expected in the circumstances",
+"capable of being assigned or credited to"
+],
+"ipa": {
+"uk": "djuː",
+"us": "du"
+}
+},
+{
+"id": "easy-adj",
+"hw": "easy",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"posing no difficulty; requiring little effort",
+"free from worry or anxiety",
+"not hurried or forced",
+"affording pleasure",
+"having little impact"
+],
+"ipa": {
+"uk": "ˈiːzi",
+"us": "ˈizi"
+}
+},
+{
+"id": "elementary-adj",
+"hw": "elementary",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"easy and not involved or complicated",
+"of or pertaining to or characteristic of elementary school or elementary education",
+"of or being the essential or basic part"
+],
+"ipa": {
+"uk": "(ˌ)elɪ̈ˈment(ə)rɪ",
+"us": "ˌelɪ̈ˈment(ə)ri"
+}
+},
+{
+"id": "everyday-adj",
+"hw": "everyday",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"found in the ordinary course of events",
+"appropriate for ordinary or routine occasions",
+"commonplace and ordinary"
+],
+"ipa": {}
+},
+{
+"id": "excellent-adj",
+"hw": "excellent",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"very good; of the highest quality"
+],
+"ipa": {
+"uk": "ˈeksələnt"
+}
+},
+{
+"id": "excited-adj",
+"hw": "excited",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"(of persons) excessively affected by emotion",
+"in an aroused state",
+"marked by uncontrolled excitement or emotion",
+"(of e.g. a molecule) made reactive or more reactive"
+],
+"ipa": {}
+},
+{
+"id": "exciting-adj",
+"hw": "exciting",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"creating or arousing excitement",
+"stimulating interest and discussion"
+],
+"ipa": {}
+},
+{
+"id": "expensive-adj",
+"hw": "expensive",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"high in price or charging high prices"
+],
+"ipa": {}
+},
+{
+"id": "fair-adj",
+"hw": "fair",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"free from favoritism or self-interest or bias or deception; conforming with established standards or rules",
+"not excessive or extreme",
+"very pleasing to the eye",
+"(of a baseball) hit between the foul lines",
+"lacking exceptional quality or ability"
+],
+"ipa": {}
+},
+{
+"id": "false-adj",
+"hw": "false",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"not in accordance with the fact or reality or actuality",
+"arising from error",
+"erroneous and usually accidental",
+"deliberately deceptive",
+"inappropriate to reality or facts"
+],
+"ipa": {
+"us": "fɔls"
+}
+},
+{
+"id": "famous-adj",
+"hw": "famous",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"widely known and esteemed"
+],
+"ipa": {}
+},
+{
+"id": "fast-adj",
+"hw": "fast",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"acting or moving or capable of acting or moving quickly",
+"(used of timepieces) indicating a time ahead of or later than the correct time",
+"at a rapid tempo",
+"(of surfaces) conducive to rapid speeds",
+"resistant to destruction or fading"
+],
+"ipa": {}
+},
+{
+"id": "fat-adj",
+"hw": "fat",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"having an (over)abundance of flesh",
+"having a relatively large diameter",
+"containing or composed of fat",
+"lucrative",
+"marked by great fruitfulness"
+],
+"ipa": {}
+},
+{
+"id": "favorite-adj",
+"hw": "favorite",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [
+"favourite"
+],
+"wordnet": [
+"appealing to the general public",
+"preferred above all others and treated with partiality"
+],
+"ipa": {}
+},
+{
+"id": "fine-adj",
+"hw": "fine",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"being satisfactory or in satisfactory condition",
+"minutely precise especially in differences in meaning",
+"thin in thickness or diameter",
+"characterized by elegance or refinement or accomplishment",
+"of textures that are smooth to the touch or substances consisting of relatively small particles"
+],
+"ipa": {
+"us": "faɪn"
+}
+},
+{
+"id": "first-adj",
+"hw": "first",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"preceding all others in time or space or degree",
+"highest in pitch or chief among parts or voices or instruments or orchestra sections",
+"serving to begin",
+"ranking above all others",
+"serving to set in motion"
+],
+"ipa": {}
+},
+{
+"id": "foggy-adj",
+"hw": "foggy",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"stunned or confused and slow to react (as from blows or drunkenness or exhaustion)",
+"indistinct or hazy in outline",
+"filled or abounding with fog or mist",
+"obscured by fog"
+],
+"ipa": {}
+},
+{
+"id": "following-adj",
+"hw": "following",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"about to be mentioned or specified",
+"immediately following in time or order",
+"going or proceeding or coming after in the same direction",
+"in the desired direction"
+],
+"ipa": {
+"uk": "ˈfɒləʊɪŋ",
+"us": "ˈfɑloʊɪŋ"
+}
+},
+{
+"id": "foreign-adj",
+"hw": "foreign",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"of concern to or concerning the affairs of other nations (other than your own)",
+"relating to or originating in or characteristic of another place or part of the world",
+"not contained in or deriving from the essential nature of something",
+"not belonging to that in which it is contained; introduced from an outside source"
+],
+"ipa": {
+"uk": "ˈfɒrɪn",
+"us": "ˈfɔrɪn"
+}
+},
+{
+"id": "free-adj",
+"hw": "free",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"not limited or hampered; not under compulsion or restraint",
+"unconstrained or not chemically bound in a molecule or not fixed and capable of relatively unrestricted motion",
+"costing nothing",
+"not occupied or in use",
+"not fixed in position"
+],
+"ipa": {}
+},
+{
+"id": "front-adj",
+"hw": "front",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"relating to or located in the front"
+],
+"ipa": {}
+},
+{
+"id": "full-adj",
+"hw": "full",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"containing as much or as many as is possible or normal",
+"constituting the full quantity or extent; complete",
+"complete in extent or degree and in every particular",
+"filled to satisfaction with food or drink",
+"(of sound) having marked deepness and body"
+],
+"ipa": {}
+},
+{
+"id": "fun-adj",
+"hw": "fun",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"agreeably diverting"
+],
+"ipa": {}
+},
+{
+"id": "funny-adj",
+"hw": "funny",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"arousing or provoking laughter",
+"beyond or deviating from the usual or expected",
+"not as expected",
+"experiencing odd bodily sensations"
+],
+"ipa": {}
+},
+{
+"id": "glad-adj",
+"hw": "glad",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"showing or causing joy and pleasure; especially made happy",
+"eagerly disposed to act or to be of service",
+"feeling happy appreciation",
+"cheerful and bright"
+],
+"ipa": {}
+},
+{
+"id": "gold-adj",
+"hw": "gold",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"made from or covered with gold",
+"having the deep slightly brownish color of gold"
+],
+"ipa": {
+"uk": "ɡəʊld",
+"us": "ɡoʊld"
+}
+},
+{
+"id": "good-adj",
+"hw": "good",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"having desirable or positive qualities especially those suitable for a thing specified",
+"having the normally expected amount",
+"morally admirable",
+"deserving of esteem and respect",
+"promoting or enhancing well-being"
+],
+"ipa": {}
+},
+{
+"id": "gray-adj",
+"hw": "gray",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [
+"grey"
+],
+"wordnet": [
+"of an achromatic color of any lightness intermediate between the extremes of white and black",
+"showing characteristics of age, especially having grey or white hair",
+"used to signify the Confederate forces in the American Civil War (who wore grey uniforms)",
+"intermediate in character or position"
+],
+"ipa": {}
+},
+{
+"id": "great-adj",
+"hw": "great",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"relatively large in size or number or extent; larger than others of its kind",
+"of major significance or importance",
+"remarkable or out of the ordinary in degree or magnitude or effect",
+"excellent",
+"uppercase"
+],
+"ipa": {}
+},
+{
+"id": "green-adj",
+"hw": "green",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"of the color between blue and yellow in the color spectrum; similar to the color of fresh grass",
+"concerned with or supporting or in conformity with the political principles of the Green Party",
+"not fully developed or mature; not ripe",
+"looking pale and unhealthy",
+"naive and easily deceived or tricked"
+],
+"ipa": {}
+},
+{
+"id": "handsome-adj",
+"hw": "handsome",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"pleasing in appearance especially by reason of conformity to ideals of form and proportion",
+"given or giving freely"
+],
+"ipa": {}
+},
+{
+"id": "happy-adj",
+"hw": "happy",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"enjoying or showing or marked by joy or pleasure",
+"marked by good fortune",
+"eagerly disposed to act or to be of service",
+"well expressed and to the point"
+],
+"ipa": {
+"uk": "ˈhæpiː",
+"us": "ˈhæpi"
+}
+},
+{
+"id": "hard-adj",
+"hw": "hard",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"not easy; requiring great physical or mental effort to accomplish or comprehend or endure",
+"dispassionate",
+"resisting weight or pressure",
+"very strong or vigorous",
+"characterized by effort to the point of exhaustion; especially physical effort"
+],
+"ipa": {
+"uk": "hɑːd",
+"us": "hɑrd"
+}
+},
+{
+"id": "healthy-adj",
+"hw": "healthy",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"having or indicating good health in body or mind; free from infirmity or disease",
+"financially secure and functioning well",
+"promoting health; healthful",
+"exercising or showing good judgment",
+"large in amount or extent or degree"
+],
+"ipa": {}
+},
+{
+"id": "heavy-adj",
+"hw": "heavy",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"of comparatively great physical weight or density",
+"unusually great in degree or quantity or number",
+"of the military or industry; using (or being) the heaviest and most powerful armaments or weapons or equipment",
+"marked by great psychological weight; weighted down especially with sadness or troubles or weariness",
+"usually describes a large person who is fat but has a large frame to carry it"
+],
+"ipa": {}
+},
+{
+"id": "high-adj",
+"hw": "high",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"greater than normal in quantity or amount",
+"(literal meaning) being at or having a relatively great or specific elevation or upward extension (sometimes used in combinations like ‘knee-high’)",
+"standing above others in quality or position",
+"used of sounds and voices; high in pitch or frequency",
+"happy and excited and energetic"
+],
+"ipa": {}
+},
+{
+"id": "hot-adj",
+"hw": "hot",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"used of physical heat; having a high or higher than desirable temperature or giving off heat or feeling or causing a sensation of heat or burning",
+"characterized by violent and forceful activity or movement; very intense",
+"(extended meanings, especially of psychological heat) marked by intensity or vehemence especially of passion or enthusiasm",
+"(color) bold and intense",
+"sexually excited or exciting"
+],
+"ipa": {
+"uk": "hɒt",
+"us": "hɑt"
+}
+},
+{
+"id": "hungry-adj",
+"hw": "hungry",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"feeling hunger; feeling a need or desire to eat food",
+"(usually followed by ‘for’) extremely desirous"
+],
+"ipa": {}
+},
+{
+"id": "ideal-adj",
+"hw": "ideal",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"conforming to an ultimate standard of perfection or excellence; embodying an ideal",
+"constituting or existing only in the form of an idea or mental image or conception",
+"of or relating to the philosophical doctrine of the reality of ideas"
+],
+"ipa": {}
+},
+{
+"id": "important-adj",
+"hw": "important",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"of great significance or value",
+"important in effect or meaning",
+"of extreme importance; vital to the resolution of a crisis",
+"having authority or ascendancy or influence",
+"having or suggesting a consciousness of high position"
+],
+"ipa": {
+"uk": "ɪmˈpɔːtənt",
+"us": "ɪmˈpɔrtənt"
+}
+},
+{
+"id": "interested-adj",
+"hw": "interested",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"having or showing interest; especially curiosity or fascination or concern",
+"involved in or affected by or having a claim to or share in"
+],
+"ipa": {}
+}
+]

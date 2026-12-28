@@ -1,0 +1,2945 @@
+[
+ {
+  "id": "both-pron",
+  "hw": "both",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "bəʊθ",
+   "us": "boʊθ"
+  },
+  "forms": [],
+  "note": "see also both (determiner) and both … and …",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used to talk about two people or things together, meaning the first one and the second one too",
+    "pat": [
+     "both of us/you/them",
+     "both of the/my/these + plural noun",
+     "we/you/they both",
+     "them both"
+    ],
+    "ex": [
+     "Both of my brothers live in Da Nang.",
+     "I bought two cakes and ate both before lunch.",
+     "We were both tired after the long journey.",
+     "'Red or blue?' 'I like them both.'"
+    ],
+    "col": [
+     "both of us",
+     "both of them",
+     "we both",
+     "they both"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "both of them / they both",
+    "text": "After both of, use an object pronoun (us, you, them). When both comes after the subject, use a subject pronoun (we, you, they). Put both after be and after helping verbs, but before other verbs: They are both students. They have both finished. They both live in Hue.",
+    "right": [
+     "Both of them are teachers.",
+     "They both work at night."
+    ],
+    "wrong": [
+     "Both of they are teachers.",
+     "They work both at night."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Both of my sister are doctors.",
+   "good": "Both of my sisters are doctors.",
+   "why": "both of is followed by a plural noun"
+  },
+  "batch": 102,
+  "rev": 2
+ },
+ {
+  "id": "but-conj",
+  "hw": "but",
+  "pos": "conjunction",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "bət, bʌt",
+   "us": "bət, bʌt"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "different idea",
+    "gram": [],
+    "en": "used to join two ideas that are different, or to add something you would not expect",
+    "pat": [
+     "… , but …",
+     "adjective but adjective"
+    ],
+    "ex": [
+     "I like coffee, but I don't like tea.",
+     "The hotel was small but very clean.",
+     "She studied hard, but she didn't pass the test.",
+     "It's expensive, but the food is excellent."
+    ],
+    "col": [
+     "small but…",
+     "yes, but…",
+     "but still"
+    ]
+   },
+   {
+    "sp": "polite words",
+    "gram": [
+     "spoken"
+    ],
+    "en": "used after \"sorry\" or \"excuse me\" before you say no, ask a question or say what you think",
+    "pat": [
+     "sorry, but …",
+     "excuse me, but …"
+    ],
+    "ex": [
+     "I'm sorry, but I can't come to your party.",
+     "Excuse me, but is this seat free?",
+     "Sorry, but I think you're wrong."
+    ],
+    "col": [
+     "I'm sorry, but",
+     "excuse me, but"
+    ]
+   },
+   {
+    "sp": "surprise/not agree",
+    "gram": [
+     "spoken"
+    ],
+    "en": "used at the start of a reply to show that you are surprised or do not agree",
+    "pat": [
+     "But …!"
+    ],
+    "ex": [
+     "'We're moving to Hanoi.' 'But you love it here!'",
+     "'Turn off the TV.' 'But the film hasn't finished!'",
+     "But I only bought these shoes yesterday!"
+    ]
+   },
+   {
+    "sp": "not only … but",
+    "gram": [],
+    "en": "used after \"not only …\" to add a second idea, which is often stronger or more surprising",
+    "pat": [
+     "not only … but (also) …"
+    ],
+    "ex": [
+     "She speaks not only English but also Chinese.",
+     "The new bus is not only cheap but also good for the environment."
+    ],
+    "col": [
+     "not only … but also"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "but then (again)",
+    "label": "",
+    "en": "used to add something that makes what you just said seem less surprising",
+    "ex": [
+     "He's very good at football, but then he practises every day."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "but or however?",
+    "text": "But joins two parts of one sentence: It was late, but we kept working. However usually starts a new sentence or part of a sentence and is followed by a comma: It was late. However, we kept working. However is more formal than but."
+   }
+  ],
+  "mistake": {
+   "bad": "Although it was raining, but we went out.",
+   "good": "Although it was raining, we went out.",
+   "why": "don't use although and but in the same sentence; use one of them"
+  },
+  "batch": 102,
+  "rev": 2
+ },
+ {
+  "id": "by-prep",
+  "hw": "by",
+  "pos": "preposition",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "baɪ",
+   "us": "baɪ"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "who does it",
+    "gram": [],
+    "en": "used to say who or what does the action, after verbs like \"is made\" or \"was broken\"",
+    "pat": [
+     "be + past participle + by somebody/something"
+    ],
+    "ex": [
+     "The window was broken by a football.",
+     "The city is visited by millions of tourists every year.",
+     "We were woken up by the noise of the rain."
+    ],
+    "col": [
+     "be caused by",
+     "be followed by",
+     "be written by"
+    ]
+   },
+   {
+    "sp": "who made it",
+    "gram": [],
+    "en": "used to say who has written, painted or made something",
+    "pat": [
+     "a book/song/film/painting by somebody"
+    ],
+    "ex": [
+     "We're reading a short story by a Vietnamese writer.",
+     "Have you heard the new album by that band?",
+     "Is this painting by a famous artist?"
+    ],
+    "col": [
+     "a book by",
+     "a film by",
+     "a song by"
+    ]
+   },
+   {
+    "sp": "how",
+    "gram": [],
+    "en": "used to say how somebody does something or how something happens",
+    "pat": [
+     "by + noun (by hand, by email)",
+     "by doing something"
+    ],
+    "ex": [
+     "You can book tickets by phone or by email.",
+     "She learnt English by watching films with subtitles.",
+     "These bags are all made by hand.",
+     "Can I pay by card?"
+    ],
+    "col": [
+     "by hand",
+     "by email",
+     "by card",
+     "by doing"
+    ]
+   },
+   {
+    "sp": "transport",
+    "gram": [],
+    "en": "used to say how you travel, with no \"a\" or \"the\" before the noun",
+    "pat": [
+     "by car/bus/train/plane/boat/bike"
+    ],
+    "ex": [
+     "We went to Da Lat by bus.",
+     "Is it quicker to go by train or by plane?",
+     "Most students come to school by motorbike."
+    ],
+    "col": [
+     "by car",
+     "by bus",
+     "by train",
+     "by plane",
+     "by bike"
+    ]
+   },
+   {
+    "sp": "near",
+    "gram": [],
+    "en": "next to somebody or something, or very near them",
+    "pat": [
+     "by something/somebody"
+    ],
+    "ex": [
+     "Come and sit by me.",
+     "They have a small house by the sea.",
+     "I'll wait for you by the main door."
+    ],
+    "col": [
+     "by the window",
+     "by the sea",
+     "by the river",
+     "by the door"
+    ],
+    "syn": [
+     "next to",
+     "beside"
+    ]
+   },
+   {
+    "sp": "not later than",
+    "gram": [],
+    "en": "not later than a time or date",
+    "pat": [
+     "by + time/date",
+     "by the time …"
+    ],
+    "ex": [
+     "Please finish this report by Friday.",
+     "I need to be home by ten o'clock.",
+     "By the time we arrived, the film had already started."
+    ],
+    "col": [
+     "by tomorrow",
+     "by then",
+     "by the end of",
+     "by the time"
+    ],
+    "syn": [
+     "before",
+     "no later than"
+    ]
+   },
+   {
+    "sp": "past",
+    "gram": [],
+    "en": "past somebody or something, going from one side to the other side",
+    "pat": [
+     "walk/drive/go by somebody/something"
+    ],
+    "ex": [
+     "She walked by me without saying hello.",
+     "We drove by our old school on the way home."
+    ]
+   },
+   {
+    "sp": "how much",
+    "gram": [],
+    "en": "used to say how much bigger, smaller, more or less something is",
+    "pat": [
+     "by + amount"
+    ],
+    "ex": [
+     "Prices have gone up by ten per cent.",
+     "She won the race by two seconds.",
+     "We missed the last train by a minute."
+    ],
+    "col": [
+     "by ten per cent",
+     "by two points",
+     "by a minute"
+    ]
+   },
+   {
+    "sp": "numbers/size",
+    "gram": [],
+    "en": "used in maths (for example 10 ÷ 2), and when you give the size of a room or other area",
+    "pat": [
+     "divided/multiplied by",
+     "… metres by … metres"
+    ],
+    "ex": [
+     "Ten divided by two is five.",
+     "Multiply the number by three.",
+     "The bedroom is three metres by four."
+    ],
+    "col": [
+     "divided by",
+     "multiplied by"
+    ]
+   },
+   {
+    "sp": "one after another",
+    "gram": [],
+    "en": "used to show that something happens in parts or one after another, or to give the unit for a price",
+    "pat": [
+     "one by one",
+     "day by day",
+     "by the hour/day"
+    ],
+    "ex": [
+     "The children came into the room one by one.",
+     "Her English is getting better day by day.",
+     "In this job, you're paid by the hour."
+    ],
+    "col": [
+     "one by one",
+     "day by day",
+     "step by step",
+     "by the hour"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "by yourself",
+    "label": "",
+    "en": "alone, or without help from anybody",
+    "ex": [
+     "My grandmother lives by herself.",
+     "Did you make this cake by yourself?"
+    ]
+   },
+   {
+    "idiom": "by the way",
+    "label": "",
+    "en": "used to start talking about something new, which is not part of what you were saying",
+    "ex": [
+     "By the way, have you seen my glasses?"
+    ]
+   },
+   {
+    "idiom": "by mistake",
+    "label": "",
+    "en": "without wanting or planning to do it",
+    "ex": [
+     "I took your umbrella by mistake."
+    ]
+   },
+   {
+    "idiom": "by chance",
+    "label": "",
+    "en": "in a way that nobody planned",
+    "ex": [
+     "We met by chance at the airport in Singapore."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "by or until?",
+    "text": "By means 'not later than': Please send it by Monday (any time before Monday, but not after). Until means 'up to that time, and then stop': I'll wait until Monday."
+   },
+   {
+    "type": "grammar",
+    "title": "by car, on foot",
+    "text": "Don't use a, the or my after by when you talk about travel: by car, by train, by bike. But say on foot, and in my car, on the bus, on the train.",
+    "right": [
+     "I go to work by bus.",
+     "I go to work on foot."
+    ],
+    "wrong": [
+     "I go to work by the bus.",
+     "I go to work by foot."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I go to school by foot.",
+   "good": "I go to school on foot.",
+   "why": "say on foot, not by foot"
+  },
+  "batch": 102,
+  "rev": 2
+ },
+ {
+  "id": "can-modalauxiliary",
+  "hw": "can",
+  "pos": "modal auxiliary",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "kən, kæn",
+   "us": "kən, kæn"
+  },
+  "forms": [
+   "cannot",
+   "can't",
+   "could"
+  ],
+  "note": "a modal verb: followed by a verb without to; no -s after he, she or it; negative cannot or can't; past and polite form could",
+  "senses": [
+   {
+    "sp": "ability",
+    "gram": [],
+    "en": "used to say that somebody knows how to do something, or that it is possible for them to do it",
+    "pat": [
+     "can do something",
+     "can't do something",
+     "Can you …?"
+    ],
+    "ex": [
+     "My little sister can swim.",
+     "Can you speak Japanese?",
+     "He can run five kilometres in twenty minutes.",
+     "I can't open this jar – it's too tight."
+    ],
+    "col": [
+     "can easily",
+     "can't even",
+     "can still"
+    ]
+   },
+   {
+    "sp": "permission",
+    "gram": [],
+    "en": "used to say that somebody is allowed to do something, or to ask if you are allowed to do it",
+    "pat": [
+     "can do something",
+     "Can I …?"
+    ],
+    "ex": [
+     "You can use my laptop if you like.",
+     "Can I go home now?",
+     "Students can't use their phones during the test."
+    ],
+    "col": [
+     "Can I …?",
+     "you can't"
+    ]
+   },
+   {
+    "sp": "asking",
+    "gram": [],
+    "en": "used to ask somebody to do something for you",
+    "pat": [
+     "Can you …?"
+    ],
+    "ex": [
+     "Can you help me with these bags?",
+     "Can you close the window, please?",
+     "Can you tell me the way to the station?"
+    ],
+    "col": [
+     "Can you …, please?"
+    ]
+   },
+   {
+    "sp": "offering",
+    "gram": [],
+    "en": "used to offer to help somebody or to do something for them",
+    "pat": [
+     "Can I …?",
+     "I can …"
+    ],
+    "ex": [
+     "Can I help you?",
+     "I can drive you to the airport if you want.",
+     "Can I get you a drink?"
+    ]
+   },
+   {
+    "sp": "possible",
+    "gram": [],
+    "en": "used to say that something is possible, or that it happens at some times",
+    "pat": [
+     "can be + adjective",
+     "can do something"
+    ],
+    "ex": [
+     "It can be very hot in Ho Chi Minh City in April.",
+     "Learning a language can take years.",
+     "Anyone can make a mistake."
+    ]
+   },
+   {
+    "sp": "see, hear, etc.",
+    "gram": [],
+    "en": "used with verbs such as see, hear, smell and feel to talk about what you notice at the moment",
+    "pat": [
+     "can see/hear/smell/taste/feel something"
+    ],
+    "ex": [
+     "I can smell something burning.",
+     "Can you see the mountains from your window?",
+     "I can't hear you – the music is too loud."
+    ],
+    "col": [
+     "can see",
+     "can hear",
+     "can smell"
+    ]
+   },
+   {
+    "sp": "sure it isn't true",
+    "gram": [],
+    "en": "used in the form \"can't\" to say that you are sure something is not true",
+    "pat": [
+     "can't be …"
+    ],
+    "ex": [
+     "That can't be right – I paid you yesterday.",
+     "You can't be hungry again! We've just had lunch."
+    ],
+    "col": [
+     "can't be right",
+     "can't be true"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "can't help (doing) something",
+    "label": "",
+    "en": "if you can't help doing something, you cannot stop yourself from doing it",
+    "ex": [
+     "I can't help worrying about my exams."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "can + verb (no to, no -s)",
+    "text": "After can, use the verb without to. Can does not change with he, she or it, and questions do not use do.",
+    "right": [
+     "She can swim.",
+     "Can you swim?"
+    ],
+    "wrong": [
+     "She can to swim.",
+     "She cans swim.",
+     "Do you can swim?"
+    ]
+   },
+   {
+    "type": "which",
+    "title": "can or could?",
+    "text": "Both can and could ask for things, but could is more polite: Could you help me, please? For ability in the past, use could: I could read when I was four."
+   }
+  ],
+  "mistake": {
+   "bad": "I can to play the guitar.",
+   "good": "I can play the guitar.",
+   "why": "after can, use the verb without to"
+  },
+  "batch": 102,
+  "rev": 2
+ },
+ {
+  "id": "could-modalauxiliary",
+  "hw": "could",
+  "pos": "modal auxiliary",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "kəd, kʊd",
+   "us": "kəd, kʊd"
+  },
+  "forms": [
+   "couldn't"
+  ],
+  "note": "a modal verb: followed by a verb without to; negative could not or couldn't",
+  "senses": [
+   {
+    "sp": "past ability",
+    "gram": [],
+    "en": "used as the past of \"can\" to say that somebody knew how to do something, or that it was possible for them",
+    "pat": [
+     "could do something",
+     "couldn't do something"
+    ],
+    "ex": [
+     "I could swim when I was five.",
+     "We couldn't find a hotel, so we slept in the car.",
+     "By the age of ten, she could speak three languages."
+    ],
+    "col": [
+     "could already",
+     "couldn't even"
+    ]
+   },
+   {
+    "sp": "polite asking",
+    "gram": [],
+    "en": "used to ask somebody politely to do something, or to ask politely if you can do something",
+    "pat": [
+     "Could you …?",
+     "Could I …?"
+    ],
+    "ex": [
+     "Could you say that again, please?",
+     "Could I borrow your pen for a minute?",
+     "Could you possibly send me the file today?"
+    ],
+    "col": [
+     "Could you please …",
+     "Could I possibly …"
+    ]
+   },
+   {
+    "sp": "possible",
+    "gram": [],
+    "en": "used to say that something is possible or may happen",
+    "pat": [
+     "could do something",
+     "could be …"
+    ],
+    "ex": [
+     "Take an umbrella – it could rain later.",
+     "That could be the answer to our problem.",
+     "The trip could cost more than we planned."
+    ],
+    "syn": [
+     "might",
+     "may"
+    ]
+   },
+   {
+    "sp": "suggesting",
+    "gram": [],
+    "en": "used to give an idea or a plan to somebody",
+    "pat": [
+     "could do something",
+     "We could …",
+     "You could …"
+    ],
+    "ex": [
+     "We could meet at the café after class.",
+     "You could try asking your teacher.",
+     "If you're bored, you could help me cook."
+    ]
+   },
+   {
+    "sp": "reported speech",
+    "gram": [],
+    "en": "used as the past of \"can\" when you say what somebody said or asked",
+    "pat": [
+     "said (that) … could …",
+     "asked if … could …"
+    ],
+    "ex": [
+     "She said she could come on Saturday.",
+     "He asked if he could leave early."
+    ]
+   },
+   {
+    "sp": "not real",
+    "gram": [],
+    "en": "used with \"if\" and \"wish\" to talk about things that are not real or not true now",
+    "pat": [
+     "If …, … could …",
+     "wish … could …"
+    ],
+    "ex": [
+     "If I had more money, I could buy a bigger flat.",
+     "I wish I could fly!",
+     "If you could live anywhere, where would you live?"
+    ]
+   },
+   {
+    "sp": "past chance",
+    "gram": [],
+    "en": "used with \"have\" to say that something was possible in the past but did not happen",
+    "pat": [
+     "could have done something"
+    ],
+    "ex": [
+     "You could have hurt yourself!",
+     "We could have won if we'd played better.",
+     "I could have come with you, but nobody asked me."
+    ],
+    "col": [
+     "could have done"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "couldn't be better",
+    "label": "",
+    "en": "used to say that something is very good",
+    "ex": [
+     "'How's the new job?' 'It couldn't be better!'"
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "could or was able to?",
+    "text": "For one success at one time in the past, use was/were able to or managed to, not could. For a general ability in the past, and in negative sentences, could is fine: I could swim at five. We couldn't fix the car.",
+    "right": [
+     "After three hours, we managed to fix the car.",
+     "After three hours, we were able to fix the car."
+    ],
+    "wrong": [
+     "After three hours, we could fix the car."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Could you to help me?",
+   "good": "Could you help me?",
+   "why": "after could, use the verb without to"
+  },
+  "batch": 102,
+  "rev": 2
+ },
+ {
+  "id": "did-doverb",
+  "hw": "did",
+  "pos": "do-verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "dɪd",
+   "us": "dɪd"
+  },
+  "forms": [
+   "didn't"
+  ],
+  "note": "see do",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the past form of \"do\", used as a main verb and to make questions and negatives in the past simple",
+    "pat": [
+     "Did … + verb?",
+     "didn't + verb"
+    ],
+    "ex": [
+     "Did you watch the match last night?",
+     "I didn't do my homework yesterday, so I did it this morning."
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "Did you went to school today?",
+   "good": "Did you go to school today?",
+   "why": "after did, use the basic form of the verb (go), not the past form (went)"
+  },
+  "batch": 102,
+  "rev": 2
+ },
+ {
+  "id": "do-doverb",
+  "hw": "do",
+  "pos": "do-verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "də, duː",
+   "us": "də, duː"
+  },
+  "forms": [
+   "does",
+   "did",
+   "done",
+   "doing",
+   "don't",
+   "doesn't",
+   "didn't"
+  ],
+  "note": "As a helping verb, do makes questions and negatives in the present simple and past simple. Short forms: don't, doesn't, didn't.",
+  "senses": [
+   {
+    "sp": "questions & negatives",
+    "gram": [],
+    "en": "used before another verb to make questions and negative sentences in the present simple and past simple",
+    "pat": [
+     "do/does/did + subject + verb?",
+     "do not/don't + verb"
+    ],
+    "ex": [
+     "Do you like spicy food?",
+     "Where does your brother work?",
+     "I don't know the answer.",
+     "We didn't hear the alarm this morning."
+    ]
+   },
+   {
+    "sp": "short answers",
+    "gram": [],
+    "en": "used in place of another verb, so that you need not say it again: in short answers, in short questions at the end of a sentence, and after \"so\" or \"too\"",
+    "pat": [
+     "Yes, I do. / No, I don't.",
+     "…, don't you?",
+     "so do I"
+    ],
+    "ex": [
+     "'Do you play tennis?' 'Yes, I do.'",
+     "You live near the park, don't you?",
+     "She likes jazz, and so do I.",
+     "'I love this song.' 'I do too!'"
+    ],
+    "col": [
+     "so do I",
+     "Yes, I do",
+     "No, I don't"
+    ]
+   },
+   {
+    "sp": "strong meaning",
+    "gram": [
+     "spoken"
+    ],
+    "en": "used before a verb to make what you say stronger, for example to show that you really mean it",
+    "pat": [
+     "do + verb"
+    ],
+    "ex": [
+     "I do like your new haircut!",
+     "Do sit down and make yourself at home.",
+     "He didn't call, but he did send a message."
+    ]
+   },
+   {
+    "sp": "an activity",
+    "gram": [
+     "T"
+    ],
+    "en": "to perform an action or an activity",
+    "pat": [
+     "do something",
+     "do the shopping/cooking/cleaning",
+     "What are you doing?"
+    ],
+    "ex": [
+     "What are you doing this weekend?",
+     "I'll do the washing-up after dinner.",
+     "Have you done your homework?",
+     "My mum does yoga every morning."
+    ],
+    "col": [
+     "do homework",
+     "do the shopping",
+     "do the cooking",
+     "do housework",
+     "do exercise",
+     "do yoga"
+    ]
+   },
+   {
+    "sp": "job/study",
+    "gram": [
+     "T"
+    ],
+    "en": "to have something as your job, or to study a subject",
+    "pat": [
+     "What do you do?",
+     "do a course/subject"
+    ],
+    "ex": [
+     "'What do you do?' 'I'm a nurse.'",
+     "She's doing a degree in law.",
+     "I did history and geography at school."
+    ],
+    "col": [
+     "do a course",
+     "do a degree",
+     "do a job"
+    ]
+   },
+   {
+    "sp": "how well",
+    "gram": [
+     "I"
+    ],
+    "en": "used to say how well or badly somebody or something is going",
+    "pat": [
+     "do well/badly",
+     "How are you doing?"
+    ],
+    "ex": [
+     "She did very well in her exams.",
+     "How are you doing these days?",
+     "The company is doing badly this year."
+    ],
+    "col": [
+     "do well",
+     "do badly",
+     "do better"
+    ]
+   },
+   {
+    "sp": "enough",
+    "gram": [
+     "I"
+    ],
+    "en": "to be enough, or good enough, for what you need",
+    "pat": [
+     "something will do",
+     "that'll do"
+    ],
+    "ex": [
+     "'I haven't got a pen.' 'A pencil will do.'",
+     "That'll do for today – let's stop here."
+    ]
+   },
+   {
+    "sp": "good or bad result",
+    "gram": [
+     "T"
+    ],
+    "en": "to cause something good or bad to happen to somebody or something",
+    "pat": [
+     "do somebody good",
+     "do damage (to something)"
+    ],
+    "ex": [
+     "A holiday will do you good.",
+     "The storm did a lot of damage to the roof.",
+     "Too much sugar does your teeth no good."
+    ],
+    "col": [
+     "do somebody good",
+     "do damage",
+     "do harm"
+    ]
+   },
+   {
+    "sp": "make/serve",
+    "gram": [
+     "T"
+    ],
+    "en": "to make, prepare or sell something, especially food",
+    "pat": [
+     "do something",
+     "do somebody something"
+    ],
+    "ex": [
+     "The café on the corner does a great breakfast.",
+     "I'll do some sandwiches for the trip.",
+     "Can you do me a copy of this page?"
+    ]
+   }
+  ],
+  "phrasal": [
+   {
+    "pv": "do up",
+    "gram": [
+     "T"
+    ],
+    "en": "to close a coat, shirt or bag, or to tie a shoe",
+    "pat": [
+     "do something up",
+     "do up something"
+    ],
+    "ex": [
+     "Do up your coat – it's cold outside.",
+     "Can you help me do up this button?"
+    ]
+   },
+   {
+    "pv": "do without",
+    "gram": [
+     "I",
+     "T"
+    ],
+    "en": "to live or work without something you would like to have",
+    "pat": [
+     "do without something",
+     "do without"
+    ],
+    "ex": [
+     "I can't do without my phone for a whole day.",
+     "There's no milk, so we'll have to do without."
+    ]
+   }
+  ],
+  "idioms": [
+   {
+    "idiom": "could do with something",
+    "label": "",
+    "en": "to need or want something",
+    "ex": [
+     "I could do with a cup of tea.",
+     "This room could do with a good clean."
+    ]
+   },
+   {
+    "idiom": "have something/nothing to do with somebody/something",
+    "label": "",
+    "en": "to be connected or not connected with somebody or something",
+    "ex": [
+     "Her job has something to do with computers.",
+     "That has nothing to do with you."
+    ]
+   },
+   {
+    "idiom": "do your best",
+    "label": "",
+    "en": "to try as hard as you can",
+    "ex": [
+     "Don't worry about the result – just do your best."
+    ]
+   },
+   {
+    "idiom": "How do you do?",
+    "label": "formal",
+    "en": "a formal greeting used when you meet somebody for the first time; the other person says the same words back",
+    "ex": [
+     "'This is Mr Lam, our new manager.' 'How do you do?'"
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "undo",
+    "pos": "verb"
+   },
+   {
+    "w": "redo",
+    "pos": "verb"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "do or make?",
+    "text": "Use do for activities and work: do homework, do the cleaning, do a job, do exercise. Use make when you create or produce something: make a cake, make a mistake, make a noise, make a decision."
+   },
+   {
+    "type": "grammar",
+    "title": "do in questions",
+    "text": "In present simple and past simple questions, put do, does or did before the subject, then use the verb without -s or -ed.",
+    "right": [
+     "Where does she live?",
+     "Did you see it?"
+    ],
+    "wrong": [
+     "Where she lives?",
+     "Did you saw it?"
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I must make my homework tonight.",
+   "good": "I must do my homework tonight.",
+   "why": "use do, not make, with homework"
+  },
+  "batch": 102,
+  "rev": 2
+ },
+ {
+  "id": "does-doverb",
+  "hw": "does",
+  "pos": "do-verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "dəz, dʌz",
+   "us": "dəz, dʌz"
+  },
+  "forms": [
+   "doesn't"
+  ],
+  "note": "see do",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the form of \"do\" used with he, she and it in the present simple",
+    "pat": [
+     "Does … + verb?",
+     "doesn't + verb",
+     "does something"
+    ],
+    "ex": [
+     "Does your sister still live in Hanoi?",
+     "He doesn't eat meat, but he does eat fish."
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "Does she likes coffee?",
+   "good": "Does she like coffee?",
+   "why": "after does, use the verb without -s"
+  },
+  "batch": 102,
+  "rev": 2
+ },
+ {
+  "id": "doing-doverb",
+  "hw": "doing",
+  "pos": "do-verb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈduːɪŋ",
+   "us": "ˈduːɪŋ"
+  },
+  "forms": [],
+  "note": "see do",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the -ing form of do, used after be for actions that are happening, and also like a noun",
+    "pat": [
+     "be doing something",
+     "doing something (as a noun)"
+    ],
+    "ex": [
+     "What are you doing right now?",
+     "Doing exercise every day makes me feel better."
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 102,
+  "rev": 2
+ },
+ {
+  "id": "each-det",
+  "hw": "each",
+  "pos": "determiner",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "iːtʃ",
+   "us": "iːtʃ"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used before a singular noun to mean every person or thing in a group, thinking about them one by one",
+    "pat": [
+     "each + singular noun"
+    ],
+    "ex": [
+     "Each student has a different book.",
+     "There's a small garden behind each house on this street.",
+     "Each time I visit Hue, I find a new café.",
+     "She wore a silver ring on each hand."
+    ],
+    "col": [
+     "each time",
+     "each day",
+     "each side",
+     "each one"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "each or every?",
+    "text": "Use each when you think about the people or things one at a time, and when there are only two: She had a bag in each hand. Use every for three or more, thinking of the whole group together: Every student passed the test. Don't use every for two things."
+   }
+  ],
+  "mistake": {
+   "bad": "Each students has a dictionary.",
+   "good": "Each student has a dictionary.",
+   "why": "each is followed by a singular noun"
+  },
+  "batch": 102,
+  "rev": 2
+ },
+ {
+  "id": "each-pron",
+  "hw": "each",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "iːtʃ",
+   "us": "iːtʃ"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "every person or thing in a group, thinking about them one by one",
+    "pat": [
+     "each of the/my/these + plural noun",
+     "each of us/you/them",
+     "we/they each",
+     "… each (after a number or price)"
+    ],
+    "ex": [
+     "Each of the rooms has its own bathroom.",
+     "I gave the children two sweets each.",
+     "We each paid fifty thousand dong for the tickets.",
+     "These mangoes are fifteen thousand dong each."
+    ],
+    "col": [
+     "each of us",
+     "each of them",
+     "… each"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "each of + plural noun",
+    "text": "After each of, use the/my/these + a plural noun, or us, you, them. In careful English, the verb after it is singular.",
+    "right": [
+     "Each of the students has a laptop.",
+     "Each of them has a key."
+    ],
+    "wrong": [
+     "Each of student has a laptop."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Each of student has a key.",
+   "good": "Each of the students has a key.",
+   "why": "each of is followed by the/my/these + a plural noun"
+  },
+  "batch": 102,
+  "rev": 2
+ },
+ {
+  "id": "each-other-pron",
+  "hw": "each other",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˌiːtʃ ˈʌðə",
+   "us": "ˌiːtʃ ˈʌðər"
+  },
+  "forms": [],
+  "note": "used for two or more people; one another means the same and is a little more formal",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used to show that two or more people do the same thing to the other person or people",
+    "pat": [
+     "verb + each other",
+     "preposition + each other",
+     "each other's + noun"
+    ],
+    "ex": [
+     "My best friend and I talk to each other every day.",
+     "The two teams don't like each other.",
+     "We've known each other since primary school.",
+     "My sister and I often borrow each other's clothes."
+    ],
+    "col": [
+     "help each other",
+     "know each other",
+     "talk to each other",
+     "each other's"
+    ],
+    "syn": [
+     "one another"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "each other or themselves?",
+    "text": "Each other means that each person does the action to the other person: Tom and Lan looked at each other (Tom looked at Lan, and Lan looked at Tom). Themselves means that each person does it to himself or herself: They looked at themselves in the mirror."
+   }
+  ],
+  "mistake": {
+   "bad": "They love themselves very much.",
+   "good": "They love each other very much.",
+   "why": "use each other when each person does the action to the other person"
+  },
+  "batch": 102,
+  "rev": 2
+ },
+ {
+  "id": "eight-number",
+  "hw": "eight",
+  "pos": "number",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "eɪt",
+   "us": "eɪt"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the number 8",
+    "pat": [
+     "eight + plural noun",
+     "eight of …"
+    ],
+    "ex": [
+     "There are eight people in my family.",
+     "Eight of the students got top marks.",
+     "I slept for eight hours last night."
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "8 years old, or 8 o'clock",
+    "pat": [
+     "be eight",
+     "at eight"
+    ],
+    "ex": [
+     "My son is eight and loves drawing.",
+     "The shop opens at eight in the morning."
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "figure of eight",
+    "label": "BrE",
+    "en": "a shape like the number 8",
+    "ex": [
+     "The cyclists rode round the park in a figure of eight."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "eighth",
+    "pos": "number"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "Tomorrow is my eight birthday.",
+   "good": "Tomorrow is my eighth birthday.",
+   "why": "to show order (1st, 2nd … 8th), use eighth"
+  },
+  "batch": 102,
+  "rev": 2
+ },
+ {
+  "id": "eighteen-number",
+  "hw": "eighteen",
+  "pos": "number",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˌeɪˈtiːn",
+   "us": "ˌeɪˈtiːn"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the number 18",
+    "pat": [
+     "eighteen + plural noun"
+    ],
+    "ex": [
+     "Eighteen people came to the meeting.",
+     "The book has eighteen short chapters.",
+     "There are eighteen flats in our building."
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "18 years old",
+    "pat": [
+     "be eighteen",
+     "at eighteen"
+    ],
+    "ex": [
+     "You can vote when you're eighteen.",
+     "She left home at eighteen to study in Hanoi."
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "eighteenth",
+    "pos": "number"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "eighteen or eighty?",
+    "text": "Say eighteen with a long 'ee' sound and the stress at the end: eigh-TEEN. Say eighty with the stress at the start: EIGH-ty. In fast speech, eighteen often moves its stress to the start before a noun (EIGH-teen people), so listen for the long 'ee'."
+   }
+  ],
+  "mistake": {
+   "bad": "My brother is eighteen years.",
+   "good": "My brother is eighteen years old.",
+   "why": "say … years old, or just the number"
+  },
+  "batch": 102,
+  "rev": 2
+ },
+ {
+  "id": "eighty-number",
+  "hw": "eighty",
+  "pos": "number",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈeɪti",
+   "us": "ˈeɪti"
+  },
+  "forms": [
+   "eighties"
+  ],
+  "note": "don't confuse with eighteen: the stress is at the start, EIGH-ty",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the number 80",
+    "pat": [
+     "eighty + plural noun",
+     "eighty per cent"
+    ],
+    "ex": [
+     "The stadium holds about eighty thousand people.",
+     "I scored eighty out of a hundred.",
+     "Eighty per cent of the students live near the school."
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "80 years old",
+    "pat": [
+     "be eighty"
+    ],
+    "ex": [
+     "My grandmother is eighty and still very active.",
+     "He still walks five kilometres every day, even at eighty."
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "in your eighties",
+    "label": "",
+    "en": "between the ages of 80 and 89",
+    "ex": [
+     "Both my grandparents are in their eighties."
+    ]
+   },
+   {
+    "idiom": "the eighties",
+    "label": "",
+    "en": "the years from 1980 to 1989",
+    "ex": [
+     "My parents met in the eighties."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "eightieth",
+    "pos": "number"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 102,
+  "rev": 2
+ },
+ {
+  "id": "eleven-number",
+  "hw": "eleven",
+  "pos": "number",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɪˈlevn",
+   "us": "ɪˈlevn"
+  },
+  "forms": [
+   "elevens"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "number",
+    "gram": [],
+    "en": "the number 11",
+    "pat": [
+     "eleven + plural noun"
+    ],
+    "ex": [
+     "The journey took eleven hours by train.",
+     "Eleven of us went to the beach last weekend."
+    ]
+   },
+   {
+    "sp": "age/time",
+    "gram": [],
+    "en": "11 years old, or 11 o'clock",
+    "pat": [
+     "be eleven",
+     "at eleven"
+    ],
+    "ex": [
+     "I usually go to bed at eleven.",
+     "She was eleven when she won her first prize."
+    ]
+   },
+   {
+    "sp": "team",
+    "gram": [
+     "C"
+    ],
+    "en": "a team of 11 players in football and some other sports",
+    "pat": [
+     "the first eleven",
+     "your best eleven"
+    ],
+    "ex": [
+     "The coach chose his best eleven for the final.",
+     "The school's first eleven play on Saturdays."
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "at the eleventh hour",
+    "label": "",
+    "en": "at the last possible moment",
+    "ex": [
+     "The deal was saved at the eleventh hour."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "eleventh",
+    "pos": "number"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 102,
+  "rev": 2
+ },
+ {
+  "id": "every-det",
+  "hw": "every",
+  "pos": "determiner",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈevri",
+   "us": "ˈevri"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "all",
+    "gram": [],
+    "en": "used before a singular noun to talk about all the people or things in a group",
+    "pat": [
+     "every + singular noun"
+    ],
+    "ex": [
+     "Every student in the class passed the test.",
+     "I've read every book in this series.",
+     "Every room in the hotel has a sea view."
+    ],
+    "col": [
+     "every single",
+     "almost every",
+     "every one of"
+    ]
+   },
+   {
+    "sp": "how often",
+    "gram": [],
+    "en": "used to say how often something happens",
+    "pat": [
+     "every day/week/year",
+     "every two days",
+     "every other day"
+    ],
+    "ex": [
+     "I go swimming every morning.",
+     "The bus comes every fifteen minutes.",
+     "We visit my grandparents every other weekend."
+    ],
+    "col": [
+     "every day",
+     "every time",
+     "every other",
+     "every few minutes"
+    ]
+   },
+   {
+    "sp": "all possible",
+    "gram": [],
+    "en": "used before some nouns to mean \"all that is possible\" or \"as much as possible\"",
+    "pat": [
+     "every reason/chance/success"
+    ],
+    "ex": [
+     "She has every chance of winning.",
+     "We wish you every success in your new job.",
+     "You have every reason to be proud."
+    ],
+    "col": [
+     "every chance",
+     "every reason",
+     "every success"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "every now and then",
+    "label": "",
+    "en": "sometimes, but not often",
+    "ex": [
+     "We still meet up every now and then."
+    ]
+   },
+   {
+    "idiom": "every single",
+    "label": "",
+    "en": "used to make \"every\" stronger",
+    "ex": [
+     "He calls his mum every single day."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "everybody",
+    "pos": "pronoun"
+   },
+   {
+    "w": "everyone",
+    "pos": "pronoun"
+   },
+   {
+    "w": "everything",
+    "pos": "pronoun"
+   },
+   {
+    "w": "everywhere",
+    "pos": "adverb"
+   },
+   {
+    "w": "everyday",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "every + singular noun",
+    "text": "Every is followed by a singular noun and a singular verb, even though it talks about a whole group.",
+    "right": [
+     "Every child needs love.",
+     "Every day is different."
+    ],
+    "wrong": [
+     "Every children need love.",
+     "Every days are different."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I go to the gym every days.",
+   "good": "I go to the gym every day.",
+   "why": "every is followed by a singular noun"
+  },
+  "batch": 102,
+  "rev": 2
+ },
+ {
+  "id": "everybody-pron",
+  "hw": "everybody",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈevribɒdi",
+   "us": "ˈevribɑːdi, ˈevribʌdi"
+  },
+  "forms": [],
+  "note": "means the same as everyone, and is a little more informal",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "every person; all the people in a group or a place",
+    "pat": [
+     "everybody + singular verb",
+     "everybody else",
+     "Hi/Hello, everybody!"
+    ],
+    "ex": [
+     "Everybody in my class likes the new teacher.",
+     "Is everybody ready to go?",
+     "Not everybody can afford a car.",
+     "Hello, everybody! Thanks for coming."
+    ],
+    "col": [
+     "everybody else",
+     "nearly everybody",
+     "not everybody"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "everybody + singular verb",
+    "text": "Everybody takes a singular verb (everybody is, everybody has), but we usually use they, them or their later in the sentence: Everybody has their own desk.",
+    "right": [
+     "Everybody knows the answer.",
+     "Everybody has their own key."
+    ],
+    "wrong": [
+     "Everybody know the answer."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Everybody are here.",
+   "good": "Everybody is here.",
+   "why": "everybody takes a singular verb"
+  },
+  "batch": 102,
+  "rev": 2
+ },
+ {
+  "id": "everyone-pron",
+  "hw": "everyone",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈevriwʌn",
+   "us": "ˈevriwʌn"
+  },
+  "forms": [],
+  "note": "means the same as everybody",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "every person; all the people in a group or a place",
+    "pat": [
+     "everyone + singular verb",
+     "everyone else",
+     "everyone in/at …"
+    ],
+    "ex": [
+     "Everyone was late because of the rain.",
+     "I'd like to thank everyone at the hospital.",
+     "She knows everyone in the village.",
+     "Everyone else has gone home."
+    ],
+    "col": [
+     "everyone else",
+     "almost everyone",
+     "everyone in the room"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "everyone or every one?",
+    "text": "Everyone (one word) means all people: Everyone enjoyed the party. Every one (two words) means each single thing or person in a group, and is often followed by of: Every one of these apples is bad."
+   }
+  ],
+  "mistake": {
+   "bad": "Everyone of my friends came.",
+   "good": "Every one of my friends came.",
+   "why": "before of, write every one as two words"
+  },
+  "batch": 102,
+  "rev": 2
+ },
+ {
+  "id": "everything-pron",
+  "hw": "everything",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈevriθɪŋ",
+   "us": "ˈevriθɪŋ"
+  },
+  "forms": [],
+  "note": "takes a singular verb",
+  "senses": [
+   {
+    "sp": "all things",
+    "gram": [],
+    "en": "all things, or each thing in a group",
+    "pat": [
+     "everything + singular verb",
+     "everything else",
+     "everything in/about …"
+    ],
+    "ex": [
+     "I've packed everything for the trip.",
+     "Thanks for everything!",
+     "Everything in this shop is half price."
+    ],
+    "col": [
+     "everything else",
+     "almost everything",
+     "everything possible"
+    ]
+   },
+   {
+    "sp": "situation",
+    "gram": [],
+    "en": "the situation now, or how your life is going",
+    "pat": [
+     "How's everything?",
+     "Everything is fine/OK."
+    ],
+    "ex": [
+     "How's everything at work?",
+     "Don't worry – everything will be fine."
+    ]
+   },
+   {
+    "sp": "most important",
+    "gram": [],
+    "en": "the most important thing or person",
+    "pat": [
+     "be everything",
+     "mean everything to somebody"
+    ],
+    "ex": [
+     "Money isn't everything.",
+     "My family means everything to me."
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "everything + singular verb",
+    "text": "Everything means many things, but it takes a singular verb.",
+    "right": [
+     "Everything is ready."
+    ],
+    "wrong": [
+     "Everything are ready."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I told her all things.",
+   "good": "I told her everything.",
+   "why": "say everything, not all things"
+  },
+  "batch": 102,
+  "rev": 2
+ },
+ {
+  "id": "fifteen-number",
+  "hw": "fifteen",
+  "pos": "number",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˌfɪfˈtiːn",
+   "us": "ˌfɪfˈtiːn"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the number 15",
+    "pat": [
+     "fifteen + plural noun",
+     "a fifteen-minute …"
+    ],
+    "ex": [
+     "The class has fifteen students.",
+     "It's a fifteen-minute walk to the station.",
+     "Fifteen and five make twenty."
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "15 years old",
+    "pat": [
+     "be fifteen",
+     "at fifteen"
+    ],
+    "ex": [
+     "My cousin is fifteen and loves basketball.",
+     "At fifteen, I wanted to be a pilot."
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "fifteenth",
+    "pos": "number"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "fifteen or fifty?",
+    "text": "Say fifteen with a long 'ee' sound and the stress at the end: fif-TEEN. Say fifty with the stress at the start and a short sound at the end: FIF-ty. When you give a price or a time, say it clearly or write it down: fifteen (15) or fifty (50)."
+   }
+  ],
+  "mistake": null,
+  "batch": 102,
+  "rev": 2
+ },
+ {
+  "id": "fifty-number",
+  "hw": "fifty",
+  "pos": "number",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈfɪfti",
+   "us": "ˈfɪfti"
+  },
+  "forms": [
+   "fifties"
+  ],
+  "note": "don't confuse with fifteen: the stress is at the start, FIF-ty",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the number 50",
+    "pat": [
+     "fifty + plural noun"
+    ],
+    "ex": [
+     "The bus holds fifty passengers.",
+     "I paid fifty thousand dong for lunch.",
+     "About fifty countries took part in the games."
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "50 years old",
+    "pat": [
+     "be fifty",
+     "turn fifty"
+    ],
+    "ex": [
+     "My dad turns fifty next month.",
+     "She started painting when she was fifty."
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "fifty-fifty",
+    "label": "informal",
+    "en": "equal, or divided into two equal parts",
+    "ex": [
+     "We split the bill fifty-fifty.",
+     "There's a fifty-fifty chance of rain tomorrow."
+    ]
+   },
+   {
+    "idiom": "in your fifties",
+    "label": "",
+    "en": "between the ages of 50 and 59",
+    "ex": [
+     "My boss is in her fifties."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "fiftieth",
+    "pos": "number"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "She is in her fifty.",
+   "good": "She is in her fifties.",
+   "why": "use the plural: in your forties, fifties, sixties"
+  },
+  "batch": 102,
+  "rev": 2
+ },
+ {
+  "id": "five-number",
+  "hw": "five",
+  "pos": "number",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "faɪv",
+   "us": "faɪv"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the number 5",
+    "pat": [
+     "five + plural noun",
+     "five of …"
+    ],
+    "ex": [
+     "I have five classes on Mondays.",
+     "Five of my friends came to the party.",
+     "The children sat in five rows."
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "5 years old, or 5 o'clock",
+    "pat": [
+     "be five",
+     "at five"
+    ],
+    "ex": [
+     "My little sister is five.",
+     "I finish work at five."
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "high five",
+    "label": "",
+    "en": "the action of hitting another person's open hand with yours, high in the air, to show you are happy",
+    "ex": [
+     "The players gave each other a high five after the goal."
+    ]
+   },
+   {
+    "idiom": "take five",
+    "label": "informal",
+    "en": "to stop and have a short rest",
+    "ex": [
+     "Let's take five and then start again."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "fifth",
+    "pos": "number"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "Today is my fiveth day at work.",
+   "good": "Today is my fifth day at work.",
+   "why": "the order word is fifth, not fiveth"
+  },
+  "batch": 102,
+  "rev": 2
+ },
+ {
+  "id": "for-prep",
+  "hw": "for",
+  "pos": "preposition",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "fə, fɔː",
+   "us": "fər, fɔːr"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "to give/help",
+    "gram": [],
+    "en": "used to say who will get or use something, or who you want to help",
+    "pat": [
+     "for somebody"
+    ],
+    "ex": [
+     "I've got a present for you.",
+     "Is this seat for me?",
+     "She cooks dinner for her family every night."
+    ],
+    "col": [
+     "a present for",
+     "for you",
+     "do something for somebody"
+    ]
+   },
+   {
+    "sp": "purpose",
+    "gram": [],
+    "en": "used to say why you do something, or what you use a thing to do",
+    "pat": [
+     "for something",
+     "for doing something",
+     "go for a walk/swim"
+    ],
+    "ex": [
+     "This knife is for cutting bread.",
+     "Let's go out for a coffee.",
+     "What's this button for?",
+     "We stopped for lunch in a small town."
+    ],
+    "col": [
+     "for lunch/dinner",
+     "what … for",
+     "go for a walk"
+    ]
+   },
+   {
+    "sp": "time",
+    "gram": [],
+    "en": "used to say how long something happens or continues",
+    "pat": [
+     "for + a period of time"
+    ],
+    "ex": [
+     "I've lived here for six years.",
+     "We waited for twenty minutes.",
+     "She's going to Australia for a month."
+    ],
+    "col": [
+     "for a while",
+     "for ages",
+     "for a long time",
+     "for years"
+    ]
+   },
+   {
+    "sp": "reason",
+    "gram": [],
+    "en": "because of something",
+    "pat": [
+     "for something",
+     "for doing something"
+    ],
+    "ex": [
+     "Thank you for your help.",
+     "He was stopped by the police for driving too fast.",
+     "Da Lat is famous for its flowers."
+    ],
+    "col": [
+     "thank you for",
+     "famous for",
+     "sorry for",
+     "for this reason"
+    ]
+   },
+   {
+    "sp": "price",
+    "gram": [],
+    "en": "used to say how much you pay or how much something costs",
+    "pat": [
+     "for + amount of money"
+    ],
+    "ex": [
+     "I bought this jacket for 300,000 dong.",
+     "They sold their old car for a good price.",
+     "You can get two coffees for the price of one."
+    ],
+    "col": [
+     "for free",
+     "for a good price",
+     "for nothing"
+    ]
+   },
+   {
+    "sp": "special time",
+    "gram": [],
+    "en": "used to say the time when something is planned, or the special day or event that something is part of",
+    "pat": [
+     "for + time/day/event"
+    ],
+    "ex": [
+     "I've booked a table for eight o'clock.",
+     "What did you get for your birthday?",
+     "We always go back to our hometown for Tet."
+    ],
+    "col": [
+     "for your birthday",
+     "for Christmas",
+     "for tonight"
+    ]
+   },
+   {
+    "sp": "place going to",
+    "gram": [],
+    "en": "used to say where somebody or something is going",
+    "pat": [
+     "leave for a place",
+     "the train/bus for a place"
+    ],
+    "ex": [
+     "Is this the train for Nha Trang?",
+     "We left for the airport at six.",
+     "They set off for home after dinner."
+    ],
+    "col": [
+     "leave for",
+     "head for",
+     "the bus for"
+    ]
+   },
+   {
+    "sp": "work/team",
+    "gram": [],
+    "en": "used to say which company or person pays you to work, or which team you play in",
+    "pat": [
+     "work for somebody",
+     "play for a team"
+    ],
+    "ex": [
+     "My cousin works for a big bank.",
+     "He played for the national team for ten years."
+    ],
+    "col": [
+     "work for",
+     "play for"
+    ]
+   },
+   {
+    "sp": "compared with",
+    "gram": [],
+    "en": "used to say that something is surprising when you think about the age, kind or time of a person or thing",
+    "pat": [
+     "adjective + for + noun"
+    ],
+    "ex": [
+     "She's very tall for her age.",
+     "It's quite cold for June.",
+     "The food was cheap for such a nice restaurant."
+    ],
+    "col": [
+     "for your age",
+     "for the time of year"
+    ]
+   },
+   {
+    "sp": "support",
+    "gram": [],
+    "en": "agreeing with or supporting somebody or something",
+    "pat": [
+     "be for something",
+     "vote for somebody/something"
+    ],
+    "ex": [
+     "Are you for or against the new plan?",
+     "Most people voted for the change."
+    ],
+    "col": [
+     "vote for",
+     "for or against"
+    ],
+    "opp": [
+     "against"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "for example",
+    "label": "",
+    "en": "used to give one thing that shows what you mean",
+    "ex": [
+     "Many fruits, for example mangoes and papayas, grow well here."
+    ]
+   },
+   {
+    "idiom": "for ever",
+    "label": "BrE",
+    "en": "for all time in the future; always",
+    "ex": [
+     "I'd love to stay here for ever."
+    ]
+   },
+   {
+    "idiom": "for sure",
+    "label": "informal",
+    "en": "certainly; with no doubt",
+    "ex": [
+     "I'll be there at seven for sure."
+    ]
+   },
+   {
+    "idiom": "for now",
+    "label": "",
+    "en": "for a short time, until something changes",
+    "ex": [
+     "That's all for now – see you next week."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "for or since?",
+    "text": "Use for with a length of time: for three years, for two hours, for a week. Use since with the time when something started: since 2021, since Monday, since I was a child. I've lived here for three years. I've lived here since 2023."
+   },
+   {
+    "type": "grammar",
+    "title": "for somebody to do something",
+    "text": "After many adjectives and nouns, use for + somebody + to do something.",
+    "right": [
+     "It's difficult for me to understand him.",
+     "There's no need for you to come."
+    ],
+    "wrong": [
+     "It's difficult to me to understand him.",
+     "It's difficult for me understand him."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I've studied English since five years.",
+   "good": "I've studied English for five years.",
+   "why": "use for with a length of time"
+  },
+  "batch": 102,
+  "rev": 2
+ },
+ {
+  "id": "forty-number",
+  "hw": "forty",
+  "pos": "number",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈfɔːti",
+   "us": "ˈfɔːrti"
+  },
+  "forms": [
+   "forties"
+  ],
+  "note": "spelt with no u, although four and fourteen have one; don't confuse with fourteen: the stress is at the start, FOR-ty",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the number 40",
+    "pat": [
+     "forty + plural noun"
+    ],
+    "ex": [
+     "The room has forty chairs.",
+     "It takes me forty minutes to get to work.",
+     "Forty is my lucky number."
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "40 years old",
+    "pat": [
+     "be forty",
+     "at forty"
+    ],
+    "ex": [
+     "My aunt is forty but she looks much younger.",
+     "He changed jobs at forty and has never been happier."
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "in your forties",
+    "label": "",
+    "en": "between the ages of 40 and 49",
+    "ex": [
+     "Most of the teachers here are in their forties."
+    ]
+   },
+   {
+    "idiom": "the forties",
+    "label": "",
+    "en": "the years from 1940 to 1949",
+    "ex": [
+     "This house was built in the forties."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "fortieth",
+    "pos": "number"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "My father is fourty years old.",
+   "good": "My father is forty years old.",
+   "why": "forty has no u, although four and fourteen do"
+  },
+  "batch": 102,
+  "rev": 2
+ },
+ {
+  "id": "four-number",
+  "hw": "four",
+  "pos": "number",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "fɔː",
+   "us": "fɔːr"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the number 4",
+    "pat": [
+     "four + plural noun"
+    ],
+    "ex": [
+     "A square has four sides.",
+     "There are four seasons in the north of Vietnam.",
+     "We need four eggs for this cake."
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "4 years old, or 4 o'clock",
+    "pat": [
+     "be four",
+     "at four"
+    ],
+    "ex": [
+     "Her son is four and goes to kindergarten.",
+     "The meeting finishes at four."
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "on all fours",
+    "label": "",
+    "en": "on your hands and knees",
+    "ex": [
+     "The baby crossed the room on all fours."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "fourth",
+    "pos": "number"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "He finished in forth place.",
+   "good": "He finished in fourth place.",
+   "why": "the order word is fourth, with u; forth is a different word"
+  },
+  "batch": 102,
+  "rev": 2
+ },
+ {
+  "id": "fourteen-number",
+  "hw": "fourteen",
+  "pos": "number",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˌfɔːˈtiːn",
+   "us": "ˌfɔːrˈtiːn"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the number 14",
+    "pat": [
+     "fourteen + plural noun"
+    ],
+    "ex": [
+     "The trip lasts fourteen days.",
+     "Fourteen students joined the music club.",
+     "Our building has fourteen floors."
+    ]
+   },
+   {
+    "sp": "",
+    "gram": [],
+    "en": "14 years old",
+    "pat": [
+     "be fourteen",
+     "at fourteen"
+    ],
+    "ex": [
+     "She was fourteen when she moved to Da Nang.",
+     "My brother is fourteen and already taller than me."
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "fourteenth",
+    "pos": "number"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "fourteen or forty?",
+    "text": "Say fourteen with a long 'ee' sound and the stress at the end: four-TEEN. Say forty with the stress at the start: FOR-ty. Notice the spelling too: fourteen has a u, but forty does not."
+   }
+  ],
+  "mistake": null,
+  "batch": 102,
+  "rev": 2
+ },
+ {
+  "id": "from-prep",
+  "hw": "from",
+  "pos": "preposition",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "frəm, frɒm",
+   "us": "frəm, frʌm"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "starting place",
+    "gram": [],
+    "en": "used to say where somebody or something starts",
+    "pat": [
+     "from a place",
+     "from … to …"
+    ],
+    "ex": [
+     "The train from Hanoi arrives at noon.",
+     "How far is it from your house to the school?",
+     "She ran from the kitchen into the garden."
+    ],
+    "col": [
+     "from … to …",
+     "from here",
+     "from home"
+    ]
+   },
+   {
+    "sp": "origin",
+    "gram": [],
+    "en": "used to say the town or country of somebody's home or family, or where something was made",
+    "pat": [
+     "be/come from somewhere"
+    ],
+    "ex": [
+     "'Where are you from?' 'I'm from Can Tho.'",
+     "These apples come from New Zealand.",
+     "My new roommate is from a small village in the north."
+    ],
+    "col": [
+     "be from",
+     "come from"
+    ]
+   },
+   {
+    "sp": "who sent it",
+    "gram": [],
+    "en": "used to say who sent or gave something",
+    "pat": [
+     "something from somebody"
+    ],
+    "ex": [
+     "I got a message from my teacher.",
+     "This gift is from all of us.",
+     "Who's the letter from?"
+    ],
+    "col": [
+     "a message from",
+     "a letter from",
+     "a present from"
+    ]
+   },
+   {
+    "sp": "start time",
+    "gram": [],
+    "en": "used to say when something starts",
+    "pat": [
+     "from … to/until …",
+     "from + time"
+    ],
+    "ex": [
+     "The shop is open from 8 a.m. to 10 p.m.",
+     "From next Monday, classes will start at seven.",
+     "I work from Monday to Friday."
+    ],
+    "col": [
+     "from … to …",
+     "from … until …",
+     "from the start"
+    ]
+   },
+   {
+    "sp": "how far",
+    "gram": [],
+    "en": "used to say how far away something is",
+    "pat": [
+     "distance + from something"
+    ],
+    "ex": [
+     "We live five minutes from the beach.",
+     "The hotel is two kilometres from the city centre."
+    ],
+    "col": [
+     "far from",
+     "away from",
+     "not far from"
+    ]
+   },
+   {
+    "sp": "taking",
+    "gram": [],
+    "en": "used to say where something is taken, or what is taken away",
+    "pat": [
+     "take something from somewhere/somebody"
+    ],
+    "ex": [
+     "She took a book from the shelf.",
+     "Someone stole my bag from the car.",
+     "If you take five from twelve, you get seven."
+    ],
+    "col": [
+     "take from",
+     "steal from"
+    ]
+   },
+   {
+    "sp": "change",
+    "gram": [],
+    "en": "used to say how something was before a change",
+    "pat": [
+     "from … to/into …"
+    ],
+    "ex": [
+     "The price went up from 20,000 to 25,000 dong.",
+     "The town has grown from a small fishing village into a busy city.",
+     "The light changed from red to green."
+    ]
+   },
+   {
+    "sp": "made from",
+    "gram": [],
+    "en": "used to say what was used to make something",
+    "pat": [
+     "be made from something"
+    ],
+    "ex": [
+     "Paper is made from wood.",
+     "Fish sauce is made from fish and salt."
+    ],
+    "col": [
+     "made from"
+    ]
+   },
+   {
+    "sp": "cause",
+    "gram": [],
+    "en": "used to say what causes something",
+    "pat": [
+     "from something",
+     "from doing something"
+    ],
+    "ex": [
+     "She was tired from the long journey.",
+     "My hands hurt from writing all day."
+    ],
+    "col": [
+     "tired from",
+     "sore from",
+     "ill from"
+    ]
+   },
+   {
+    "sp": "stop/protect",
+    "gram": [],
+    "en": "used after verbs like stop and keep, to say what does not happen",
+    "pat": [
+     "stop/keep somebody from doing something",
+     "protect somebody from something"
+    ],
+    "ex": [
+     "The rain stopped us from going out.",
+     "Sunglasses protect your eyes from the sun."
+    ],
+    "col": [
+     "stop … from",
+     "protect … from",
+     "keep … from"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "from now on",
+    "label": "",
+    "en": "starting now and going on into the future",
+    "ex": [
+     "From now on, I'll go to bed before eleven."
+    ]
+   },
+   {
+    "idiom": "from time to time",
+    "label": "",
+    "en": "sometimes, but not often",
+    "ex": [
+     "I still see my old classmates from time to time."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [
+   {
+    "type": "british-american",
+    "title": "different from / to / than",
+    "text": "Different from is correct everywhere: My style is very different from my sister's. In British English people also say different to, and in American English different than."
+   }
+  ],
+  "mistake": {
+   "bad": "I am come from Vietnam.",
+   "good": "I come from Vietnam.",
+   "why": "say I come from or I am from, not I am come from"
+  },
+  "batch": 102,
+  "rev": 2
+ },
+ {
+  "id": "good-afternoon-interjection",
+  "hw": "good afternoon",
+  "pos": "interjection",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɡʊd ˌɑːftəˈnuːn",
+   "us": "ɡʊd ˌæftərˈnuːn"
+  },
+  "forms": [],
+  "note": "a polite greeting; with friends people often just say Hi",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used to say hello to somebody in the afternoon",
+    "pat": [
+     "Good afternoon (, + name/everyone)."
+    ],
+    "ex": [
+     "Good afternoon, everyone. Please take your seats.",
+     "Good afternoon! How can I help you?",
+     "She said good afternoon to the receptionist and signed in."
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "good afternoon: hello, not goodbye",
+    "text": "Good afternoon is used when you meet somebody, not when you leave. To say goodbye in the afternoon, say Goodbye, See you or Have a nice afternoon."
+   }
+  ],
+  "mistake": {
+   "bad": "Good afternoon! See you tomorrow.",
+   "good": "Have a nice afternoon! See you tomorrow.",
+   "why": "good afternoon is used to say hello, not usually to say goodbye"
+  },
+  "batch": 102,
+  "rev": 2
+ },
+ {
+  "id": "good-morning-interjection",
+  "hw": "good morning",
+  "pos": "interjection",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɡʊd ˈmɔːnɪŋ",
+   "us": "ɡʊd ˈmɔːrnɪŋ"
+  },
+  "forms": [],
+  "note": "a polite greeting; informally people often just say Morning!",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used to say hello to somebody in the morning",
+    "pat": [
+     "Good morning (, + name/everyone).",
+     "say good morning to somebody"
+    ],
+    "ex": [
+     "Good morning! Did you sleep well?",
+     "Good morning, class. Let's begin.",
+     "He always says good morning to the security guard."
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "good morning or good night?",
+    "text": "Good morning, good afternoon and good evening are used to say hello. Good night is only used to say goodbye late in the evening, or before somebody goes to bed."
+   }
+  ],
+  "mistake": {
+   "bad": "Good morning, teacher!",
+   "good": "Good morning, Ms Lan!",
+   "why": "in English, people don't usually call somebody 'teacher' when they speak to them; use their name, or sir or miss in some British schools"
+  },
+  "batch": 102,
+  "rev": 2
+ }
+]

@@ -1,0 +1,901 @@
+[
+{
+"id": "interesting-adj",
+"hw": "interesting",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"arousing or holding the attention"
+],
+"ipa": {
+"uk": "ˈɪntrəstɪŋ",
+"us": "ˈɪntərəstɪŋ"
+}
+},
+{
+"id": "key-adj",
+"hw": "key",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"serving as an essential component"
+],
+"ipa": {}
+},
+{
+"id": "large-adj",
+"hw": "large",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"above average in size or number or quantity or magnitude or extent",
+"fairly large or important in effect; influential",
+"ostentatiously lofty in style",
+"generous and understanding and tolerant",
+"conspicuous in position or importance"
+],
+"ipa": {
+"uk": "ˈlɑːd͡ʒ",
+"us": "ˈlɑrd͡ʒ"
+}
+},
+{
+"id": "late-adj",
+"hw": "late",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"being or occurring at an advanced period of time or after a usual or expected time",
+"after the expected or usual time; delayed",
+"of the immediate past or just previous to the present time",
+"having died recently",
+"of a later stage in the development of a language or literature; used especially of dead languages"
+],
+"ipa": {}
+},
+{
+"id": "lazy-adj",
+"hw": "lazy",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"moving slowly and gently",
+"disinclined to work or exertion"
+],
+"ipa": {}
+},
+{
+"id": "left-adj",
+"hw": "left",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"being or located on or directed toward the side of the body to the west when facing north",
+"not used up",
+"intended for the left hand",
+"of or belonging to the political or intellectual left"
+],
+"ipa": {}
+},
+{
+"id": "light-adj",
+"hw": "light",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"of comparatively little physical weight or density",
+"(used of color) having a relatively small amount of coloring agent",
+"of the military or industry; using (or being) relatively small or light arms or equipment",
+"not great in degree or quantity or number",
+"psychologically light; especially free from sadness or troubles"
+],
+"ipa": {}
+},
+{
+"id": "little-adj",
+"hw": "little",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"limited or below average in number or quantity or magnitude or extent",
+"(quantifier used with mass nouns) small in quantity or degree; not much or almost none or (with ‘a’) at least some",
+"(of children and animals) young, immature",
+"(informal) small and of little importance",
+"(of a voice) faint"
+],
+"ipa": {
+"uk": "ˈlɪtəl",
+"us": "ˈlɪtl"
+}
+},
+{
+"id": "living-adj",
+"hw": "living",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"pertaining to living persons",
+"true to life; lifelike",
+"(informal) absolute",
+"still in existence",
+"still in active use"
+],
+"ipa": {}
+},
+{
+"id": "lonely-adj",
+"hw": "lonely",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"lacking companions or companionship",
+"marked by dejection from being alone",
+"characterized by or preferring solitude",
+"devoid of creatures"
+],
+"ipa": {
+"uk": "ˈləʊnli",
+"us": "ˈloʊnli"
+}
+},
+{
+"id": "long-adj",
+"hw": "long",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"primarily temporal sense; being or indicating a relatively great or greater than average duration or passage of time or a duration as specified",
+"primarily spatial sense; of relatively great or greater than average spatial extension or extension as specified",
+"of relatively great height",
+"good at remembering",
+"holding securities or commodities in expectation of a rise in prices"
+],
+"ipa": {}
+},
+{
+"id": "lovely-adj",
+"hw": "lovely",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"appealing to the emotions as well as the eye",
+"lovable especially in a childlike or naive way"
+],
+"ipa": {}
+},
+{
+"id": "lucky-adj",
+"hw": "lucky",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"occurring by chance",
+"having or bringing good fortune",
+"presaging or likely to bring good luck or a good outcome"
+],
+"ipa": {}
+},
+{
+"id": "merry-adj",
+"hw": "merry",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"full of or showing high-spirited merriment",
+"offering fun and gaiety",
+"quick and energetic"
+],
+"ipa": {}
+},
+{
+"id": "middle-adj",
+"hw": "middle",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"being neither at the beginning nor at the end in a series",
+"equally distant from the extremes",
+"of a stage in the development of a language or literature between earlier and later stages",
+"between an earlier and a later period of time"
+],
+"ipa": {
+"us": "ˈmɪdəl",
+"uk": "ˈmɪdəl"
+}
+},
+{
+"id": "new-adj",
+"hw": "new",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"not of long duration; having just (or relatively recently) come into being or been made or acquired or discovered",
+"unaffected by use or exposure",
+"original and of a kind not seen before",
+"lacking training or experience",
+"having no previous example or precedent or parallel"
+],
+"ipa": {
+"uk": "njuː",
+"us": "n(j)u"
+}
+},
+{
+"id": "nice-adj",
+"hw": "nice",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"pleasant or pleasing or agreeable in nature or appearance",
+"socially or conventionally correct; refined or virtuous",
+"done with delicacy and skill",
+"excessively fastidious and easily disgusted",
+"exhibiting courtesy and politeness"
+],
+"ipa": {}
+},
+{
+"id": "off-adj",
+"hw": "off",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"not in operation or operational",
+"below a satisfactory level",
+"(of events) no longer planned or scheduled",
+"in an unpalatable state",
+"not performing or scheduled for duties"
+],
+"ipa": {
+"uk": "ɒf",
+"us": "ɔf"
+}
+},
+{
+"id": "ok-adj",
+"hw": "OK",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [
+"okay"
+],
+"wordnet": [
+"being satisfactory or in satisfactory condition"
+],
+"ipa": {}
+},
+{
+"id": "old-adj",
+"hw": "old",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"(used especially of persons) having lived for a relatively long time or attained a specific age",
+"of long duration; not new",
+"(used for emphasis) very familiar",
+"skilled through long experience",
+"belonging to some prior time"
+],
+"ipa": {
+"uk": "ˈəʊld",
+"us": "ˈoʊld"
+}
+},
+{
+"id": "only-adj",
+"hw": "only",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"being the only one; single and isolated from others",
+"exclusive of anyone or anything else"
+],
+"ipa": {
+"uk": "ˈəʊnli",
+"us": "ˈoʊnli"
+}
+},
+{
+"id": "open-adj",
+"hw": "open",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"affording unobstructed entrance and exit; not shut or closed",
+"affording free passage or access",
+"with no protection or shield",
+"open to or in view of all",
+"used of mouth or eyes"
+],
+"ipa": {}
+},
+{
+"id": "orange-adj",
+"hw": "orange",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"of the color between red and yellow; similar to the color of a ripe orange"
+],
+"ipa": {
+"uk": "ˈɒrɨn(d)ʒ",
+"us": "ˈɑrɪ̈nd͡ʒ"
+}
+},
+{
+"id": "own-adj",
+"hw": "own",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"belonging to or on behalf of a specified person (especially yourself); preceded by a possessive"
+],
+"ipa": {}
+},
+{
+"id": "personal-adj",
+"hw": "personal",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"concerning or affecting a particular person or his or her private life and personality",
+"of or arising from personality",
+"indicating grammatical person",
+"intimately concerning a person's body or physical being"
+],
+"ipa": {
+"uk": "ˈpɜːsənəl",
+"us": "ˈpɜrsənəl"
+}
+},
+{
+"id": "pink-adj",
+"hw": "pink",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"of a light shade of red"
+],
+"ipa": {}
+},
+{
+"id": "poor-adj",
+"hw": "poor",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"deserving or inciting pity",
+"having little money or few possessions",
+"characterized by or indicating poverty",
+"lacking in quality or substances",
+"of insufficient quantity to meet a need"
+],
+"ipa": {}
+},
+{
+"id": "pretty-adj",
+"hw": "pretty",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"pleasing by delicacy or grace; not imposing",
+"(used ironically) unexpectedly bad"
+],
+"ipa": {}
+},
+{
+"id": "quiet-adj",
+"hw": "quiet",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"characterized by an absence or near absence of agitation or activity",
+"free of noise or uproar; or making little if any sound",
+"not showy or obtrusive",
+"in a softened tone",
+"(of a body of water) free from disturbance by heavy waves"
+],
+"ipa": {}
+},
+{
+"id": "rainy-adj",
+"hw": "rainy",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"(of weather) wet by periods of rain"
+],
+"ipa": {}
+},
+{
+"id": "ready-adj",
+"hw": "ready",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"completely prepared or in condition for immediate action or use or progress",
+"(of especially money) immediately available",
+"mentally disposed",
+"made suitable and available for immediate use",
+"apprehending and responding with speed and sensitivity"
+],
+"ipa": {}
+},
+{
+"id": "real-adj",
+"hw": "real",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"being or occurring in fact or actuality; having verified existence; not illusory",
+"no less than what is stated; worthy of the name",
+"not to be taken lightly",
+"capable of being treated as fact",
+"being or reflecting the essential or genuine character of something"
+],
+"ipa": {}
+},
+{
+"id": "red-adj",
+"hw": "red",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"of a color at the end of the color spectrum (next to orange); resembling the color of blood or cherries or tomatoes or rubies",
+"characterized by violence or bloodshed",
+"(especially of the face) reddened or suffused with or as if with blood from emotion or exertion"
+],
+"ipa": {}
+},
+{
+"id": "rich-adj",
+"hw": "rich",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"possessing material wealth",
+"having an abundant supply of desirable qualities or substances (especially natural resources)",
+"high in mineral content; having a high proportion of fuel to air",
+"suggestive of or characterized by great expense",
+"causing indignation due to hypocrisy"
+],
+"ipa": {}
+},
+{
+"id": "right-adj",
+"hw": "right",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"being or located on or directed toward the side of the body to the east when facing north",
+"free from error; especially conforming to fact or truth",
+"socially right or correct",
+"in conformance with justice or law or morality",
+"correct in opinion or judgment"
+],
+"ipa": {}
+},
+{
+"id": "rude-adj",
+"hw": "rude",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"socially incorrect in behavior",
+"(of persons) lacking in refinement or grace",
+"lacking civility or good manners",
+"(used especially of commodities) being unprocessed or manufactured using only simple or minimal processes",
+"belonging to an early stage of technical development; characterized by simplicity and (often) crudeness"
+],
+"ipa": {
+"uk": "ruːd",
+"us": "rud"
+}
+},
+{
+"id": "sad-adj",
+"hw": "sad",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"experiencing or showing sorrow or unhappiness",
+"of things that make you feel sad",
+"bad; unfortunate"
+],
+"ipa": {}
+},
+{
+"id": "same-adj",
+"hw": "same",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"same in identity",
+"closely similar or comparable in kind or quality or quantity or degree",
+"equal in amount or value",
+"unchanged in character or nature"
+],
+"ipa": {}
+},
+{
+"id": "second-adj",
+"hw": "second",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"coming next after the first in position in space or time or degree or magnitude",
+"a part or voice or instrument or orchestra section lower in pitch than or subordinate to the first"
+],
+"ipa": {
+"uk": "ˈsekənd",
+"us": "ˈsek(ə)nd"
+}
+},
+{
+"id": "short-adj",
+"hw": "short",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"primarily temporal sense; indicating or being or seeming to be limited in duration",
+"(primarily spatial sense) having little length or lacking in length",
+"low in stature; not tall; describing something or someone with a stature less than normal",
+"of insufficient quantity to meet a need",
+"(of memory) deficient in retentiveness or range"
+],
+"ipa": {
+"uk": "ʃɔːt",
+"us": "ʃɔrt"
+}
+},
+{
+"id": "shy-adj",
+"hw": "shy",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"lacking self-confidence",
+"short",
+"wary and distrustful; disposed to avoid persons or things"
+],
+"ipa": {}
+},
+{
+"id": "sick-adj",
+"hw": "sick",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"affected by an impairment of normal physical or mental function",
+"feeling nausea; feeling about to vomit",
+"affected with madness or insanity",
+"having a strong distaste from surfeit",
+"(of light) lacking in intensity or brightness; dim or feeble"
+],
+"ipa": {}
+},
+{
+"id": "slow-adj",
+"hw": "slow",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"not moving quickly; taking a comparatively long time",
+"at a slow tempo",
+"slow to learn or understand; lacking intellectual acuity",
+"(used of timepieces) indicating a time earlier than the correct time",
+"so lacking in interest as to cause mental weariness"
+],
+"ipa": {
+"uk": "sləʊ",
+"us": "sloʊ"
+}
+},
+{
+"id": "small-adj",
+"hw": "small",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"limited or below average in number or quantity or magnitude or extent",
+"relatively moderate, limited, or small",
+"(of children and animals) young, immature",
+"slight or limited; especially in degree or intensity or scope",
+"low or inferior in station or quality"
+],
+"ipa": {
+"uk": "smɔːl",
+"us": "smɔl"
+}
+},
+{
+"id": "smart-adj",
+"hw": "smart",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"showing mental alertness and calculation and resourcefulness",
+"elegant and stylish",
+"characterized by quickness and ease in learning",
+"improperly forward or bold",
+"painfully severe"
+],
+"ipa": {}
+},
+{
+"id": "snowy-adj",
+"hw": "snowy",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"marked by the presence of snow",
+"covered with snow",
+"of the white color of snow"
+],
+"ipa": {
+"uk": "snəʊi"
+}
+},
+{
+"id": "social-adj",
+"hw": "social",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"relating to human society and its members",
+"living together or enjoying life in communities or organized groups",
+"relating to or belonging to or characteristic of high society",
+"composed of sociable people or formed for the purpose of sociability",
+"tending to move or live together in groups or colonies of the same kind"
+],
+"ipa": {
+"uk": "ˈsəʊʃəl",
+"us": "ˈsoʊʃəl"
+}
+},
+{
+"id": "sorry-adj",
+"hw": "sorry",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"feeling or expressing regret or sorrow or a sense of loss over something done or undone",
+"bad; unfortunate",
+"without merit; of little or no value or use",
+"causing dejection"
+],
+"ipa": {
+"uk": "ˈsɒri",
+"us": "ˈsɑri"
+}
+},
+{
+"id": "special-adj",
+"hw": "special",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"unique or specific to a person or thing or category",
+"for a special service or occasion",
+"surpassing what is common or usual or expected",
+"adapted to or reserved for a particular purpose",
+"having a specific function or scope"
+],
+"ipa": {}
+},
+{
+"id": "still-adj",
+"hw": "still",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"not in physical motion",
+"marked by absence of sound",
+"(of a body of water) free from disturbance by heavy waves",
+"used of pictures; of a single or static photograph not presented so as to create the illusion of motion; or representing objects not capable of motion",
+"not sparkling"
+],
+"ipa": {}
+},
+{
+"id": "strange-adj",
+"hw": "strange",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"being definitely out of the ordinary and unexpected; slightly odd or even a bit weird",
+"not known before",
+"relating to or originating in or characteristic of another place or part of the world"
+],
+"ipa": {}
+},
+{
+"id": "strict-adj",
+"hw": "strict",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"rigidly accurate; allowing no deviation from a standard",
+"(of rules) stringently enforced",
+"characterized by strictness, severity, or restraint",
+"incapable of compromise or flexibility",
+"severe and unremitting in making demands"
+],
+"ipa": {}
+},
+{
+"id": "strong-adj",
+"hw": "strong",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"having strength or power greater than average or expected",
+"not faint or feeble",
+"having or wielding force or authority",
+"having a strong physiological or chemical effect",
+"immune to attack; incapable of being tampered with"
+],
+"ipa": {
+"uk": "strɒŋ",
+"us": "strɔŋ"
+}
+},
+{
+"id": "successful-adj",
+"hw": "successful",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"having succeeded or being marked by a favorable outcome"
+],
+"ipa": {}
+},
+{
+"id": "sunny-adj",
+"hw": "sunny",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"bright and pleasant; promoting a feeling of cheer",
+"associated with the presence of sunlight"
+],
+"ipa": {}
+},
+{
+"id": "super-adj",
+"hw": "super",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"of the highest quality",
+"including more than a specified category",
+"extremely large"
+],
+"ipa": {}
+},
+{
+"id": "sure-adj",
+"hw": "sure",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"having or feeling no doubt or uncertainty; confident and assured",
+"exercising or taking care great enough to bring assurance",
+"certain to occur; destined or inevitable",
+"physically secure or dependable",
+"reliable in operation or effect"
+],
+"ipa": {
+"uk": "ʃʊə",
+"us": "ʃʊr"
+}
+},
+{
+"id": "sweet-adj",
+"hw": "sweet",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"having or denoting the characteristic taste of sugar",
+"having a sweet nature befitting an angel or cherub",
+"pleasing to the ear",
+"pleasing to the senses",
+"pleasing to the mind or feeling"
+],
+"ipa": {
+"uk": "swiːt",
+"us": "swit"
+}
+},
+{
+"id": "tall-adj",
+"hw": "tall",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"great in vertical dimension; high in stature",
+"lofty in style",
+"having a specified height",
+"impressively difficult",
+"too improbable to admit of belief"
+],
+"ipa": {
+"uk": "tɔːl",
+"us": "tɔl"
+}
+},
+{
+"id": "terrible-adj",
+"hw": "terrible",
+"pos": "adjective",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"causing fear or dread or terror",
+"exceptionally bad or displeasing",
+"intensely or extremely bad or unpleasant in degree or quality",
+"extreme in degree or extent or amount or impact"
+],
+"ipa": {
+"uk": "ˈterəbl"
+}
+}
+]

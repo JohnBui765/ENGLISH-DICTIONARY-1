@@ -1,0 +1,867 @@
+[
+{
+"id": "class-n",
+"hw": "class",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a collection of things sharing a common attribute",
+"a body of students who are taught together",
+"people having the same social, economic, or educational status",
+"education imparted in a series of lessons or meetings",
+"a league ranked by quality"
+],
+"ipa": {}
+},
+{
+"id": "classmate-n",
+"hw": "classmate",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an acquaintance that you go to school with"
+],
+"ipa": {}
+},
+{
+"id": "classroom-n",
+"hw": "classroom",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a room in a school where lessons take place"
+],
+"ipa": {
+"uk": "ˈklɑːsrʊm"
+}
+},
+{
+"id": "climb-n",
+"hw": "climb",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an upward slope or grade (as in a road)",
+"an event that involves rising to a higher point (as in altitude or temperature or intensity etc.)",
+"the act of climbing something"
+],
+"ipa": {}
+},
+{
+"id": "clock-n",
+"hw": "clock",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a timepiece that shows the time of day"
+],
+"ipa": {}
+},
+{
+"id": "cloth-n",
+"hw": "cloth",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"artifact made by weaving or felting or knitting or crocheting natural or synthetic fibers"
+],
+"ipa": {
+"uk": "klɒθ"
+}
+},
+{
+"id": "clothes-n",
+"hw": "clothes",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"clothing in general"
+],
+"ipa": {}
+},
+{
+"id": "cloud-n",
+"hw": "cloud",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"any collection of particles (e.g., smoke or dust) or gases that is visible",
+"a visible mass of water or ice particles suspended at a considerable altitude",
+"out of touch with reality",
+"a cause of worry or gloom or trouble",
+"suspicion affecting your reputation"
+],
+"ipa": {}
+},
+{
+"id": "club-n",
+"hw": "club",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a team of professional baseball players who play and travel together",
+"a formal association of people with similar interests",
+"stout stick that is larger at one end",
+"a building that is occupied by a social club",
+"golf equipment used by a golfer to hit a golf ball"
+],
+"ipa": {}
+},
+{
+"id": "coach-n",
+"hw": "coach",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"(sports) someone in charge of training an athlete or a team",
+"a person who gives private instruction (as in singing, acting, etc.)",
+"a railcar where passengers ride",
+"a carriage pulled by four horses with one driver",
+"a vehicle carrying many passengers; used for public transport"
+],
+"ipa": {
+"uk": "kəʊtʃ",
+"us": "koʊtʃ"
+}
+},
+{
+"id": "coat-n",
+"hw": "coat",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an outer garment that has sleeves and covers the body from shoulder down; worn outdoors",
+"a thin layer covering something",
+"growth of hair or wool or fur covering the body of an animal"
+],
+"ipa": {
+"us": "koʊt",
+"uk": "kəʊt"
+}
+},
+{
+"id": "code-n",
+"hw": "code",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a set of rules or principles or laws (especially written ones)",
+"a coding system used for transmitting messages requiring brevity or secrecy",
+"(computer science) the symbolic arrangement of data or instructions in a computer program or the set of such instructions",
+"a series of letters, numbers or symbols assigned to something for the purpose of classification or identification"
+],
+"ipa": {}
+},
+{
+"id": "coffee-n",
+"hw": "coffee",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a beverage consisting of an infusion of ground coffee beans",
+"any of several small trees and shrubs native to the tropical Old World yielding coffee beans",
+"a seed of the coffee tree; ground to make coffee",
+"a medium brown to dark-brown color"
+],
+"ipa": {
+"uk": "ˈkɒfi",
+"us": "ˈkɔfi"
+}
+},
+{
+"id": "coke-n",
+"hw": "coke",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"carbon fuel produced by distillation of coal",
+"street names for cocaine"
+],
+"ipa": {
+"us": "koʊk",
+"uk": "kəʊk"
+}
+},
+{
+"id": "cold-n",
+"hw": "cold",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a mild viral infection involving the nose and respiratory passages (but not the lungs)",
+"the absence of heat",
+"the sensation produced by low temperatures"
+],
+"ipa": {}
+},
+{
+"id": "collection-n",
+"hw": "collection",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"several things grouped together or considered as a whole",
+"a publication containing a variety of works",
+"request for a sum of money",
+"the act of gathering something together"
+],
+"ipa": {}
+},
+{
+"id": "college-n",
+"hw": "college",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the body of faculty and students of a college",
+"an institution of higher education created to educate and grant degrees; often a part of a university",
+"a complex of buildings in which an institution of higher education is housed"
+],
+"ipa": {
+"uk": "ˈkɒlɪd͡ʒ",
+"us": "ˈkɑlɪd͡ʒ"
+}
+},
+{
+"id": "color-n",
+"hw": "color",
+"pos": "noun",
+"cefr": "A1",
+"alts": [
+"colour"
+],
+"wordnet": [
+"a visual attribute of things that results from the light they emit or transmit or reflect",
+"interest and variety and intensity",
+"the timbre of a musical sound",
+"an outward or token appearance or form that is deliberately misleading",
+"any material used for its color"
+],
+"ipa": {
+"us": "ˈkʌlər",
+"uk": "ˈkʌlə(r)"
+}
+},
+{
+"id": "computer-n",
+"hw": "computer",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a machine for performing calculations automatically",
+"an expert at calculation (or at operating calculating machines)"
+],
+"ipa": {
+"uk": "kəmˈpjuːtə",
+"us": "kəmˈpjutər"
+}
+},
+{
+"id": "concert-n",
+"hw": "concert",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a performance of music by players or singers not involving theatrical staging"
+],
+"ipa": {
+"uk": "kənˈsɜːt",
+"us": "kənˈsɜːrt"
+}
+},
+{
+"id": "contest-n",
+"hw": "contest",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an occasion on which a winner is selected from among two or more contestants",
+"a struggle between rivals"
+],
+"ipa": {
+"uk": "ˈkɒntest",
+"us": "ˈkɑntest"
+}
+},
+{
+"id": "conversation-n",
+"hw": "conversation",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the use of speech for informal exchange of views or ideas or information etc."
+],
+"ipa": {
+"uk": "ˌkɒnvəˈseɪʃən",
+"us": "ˌkɑnvərˈseɪʃən"
+}
+},
+{
+"id": "cook-n",
+"hw": "cook",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"someone who cooks food"
+],
+"ipa": {}
+},
+{
+"id": "cookie-n",
+"hw": "cookie",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"any of various small flat sweet cakes",
+"the cook on a ranch or at a camp",
+"a short line of text that a web site puts on your computer's hard drive when you access the web site"
+],
+"ipa": {}
+},
+{
+"id": "cop-n",
+"hw": "cop",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"uncomplimentary terms for a policeman"
+],
+"ipa": {}
+},
+{
+"id": "copy-n",
+"hw": "copy",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a reproduction of a written record (e.g. of a legal or school record)",
+"a thing made to be similar or identical to another thing",
+"matter to be printed; exclusive of graphical materials",
+"material suitable for a journalistic account"
+],
+"ipa": {
+"uk": "ˈkɒpi",
+"us": "ˈkɑpi"
+}
+},
+{
+"id": "corn-n",
+"hw": "corn",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"tall annual cereal grass bearing kernels on large ears: widely cultivated in America in many varieties; the principal cereal in Mexico and Central and South America since pre-Columbian times",
+"the dried grains or kernels or corn used as animal feed or ground for meal",
+"ears of corn that can be prepared and served for human food",
+"a hard thickening of the skin (especially on the top or sides of the toes) caused by the pressure of ill-fitting shoes",
+"(Great Britain) any of various cereal plants (especially the dominant crop of the region — wheat in Great Britain or oats in Scotland and Ireland)"
+],
+"ipa": {}
+},
+{
+"id": "corner-n",
+"hw": "corner",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a place off to the side of an area",
+"the point where two lines meet or intersect",
+"an interior angle formed by two meeting walls",
+"the intersection of two streets",
+"the point where three areas or surfaces meet or intersect"
+],
+"ipa": {
+"us": "ˈkɔrnər",
+"uk": "ˈkɔːnə(r)"
+}
+},
+{
+"id": "couch-n",
+"hw": "couch",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an upholstered seat for more than one person",
+"a flat coat of paint or varnish used by artists as a primer",
+"a narrow bed on which a patient lies during psychiatric or psychoanalytic treatment"
+],
+"ipa": {}
+},
+{
+"id": "course-n",
+"hw": "course",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"education imparted in a series of lessons or meetings",
+"a connected series of events or actions or developments",
+"general line of orientation",
+"a mode of action",
+"a line or route along which something travels or moves"
+],
+"ipa": {}
+},
+{
+"id": "cousin-n",
+"hw": "cousin",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the child of your aunt or uncle"
+],
+"ipa": {
+"uk": "ˈkʌzn",
+"us": "ˈkʌzɪn"
+}
+},
+{
+"id": "cover-n",
+"hw": "cover",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a covering that serves to conceal or shelter something",
+"bedding that keeps a person warm in bed",
+"the act of concealing the existence of something by obstructing the view of it",
+"the protective covering on the front, back, and spine of a book",
+"a natural object that covers or envelops"
+],
+"ipa": {
+"us": "ˈkʌvər",
+"uk": "ˈkʌvə"
+}
+},
+{
+"id": "cow-n",
+"hw": "cow",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"female of domestic cattle:",
+"mature female of mammals of which the male is called ‘bull’",
+"a large unpleasant woman"
+],
+"ipa": {}
+},
+{
+"id": "cream-n",
+"hw": "cream",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the best people or things in a group",
+"the part of milk containing the butterfat",
+"toiletry consisting of any of various substances in the form of a thick liquid that have a soothing and moisturizing effect when applied to the skin"
+],
+"ipa": {}
+},
+{
+"id": "credit-card-n",
+"hw": "credit card",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a payment card that allows the consumer to build a continuing balance of debt, subject to interest being charged"
+],
+"ipa": {}
+},
+{
+"id": "cry-n",
+"hw": "cry",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a loud utterance; often in protest or opposition",
+"a loud utterance of emotion (especially when inarticulate)",
+"a slogan used to rally support for a cause",
+"a fit of weeping",
+"the characteristic utterance of an animal"
+],
+"ipa": {}
+},
+{
+"id": "culture-n",
+"hw": "culture",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a particular society at a particular time and place",
+"the tastes in art and manners that are favored by a social group",
+"all the knowledge and values shared by a society",
+"(biology) the growing of microorganisms in a nutrient medium (such as gelatin or agar)",
+"a highly developed state of perfection; having a flawless or impeccable quality"
+],
+"ipa": {
+"us": "ˈkʌlt͡ʃər",
+"uk": "ˈkʌlt͡ʃə"
+}
+},
+{
+"id": "cup-n",
+"hw": "cup",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a small open container usually used for drinking; usually has a handle",
+"the quantity a cup will hold",
+"any cup-shaped concavity",
+"a United States liquid unit equal to 8 fluid ounces",
+"cup-shaped plant organ"
+],
+"ipa": {}
+},
+{
+"id": "dad-n",
+"hw": "dad",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an informal term for a father; probably derived from baby talk"
+],
+"ipa": {}
+},
+{
+"id": "daddy-n",
+"hw": "daddy",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an informal term for a father; probably derived from baby talk"
+],
+"ipa": {}
+},
+{
+"id": "dance-n",
+"hw": "dance",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an artistic form of nonverbal communication",
+"a party of people assembled for dancing",
+"taking a series of rhythmical steps (and movements) in time to music",
+"a party for social dancing"
+],
+"ipa": {}
+},
+{
+"id": "dancing-n",
+"hw": "dancing",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"taking a series of rhythmical steps (and movements) in time to music"
+],
+"ipa": {}
+},
+{
+"id": "date-n",
+"hw": "date",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the specified day of the month",
+"a participant in a date",
+"a meeting arranged in advance",
+"the present",
+"the particular day, month, or year (usually according to the Gregorian calendar) that an event occurred"
+],
+"ipa": {}
+},
+{
+"id": "daughter-n",
+"hw": "daughter",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a female human offspring"
+],
+"ipa": {
+"uk": "ˈdɔːtə(r)",
+"us": "ˈdɔtər"
+}
+},
+{
+"id": "day-n",
+"hw": "day",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"time for Earth to make a complete rotation on its axis",
+"a point or period in time",
+"a day assigned to a particular purpose or observance",
+"the time after sunrise and before sunset while it is light outside",
+"the recurring hours when you are not sleeping (especially those when you are working)"
+],
+"ipa": {}
+},
+{
+"id": "december-n",
+"hw": "December",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the last (12th) month of the year"
+],
+"ipa": {}
+},
+{
+"id": "design-n",
+"hw": "design",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the act of working out the form of something (as by making a sketch or outline or plan)",
+"an arrangement scheme",
+"something intended as a guide for making something else",
+"a decorative or artistic work",
+"an anticipated outcome that is intended or that guides your planned actions"
+],
+"ipa": {}
+},
+{
+"id": "desk-n",
+"hw": "desk",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a piece of furniture with a writing surface and usually drawers or other compartments"
+],
+"ipa": {}
+},
+{
+"id": "dictionary-n",
+"hw": "dictionary",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a reference book containing an alphabetical list of words with information about them"
+],
+"ipa": {
+"uk": "ˈdɪkʃənəri",
+"us": "ˈdɪkʃəˌneri"
+}
+},
+{
+"id": "difference-n",
+"hw": "difference",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the quality of being unlike or dissimilar",
+"a variation that deviates from the standard or norm",
+"a disagreement or argument about something important",
+"a significant change",
+"the number that remains after subtraction; the number that when added to the subtrahend gives the minuend"
+],
+"ipa": {}
+},
+{
+"id": "dig-n",
+"hw": "dig",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the site of an archeological exploration",
+"an aggressive remark directed at a person like a missile and intended to have a telling effect",
+"a small gouge (as in the cover of a book)",
+"the act of digging",
+"the act of touching someone suddenly with your finger or elbow"
+],
+"ipa": {}
+},
+{
+"id": "dining-room-n",
+"hw": "dining room",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a room used for dining"
+],
+"ipa": {}
+},
+{
+"id": "dinner-n",
+"hw": "dinner",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the main meal of the day served in the evening or at midday",
+"a party of people assembled to have dinner together"
+],
+"ipa": {
+"uk": "ˈdɪnə",
+"us": "ˈdɪnər"
+}
+},
+{
+"id": "dish-n",
+"hw": "dish",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a piece of dishware normally used as a container for holding or serving food",
+"a particular item of prepared food",
+"the quantity that a dish will hold",
+"a very attractive or seductive looking woman",
+"directional antenna consisting of a parabolic reflector for microwave or radio frequency radiation"
+],
+"ipa": {}
+},
+{
+"id": "doctor-n",
+"hw": "doctor",
+"pos": "noun",
+"cefr": "A1",
+"alts": [
+"Dr.",
+"Dr"
+],
+"wordnet": [
+"a licensed medical practitioner",
+"children take the roles of physician or patient or nurse and pretend they are at the physician's office",
+"a person who holds Ph.D. degree (or the equivalent) from an academic institution"
+],
+"ipa": {
+"uk": "ˈdɒktə",
+"us": "ˈdɑktər"
+}
+},
+{
+"id": "dog-n",
+"hw": "dog",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a member of the genus Canis (probably descended from the common wolf) that has been domesticated by man since prehistoric times; occurs in many breeds",
+"a dull unattractive unpleasant girl or woman",
+"informal term for a man",
+"someone who is morally reprehensible",
+"a smooth-textured sausage of minced beef or pork usually smoked; often served on a bread roll"
+],
+"ipa": {
+"uk": "dɒɡ",
+"us": "dɔɡ"
+}
+},
+{
+"id": "doll-n",
+"hw": "doll",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a small replica of a person; used as a toy",
+"informal terms for a (young) woman"
+],
+"ipa": {
+"uk": "dɒl",
+"us": "dɑl"
+}
+},
+{
+"id": "dollar-n",
+"hw": "dollar",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the basic monetary unit in many countries; equal to 100 cents",
+"a piece of paper money worth one dollar",
+"a United States coin worth one dollar",
+"a symbol of commercialism or greed"
+],
+"ipa": {
+"uk": "ˈdɒlə",
+"us": "ˈdɑlər"
+}
+},
+{
+"id": "door-n",
+"hw": "door",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a swinging or sliding barrier that will close the entrance to a room or building or vehicle",
+"the entrance (the space in a wall) through which you enter or leave a room or building; the space that a door can close",
+"anything providing a means of access (or escape)",
+"a structure where people live or work (usually ordered along a street or road)",
+"a room that is entered via a door"
+],
+"ipa": {
+"uk": "dɔː",
+"us": "dɔr"
+}
+},
+{
+"id": "drama-n",
+"hw": "drama",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a dramatic work intended for performance by actors on a stage",
+"an episode that is turbulent or highly emotional",
+"literature using dialogue and stage directions, intended for theatre, film, radio or TV",
+"the quality of being arresting or highly emotional"
+],
+"ipa": {
+"uk": "ˈdrɑːmə",
+"us": "ˈdrɑmə"
+}
+}
+]

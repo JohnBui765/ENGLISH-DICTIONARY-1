@@ -1,0 +1,854 @@
+[
+{
+"id": "saturday-n",
+"hw": "Saturday",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the seventh and last day of the week; observed as the Sabbath by Jews and some Christians"
+],
+"ipa": {
+"uk": "ˈsætədeɪ",
+"us": "ˈsætərdeɪ"
+}
+},
+{
+"id": "saw-n",
+"hw": "saw",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a condensed but memorable saying embodying some important fact of experience that is taken as true by many people",
+"hand tool having a toothed blade for cutting",
+"a power tool for cutting wood"
+],
+"ipa": {}
+},
+{
+"id": "school-n",
+"hw": "school",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an educational institution",
+"a building where young people receive education",
+"the process of being formally educated at a school",
+"a body of creative artists or writers or thinkers linked by a similar style or by similar teachers",
+"the period of instruction in a school; the time period when school is in session"
+],
+"ipa": {}
+},
+{
+"id": "science-n",
+"hw": "science",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a particular branch of scientific knowledge",
+"ability to produce solutions in some problem domain"
+],
+"ipa": {}
+},
+{
+"id": "scientist-n",
+"hw": "scientist",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a person with advanced knowledge of one or more sciences"
+],
+"ipa": {}
+},
+{
+"id": "sea-n",
+"hw": "sea",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a division of an ocean or a large body of salt water partially enclosed by land",
+"anything apparently limitless in quantity or volume",
+"turbulent water with swells of considerable size"
+],
+"ipa": {}
+},
+{
+"id": "seat-n",
+"hw": "seat",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a space reserved for sitting (as in a theater or on a train or airplane)",
+"the fleshy part of the human body that you sit on",
+"furniture that is designed for sitting on",
+"any support where you can sit (especially the part of a chair or bench etc. on which you sit)",
+"a center of authority (as a city from which authority is exercised)"
+],
+"ipa": {}
+},
+{
+"id": "section-n",
+"hw": "section",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a self-contained part of a larger composition (written or musical)",
+"a very thin slice (of tissue or mineral or other substance) for examination under a microscope",
+"a distinct region or subdivision of a territorial or political area or community or group of people",
+"one of several parts or pieces that fit with others to constitute a whole object",
+"a small team of policemen working as part of a police platoon"
+],
+"ipa": {}
+},
+{
+"id": "self-n",
+"hw": "self",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"your consciousness of your own identity",
+"a person considered as a unique individual"
+],
+"ipa": {}
+},
+{
+"id": "sentence-n",
+"hw": "sentence",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a string of words satisfying the grammatical rules of a language",
+"(criminal law) a final judgment of guilty in a criminal case and the punishment that is imposed",
+"the period of time a prisoner is imprisoned"
+],
+"ipa": {}
+},
+{
+"id": "september-n",
+"hw": "September",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the month following August and preceding October"
+],
+"ipa": {
+"uk": "sepˈtembə",
+"us": "sepˈtembər"
+}
+},
+{
+"id": "shake-n",
+"hw": "shake",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"building material used as siding or roofing",
+"frothy drink of milk and flavoring and sometimes fruit or ice cream",
+"a note that alternates rapidly with another note a semitone above it",
+"grasping and shaking a person's hand (as to acknowledge an introduction or to agree on a contract)",
+"a reflex motion caused by cold or fear or excitement"
+],
+"ipa": {}
+},
+{
+"id": "sheep-n",
+"hw": "sheep",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"woolly usually horned ruminant mammal related to the goat",
+"a timid defenseless simpleton who is readily preyed upon",
+"a docile and vulnerable person who would rather follow than make an independent decision"
+],
+"ipa": {}
+},
+{
+"id": "shelf-n",
+"hw": "shelf",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a support that consists of a horizontal surface for holding objects",
+"a projecting ridge on a mountain or submerged under water"
+],
+"ipa": {}
+},
+{
+"id": "ship-n",
+"hw": "ship",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a vessel that carries passengers or freight"
+],
+"ipa": {}
+},
+{
+"id": "shirt-n",
+"hw": "shirt",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a garment worn on the upper half of the body"
+],
+"ipa": {}
+},
+{
+"id": "shoe-n",
+"hw": "shoe",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"footwear shaped to fit the foot (below the ankle) with a flexible upper of leather or plastic and a sole and heel of heavier material",
+"(card games) a case from which playing cards are dealt one at a time",
+"U-shaped plate nailed to underside of horse's hoof",
+"a restraint provided when the brake linings are moved hydraulically against the brake drum to retard the wheel's rotation"
+],
+"ipa": {}
+},
+{
+"id": "shop-n",
+"hw": "shop",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a mercantile establishment for the retail sale of goods or services",
+"small workplace where handcrafts or manufacturing are done",
+"a course of instruction in a trade (as carpentry or electricity)"
+],
+"ipa": {
+"uk": "ʃɒp",
+"us": "ʃɑp"
+}
+},
+{
+"id": "shopping-n",
+"hw": "shopping",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"searching for or buying goods or services",
+"the commodities purchased from stores"
+],
+"ipa": {
+"us": "ˈʃɑpɪŋ",
+"uk": "ˈʃɒpɪŋ"
+}
+},
+{
+"id": "shoulder-n",
+"hw": "shoulder",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the part of the body between the neck and the upper arm",
+"a cut of meat including the upper joint of the foreleg",
+"a ball-and-socket joint between the head of the humerus and a cavity of the scapula",
+"the part of a garment that covers or fits over the shoulder",
+"a narrow edge of land (usually unpaved) along the side of a road"
+],
+"ipa": {
+"uk": "ˈʃəʊldə",
+"us": "ˈʃoʊldər"
+}
+},
+{
+"id": "shower-n",
+"hw": "shower",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [],
+"ipa": {}
+},
+{
+"id": "side-n",
+"hw": "side",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a place within a region identified relative to a center or reference location",
+"one of two or more contesting groups",
+"either the left or right half of a body",
+"a surface forming part of the outside of an object",
+"an extended outer surface of an object"
+],
+"ipa": {}
+},
+{
+"id": "sight-n",
+"hw": "sight",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an instance of visual perception",
+"anything that is seen",
+"the ability to see; the visual faculty",
+"a range of mental vision",
+"the range of vision"
+],
+"ipa": {}
+},
+{
+"id": "sign-n",
+"hw": "sign",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a perceptible indication of something not immediately apparent (as a visible clue that something has happened)",
+"a public display of a message",
+"any nonverbal action or gesture that encodes a message",
+"structure displaying a board on which advertisements can be posted",
+"(astrology) one of 12 equal areas into which the zodiac is divided"
+],
+"ipa": {}
+},
+{
+"id": "singer-n",
+"hw": "singer",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a person who sings"
+],
+"ipa": {}
+},
+{
+"id": "sir-n",
+"hw": "sir",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"term of address for a man"
+],
+"ipa": {
+"uk": "ˈsɜː(r)",
+"us": "ˈsɜːr"
+}
+},
+{
+"id": "sister-n",
+"hw": "sister",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a female person who has the same parents as another person",
+"a female person who is a fellow member of a sorority or labor union or other group"
+],
+"ipa": {
+"uk": "ˈsɪstə",
+"us": "ˈsɪstər"
+}
+},
+{
+"id": "site-n",
+"hw": "site",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the piece of land on which something is located (or is to be located)",
+"physical position in relation to the surroundings",
+"a computer connected to the internet that maintains a series of web pages on the World Wide Web; a computer connected to the internet that maintains a series of web pages on the World Wide Web"
+],
+"ipa": {}
+},
+{
+"id": "size-n",
+"hw": "size",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the physical magnitude of something (how big it is)",
+"the property resulting from being one of a series of graduated measurements (as of clothing)",
+"any glutinous material used to fill pores in surfaces or to stiffen fabrics",
+"the actual state of affairs",
+"a large magnitude"
+],
+"ipa": {}
+},
+{
+"id": "skill-n",
+"hw": "skill",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an ability that has been acquired by training",
+"ability to produce solutions in some problem domain"
+],
+"ipa": {}
+},
+{
+"id": "skirt-n",
+"hw": "skirt",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"cloth covering that forms the part of a garment below the waist",
+"a garment hanging from the waist; worn mainly by girls and women",
+"(Fungi) a remnant of the partial veil that in mature mushrooms surrounds the stem like a collar",
+"informal terms for a (young) woman"
+],
+"ipa": {
+"uk": "skɜːt",
+"us": "skɜːrt"
+}
+},
+{
+"id": "sky-n",
+"hw": "sky",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the atmosphere and outer space as viewed from the earth"
+],
+"ipa": {}
+},
+{
+"id": "smell-n",
+"hw": "smell",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the sensation that results when olfactory receptors in the nose are stimulated by particular chemicals in gaseous form",
+"any property detected by the olfactory system",
+"the general atmosphere of a place or situation and the effect that it has on people",
+"the faculty that enables us to distinguish scents",
+"the act of perceiving the odor of something"
+],
+"ipa": {}
+},
+{
+"id": "smile-n",
+"hw": "smile",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a facial expression characterized by turning up the corners of the mouth; usually shows pleasure or amusement"
+],
+"ipa": {}
+},
+{
+"id": "smith-n",
+"hw": "smith",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"someone who works at something specified",
+"someone who works metal (especially by hammering it when it is hot and malleable)"
+],
+"ipa": {}
+},
+{
+"id": "smoke-n",
+"hw": "smoke",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a cloud of fine particles suspended in a gas",
+"a hot vapor containing fine particles of carbon being produced by combustion",
+"an indication of some hidden activity",
+"something with no concrete substance",
+"tobacco leaves that have been made into a cylinder"
+],
+"ipa": {}
+},
+{
+"id": "smoking-n",
+"hw": "smoking",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the act of smoking tobacco or other substances",
+"a hot vapor containing fine particles of carbon being produced by combustion"
+],
+"ipa": {}
+},
+{
+"id": "snake-n",
+"hw": "snake",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"limbless scaly elongate reptile; some are venomous",
+"a deceitful or treacherous person",
+"something long, thin, and flexible that resembles a snake",
+"a long flexible steel coil for dislodging stoppages in curved pipes"
+],
+"ipa": {}
+},
+{
+"id": "snow-n",
+"hw": "snow",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"precipitation falling from clouds in the form of ice crystals",
+"a layer of snowflakes (white crystals of frozen water) covering the ground",
+"street names for cocaine"
+],
+"ipa": {
+"uk": "snəʊ",
+"us": "snoʊ"
+}
+},
+{
+"id": "soccer-n",
+"hw": "soccer",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a football game in which two teams of 11 players try to kick or head a ball into the opponents' goal"
+],
+"ipa": {
+"uk": "ˈsɒkə",
+"us": "ˈsɑkər"
+}
+},
+{
+"id": "sofa-n",
+"hw": "sofa",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an upholstered seat for more than one person"
+],
+"ipa": {
+"uk": "ˈsəʊfə",
+"us": "ˈsoʊfə"
+}
+},
+{
+"id": "son-n",
+"hw": "son",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a male human offspring"
+],
+"ipa": {}
+},
+{
+"id": "song-n",
+"hw": "song",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a short musical composition with words",
+"a distinctive or characteristic sound",
+"the act of singing",
+"the characteristic sound produced by a bird",
+"a very small sum"
+],
+"ipa": {
+"uk": "sɒŋ",
+"us": "sɔŋ"
+}
+},
+{
+"id": "soup-n",
+"hw": "soup",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"liquid food especially of meat or fish or vegetable stock often containing pieces of solid food",
+"any composition having a consistency suggestive of soup",
+"an unfortunate situation"
+],
+"ipa": {}
+},
+{
+"id": "speech-n",
+"hw": "speech",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the act of delivering a formal spoken communication to an audience",
+"(language) communication by word of mouth",
+"something spoken",
+"the exchange of spoken words",
+"your characteristic style or manner of expressing yourself orally"
+],
+"ipa": {}
+},
+{
+"id": "spell-n",
+"hw": "spell",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a psychological state induced by (or as if induced by) a magical incantation",
+"a time period for working (after which you will be relieved by someone else)",
+"a period of indeterminate length (usually short) marked by some action or condition",
+"a verbal formula believed to have magical force"
+],
+"ipa": {}
+},
+{
+"id": "sport-n",
+"hw": "sport",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"an active diversion requiring physical exertion and competition",
+"the occupation of athletes who compete for pay",
+"(Maine colloquial) a temporary summer resident of Maine",
+"a person known for the way they behave when teased or defeated or subjected to trying circumstances",
+"someone who engages in sports"
+],
+"ipa": {
+"us": "spɔrt",
+"uk": "spɔːt"
+}
+},
+{
+"id": "spot-n",
+"hw": "spot",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a point located with respect to surface features of some region",
+"a short section or illustration (as between radio or tv programs or in a magazine) that is often used for advertising",
+"an outstanding characteristic",
+"a blemish made by dirt",
+"a small contrasting part of something"
+],
+"ipa": {
+"uk": "spɒt",
+"us": "spɑt"
+}
+},
+{
+"id": "spring-n",
+"hw": "spring",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the season of growth; spring; the beginning of spring",
+"a metal elastic device that returns to its shape or position when pushed or pulled or pressed",
+"a natural flow of ground water",
+"a point at which water issues forth",
+"the elasticity of something that can be stretched and returns to its original length"
+],
+"ipa": {}
+},
+{
+"id": "spy-n",
+"hw": "spy",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"(military) a secret agent hired by a state to obtain information about its enemies or by a business to obtain industrial secrets from competitors",
+"a secret watcher; someone who secretly watches other people"
+],
+"ipa": {}
+},
+{
+"id": "stage-n",
+"hw": "stage",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"any distinct time period in a sequence of events",
+"a specific identifiable position in a continuum or series or especially in a process",
+"a large platform on which people can stand and can be seen by an audience",
+"the theater as a profession (usually ‘the stage’)",
+"a large coach-and-four formerly used to carry passengers and mail on regular routes between towns"
+],
+"ipa": {}
+},
+{
+"id": "stand-n",
+"hw": "stand",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a support or foundation",
+"the position where a thing or person stands",
+"a growth of similar plants (usually trees) in a particular area",
+"a small table for holding articles of various kinds",
+"a support for displaying or holding various articles"
+],
+"ipa": {}
+},
+{
+"id": "star-n",
+"hw": "star",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"(astronomy) a celestial body of hot gases that radiates energy derived from thermonuclear reactions in the interior",
+"someone who is dazzlingly skilled in any field",
+"any celestial body visible (as a point of light) from the Earth at night",
+"an actor who plays a principal role",
+"a plane figure with 5 or more points; often used as an emblem"
+],
+"ipa": {
+"uk": "stɑː(r)",
+"us": "stɑr"
+}
+},
+{
+"id": "start-n",
+"hw": "start",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the beginning of anything",
+"the time at which something is supposed to begin",
+"a turn to be a starter (in a game at the beginning)",
+"a sudden involuntary movement",
+"the act of starting something"
+],
+"ipa": {}
+},
+{
+"id": "station-n",
+"hw": "station",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a facility equipped with special equipment and personnel for a particular purpose",
+"proper or designated social situation",
+"(nautical) the location to which a ship or fleet is assigned for duty",
+"the position where someone (as a guard or sentry) stands or is assigned to stand",
+"the frequency assigned to a broadcasting station"
+],
+"ipa": {}
+},
+{
+"id": "stone-n",
+"hw": "stone",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a lump or mass of hard consolidated mineral matter",
+"building material consisting of a piece of rock hewn in a definite shape for a special purpose",
+"material consisting of the aggregate of minerals like those making up the Earth's crust",
+"a crystalline rock that can be cut and polished for jewelry",
+"an avoirdupois unit used to measure the weight of a human body; equal to 14 pounds"
+],
+"ipa": {
+"uk": "stəʊn",
+"us": "stoʊn"
+}
+},
+{
+"id": "stop-n",
+"hw": "stop",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"the event of something ending",
+"the act of stopping something",
+"a brief stay in the course of a journey",
+"the state of inactivity following an interruption",
+"a spot where something halts or pauses"
+],
+"ipa": {
+"uk": "stɒp",
+"us": "stɑp"
+}
+},
+{
+"id": "store-n",
+"hw": "store",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a mercantile establishment for the retail sale of goods or services",
+"a supply of something available for future use",
+"an electronic memory device",
+"a depository for goods"
+],
+"ipa": {
+"us": "stɔr",
+"uk": "stɔː"
+}
+},
+{
+"id": "story-n",
+"hw": "story",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a message that tells the particulars of an act or occurrence or course of events; presented in writing or drama or cinema or as a radio or television program",
+"a piece of fiction that narrates a chain of related events",
+"a structure consisting of a room or set of rooms at a single position along a vertical scale",
+"a record or narrative description of past events",
+"a short account of the news"
+],
+"ipa": {}
+},
+{
+"id": "street-n",
+"hw": "street",
+"pos": "noun",
+"cefr": "A1",
+"alts": [],
+"wordnet": [
+"a thoroughfare (usually including sidewalks) that is lined with buildings",
+"the part of a thoroughfare between the sidewalks; the part of the thoroughfare on which vehicles travel",
+"the streets of a city viewed as a depressed environment in which there is poverty and crime and prostitution and dereliction",
+"a situation offering opportunities",
+"people living or working on the same street"
+],
+"ipa": {}
+}
+]
