@@ -1,0 +1,4881 @@
+[
+ {
+  "id": "jet-n",
+  "hw": "jet",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "dʒet",
+   "us": "dʒet"
+  },
+  "forms": [
+   "jets"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "plane",
+    "gram": [
+     "C"
+    ],
+    "en": "a very fast plane that sends hot air out at the back to move forward",
+    "pat": [
+     "by jet",
+     "a jet to somewhere"
+    ],
+    "ex": [
+     "A small private jet landed at the airport this morning.",
+     "The jet took off from Tan Son Nhat just after midnight.",
+     "Two military jets flew low over the city during the parade."
+    ],
+    "col": [
+     "private jet",
+     "jet engine",
+     "fighter jet",
+     "jet plane",
+     "jet lag"
+    ]
+   },
+   {
+    "sp": "stream",
+    "gram": [
+     "C"
+    ],
+    "en": "a strong, thin line of water, gas or air that comes very fast out of a small hole",
+    "pat": [
+     "a jet of something"
+    ],
+    "ex": [
+     "A jet of water shot out of the broken pipe.",
+     "The fountain sends jets of water high into the air.",
+     "A jet of hot steam came out of the rice cooker."
+    ],
+    "col": [
+     "jet of water",
+     "jet of air",
+     "jet of steam"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "jewelry-n",
+  "hw": "jewelry",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈdʒuːəlri",
+   "us": "ˈdʒuːəlri"
+  },
+  "forms": [],
+  "note": "BrE jewellery; AmE jewelry.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "U"
+    ],
+    "en": "things such as rings that people wear on their hands, ears, neck or arms to look nice, often made of gold or silver",
+    "pat": [
+     "a piece of jewellery",
+     "wear jewellery"
+    ],
+    "ex": [
+     "She doesn't wear much jewellery to work.",
+     "My grandmother left me all her gold jewellery.",
+     "Please take off all your jewellery before the X-ray.",
+     "He makes silver jewellery and sells it at the night market in Hoi An."
+    ],
+    "col": [
+     "gold jewellery",
+     "silver jewellery",
+     "wear jewellery",
+     "a piece of jewellery",
+     "jewellery box",
+     "jewellery shop"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "jeweller",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "british-american",
+    "title": "jewellery or jewelry?",
+    "text": "British English writes jewellery; American English writes jewelry. They sound the same."
+   },
+   {
+    "type": "grammar",
+    "title": "jewellery is uncountable",
+    "text": "Jewellery has no plural and you don't use a or an with it. To talk about one thing, say a piece of jewellery.",
+    "right": [
+     "She bought some jewellery.",
+     "He gave her a beautiful piece of jewellery."
+    ],
+    "wrong": [
+     "She bought a jewellery.",
+     "She bought two jewelleries."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I bought two jewelleries for my sister.",
+   "good": "I bought two pieces of jewellery for my sister.",
+   "why": "jewellery is uncountable"
+  },
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "job-n",
+  "hw": "job",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "dʒɒb",
+   "us": "dʒɑːb"
+  },
+  "forms": [
+   "jobs"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "paid work",
+    "gram": [
+     "C"
+    ],
+    "en": "the work that you do regularly to earn money",
+    "pat": [
+     "a job as something",
+     "a job in/at something",
+     "get/find/lose a job"
+    ],
+    "ex": [
+     "She got a job as a nurse at a hospital in Da Nang.",
+     "Hundreds of people lost their jobs when the factory closed.",
+     "I'm looking for a part-time job for the summer.",
+     "He left his office job to become a tour guide."
+    ],
+    "col": [
+     "full-time job",
+     "part-time job",
+     "get a job",
+     "lose your job",
+     "apply for a job",
+     "job interview"
+    ],
+    "syn": [
+     "work",
+     "position"
+    ]
+   },
+   {
+    "sp": "task",
+    "gram": [
+     "C"
+    ],
+    "en": "a piece of work that you have to do",
+    "pat": [
+     "do a job",
+     "a job for somebody"
+    ],
+    "ex": [
+     "I've got a few jobs to do around the house this weekend.",
+     "Painting the kitchen was a bigger job than we expected.",
+     "Give the kids a job, like setting the table."
+    ],
+    "col": [
+     "odd jobs",
+     "a big job",
+     "a small job",
+     "do a job"
+    ],
+    "syn": [
+     "task"
+    ]
+   },
+   {
+    "sp": "duty",
+    "gram": [
+     "C",
+     "usually singular"
+    ],
+    "en": "something that is your part of the work, so you must do it",
+    "pat": [
+     "it's somebody's job to do something"
+    ],
+    "ex": [
+     "It's the teacher's job to make sure every student understands.",
+     "My job is to check that all the doors are locked at night.",
+     "Keeping the kitchen clean isn't only Mum's job."
+    ],
+    "col": [
+     "it's my job to",
+     "it's not your job"
+    ]
+   },
+   {
+    "sp": "how well",
+    "gram": [
+     "C",
+     "usually singular"
+    ],
+    "en": "the quality of the work that somebody does",
+    "pat": [
+     "do a good/great job",
+     "make a good/bad job of something"
+    ],
+    "ex": [
+     "You did a great job on that presentation.",
+     "The builders made a terrible job of the roof.",
+     "The nurses are doing an amazing job in very hard conditions."
+    ],
+    "col": [
+     "do a good job",
+     "do a great job",
+     "make a good job of"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "Good job!",
+    "label": "informal",
+    "en": "used to tell somebody that they did something well",
+    "ex": [
+     "You finished all your homework? Good job!"
+    ]
+   },
+   {
+    "idiom": "it's a good job (that)",
+    "label": "BrE, informal",
+    "en": "used to say that it is lucky that something happened",
+    "ex": [
+     "It's a good job you brought an umbrella — look at that rain!"
+    ]
+   },
+   {
+    "idiom": "just the job",
+    "label": "BrE, informal",
+    "en": "exactly what is needed",
+    "ex": [
+     "A hot bowl of soup is just the job on a cold evening."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "jobless",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "job or work?",
+    "text": "Job is countable: a job, two jobs. Work is usually uncountable: I've got a lot of work. Don't say a work when you mean a job.",
+    "right": [
+     "She's looking for a new job.",
+     "I have a lot of work today."
+    ],
+    "wrong": [
+     "She's looking for a new work."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I am finding a new job.",
+   "good": "I am looking for a new job.",
+   "why": "look for means you are trying to get one; find means you get it"
+  },
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "juice-n",
+  "hw": "juice",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "dʒuːs",
+   "us": "dʒuːs"
+  },
+  "forms": [
+   "juices"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "drink",
+    "gram": [
+     "C, U"
+    ],
+    "en": "the liquid that comes out of fruit or vegetables, used as a drink",
+    "pat": [
+     "a glass of juice",
+     "juice from something"
+    ],
+    "ex": [
+     "Would you like a glass of orange juice?",
+     "I make fresh juice from carrots and apples every morning.",
+     "Two mango juices and a coffee, please.",
+     "This juice has far too much sugar in it."
+    ],
+    "col": [
+     "orange juice",
+     "fresh juice",
+     "fruit juice",
+     "apple juice",
+     "sugarcane juice",
+     "a glass of juice"
+    ]
+   },
+   {
+    "sp": "from food",
+    "gram": [
+     "C, U"
+    ],
+    "en": "the liquid that comes out of food, especially fruit or meat, when you cut it or cook it",
+    "pat": [
+     "the juice of a lemon",
+     "meat juices"
+    ],
+    "ex": [
+     "Add the juice of one lime to the fish sauce.",
+     "Pour the meat juices over the potatoes before serving.",
+     "The juice from the mango ran down her arm."
+    ],
+    "col": [
+     "lemon juice",
+     "lime juice",
+     "meat juices"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "juicy",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "july-n",
+  "hw": "July",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "dʒuˈlaɪ",
+   "us": "dʒuˈlaɪ"
+  },
+  "forms": [
+   "Julys"
+  ],
+  "note": "always written with a capital J",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C, U"
+    ],
+    "en": "the month after June and before August",
+    "pat": [
+     "in July",
+     "on 14 July",
+     "last/next July"
+    ],
+    "ex": [
+     "It rains almost every afternoon in July in Ho Chi Minh City.",
+     "She was born on 14 July.",
+     "We're moving house in early July.",
+     "Last July was the hottest month we've ever had."
+    ],
+    "col": [
+     "in July",
+     "early July",
+     "late July",
+     "mid-July",
+     "last July",
+     "next July"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "I will visit Hanoi on July.",
+   "good": "I will visit Hanoi in July.",
+   "why": "use in with the name of a month"
+  },
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "june-n",
+  "hw": "June",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "dʒuːn",
+   "us": "dʒuːn"
+  },
+  "forms": [
+   "Junes"
+  ],
+  "note": "always written with a capital J",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C, U"
+    ],
+    "en": "the month after May and before July",
+    "pat": [
+     "in June",
+     "on 12 June",
+     "the end of June"
+    ],
+    "ex": [
+     "Exams finish at the end of June.",
+     "The rainy season usually starts in May or June in the south.",
+     "Our wedding is on 12 June.",
+     "Last June we went camping by a lake in Da Lat."
+    ],
+    "col": [
+     "in June",
+     "early June",
+     "late June",
+     "the end of June",
+     "next June"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "key-n",
+  "hw": "key",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "kiː",
+   "us": "kiː"
+  },
+  "forms": [
+   "keys"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "for a lock",
+    "gram": [
+     "C"
+    ],
+    "en": "a small piece of metal with a special shape that you use to open or close a lock, or to start a car",
+    "pat": [
+     "the key to/for something",
+     "a key to the front door"
+    ],
+    "ex": [
+     "I can't find my keys anywhere.",
+     "Did you leave the key in the door again?",
+     "He turned the key and the engine started.",
+     "Each guest gets a key card for their room."
+    ],
+    "col": [
+     "car key",
+     "house key",
+     "spare key",
+     "a bunch of keys",
+     "lose your keys",
+     "key card"
+    ]
+   },
+   {
+    "sp": "most important",
+    "gram": [
+     "C",
+     "usually singular"
+    ],
+    "en": "the most important thing that helps you to do, get or understand something",
+    "pat": [
+     "the key to something",
+     "the key to doing something"
+    ],
+    "ex": [
+     "Practice is the key to speaking English well.",
+     "Hard work was the key to her success.",
+     "The key to good pho is a slow-cooked soup."
+    ],
+    "col": [
+     "the key to success",
+     "hold the key",
+     "the key to a happy life"
+    ]
+   },
+   {
+    "sp": "button",
+    "gram": [
+     "C"
+    ],
+    "en": "one of the small buttons on a computer, phone or piano that you touch to type or to play a note",
+    "pat": [
+     "press a key",
+     "the … key"
+    ],
+    "ex": [
+     "Press any key to continue.",
+     "Use the arrow keys to move around the page.",
+     "One of the piano keys doesn't make any sound."
+    ],
+    "col": [
+     "press a key",
+     "hit a key",
+     "arrow key",
+     "the Enter key",
+     "piano key"
+    ]
+   },
+   {
+    "sp": "answers",
+    "gram": [
+     "C"
+    ],
+    "en": "a list of the right answers to questions, or a list that explains the signs on a map",
+    "pat": [
+     "the key to something",
+     "an answer key"
+    ],
+    "ex": [
+     "Check your answers with the key at the back of the book.",
+     "The key shows that blue lines are rivers."
+    ],
+    "col": [
+     "answer key",
+     "map key"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "I lost the key of my room.",
+   "good": "I lost the key to my room.",
+   "why": "say the key to or the key for a door, room or car"
+  },
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "kick-n",
+  "hw": "kick",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "kɪk",
+   "us": "kɪk"
+  },
+  "forms": [
+   "kicks"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "with your foot",
+    "gram": [
+     "C"
+    ],
+    "en": "a quick hit with your foot",
+    "pat": [
+     "give somebody/something a kick",
+     "a kick at something"
+    ],
+    "ex": [
+     "He gave the ball a hard kick.",
+     "She gave the door a kick and it finally opened.",
+     "A kick from the horse broke his arm.",
+     "The match was decided by a penalty kick."
+    ],
+    "col": [
+     "give something a kick",
+     "hard kick",
+     "free kick",
+     "penalty kick"
+    ]
+   },
+   {
+    "sp": "excitement",
+    "gram": [
+     "C",
+     "informal"
+    ],
+    "en": "a strong feeling of fun and of being excited",
+    "pat": [
+     "get a kick out of something",
+     "do something for kicks"
+    ],
+    "ex": [
+     "I get a real kick out of cooking for my friends.",
+     "Some teenagers ride their motorbikes too fast just for kicks."
+    ],
+    "col": [
+     "get a kick out of",
+     "a real kick",
+     "for kicks"
+    ],
+    "syn": [
+     "thrill"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "kid-n",
+  "hw": "kid",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "kɪd",
+   "us": "kɪd"
+  },
+  "forms": [
+   "kids"
+  ],
+  "note": "Kid is informal; in writing, child is more usual.",
+  "senses": [
+   {
+    "sp": "child",
+    "gram": [
+     "C",
+     "informal"
+    ],
+    "en": "a child or young person",
+    "pat": [
+     "somebody's kids",
+     "a kid of 10"
+    ],
+    "ex": [
+     "How many kids have they got?",
+     "The kids are playing football in the street.",
+     "There's a special menu for kids.",
+     "Teenage kids need a lot of sleep."
+    ],
+    "col": [
+     "little kid",
+     "school kids",
+     "have kids",
+     "kids' menu",
+     "kid brother/sister"
+    ],
+    "syn": [
+     "child"
+    ]
+   },
+   {
+    "sp": "young goat",
+    "gram": [
+     "C"
+    ],
+    "en": "a young goat",
+    "pat": [
+     "a goat and her kids"
+    ],
+    "ex": [
+     "The goat gave birth to two kids in the night.",
+     "The mother goat stayed close to her two kids."
+    ],
+    "col": [
+     "goat and kid"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "kids' stuff",
+    "label": "informal",
+    "en": "something that is very easy",
+    "ex": [
+     "For an experienced cook like her, this recipe is kids' stuff."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "kind-n",
+  "hw": "kind",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "kaɪnd",
+   "us": "kaɪnd"
+  },
+  "forms": [
+   "kinds"
+  ],
+  "note": "Kind is also an adjective meaning friendly and helpful: a kind woman.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "a group of people or things that are the same in some way",
+    "pat": [
+     "a kind of something",
+     "what kind of…?",
+     "all kinds of something",
+     "this kind of thing"
+    ],
+    "ex": [
+     "What kind of music do you like?",
+     "There are many kinds of rice in the Mekong Delta.",
+     "She's not the kind of person who gives up easily.",
+     "The shop sells all kinds of books, old and new."
+    ],
+    "col": [
+     "all kinds of",
+     "different kinds",
+     "the same kind",
+     "this kind of thing",
+     "of some kind"
+    ],
+    "syn": [
+     "type",
+     "sort"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "kind of",
+    "label": "informal, spoken",
+    "en": "a little; in some way",
+    "ex": [
+     "I'm kind of tired today — can we stay in?"
+    ]
+   },
+   {
+    "idiom": "one of a kind",
+    "label": "",
+    "en": "the only one like it; very special",
+    "ex": [
+     "My grandfather was one of a kind — everyone loved him."
+    ]
+   },
+   {
+    "idiom": "nothing of the kind",
+    "label": "",
+    "en": "not at all what was said",
+    "ex": [
+     "I said nothing of the kind!"
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "this kind of / these kinds of",
+    "text": "Use this kind of or that kind of with a singular or uncountable noun. Use these kinds of or those kinds of with a plural noun.",
+    "right": [
+     "I like this kind of film.",
+     "These kinds of questions are hard."
+    ],
+    "wrong": [
+     "I like these kind of films."
+    ]
+   }
+  ],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "king-n",
+  "hw": "king",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "kɪŋ",
+   "us": "kɪŋ"
+  },
+  "forms": [
+   "kings"
+  ],
+  "note": "Use a capital K before a name: King Ly Thai To.",
+  "senses": [
+   {
+    "sp": "ruler",
+    "gram": [
+     "C"
+    ],
+    "en": "the man who rules a country, or is its head, because he comes from the family that has ruled it for a long time",
+    "pat": [
+     "the king of somewhere",
+     "King + name",
+     "become king"
+    ],
+    "ex": [
+     "The king and queen visited the new hospital.",
+     "King Ly Thai To moved the capital to Thang Long in 1010.",
+     "He became king when he was only nine.",
+     "Vietnam had kings until 1945."
+    ],
+    "col": [
+     "become king",
+     "king and queen",
+     "the King of…",
+     "young king"
+    ]
+   },
+   {
+    "sp": "the best",
+    "gram": [
+     "C",
+     "usually singular"
+    ],
+    "en": "a person, animal or thing that is the best or most important of a group",
+    "pat": [
+     "the king of something"
+    ],
+    "ex": [
+     "Durian is often called the king of fruits in South-East Asia.",
+     "In our office, Minh is the king of spreadsheets."
+    ],
+    "col": [
+     "the king of"
+    ]
+   },
+   {
+    "sp": "in games",
+    "gram": [
+     "C"
+    ],
+    "en": "the most important piece in chess, or a playing card with a picture of a ruler on it",
+    "pat": [
+     "the king of hearts/spades"
+    ],
+    "ex": [
+     "You must protect your king all the time.",
+     "She won the game with the king of hearts."
+    ],
+    "col": [
+     "king of hearts",
+     "king of spades"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "kingdom",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "kiss-n",
+  "hw": "kiss",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "kɪs",
+   "us": "kɪs"
+  },
+  "forms": [
+   "kisses"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "a touch with your lips to show love or to say hello or goodbye",
+    "pat": [
+     "give somebody a kiss",
+     "a kiss on the cheek/forehead"
+    ],
+    "ex": [
+     "She gave her son a kiss on the forehead.",
+     "They said goodbye with a quick kiss at the airport.",
+     "In some countries, friends say hello with a kiss on each cheek.",
+     "Come here and give Grandma a kiss!"
+    ],
+    "col": [
+     "give somebody a kiss",
+     "a kiss on the cheek",
+     "goodnight kiss",
+     "a quick kiss",
+     "blow somebody a kiss"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "kitchen-n",
+  "hw": "kitchen",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈkɪtʃɪn",
+   "us": "ˈkɪtʃɪn"
+  },
+  "forms": [
+   "kitchens"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "the room where you cook food and wash the dishes",
+    "pat": [
+     "in the kitchen"
+    ],
+    "ex": [
+     "We usually eat breakfast in the kitchen.",
+     "The new flat has a small kitchen but a big living room.",
+     "Who left all these dirty plates in the kitchen?",
+     "She works in the kitchen of a busy restaurant."
+    ],
+    "col": [
+     "kitchen table",
+     "kitchen sink",
+     "kitchen knife",
+     "in the kitchen",
+     "open-plan kitchen"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "kite-n",
+  "hw": "kite",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "kaɪt",
+   "us": "kaɪt"
+  },
+  "forms": [
+   "kites"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "toy",
+    "gram": [
+     "C"
+    ],
+    "en": "a light toy made of paper or cloth on thin sticks, that you fly in the wind on a long string",
+    "pat": [
+     "fly a kite"
+    ],
+    "ex": [
+     "The children are flying kites on the beach.",
+     "In the countryside, boys make kites from bamboo and paper.",
+     "His kite got stuck in a tree."
+    ],
+    "col": [
+     "fly a kite",
+     "kite festival",
+     "kite string"
+    ]
+   },
+   {
+    "sp": "bird",
+    "gram": [
+     "C"
+    ],
+    "en": "a large bird that catches small animals and eats them",
+    "pat": [
+     "a kite flies/hunts"
+    ],
+    "ex": [
+     "A black kite circled above the rice fields, looking for mice.",
+     "We watched a pair of kites hunting over the hills."
+    ],
+    "col": [
+     "red kite",
+     "black kite"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "knee-n",
+  "hw": "knee",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "niː",
+   "us": "niː"
+  },
+  "forms": [
+   "knees"
+  ],
+  "note": "The k is silent.",
+  "senses": [
+   {
+    "sp": "body",
+    "gram": [
+     "C"
+    ],
+    "en": "the part in the middle of your leg where it bends",
+    "pat": [
+     "on your knees",
+     "up to your knees"
+    ],
+    "ex": [
+     "She fell off her bike and cut her knee.",
+     "My knees hurt after the long walk down the mountain.",
+     "The flood water came up to my knees.",
+     "He got down on his knees to look under the bed."
+    ],
+    "col": [
+     "bend your knees",
+     "knee injury",
+     "knee pain",
+     "on your knees",
+     "left/right knee"
+    ]
+   },
+   {
+    "sp": "clothes",
+    "gram": [
+     "C"
+    ],
+    "en": "the part of a pair of trousers that covers the middle of your leg",
+    "pat": [
+     "the knees of something"
+    ],
+    "ex": [
+     "There's a hole in the knee of my jeans.",
+     "His school trousers were always dirty at the knees."
+    ],
+    "col": [
+     "a hole in the knee"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "knife-n",
+  "hw": "knife",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "naɪf",
+   "us": "naɪf"
+  },
+  "forms": [
+   "knives"
+  ],
+  "note": "The k is silent. The plural is knives.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "a tool for cutting things, with a thin metal part and a handle",
+    "pat": [
+     "cut something with a knife",
+     "a knife and fork"
+    ],
+    "ex": [
+     "Use a sharp knife to cut the onions.",
+     "He cut the birthday cake with a big knife.",
+     "We need a knife and fork for each guest.",
+     "Please don't put the good knives in the dishwasher."
+    ],
+    "col": [
+     "sharp knife",
+     "kitchen knife",
+     "knife and fork",
+     "bread knife",
+     "pocket knife"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "We need two more knifes.",
+   "good": "We need two more knives.",
+   "why": "the plural is knives"
+  },
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "lady-n",
+  "hw": "lady",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈleɪdi",
+   "us": "ˈleɪdi"
+  },
+  "forms": [
+   "ladies"
+  ],
+  "note": "Lady is more polite than woman; in most ordinary writing, use woman.",
+  "senses": [
+   {
+    "sp": "woman",
+    "gram": [
+     "C"
+    ],
+    "en": "a polite word for a woman",
+    "pat": [
+     "an old/young lady",
+     "ladies and gentlemen"
+    ],
+    "ex": [
+     "Who's that lady talking to your mum?",
+     "An old lady asked me the way to the station.",
+     "Ladies and gentlemen, welcome to tonight's concert.",
+     "The lady at the front desk gave us a map."
+    ],
+    "col": [
+     "old lady",
+     "young lady",
+     "ladies and gentlemen",
+     "cleaning lady"
+    ]
+   },
+   {
+    "sp": "polite woman",
+    "gram": [
+     "C",
+     "approving"
+    ],
+    "en": "a woman who is always very polite, quiet and careful in what she does",
+    "pat": [
+     "a real lady"
+    ],
+    "ex": [
+     "My grandmother was a real lady — she never said a bad word about anyone.",
+     "She always behaves like a lady, even when she's angry."
+    ],
+    "col": [
+     "a real lady",
+     "behave like a lady"
+    ]
+   },
+   {
+    "sp": "toilet",
+    "gram": [
+     "usually singular",
+     "BrE",
+     "informal"
+    ],
+    "en": "a toilet for women in a public building",
+    "pat": [
+     "the ladies"
+    ],
+    "ex": [
+     "Excuse me, where's the ladies?",
+     "She went to the ladies to wash her hands."
+    ],
+    "col": [
+     "the ladies"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "language-n",
+  "hw": "language",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈlæŋɡwɪdʒ",
+   "us": "ˈlæŋɡwɪdʒ"
+  },
+  "forms": [
+   "languages"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "of a country",
+    "gram": [
+     "C"
+    ],
+    "en": "the words and grammar that the people of a country or area use to speak and write",
+    "pat": [
+     "speak a language",
+     "in a language"
+    ],
+    "ex": [
+     "How many languages do you speak?",
+     "English is her second language; Vietnamese is her first.",
+     "Learning a new language takes a lot of time.",
+     "The guide gave the talk in three languages."
+    ],
+    "col": [
+     "foreign language",
+     "first language",
+     "second language",
+     "speak a language",
+     "learn a language",
+     "sign language"
+    ]
+   },
+   {
+    "sp": "using words",
+    "gram": [
+     "U"
+    ],
+    "en": "the use of words to talk or write",
+    "pat": [
+     "spoken/written language"
+    ],
+    "ex": [
+     "Children learn language very quickly in their first years.",
+     "The course looks at how language changes over time."
+    ],
+    "col": [
+     "spoken language",
+     "written language",
+     "language skills"
+    ]
+   },
+   {
+    "sp": "type of words",
+    "gram": [
+     "U"
+    ],
+    "en": "the kind of words that somebody uses",
+    "pat": [
+     "in simple/formal language"
+    ],
+    "ex": [
+     "The letter was written in very simple language.",
+     "Please don't use bad language in front of the children.",
+     "Doctors should not use technical language with patients."
+    ],
+    "col": [
+     "bad language",
+     "simple language",
+     "strong language",
+     "formal language",
+     "body language"
+    ]
+   },
+   {
+    "sp": "computers",
+    "gram": [
+     "C"
+    ],
+    "en": "a set of words and signs that people use to tell computers what to do",
+    "pat": [
+     "a programming language"
+    ],
+    "ex": [
+     "She knows three programming languages.",
+     "Which language is best for building websites?"
+    ],
+    "col": [
+     "programming language",
+     "computer language"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "I can speak English language.",
+   "good": "I can speak English.",
+   "why": "don't add language after the name of a language"
+  },
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "last-name-n",
+  "hw": "last name",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈlɑːst neɪm",
+   "us": "ˈlæst neɪm"
+  },
+  "forms": [
+   "last names"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "the name that you share with the other people in your family; in English it comes at the end of your full name",
+    "pat": [
+     "somebody's last name"
+    ],
+    "ex": [
+     "What's your last name?",
+     "Nguyen is the most common last name in Vietnam.",
+     "Please write your last name in capital letters.",
+     "Many women in Vietnam keep their last name when they marry."
+    ],
+    "col": [
+     "first name and last name",
+     "spell your last name",
+     "share a last name"
+    ],
+    "syn": [
+     "surname",
+     "family name"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "last name, surname, first name",
+    "text": "Last name, surname and family name mean the same; surname is a little more formal. In a Vietnamese name such as Nguyen Van An, the family name (Nguyen) comes first, but on English forms it goes in the box for last name or surname, and An goes in the box for first name."
+   }
+  ],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "leader-n",
+  "hw": "leader",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈliːdə",
+   "us": "ˈliːdər"
+  },
+  "forms": [
+   "leaders"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "person in charge",
+    "gram": [
+     "C"
+    ],
+    "en": "a person who controls a group, team, country, etc. and tells the others what to do",
+    "pat": [
+     "the leader of something",
+     "a leader in something"
+    ],
+    "ex": [
+     "World leaders met in Hanoi to talk about climate change.",
+     "She's a natural leader; people always listen to her.",
+     "Who's the team leader on this project?"
+    ],
+    "col": [
+     "world leader",
+     "team leader",
+     "political leader",
+     "strong leader",
+     "natural leader"
+    ]
+   },
+   {
+    "sp": "first in a race",
+    "gram": [
+     "C"
+    ],
+    "en": "the person or team that is in first place in a sports event or competition",
+    "pat": [
+     "the leader of a race"
+    ],
+    "ex": [
+     "The leaders are two goals ahead with ten minutes to go.",
+     "After the first round, our school is the clear leader."
+    ],
+    "col": [
+     "race leader",
+     "the clear leader",
+     "league leader"
+    ]
+   },
+   {
+    "sp": "best company",
+    "gram": [
+     "C"
+    ],
+    "en": "a company or product that is the most successful of its kind",
+    "pat": [
+     "a leader in something"
+    ],
+    "ex": [
+     "The company is a world leader in solar energy.",
+     "This brand has been the market leader for years."
+    ],
+    "col": [
+     "market leader",
+     "world leader in",
+     "industry leader"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "lead",
+    "pos": "verb"
+   },
+   {
+    "w": "leadership",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "leaf-n",
+  "hw": "leaf",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "liːf",
+   "us": "liːf"
+  },
+  "forms": [
+   "leaves"
+  ],
+  "note": "The plural is leaves.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "one of the flat green parts of a plant or tree that grow from its branches",
+    "pat": [
+     "the leaves of a tree",
+     "leaves fall/turn yellow"
+    ],
+    "ex": [
+     "In autumn the leaves turn yellow and fall.",
+     "Banh chung is wrapped in green leaves for Tet.",
+     "The path through the park was covered in dry leaves.",
+     "Green tea is made from the leaves of a small bush."
+    ],
+    "col": [
+     "green leaves",
+     "dead leaves",
+     "fallen leaves",
+     "tea leaves",
+     "banana leaf"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "turn over a new leaf",
+    "label": "",
+    "en": "to start to behave in a better way",
+    "ex": [
+     "After failing the exam, he decided to turn over a new leaf and study every day."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "The garden is full of leafs.",
+   "good": "The garden is full of leaves.",
+   "why": "the plural is leaves"
+  },
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "leg-n",
+  "hw": "leg",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "leɡ",
+   "us": "leɡ"
+  },
+  "forms": [
+   "legs"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "body",
+    "gram": [
+     "C"
+    ],
+    "en": "one of the long parts of the body that people and animals use for walking and standing",
+    "pat": [
+     "break your leg",
+     "cross your legs"
+    ],
+    "ex": [
+     "He broke his leg playing football.",
+     "My legs are tired after the long run.",
+     "Spiders have eight legs.",
+     "She sat on the floor with her legs crossed."
+    ],
+    "col": [
+     "broken leg",
+     "long legs",
+     "cross your legs",
+     "left/right leg",
+     "leg muscles"
+    ]
+   },
+   {
+    "sp": "furniture",
+    "gram": [
+     "C"
+    ],
+    "en": "one of the parts that a table or chair stands on",
+    "pat": [
+     "the leg of a table/chair"
+    ],
+    "ex": [
+     "One leg of the table is shorter than the others.",
+     "These plastic chairs have metal legs."
+    ],
+    "col": [
+     "table leg",
+     "chair leg"
+    ]
+   },
+   {
+    "sp": "journey",
+    "gram": [
+     "C"
+    ],
+    "en": "one part of a long journey",
+    "pat": [
+     "the first/last leg of something"
+    ],
+    "ex": [
+     "The first leg of our trip was from Hanoi to Hue.",
+     "We took the night train for the last leg of the journey."
+    ],
+    "col": [
+     "first leg",
+     "last leg",
+     "final leg"
+    ]
+   },
+   {
+    "sp": "food",
+    "gram": [
+     "C"
+    ],
+    "en": "this part of an animal or bird, cooked as food",
+    "pat": [
+     "a leg of pork/lamb",
+     "chicken legs"
+    ],
+    "ex": [
+     "We had grilled chicken legs for dinner.",
+     "Grandma always cooks a leg of pork for the family party."
+    ],
+    "col": [
+     "chicken leg",
+     "leg of pork",
+     "leg of lamb"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "pull somebody's leg",
+    "label": "informal",
+    "en": "to joke with somebody by telling them something that is not true",
+    "ex": [
+     "Don't worry, I'm only pulling your leg — the test isn't today."
+    ]
+   },
+   {
+    "idiom": "stretch your legs",
+    "label": "",
+    "en": "to go for a short walk after sitting for a long time",
+    "ex": [
+     "Let's stop the car for ten minutes and stretch our legs."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "lesson-n",
+  "hw": "lesson",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈlesn",
+   "us": "ˈlesn"
+  },
+  "forms": [
+   "lessons"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "class",
+    "gram": [
+     "C"
+    ],
+    "en": "a period of time when a teacher helps somebody to learn something",
+    "pat": [
+     "a lesson in/on something",
+     "have/take lessons",
+     "give lessons"
+    ],
+    "ex": [
+     "Our first lesson today is maths.",
+     "She's taking piano lessons twice a week.",
+     "My brother gives English lessons online.",
+     "The lesson starts at half past seven."
+    ],
+    "col": [
+     "English lesson",
+     "driving lessons",
+     "swimming lessons",
+     "take lessons",
+     "give lessons",
+     "private lessons"
+    ],
+    "syn": [
+     "class"
+    ]
+   },
+   {
+    "sp": "in a book",
+    "gram": [
+     "C"
+    ],
+    "en": "one part of a course book",
+    "pat": [
+     "Lesson + number"
+    ],
+    "ex": [
+     "Please open your books at Lesson 5.",
+     "Each lesson ends with a short test."
+    ],
+    "col": [
+     "Lesson 1",
+     "the next lesson"
+    ]
+   },
+   {
+    "sp": "from life",
+    "gram": [
+     "C"
+    ],
+    "en": "something that you learn from what happens to you, often from something bad",
+    "pat": [
+     "learn a lesson",
+     "a lesson for somebody",
+     "teach somebody a lesson"
+    ],
+    "ex": [
+     "I forgot to save my work and lost it all — I've learned my lesson.",
+     "The flood taught the village an important lesson.",
+     "There's a lesson here for all of us."
+    ],
+    "col": [
+     "learn your lesson",
+     "teach somebody a lesson",
+     "an important lesson",
+     "a hard lesson"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "We have a lesson of English on Monday.",
+   "good": "We have an English lesson on Monday.",
+   "why": "put the subject before lesson"
+  },
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "letter-n",
+  "hw": "letter",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈletə",
+   "us": "ˈletər"
+  },
+  "forms": [
+   "letters"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "message",
+    "gram": [
+     "C"
+    ],
+    "en": "a written message that you put in an envelope and send by post",
+    "pat": [
+     "a letter from/to somebody",
+     "a letter about something"
+    ],
+    "ex": [
+     "I got a letter from my grandparents in Hue.",
+     "Please write a letter to the school about the problem.",
+     "She posted the letter this morning.",
+     "The bank sent me a letter about my new card."
+    ],
+    "col": [
+     "write a letter",
+     "send a letter",
+     "get a letter",
+     "post a letter",
+     "open a letter",
+     "thank-you letter"
+    ]
+   },
+   {
+    "sp": "alphabet",
+    "gram": [
+     "C"
+    ],
+    "en": "a sign that is used for writing a sound, such as A, B or C",
+    "pat": [
+     "the letter A",
+     "in capital letters"
+    ],
+    "ex": [
+     "The English alphabet has 26 letters.",
+     "Write your name in capital letters.",
+     "Vietnamese uses the same letters as English, with some extra marks."
+    ],
+    "col": [
+     "capital letter",
+     "small letter",
+     "the first letter",
+     "the letter A"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "to the letter",
+    "label": "",
+    "en": "exactly as you are told, doing every part",
+    "ex": [
+     "She followed the instructions to the letter."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "library-n",
+  "hw": "library",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈlaɪbrəri, ˈlaɪbri",
+   "us": "ˈlaɪbreri"
+  },
+  "forms": [
+   "libraries"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "building",
+    "gram": [
+     "C"
+    ],
+    "en": "a building or room with many books that people can read there or take home for a short time",
+    "pat": [
+     "borrow something from a library",
+     "in/at the library"
+    ],
+    "ex": [
+     "I borrowed three books from the library.",
+     "The school library is open until five.",
+     "She studies in the city library every Saturday.",
+     "Our library also lends films and music."
+    ],
+    "col": [
+     "public library",
+     "school library",
+     "library card",
+     "library book",
+     "borrow from the library"
+    ]
+   },
+   {
+    "sp": "collection",
+    "gram": [
+     "C"
+    ],
+    "en": "a collection of books, films, music, etc.",
+    "pat": [
+     "a library of something"
+    ],
+    "ex": [
+     "He has a huge library of old films on his computer.",
+     "The app has a library of over a million songs."
+    ],
+    "col": [
+     "music library",
+     "photo library",
+     "film library"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "life-n",
+  "hw": "life",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "laɪf",
+   "us": "laɪf"
+  },
+  "forms": [
+   "lives"
+  ],
+  "note": "The plural is lives.",
+  "senses": [
+   {
+    "sp": "one person's",
+    "gram": [
+     "C"
+    ],
+    "en": "the time when a person is alive; the state of being alive for one person",
+    "pat": [
+     "save somebody's life",
+     "all your life",
+     "for life"
+    ],
+    "ex": [
+     "The doctor saved my father's life.",
+     "Many lives were lost in the storm.",
+     "She has lived in Hue all her life.",
+     "He spent the rest of his life by the sea."
+    ],
+    "col": [
+     "save somebody's life",
+     "lose your life",
+     "all your life",
+     "the rest of your life",
+     "for life"
+    ]
+   },
+   {
+    "sp": "way of living",
+    "gram": [
+     "C, U"
+    ],
+    "en": "the way that somebody spends their days and the things they do",
+    "pat": [
+     "life in somewhere",
+     "somebody's social/family life"
+    ],
+    "ex": [
+     "Life in the city is very different from life in the countryside.",
+     "She has a busy social life.",
+     "My grandmother had a hard life.",
+     "How's life? — Not bad, thanks."
+    ],
+    "col": [
+     "daily life",
+     "family life",
+     "social life",
+     "city life",
+     "private life",
+     "a hard life"
+    ]
+   },
+   {
+    "sp": "living things",
+    "gram": [
+     "U"
+    ],
+    "en": "things that are alive, such as people, animals and plants",
+    "pat": [
+     "life on something",
+     "plant/animal life"
+    ],
+    "ex": [
+     "Is there life on other planets?",
+     "The river is full of life again after the clean-up."
+    ],
+    "col": [
+     "plant life",
+     "animal life",
+     "sea life",
+     "life on earth"
+    ]
+   },
+   {
+    "sp": "energy",
+    "gram": [
+     "U"
+    ],
+    "en": "the feeling of being happy, excited and full of interest",
+    "pat": [
+     "full of life",
+     "come to life"
+    ],
+    "ex": [
+     "The children were full of life after their nap.",
+     "The old street comes to life at night."
+    ],
+    "col": [
+     "full of life",
+     "come to life",
+     "bring something to life"
+    ]
+   },
+   {
+    "sp": "how long it works",
+    "gram": [
+     "C",
+     "usually singular"
+    ],
+    "en": "the time that a machine or thing works or lasts",
+    "pat": [
+     "the life of something"
+    ],
+    "ex": [
+     "This battery has a life of about two years.",
+     "Good care can double the life of your shoes."
+    ],
+    "col": [
+     "battery life",
+     "long life"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "That's life.",
+    "label": "spoken",
+    "en": "used to say that bad things happen and you must accept them",
+    "ex": [
+     "We missed the bus again — oh well, that's life."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "lifetime",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "These phones have changed our lifes.",
+   "good": "These phones have changed our lives.",
+   "why": "the plural is lives"
+  },
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "light-n",
+  "hw": "light",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "laɪt",
+   "us": "laɪt"
+  },
+  "forms": [
+   "lights"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "brightness",
+    "gram": [
+     "U"
+    ],
+    "en": "what comes from the sun, a lamp, a fire, etc. and makes it possible to see things",
+    "pat": [
+     "in the light",
+     "light from something"
+    ],
+    "ex": [
+     "The room gets lots of light in the morning.",
+     "There isn't enough light to read in here.",
+     "Plants need light to grow.",
+     "The photo looks better in natural light."
+    ],
+    "col": [
+     "natural light",
+     "bright light",
+     "morning light",
+     "in the light"
+    ],
+    "syn": [
+     "brightness"
+    ],
+    "opp": [
+     "dark",
+     "darkness"
+    ]
+   },
+   {
+    "sp": "lamp",
+    "gram": [
+     "C"
+    ],
+    "en": "a thing such as a lamp that makes a room or place bright",
+    "pat": [
+     "turn/switch the light on/off"
+    ],
+    "ex": [
+     "Could you turn on the light, please?",
+     "Don't forget to switch off the lights when you leave.",
+     "The kitchen light isn't working.",
+     "The street lights come on at six."
+    ],
+    "col": [
+     "turn on/off the light",
+     "switch on/off the light",
+     "street lights",
+     "bedroom light"
+    ],
+    "syn": [
+     "lamp"
+    ]
+   },
+   {
+    "sp": "traffic lights",
+    "gram": [
+     "C",
+     "usually plural"
+    ],
+    "en": "the red, yellow and green lamps where roads meet, that tell cars when to stop and go",
+    "pat": [
+     "at the lights"
+    ],
+    "ex": [
+     "Turn left at the next lights.",
+     "Too many motorbikes go through red lights."
+    ],
+    "col": [
+     "traffic lights",
+     "red light",
+     "green light",
+     "at the lights"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "give somebody/something the green light",
+    "label": "",
+    "en": "to allow somebody to start doing something",
+    "ex": [
+     "The city has given the green light for a new metro line."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "light: countable or uncountable?",
+    "text": "When light means brightness, it is uncountable: There isn't much light. When it means a lamp, it is countable: Turn on the lights.",
+    "right": [
+     "There's a lot of light in this room.",
+     "Turn off the lights."
+    ],
+    "wrong": [
+     "There's a lot of lights in this room."
+    ]
+   }
+  ],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "lily-n",
+  "hw": "lily",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈlɪli",
+   "us": "ˈlɪli"
+  },
+  "forms": [
+   "lilies"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "a plant with large, beautiful flowers, often white, that smell sweet",
+    "pat": [
+     "a bunch of lilies"
+    ],
+    "ex": [
+     "She bought a bunch of white lilies for her mother.",
+     "In April, street sellers in Hanoi carry bikes full of white lilies.",
+     "The lilies in the vase smell lovely."
+    ],
+    "col": [
+     "white lily",
+     "water lily",
+     "a bunch of lilies"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "line-n",
+  "hw": "line",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "laɪn",
+   "us": "laɪn"
+  },
+  "forms": [
+   "lines"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "long mark",
+    "gram": [
+     "C"
+    ],
+    "en": "a long thin mark on paper, on the ground or on something else",
+    "pat": [
+     "draw a line",
+     "a line under/across something"
+    ],
+    "ex": [
+     "Draw a straight line under the title.",
+     "The players must stay behind the white line.",
+     "Sign your name on the dotted line."
+    ],
+    "col": [
+     "straight line",
+     "draw a line",
+     "dotted line",
+     "white line",
+     "finish line"
+    ]
+   },
+   {
+    "sp": "row",
+    "gram": [
+     "C"
+    ],
+    "en": "a row of people or things next to each other or one behind the other",
+    "pat": [
+     "in a line",
+     "a line of something"
+    ],
+    "ex": [
+     "The children stood in a line by the door.",
+     "A long line of cars waited at the border.",
+     "There's a line of palm trees along the beach."
+    ],
+    "col": [
+     "in a line",
+     "a long line",
+     "form a line",
+     "a line of trees"
+    ],
+    "syn": [
+     "row"
+    ]
+   },
+   {
+    "sp": "waiting",
+    "gram": [
+     "C",
+     "AmE"
+    ],
+    "en": "a group of people who wait one behind another",
+    "pat": [
+     "stand/wait in line"
+    ],
+    "ex": [
+     "We waited in line for an hour to get tickets.",
+     "There was a long line outside the bakery."
+    ],
+    "col": [
+     "wait in line",
+     "stand in line",
+     "a long line"
+    ],
+    "syn": [
+     "queue"
+    ]
+   },
+   {
+    "sp": "words",
+    "gram": [
+     "C"
+    ],
+    "en": "a row of words on a page, or the words that an actor says",
+    "pat": [
+     "the first line",
+     "line + number",
+     "learn your lines"
+    ],
+    "ex": [
+     "Read the first line of the poem aloud.",
+     "Look at line 12 of the text.",
+     "She forgot her lines in the school play."
+    ],
+    "col": [
+     "the first line",
+     "the last line",
+     "learn your lines",
+     "forget your lines"
+    ]
+   },
+   {
+    "sp": "phone",
+    "gram": [
+     "C",
+     "usually singular"
+    ],
+    "en": "the way that two phones are joined during a call",
+    "pat": [
+     "on the line",
+     "hold the line"
+    ],
+    "ex": [
+     "The line's very bad — can you call me back?",
+     "Please hold the line; I'll get the manager.",
+     "Sorry, the line is busy."
+    ],
+    "col": [
+     "phone line",
+     "hold the line",
+     "the line is busy"
+    ]
+   },
+   {
+    "sp": "transport",
+    "gram": [
+     "C"
+    ],
+    "en": "a train or bus that goes the same way between places, or the track that trains run on",
+    "pat": [
+     "the … line",
+     "a line from A to B"
+    ],
+    "ex": [
+     "Take the green line to the city centre.",
+     "The first metro line in Ho Chi Minh City opened in 2024.",
+     "This bus line runs every ten minutes."
+    ],
+    "col": [
+     "metro line",
+     "bus line",
+     "railway line",
+     "train line"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "drop somebody a line",
+    "label": "informal",
+    "en": "to write a short letter or message to somebody",
+    "ex": [
+     "Drop me a line when you get to Da Nang."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [
+   {
+    "type": "british-american",
+    "title": "queue or line?",
+    "text": "In British English, people wait in a queue; in American English, they wait in line. Both say a line of trees or a line of cars."
+   }
+  ],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "lion-n",
+  "hw": "lion",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈlaɪən",
+   "us": "ˈlaɪən"
+  },
+  "forms": [
+   "lions"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "a large wild animal of the cat family that lives mainly in Africa; the male has long hair round its head",
+    "pat": [
+     "a group of lions"
+    ],
+    "ex": [
+     "We saw lions sleeping under a tree in the national park.",
+     "A group of lions was drinking at the river.",
+     "Female lions do most of the hunting.",
+     "The lion is the most popular animal at the zoo."
+    ],
+    "col": [
+     "male lion",
+     "female lion",
+     "young lion",
+     "a group of lions"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "lion dance",
+    "label": "",
+    "en": "a traditional dance in which people wear a big costume that looks like a lion, often at festivals",
+    "ex": [
+     "Our street has a lion dance every Mid-Autumn Festival."
+    ]
+   },
+   {
+    "idiom": "the lion's share",
+    "label": "",
+    "en": "the biggest part of something",
+    "ex": [
+     "The lion's share of my pay goes on rent."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "list-n",
+  "hw": "list",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "lɪst",
+   "us": "lɪst"
+  },
+  "forms": [
+   "lists"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "a set of names, words, numbers, etc. that are written one after another",
+    "pat": [
+     "a list of something",
+     "on a list",
+     "make a list"
+    ],
+    "ex": [
+     "I've made a list of things to buy for Tet.",
+     "Is my name on the list?",
+     "Put milk on the shopping list.",
+     "The teacher read out the list of winners."
+    ],
+    "col": [
+     "shopping list",
+     "make a list",
+     "a long list",
+     "waiting list",
+     "to-do list",
+     "on the list"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "living-room-n",
+  "hw": "living room",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈlɪvɪŋ ruːm",
+   "us": "ˈlɪvɪŋ ruːm"
+  },
+  "forms": [
+   "living rooms"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "the room in a house where people sit together, relax, watch TV, etc.",
+    "pat": [
+     "in the living room"
+    ],
+    "ex": [
+     "We usually watch TV together in the living room.",
+     "The living room has a big window that looks onto the street.",
+     "Guests can sleep on the sofa in the living room."
+    ],
+    "col": [
+     "in the living room",
+     "living-room furniture",
+     "a large living room"
+    ],
+    "syn": [
+     "sitting room",
+     "lounge"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "look-n",
+  "hw": "look",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "lʊk",
+   "us": "lʊk"
+  },
+  "forms": [
+   "looks"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "seeing",
+    "gram": [
+     "C",
+     "usually singular"
+    ],
+    "en": "the act of turning your eyes to see something",
+    "pat": [
+     "have/take a look at something"
+    ],
+    "ex": [
+     "Can I have a look at your photos?",
+     "Take a look at this — it's amazing!",
+     "The mechanic had a quick look at the engine."
+    ],
+    "col": [
+     "have a look",
+     "take a look",
+     "a quick look",
+     "a close look",
+     "a good look"
+    ]
+   },
+   {
+    "sp": "searching",
+    "gram": [
+     "C",
+     "usually singular"
+    ],
+    "en": "the act of trying to find something",
+    "pat": [
+     "have a look for something",
+     "have a look round/around"
+    ],
+    "ex": [
+     "I've had a look for your keys, but I can't find them.",
+     "Let's have a look around the market for a present."
+    ],
+    "col": [
+     "have a look for",
+     "have a look around"
+    ]
+   },
+   {
+    "sp": "on your face",
+    "gram": [
+     "C"
+    ],
+    "en": "the expression on somebody's face",
+    "pat": [
+     "a look of something",
+     "give somebody a look"
+    ],
+    "ex": [
+     "She gave me an angry look.",
+     "There was a look of surprise on his face.",
+     "From the look on her face, I knew she had passed."
+    ],
+    "col": [
+     "give somebody a look",
+     "a look of surprise",
+     "a worried look",
+     "the look on somebody's face"
+    ]
+   },
+   {
+    "sp": "how it seems",
+    "gram": [
+     "C",
+     "usually singular"
+    ],
+    "en": "the way that somebody or something seems",
+    "pat": [
+     "the look of something"
+    ],
+    "ex": [
+     "I don't like the look of those dark clouds.",
+     "The hotel has a modern look."
+    ],
+    "col": [
+     "the look of something",
+     "a new look",
+     "a modern look"
+    ]
+   },
+   {
+    "sp": "beauty",
+    "gram": [
+     "plural"
+    ],
+    "en": "a person's face and body, especially how beautiful they are",
+    "pat": [
+     "good looks"
+    ],
+    "ex": [
+     "He got the job because of his skills, not his looks.",
+     "She has her mother's good looks."
+    ],
+    "col": [
+     "good looks"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "love-n",
+  "hw": "love",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "lʌv",
+   "us": "lʌv"
+  },
+  "forms": [
+   "loves"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "family and friends",
+    "gram": [
+     "U"
+    ],
+    "en": "a very strong feeling of liking and caring about somebody, such as a family member or friend",
+    "pat": [
+     "love for somebody"
+    ],
+    "ex": [
+     "A mother's love for her child is very strong.",
+     "The children grew up with a lot of love.",
+     "Thank you for all your love and support."
+    ],
+    "col": [
+     "deep love",
+     "a mother's love",
+     "love and support",
+     "show your love"
+    ]
+   },
+   {
+    "sp": "romantic",
+    "gram": [
+     "U"
+    ],
+    "en": "the strong feeling that two people have when they want to be together as a couple",
+    "pat": [
+     "be in love (with somebody)",
+     "fall in love (with somebody)"
+    ],
+    "ex": [
+     "They fell in love at university.",
+     "I think he's in love with her.",
+     "It was love at first sight."
+    ],
+    "col": [
+     "fall in love",
+     "be in love",
+     "true love",
+     "love at first sight",
+     "love story",
+     "love song"
+    ]
+   },
+   {
+    "sp": "liking something",
+    "gram": [
+     "C, U"
+    ],
+    "en": "a strong feeling of liking something; something that you like very much",
+    "pat": [
+     "love of/for something"
+    ],
+    "ex": [
+     "She has a great love of music.",
+     "Cooking was always his first love."
+    ],
+    "col": [
+     "a love of nature",
+     "a love of books",
+     "first love"
+    ]
+   },
+   {
+    "sp": "friendly word",
+    "gram": [
+     "BrE",
+     "informal",
+     "spoken"
+    ],
+    "en": "used as a friendly way to talk to somebody",
+    "pat": [],
+    "ex": [
+     "Thanks for your help, love.",
+     "Are you all right, love?"
+    ],
+    "col": []
+   },
+   {
+    "sp": "in letters",
+    "gram": [
+     "U",
+     "informal"
+    ],
+    "en": "used at the end of a letter or message to a friend or family member",
+    "pat": [
+     "Love, + name",
+     "lots of love",
+     "give my love to somebody"
+    ],
+    "ex": [
+     "See you soon. Love, Lan.",
+     "Give my love to your parents."
+    ],
+    "col": [
+     "lots of love",
+     "give my love to",
+     "send your love"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "lovely",
+    "pos": "adjective"
+   },
+   {
+    "w": "lover",
+    "pos": "noun"
+   },
+   {
+    "w": "loving",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "She fell love with him.",
+   "good": "She fell in love with him.",
+   "why": "say fall in love with somebody"
+  },
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "luck-n",
+  "hw": "luck",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "lʌk",
+   "us": "lʌk"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "chance",
+    "gram": [
+     "U"
+    ],
+    "en": "good or bad things that happen to you by chance, not because of what you do",
+    "pat": [
+     "good/bad luck",
+     "by luck"
+    ],
+    "ex": [
+     "We had bad luck with the weather on our holiday.",
+     "It was pure luck that I found my wallet.",
+     "Many people believe red brings luck at Tet."
+    ],
+    "col": [
+     "good luck",
+     "bad luck",
+     "pure luck",
+     "bring luck",
+     "by luck"
+    ],
+    "syn": [
+     "chance"
+    ]
+   },
+   {
+    "sp": "success",
+    "gram": [
+     "U"
+    ],
+    "en": "success that comes to you by chance",
+    "pat": [
+     "have (any) luck (with something)",
+     "with luck"
+    ],
+    "ex": [
+     "Did you have any luck finding a flat?",
+     "I've had no luck with my job applications so far.",
+     "With a bit of luck, we'll finish by Friday."
+    ],
+    "col": [
+     "have any luck",
+     "no luck",
+     "with luck",
+     "with a bit of luck"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "Good luck!",
+    "label": "",
+    "en": "used to say that you hope somebody will be successful",
+    "ex": [
+     "Good luck with your exam tomorrow!"
+    ]
+   },
+   {
+    "idiom": "hard luck",
+    "label": "BrE, spoken",
+    "en": "used to say that you are sorry that somebody did not succeed",
+    "ex": [
+     "You didn't get the job? Hard luck — there'll be others."
+    ]
+   },
+   {
+    "idiom": "be in luck",
+    "label": "",
+    "en": "to be able to have or do what you want",
+    "ex": [
+     "You're in luck — we have one room left."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "lucky",
+    "pos": "adjective"
+   },
+   {
+    "w": "unlucky",
+    "pos": "adjective"
+   },
+   {
+    "w": "luckily",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I wish you good lucks.",
+   "good": "I wish you good luck.",
+   "why": "luck is uncountable"
+  },
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "lunch-n",
+  "hw": "lunch",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "lʌntʃ",
+   "us": "lʌntʃ"
+  },
+  "forms": [
+   "lunches"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C, U"
+    ],
+    "en": "a meal that you eat in the middle of the day",
+    "pat": [
+     "have lunch",
+     "for lunch",
+     "at lunch",
+     "go out for lunch"
+    ],
+    "ex": [
+     "What did you have for lunch?",
+     "We usually have lunch at a small rice restaurant near the office.",
+     "Let's meet for lunch on Friday.",
+     "The children bring a packed lunch to school."
+    ],
+    "col": [
+     "have lunch",
+     "lunch break",
+     "packed lunch",
+     "school lunch",
+     "business lunch",
+     "lunchtime"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "have lunch",
+    "text": "Don't use a or the in have lunch, for lunch and at lunch. Use a when there is an adjective: a quick lunch.",
+    "right": [
+     "We had lunch at twelve.",
+     "We had a quick lunch."
+    ],
+    "wrong": [
+     "We had a lunch at twelve."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I had a lunch with my friends.",
+   "good": "I had lunch with my friends.",
+   "why": "don't use a with have lunch"
+  },
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "machine-n",
+  "hw": "machine",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "məˈʃiːn",
+   "us": "məˈʃiːn"
+  },
+  "forms": [
+   "machines"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "a thing with moving parts that uses power, for example from electricity, to do a job",
+    "pat": [
+     "a machine for doing something",
+     "by machine"
+    ],
+    "ex": [
+     "Our washing machine has broken again.",
+     "You can buy a ticket from the machine at the station.",
+     "Machines now do most of the work on big farms.",
+     "How does this coffee machine work?"
+    ],
+    "col": [
+     "washing machine",
+     "coffee machine",
+     "ticket machine",
+     "sewing machine",
+     "use a machine"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "machinery",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "magazine-n",
+  "hw": "magazine",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˌmæɡəˈziːn",
+   "us": "ˈmæɡəziːn, ˌmæɡəˈziːn"
+  },
+  "forms": [
+   "magazines"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "a thin book with a paper cover and a lot of pictures, stories and articles, that comes out every week or month",
+    "pat": [
+     "a magazine about something",
+     "in a magazine"
+    ],
+    "ex": [
+     "I read a cooking magazine on the train.",
+     "Her photos appeared in a travel magazine.",
+     "The magazine comes out every month.",
+     "Many magazines are now only online."
+    ],
+    "col": [
+     "fashion magazine",
+     "travel magazine",
+     "monthly magazine",
+     "weekly magazine",
+     "magazine article",
+     "online magazine"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "mail-n",
+  "hw": "mail",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "meɪl",
+   "us": "meɪl"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "letters",
+    "gram": [
+     "U"
+    ],
+    "en": "the letters and small boxes that you send or get by post",
+    "pat": [
+     "open/check the mail"
+    ],
+    "ex": [
+     "Has the mail come yet?",
+     "There was a lot of mail for you today.",
+     "Most of our mail is just adverts."
+    ],
+    "col": [
+     "open the mail",
+     "check the mail",
+     "junk mail"
+    ],
+    "syn": [
+     "post"
+    ]
+   },
+   {
+    "sp": "system",
+    "gram": [
+     "U"
+    ],
+    "en": "the system for sending letters and small boxes to people",
+    "pat": [
+     "by mail",
+     "in the mail"
+    ],
+    "ex": [
+     "We'll send your new card by mail.",
+     "The book should arrive in the mail next week."
+    ],
+    "col": [
+     "by mail",
+     "in the mail",
+     "airmail"
+    ],
+    "syn": [
+     "post"
+    ]
+   },
+   {
+    "sp": "email",
+    "gram": [
+     "U"
+    ],
+    "en": "messages sent from one computer or phone to another; email",
+    "pat": [
+     "check your mail"
+    ],
+    "ex": [
+     "I check my mail first thing every morning.",
+     "Sorry, your message went into my junk mail."
+    ],
+    "col": [
+     "check your mail",
+     "junk mail"
+    ],
+    "syn": [
+     "email"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "british-american",
+    "title": "post or mail?",
+    "text": "British English usually says post: The post has come. Send it by post. American English says mail. Both say email, and British English also says mail in a few words like junk mail."
+   }
+  ],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "man-n",
+  "hw": "man",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "mæn",
+   "us": "mæn"
+  },
+  "forms": [
+   "men"
+  ],
+  "note": "The plural is men.",
+  "senses": [
+   {
+    "sp": "adult male",
+    "gram": [
+     "C"
+    ],
+    "en": "an adult male person",
+    "pat": [
+     "a man of 40",
+     "a young/old man"
+    ],
+    "ex": [
+     "A tall man in a blue shirt opened the door.",
+     "There are more women than men in my class.",
+     "He's a kind man who loves his family.",
+     "The old man sells flowers outside the hospital."
+    ],
+    "col": [
+     "old man",
+     "young man",
+     "tall man",
+     "married man",
+     "a man of 40"
+    ]
+   },
+   {
+    "sp": "spoken",
+    "gram": [
+     "informal",
+     "spoken"
+    ],
+    "en": "used to talk to a male friend, or to show a strong feeling",
+    "pat": [],
+    "ex": [
+     "Hey, man, how's it going?",
+     "Oh man, I forgot my keys again!"
+    ],
+    "col": []
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "the man in the street",
+    "label": "",
+    "en": "an ordinary person",
+    "ex": [
+     "Higher fuel prices hurt the man in the street most."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "There were three mans in the car.",
+   "good": "There were three men in the car.",
+   "why": "the plural is men"
+  },
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "map-n",
+  "hw": "map",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "mæp",
+   "us": "mæp"
+  },
+  "forms": [
+   "maps"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "a drawing of an area, a city, a country, etc. that shows where things such as roads, rivers and towns are",
+    "pat": [
+     "a map of somewhere",
+     "on a map"
+    ],
+    "ex": [
+     "Can you show me on the map where we are?",
+     "I always use the map on my phone when I drive.",
+     "There's a map of Vietnam on the classroom wall.",
+     "The hotel gave us a free map of the old town."
+    ],
+    "col": [
+     "street map",
+     "world map",
+     "read a map",
+     "road map",
+     "on the map"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "put somewhere on the map",
+    "label": "",
+    "en": "to make a place famous",
+    "ex": [
+     "Its beautiful caves have put the little town on the map."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "march-n",
+  "hw": "March",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "mɑːtʃ",
+   "us": "mɑːrtʃ"
+  },
+  "forms": [
+   "Marches"
+  ],
+  "note": "always written with a capital M; march with a small m is a different word, about walking like soldiers",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C, U"
+    ],
+    "en": "the month after February and before April",
+    "pat": [
+     "in March",
+     "on 8 March",
+     "last/next March"
+    ],
+    "ex": [
+     "In March the trees in Hanoi turn green again.",
+     "International Women's Day is on 8 March.",
+     "Rents in the city went up last March.",
+     "The new term begins in early March."
+    ],
+    "col": [
+     "in March",
+     "early March",
+     "late March",
+     "mid-March",
+     "the end of March"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "match-n",
+  "hw": "match",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "mætʃ",
+   "us": "mætʃ"
+  },
+  "forms": [
+   "matches"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "game",
+    "gram": [
+     "C"
+    ],
+    "en": "a sports event where two people or teams play against each other",
+    "pat": [
+     "a match against/with somebody",
+     "win/lose a match"
+    ],
+    "ex": [
+     "Are you going to watch the football match tonight?",
+     "Vietnam won the match 2–0.",
+     "She lost her first match of the competition.",
+     "The match was stopped because of heavy rain."
+    ],
+    "col": [
+     "football match",
+     "tennis match",
+     "win a match",
+     "lose a match",
+     "home match"
+    ],
+    "syn": [
+     "game"
+    ]
+   },
+   {
+    "sp": "for fire",
+    "gram": [
+     "C"
+    ],
+    "en": "a short thin piece of wood that makes a small fire when you move its end quickly along the side of its box",
+    "pat": [
+     "strike/light a match",
+     "a box of matches"
+    ],
+    "ex": [
+     "Have you got a match? I need to light the candles.",
+     "He struck a match and lit the gas.",
+     "Keep matches away from small children."
+    ],
+    "col": [
+     "strike a match",
+     "light a match",
+     "box of matches"
+    ]
+   },
+   {
+    "sp": "good together",
+    "gram": [
+     "usually singular"
+    ],
+    "en": "a thing that looks good with another thing, or a person who is good for another person",
+    "pat": [
+     "a good/perfect match (for somebody/something)"
+    ],
+    "ex": [
+     "The blue scarf is a perfect match for your dress.",
+     "They're a good match — they both love travelling."
+    ],
+    "col": [
+     "a perfect match",
+     "a good match"
+    ]
+   },
+   {
+    "sp": "as good as",
+    "gram": [
+     "usually singular"
+    ],
+    "en": "a person or team that is as good or as strong as another",
+    "pat": [
+     "be no match for somebody"
+    ],
+    "ex": [
+     "Our small team was no match for the champions.",
+     "In chess, my dad has finally met his match."
+    ],
+    "col": [
+     "no match for",
+     "meet your match"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "math-n",
+  "hw": "math",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "mæθ",
+   "us": "mæθ"
+  },
+  "forms": [],
+  "note": "AmE math; BrE maths. Both are short for mathematics.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "U"
+    ],
+    "en": "the subject in which you learn about numbers and shapes, and how to count things",
+    "pat": [
+     "good at maths",
+     "a maths teacher/test"
+    ],
+    "ex": [
+     "Maths is my favourite subject at school.",
+     "She's really good at maths.",
+     "I failed my maths test, so I'm getting extra help.",
+     "We use maths every day, for example when we go shopping."
+    ],
+    "col": [
+     "maths teacher",
+     "maths test",
+     "good at maths",
+     "maths homework",
+     "do maths"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "mathematical",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "british-american",
+    "title": "maths or math?",
+    "text": "British English says maths; American English says math. Both are uncountable and take a singular verb: Maths is hard."
+   }
+  ],
+  "mistake": {
+   "bad": "Maths are difficult for me.",
+   "good": "Maths is difficult for me.",
+   "why": "maths takes a singular verb"
+  },
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "matter-n",
+  "hw": "matter",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈmætə",
+   "us": "ˈmætər"
+  },
+  "forms": [
+   "matters"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "subject",
+    "gram": [
+     "C"
+    ],
+    "en": "a subject or situation that you must think about or deal with",
+    "pat": [
+     "a matter of something",
+     "discuss a matter"
+    ],
+    "ex": [
+     "There are a few matters we need to discuss at the meeting.",
+     "This is a serious matter — please call the police.",
+     "She never talks about money matters at work."
+    ],
+    "col": [
+     "an important matter",
+     "a serious matter",
+     "a private matter",
+     "money matters",
+     "discuss a matter"
+    ],
+    "syn": [
+     "subject",
+     "issue"
+    ]
+   },
+   {
+    "sp": "the problem",
+    "gram": [
+     "usually singular"
+    ],
+    "en": "the reason why somebody is unhappy, ill, etc.; the problem",
+    "pat": [
+     "What's the matter (with somebody/something)?",
+     "something is the matter"
+    ],
+    "ex": [
+     "What's the matter? You look worried.",
+     "Is anything the matter with your phone?",
+     "There's nothing the matter with this milk."
+    ],
+    "col": [
+     "what's the matter",
+     "nothing the matter",
+     "anything the matter"
+    ],
+    "syn": [
+     "problem"
+    ]
+   },
+   {
+    "sp": "stuff",
+    "gram": [
+     "U"
+    ],
+    "en": "what everything in the world is made of; a certain kind of stuff",
+    "pat": [
+     "plant/dead matter"
+    ],
+    "ex": [
+     "Dead plant matter makes the soil rich.",
+     "Everything around us, even the air, is made of matter."
+    ],
+    "col": [
+     "plant matter",
+     "dead matter"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "no matter what/how/where…",
+    "label": "",
+    "en": "it is not important what, how, where, etc.",
+    "ex": [
+     "No matter how tired I am, I always read before bed."
+    ]
+   },
+   {
+    "idiom": "a matter of time",
+    "label": "",
+    "en": "used to say that something will certainly happen soon",
+    "ex": [
+     "It's only a matter of time before the old shop closes."
+    ]
+   },
+   {
+    "idiom": "as a matter of fact",
+    "label": "",
+    "en": "used to add something true, often something surprising",
+    "ex": [
+     "As a matter of fact, I've never been to Hanoi."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "What's matter?",
+   "good": "What's the matter?",
+   "why": "you need the in this question"
+  },
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "may-n",
+  "hw": "May",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "meɪ",
+   "us": "meɪ"
+  },
+  "forms": [
+   "Mays"
+  ],
+  "note": "always written with a capital M; may with a small m is a different word, a verb",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C, U"
+    ],
+    "en": "the month after April and before June",
+    "pat": [
+     "in May",
+     "on 19 May",
+     "last/next May"
+    ],
+    "ex": [
+     "The rainy season in Ho Chi Minh City usually starts in May.",
+     "Our final exams are in late May.",
+     "My parents got married on 19 May.",
+     "Last May we visited Ha Long Bay."
+    ],
+    "col": [
+     "in May",
+     "early May",
+     "late May",
+     "mid-May",
+     "next May"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "meal-n",
+  "hw": "meal",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "miːl",
+   "us": "miːl"
+  },
+  "forms": [
+   "meals"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "the food that you eat at a usual time of day, such as breakfast, lunch or dinner",
+    "pat": [
+     "have/eat a meal",
+     "go out for a meal",
+     "cook a meal"
+    ],
+    "ex": [
+     "My family always eats the evening meal together.",
+     "Let's go out for a meal on Friday.",
+     "The hotel price includes all meals.",
+     "He cooked a simple meal of rice, fish and vegetables."
+    ],
+    "col": [
+     "main meal",
+     "evening meal",
+     "hot meal",
+     "go out for a meal",
+     "cook a meal",
+     "a healthy meal"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "make a meal of something",
+    "label": "BrE, informal",
+    "en": "to spend more time or work on something than it needs",
+    "ex": [
+     "It's a simple job — don't make a meal of it."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "meat-n",
+  "hw": "meat",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "miːt",
+   "us": "miːt"
+  },
+  "forms": [
+   "meats"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C, U"
+    ],
+    "en": "the parts of an animal or bird that people cook and eat",
+    "pat": [
+     "a piece of meat",
+     "meat and vegetables"
+    ],
+    "ex": [
+     "I don't eat much meat these days.",
+     "You can buy fresh meat at the morning market.",
+     "This meat is too hard to cut.",
+     "The restaurant serves grilled meats and seafood."
+    ],
+    "col": [
+     "red meat",
+     "white meat",
+     "fresh meat",
+     "grilled meat",
+     "a piece of meat",
+     "meat and vegetables"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "I bought a meat at the market.",
+   "good": "I bought some meat at the market.",
+   "why": "meat is usually uncountable"
+  },
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "medicine-n",
+  "hw": "medicine",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈmedsn, ˈmedɪsn",
+   "us": "ˈmedɪsn"
+  },
+  "forms": [
+   "medicines"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "to make you better",
+    "gram": [
+     "C, U"
+    ],
+    "en": "something that you take, often as pills or a drink, to make you better when you are ill",
+    "pat": [
+     "take medicine",
+     "medicine for something"
+    ],
+    "ex": [
+     "Take this medicine three times a day after meals.",
+     "Have you taken your medicine yet?",
+     "Keep all medicines away from children.",
+     "Is there any medicine for a sore throat in the cupboard?"
+    ],
+    "col": [
+     "take medicine",
+     "cough medicine",
+     "medicine for something",
+     "strong medicine"
+    ]
+   },
+   {
+    "sp": "study and work",
+    "gram": [
+     "U"
+    ],
+    "en": "the science and work of helping people who are ill or hurt to get better",
+    "pat": [
+     "study medicine",
+     "work in medicine"
+    ],
+    "ex": [
+     "My sister is studying medicine in Hue.",
+     "He wants to work in medicine after university.",
+     "Modern medicine has made many illnesses easy to cure."
+    ],
+    "col": [
+     "study medicine",
+     "modern medicine",
+     "Western medicine",
+     "traditional medicine"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "a taste of your own medicine",
+    "label": "",
+    "en": "the same bad treatment that you have given to other people",
+    "ex": [
+     "He's always late, so we gave him a taste of his own medicine and left without him."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "medical",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I drink medicine every morning.",
+   "good": "I take my medicine every morning.",
+   "why": "in English you take medicine, even when it is a liquid"
+  },
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "meeting-n",
+  "hw": "meeting",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈmiːtɪŋ",
+   "us": "ˈmiːtɪŋ"
+  },
+  "forms": [
+   "meetings"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "planned",
+    "gram": [
+     "C"
+    ],
+    "en": "an event when people come together to talk about something, often at work",
+    "pat": [
+     "a meeting with somebody",
+     "a meeting about something",
+     "at/in a meeting"
+    ],
+    "ex": [
+     "I have a meeting with my manager at ten.",
+     "She's in a meeting — can she call you back?",
+     "The parents' meeting is on Thursday evening.",
+     "The meeting was moved online because of the storm."
+    ],
+    "col": [
+     "have a meeting",
+     "hold a meeting",
+     "online meeting",
+     "team meeting",
+     "business meeting",
+     "parents' meeting"
+    ]
+   },
+   {
+    "sp": "seeing somebody",
+    "gram": [
+     "C"
+    ],
+    "en": "the time when two or more people meet, because they planned to or by chance",
+    "pat": [
+     "a meeting between people"
+    ],
+    "ex": [
+     "Our first meeting was at a friend's wedding.",
+     "It was a chance meeting on the train that changed his life."
+    ],
+    "col": [
+     "first meeting",
+     "chance meeting"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "We will make a meeting tomorrow.",
+   "good": "We will have a meeting tomorrow.",
+   "why": "you have or hold a meeting, not make one"
+  },
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "memory-n",
+  "hw": "memory",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈmeməri",
+   "us": "ˈmeməri"
+  },
+  "forms": [
+   "memories"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "ability",
+    "gram": [
+     "C, U"
+    ],
+    "en": "your ability to remember things",
+    "pat": [
+     "have a good/bad memory",
+     "a memory for something",
+     "from memory"
+    ],
+    "ex": [
+     "My grandmother has an amazing memory for names.",
+     "I have a terrible memory — I forget everything.",
+     "She sang the whole song from memory."
+    ],
+    "col": [
+     "good memory",
+     "bad memory",
+     "short-term memory",
+     "lose your memory",
+     "memory loss",
+     "from memory"
+    ]
+   },
+   {
+    "sp": "thing you remember",
+    "gram": [
+     "C"
+    ],
+    "en": "something that you remember from the past",
+    "pat": [
+     "a memory of something",
+     "memories of somebody/something"
+    ],
+    "ex": [
+     "I have happy memories of Tet at my grandparents' house.",
+     "This song brings back memories of my school days.",
+     "One of my earliest memories is of the sea."
+    ],
+    "col": [
+     "happy memories",
+     "childhood memories",
+     "bring back memories",
+     "early memories"
+    ]
+   },
+   {
+    "sp": "computers",
+    "gram": [
+     "C, U"
+    ],
+    "en": "the part of a computer or phone where information is kept, or how much information it can keep",
+    "pat": [
+     "memory for something"
+    ],
+    "ex": [
+     "My phone doesn't have enough memory for all these photos.",
+     "This laptop has 16 GB of memory."
+    ],
+    "col": [
+     "memory card",
+     "run out of memory",
+     "phone memory"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "in memory of somebody",
+    "label": "",
+    "en": "to help people remember somebody who has died",
+    "ex": [
+     "The school planted a tree in memory of its first head teacher."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "memorise",
+    "pos": "verb"
+   },
+   {
+    "w": "memorable",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "message-n",
+  "hw": "message",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈmesɪdʒ",
+   "us": "ˈmesɪdʒ"
+  },
+  "forms": [
+   "messages"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "information",
+    "gram": [
+     "C"
+    ],
+    "en": "a short piece of information, written or said, that you send to somebody or leave for them",
+    "pat": [
+     "a message for/from somebody",
+     "send/leave somebody a message",
+     "take a message"
+    ],
+    "ex": [
+     "I sent you a message this morning — did you get it?",
+     "She's not here at the moment. Can I take a message?",
+     "Please leave a message after the beep.",
+     "There are twenty new messages in the class group chat."
+    ],
+    "col": [
+     "send a message",
+     "get a message",
+     "leave a message",
+     "take a message",
+     "text message",
+     "voice message"
+    ]
+   },
+   {
+    "sp": "main idea",
+    "gram": [
+     "C",
+     "usually singular"
+    ],
+    "en": "the main idea that a book, film, speech, etc. wants to show you",
+    "pat": [
+     "the message of something",
+     "send a message"
+    ],
+    "ex": [
+     "The film's message is that family comes first.",
+     "The new fines send a clear message about safety on the roads."
+    ],
+    "col": [
+     "a clear message",
+     "the main message",
+     "send a message"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "get the message",
+    "label": "informal",
+    "en": "to understand what somebody means, even if they don't say it directly",
+    "ex": [
+     "He didn't answer any of my calls, so I got the message."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "milk-n",
+  "hw": "milk",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "mɪlk",
+   "us": "mɪlk"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "drink",
+    "gram": [
+     "U"
+    ],
+    "en": "the white drink that comes from cows and some other animals; people also use it to make butter and cheese",
+    "pat": [
+     "a glass of milk",
+     "milk in your tea/coffee"
+    ],
+    "ex": [
+     "Do you take milk in your coffee?",
+     "We need to buy milk and eggs.",
+     "This milk smells bad — I think it's gone off.",
+     "Vietnamese iced coffee is often made with sweet condensed milk."
+    ],
+    "col": [
+     "fresh milk",
+     "a glass of milk",
+     "cow's milk",
+     "low-fat milk",
+     "soya milk",
+     "coconut milk"
+    ]
+   },
+   {
+    "sp": "for babies",
+    "gram": [
+     "U"
+    ],
+    "en": "the white food that a mother makes in her body to feed her baby",
+    "pat": [
+     "breast milk"
+    ],
+    "ex": [
+     "Breast milk is the best food for young babies.",
+     "The baby fell asleep after her milk."
+    ],
+    "col": [
+     "breast milk"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "it's no use crying over spilt milk",
+    "label": "",
+    "en": "used to say that there is no point being sad about something bad that has already happened",
+    "ex": [
+     "The cake's burnt, but it's no use crying over spilt milk — let's buy one."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "Can I have a cup of milks?",
+   "good": "Can I have a cup of milk?",
+   "why": "milk is uncountable"
+  },
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "mind-n",
+  "hw": "mind",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "maɪnd",
+   "us": "maɪnd"
+  },
+  "forms": [
+   "minds"
+  ],
+  "note": "Mind is also a verb: Do you mind if I sit here?",
+  "senses": [
+   {
+    "sp": "thinking",
+    "gram": [
+     "C"
+    ],
+    "en": "the part of a person that thinks, feels and remembers",
+    "pat": [
+     "in somebody's mind",
+     "on somebody's mind"
+    ],
+    "ex": [
+     "I can't get that song out of my mind.",
+     "Reading every day keeps the mind young.",
+     "Lots of questions were going through my mind.",
+     "Something's on her mind — she's been quiet all day."
+    ],
+    "col": [
+     "in your mind",
+     "on your mind",
+     "a clear mind",
+     "an open mind",
+     "peace of mind"
+    ]
+   },
+   {
+    "sp": "intelligence",
+    "gram": [
+     "C"
+    ],
+    "en": "the ability to think and understand; a very clever person",
+    "pat": [
+     "a mind for something"
+    ],
+    "ex": [
+     "She has a brilliant mind for maths.",
+     "The best minds in science are working on this problem."
+    ],
+    "col": [
+     "a sharp mind",
+     "a brilliant mind",
+     "great minds"
+    ]
+   },
+   {
+    "sp": "attention",
+    "gram": [
+     "C",
+     "usually singular"
+    ],
+    "en": "your attention or thoughts",
+    "pat": [
+     "keep your mind on something",
+     "take your mind off something"
+    ],
+    "ex": [
+     "Try to keep your mind on the road when you drive.",
+     "A good film will take your mind off the exam."
+    ],
+    "col": [
+     "keep your mind on",
+     "take your mind off"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "change your mind",
+    "label": "",
+    "en": "to make a different decision from before",
+    "ex": [
+     "I wanted the red one, but I changed my mind."
+    ]
+   },
+   {
+    "idiom": "make up your mind",
+    "label": "",
+    "en": "to decide",
+    "ex": [
+     "Make up your mind — tea or coffee?"
+    ]
+   },
+   {
+    "idiom": "bear/keep something in mind",
+    "label": "",
+    "en": "to remember something because it is important",
+    "ex": [
+     "Bear in mind that the shops close early on Sunday."
+    ]
+   },
+   {
+    "idiom": "have something in mind",
+    "label": "",
+    "en": "to have an idea or plan",
+    "ex": [
+     "Do you have a place in mind for dinner?"
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "I changed my idea about the trip.",
+   "good": "I changed my mind about the trip.",
+   "why": "say change your mind when you decide something new"
+  },
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "minute-n",
+  "hw": "minute",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈmɪnɪt",
+   "us": "ˈmɪnɪt"
+  },
+  "forms": [
+   "minutes"
+  ],
+  "note": "minute as an adjective, meaning very small, is a different word with a different sound",
+  "senses": [
+   {
+    "sp": "60 seconds",
+    "gram": [
+     "C"
+    ],
+    "en": "a period of 60 seconds; there are 60 of these in one hour",
+    "pat": [
+     "in … minutes",
+     "for … minutes",
+     "… minutes later"
+    ],
+    "ex": [
+     "The train leaves in ten minutes.",
+     "It takes about 15 minutes to walk to school.",
+     "Boil the eggs for five minutes.",
+     "We arrived a few minutes late."
+    ],
+    "col": [
+     "ten minutes",
+     "a few minutes",
+     "minutes later",
+     "every minute"
+    ]
+   },
+   {
+    "sp": "short time",
+    "gram": [
+     "usually singular"
+    ],
+    "en": "a very short time",
+    "pat": [
+     "in a minute",
+     "Wait/Just a minute",
+     "have a minute"
+    ],
+    "ex": [
+     "Wait a minute — I'll get my coat.",
+     "I'll be back in a minute.",
+     "Have you got a minute? I need to ask you something."
+    ],
+    "col": [
+     "in a minute",
+     "just a minute",
+     "wait a minute",
+     "have a minute"
+    ]
+   },
+   {
+    "sp": "point in time",
+    "gram": [
+     "usually singular"
+    ],
+    "en": "one point in time, when something happens",
+    "pat": [
+     "the minute (that)…",
+     "at the last minute",
+     "at the minute"
+    ],
+    "ex": [
+     "Call me the minute you arrive.",
+     "They cancelled the trip at the last minute.",
+     "I'm a bit busy at the minute."
+    ],
+    "col": [
+     "the minute",
+     "at the last minute",
+     "any minute now",
+     "at the minute"
+    ]
+   },
+   {
+    "sp": "notes",
+    "gram": [
+     "plural"
+    ],
+    "en": "a written record of what people say at a meeting",
+    "pat": [
+     "take the minutes",
+     "the minutes of a meeting"
+    ],
+    "ex": [
+     "Who's taking the minutes today?",
+     "Please read the minutes of the last meeting before Monday."
+    ],
+    "col": [
+     "take the minutes",
+     "the minutes of a meeting"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "I'll be there after 5 minutes.",
+   "good": "I'll be there in 5 minutes.",
+   "why": "use in for a time from now"
+  },
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "miss-n",
+  "hw": "Miss",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "mɪs",
+   "us": "mɪs"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "title",
+    "gram": [],
+    "en": "a title used before the family name or full name of a girl or of a woman who is not married",
+    "pat": [
+     "Miss + family name"
+    ],
+    "ex": [
+     "Miss Tran will be your new class teacher.",
+     "This letter is for Miss Pham on the second floor.",
+     "Good afternoon, Miss Le. Please take a seat."
+    ],
+    "col": [
+     "Miss + name"
+    ]
+   },
+   {
+    "sp": "to a teacher",
+    "gram": [
+     "BrE",
+     "spoken"
+    ],
+    "en": "used by children to talk to a female teacher",
+    "pat": [
+     "Miss!"
+    ],
+    "ex": [
+     "Miss, can I go to the toilet?",
+     "Please, Miss, I've finished my work."
+    ],
+    "col": []
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "Miss, Mrs or Ms?",
+    "text": "Use Mrs for a married woman and Miss for a girl or a woman who is not married. Use Ms when you don't know, or when the woman likes it better. Put them before the family name: Miss Smith, not Miss Mary."
+   }
+  ],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "mobile-n",
+  "hw": "mobile",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈməʊbaɪl",
+   "us": "ˈmoʊbiːl"
+  },
+  "forms": [
+   "mobiles"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "phone",
+    "gram": [
+     "C",
+     "BrE"
+    ],
+    "en": "a phone that you can carry with you and use anywhere",
+    "pat": [
+     "on your mobile",
+     "somebody's mobile"
+    ],
+    "ex": [
+     "Call me on my mobile if you get lost.",
+     "Please turn off your mobiles during the exam.",
+     "I left my mobile on the bus."
+    ],
+    "col": [
+     "on my mobile",
+     "mobile number",
+     "call somebody's mobile"
+    ],
+    "syn": [
+     "mobile phone",
+     "cell phone"
+    ]
+   },
+   {
+    "sp": "decoration",
+    "gram": [
+     "C"
+    ],
+    "en": "a thing with small pieces that turn in the air, which you put up high in a room",
+    "pat": [
+     "a mobile above something"
+    ],
+    "ex": [
+     "There's a colourful mobile above the baby's bed.",
+     "The children made a mobile of paper birds for the classroom."
+    ],
+    "col": [
+     "baby's mobile",
+     "paper mobile"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "mobile-phone-n",
+  "hw": "mobile phone",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˌməʊbaɪl ˈfəʊn",
+   "us": "ˌmoʊbl ˈfoʊn"
+  },
+  "forms": [
+   "mobile phones"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C",
+     "BrE"
+    ],
+    "en": "a small phone that you can carry everywhere with you and use anywhere",
+    "pat": [
+     "on a mobile phone",
+     "by mobile phone"
+    ],
+    "ex": [
+     "Mobile phones are not allowed in the exam room.",
+     "She paid for the tickets with her mobile phone.",
+     "Almost every student in my class has a mobile phone.",
+     "My mobile phone battery is nearly dead."
+    ],
+    "col": [
+     "mobile phone number",
+     "use a mobile phone",
+     "mobile phone battery",
+     "mobile phone signal"
+    ],
+    "syn": [
+     "mobile",
+     "cell phone",
+     "smartphone"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "british-american",
+    "title": "mobile phone or cell phone?",
+    "text": "British English says mobile phone or just mobile. American English says cell phone or just cell. Both also say phone and smartphone."
+   }
+  ],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "mom-n",
+  "hw": "mom",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "mɒm",
+   "us": "mɑːm"
+  },
+  "forms": [
+   "moms"
+  ],
+  "note": "AmE; British English says mum. Write Mom with a capital M when you use it as a name: Mom, I'm home!",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C",
+     "AmE",
+     "informal"
+    ],
+    "en": "a mother",
+    "pat": [
+     "somebody's mom",
+     "mom and dad"
+    ],
+    "ex": [
+     "My mom picks me up from school every day.",
+     "Mom, where are my shoes?",
+     "All the moms and dads came to watch the show.",
+     "She's a stay-at-home mom with three kids."
+    ],
+    "col": [
+     "my mom",
+     "mom and dad",
+     "new mom",
+     "stay-at-home mom"
+    ],
+    "syn": [
+     "mother",
+     "mum"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "british-american",
+    "title": "mum or mom?",
+    "text": "British English says mum, and young children say mummy. American English says mom, and young children say mommy."
+   }
+  ],
+  "mistake": null,
+  "batch": 114,
+  "rev": 2
+ },
+ {
+  "id": "moment-n",
+  "hw": "moment",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈməʊmənt",
+   "us": "ˈmoʊmənt"
+  },
+  "forms": [
+   "moments"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "short time",
+    "gram": [
+     "C"
+    ],
+    "en": "a very short period of time",
+    "pat": [
+     "for a moment",
+     "in a moment",
+     "Wait/Just a moment"
+    ],
+    "ex": [
+     "Could you wait a moment, please?",
+     "For a moment I thought I'd lost my passport.",
+     "The doctor will see you in a moment."
+    ],
+    "col": [
+     "for a moment",
+     "in a moment",
+     "just a moment",
+     "a few moments"
+    ]
+   },
+   {
+    "sp": "point in time",
+    "gram": [
+     "C"
+    ],
+    "en": "one point in time, when something happens",
+    "pat": [
+     "at that moment",
+     "the moment (that)…"
+    ],
+    "ex": [
+     "At that moment, the lights went out.",
+     "I knew the moment I saw her that something was wrong.",
+     "This is the moment we've all been waiting for."
+    ],
+    "col": [
+     "at that moment",
+     "the right moment",
+     "the last moment",
+     "the moment when"
+    ]
+   },
+   {
+    "sp": "special time",
+    "gram": [
+     "C"
+    ],
+    "en": "a time when something special or important happens",
+    "pat": [
+     "the best/worst moment of something"
+    ],
+    "ex": [
+     "Winning the prize was the best moment of my life.",
+     "The film has some really funny moments.",
+     "It was a proud moment for the whole family."
+    ],
+    "col": [
+     "a special moment",
+     "the best moment",
+     "a proud moment",
+     "funny moments"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "at the moment",
+    "label": "",
+    "en": "now",
+    "ex": [
+     "I'm working from home at the moment."
+    ]
+   },
+   {
+    "idiom": "for the moment",
+    "label": "",
+    "en": "for now, but maybe not in the future",
+    "ex": [
+     "We'll stay in this flat for the moment."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "In the moment, I'm a student.",
+   "good": "At the moment, I'm a student.",
+   "why": "use at the moment to mean now"
+  },
+  "batch": 114,
+  "rev": 2
+ }
+]
