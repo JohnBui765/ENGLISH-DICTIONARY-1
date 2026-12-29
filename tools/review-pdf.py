@@ -53,7 +53,7 @@ def entry_flow(n, e, flags):
         out.append(Paragraph('<i>' + E(e['note']) + '</i>', S['grey']))
     for i, s in enumerate(e.get('senses') or [], 1):
         gram = ' '.join(f'[{E(g)}]' for g in s.get('gram') or [])
-        sp = f' <font color="#6b6b73">{E(s["sp"]).upper()}</font>' if s.get('sp') else ''
+        sp = f' <font color="#6b6b73">{E(s["sp"].upper())}</font>' if s.get('sp') else ''
         out.append(Spacer(1, 3))
         out.append(Paragraph(f'<b><font color="#4b49c4">{i}</font></b>{sp} {gram}', S['p']))
         out.append(Paragraph(E(s.get('en')), S['p']))
