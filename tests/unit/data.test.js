@@ -69,8 +69,8 @@ test('basic packs cover every word on the lists, under their own ids', () => {
   let n = 0;
   for (const p of basic) for (const e of json(p.file).entries) { assert.ok(e.id.startsWith('basic:')); assert.ok(!learner.has(e.id.slice(6))); n++; }
   assert.ok(n + learner.size >= 9700, `${n} basic + ${learner.size} learner`);
-  const weather = json('data/open/basic/a1.json').entries.find((e) => e.id === 'basic:weather-n');
-  assert.ok(weather.senses[0].en.length > 10);
+  const museum = json('data/open/basic/a2.json').entries.find((e) => e.id === 'basic:museum-n');
+  assert.ok(museum.senses[0].en.length > 10);
 });
 
 test('the real index finds the sample words and their forms', () => {
