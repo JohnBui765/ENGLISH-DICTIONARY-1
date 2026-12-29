@@ -1,0 +1,77 @@
+{
+ "thick-adj": [],
+ "thin-adj": [],
+ "tight-adj": [],
+ "tired-adj": [],
+ "true-adj": [],
+ "ugly-adj": [],
+ "warm-adj": [],
+ "well-adj": [],
+ "white-adj": [],
+ "wonderful-adj": [],
+ "wrong-adj": [],
+ "yellow-adj": [],
+ "young-adj": [],
+ "a.m.-adv": [],
+ "about-adv": [
+  "US IPA differs from Open English WordNet (/əˈ baʊt/)"
+ ],
+ "above-adv": [],
+ "again-adv": [],
+ "ago-adv": [],
+ "all-right-adv": [],
+ "almost-adv": [],
+ "alone-adv": [],
+ "along-adv": [],
+ "already-adv": [],
+ "also-adv": [],
+ "always-adv": [
+  "UK IPA differs from Open English WordNet (/ˈɔː(l)weɪz/)"
+ ],
+ "away-adv": [],
+ "back-adv": [],
+ "before-adv": [
+  "US IPA differs from Open English WordNet (/bəˈfɔr/)"
+ ],
+ "behind-adv": [],
+ "below-adv": [
+  "US IPA differs from Open English WordNet (/bəˈloʊ/)"
+ ],
+ "best-adv": [],
+ "both-adv": [],
+ "carefully-adv": [
+  "UK IPA differs from Open English WordNet (/ˈkeːfəli/)"
+ ],
+ "down-adv": [],
+ "early-adv": [],
+ "either-adv": [],
+ "else-adv": [],
+ "everywhere-adv": [],
+ "fast-adv": [],
+ "first-adv": [],
+ "hard-adv": [],
+ "here-adv": [],
+ "how-adv": [],
+ "just-adv": [],
+ "late-adv": [],
+ "later-adv": [],
+ "little-adv": [
+  "UK IPA differs from Open English WordNet (/ˈlɪtəl/)"
+ ],
+ "lot-adv": [],
+ "maybe-adv": [],
+ "much-adv": [],
+ "never-adv": [],
+ "no-adv": [],
+ "not-adv": [],
+ "now-adv": [],
+ "o'clock-adv": [],
+ "often-adv": [
+  "UK IPA differs from Open English WordNet (/ˈɒf(t)ən/)",
+  "US IPA differs from Open English WordNet (/ˈɔf(t)ən/)"
+ ],
+ "ok-adv": [],
+ "once-adv": [],
+ "only-adv": [],
+ "out-adv": []
+}

@@ -1,0 +1,2519 @@
+[
+ {
+  "id": "outside-adv",
+  "hw": "outside",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˌaʊtˈsaɪd",
+   "us": "ˌaʊtˈsaɪd"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "not in a building",
+    "gram": [],
+    "en": "not in a building; in or to the open air",
+    "pat": [
+     "go/play/wait outside",
+     "outside in the garden"
+    ],
+    "ex": [
+     "Let's eat outside — it's a lovely evening.",
+     "The children are playing outside.",
+     "Can you wait outside for a minute?",
+     "It's raining hard outside."
+    ],
+    "col": [
+     "go outside",
+     "play outside",
+     "wait outside",
+     "sit outside",
+     "step outside"
+    ],
+    "opp": [
+     "inside",
+     "indoors"
+    ]
+   },
+   {
+    "sp": "not in a place",
+    "gram": [],
+    "en": "not in a room, a car or another place, but near it",
+    "pat": [
+     "wait outside",
+     "park outside"
+    ],
+    "ex": [
+     "I'll park outside and call you.",
+     "There was a long queue outside when we arrived."
+    ],
+    "col": [
+     "park outside",
+     "wait outside"
+    ],
+    "opp": [
+     "inside"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "outside",
+    "pos": "preposition"
+   },
+   {
+    "w": "outside",
+    "pos": "noun"
+   },
+   {
+    "w": "outside",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "Let's go to outside.",
+   "good": "Let's go outside.",
+   "why": "do not use to before outside"
+  },
+  "batch": 123,
+  "rev": 2
+ },
+ {
+  "id": "p.m.-adv",
+  "hw": "p.m.",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˌpiː ˈem",
+   "us": "ˌpiː ˈem"
+  },
+  "forms": [],
+  "note": "Also written pm or PM. Use it after a number. Do not use it with o'clock.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used after a time to show that it is between 12 o'clock in the middle of the day and 12 o'clock at night",
+    "pat": [
+     "… p.m.",
+     "from … a.m. to … p.m."
+    ],
+    "ex": [
+     "The concert starts at 7.30 p.m.",
+     "I finish work at 5 p.m.",
+     "The pharmacy is open until 10 p.m. every day."
+    ],
+    "col": [
+     "7 p.m.",
+     "until 10 p.m."
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "a.m.",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "p.m. or in the evening?",
+    "text": "In speech, people often say seven in the evening or seven o'clock. P.m. is common in writing, timetables and messages.",
+    "right": [
+     "The bus leaves at 6 p.m.",
+     "The bus leaves at six in the evening."
+    ],
+    "wrong": [
+     "The bus leaves at 6 p.m. in the evening."
+    ]
+   }
+  ],
+  "mistake": null,
+  "batch": 123,
+  "rev": 2
+ },
+ {
+  "id": "past-adv",
+  "hw": "past",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "pɑːst",
+   "us": "pæst"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "going by",
+    "gram": [],
+    "en": "from one side of somebody or something to the other side, without stopping",
+    "pat": [
+     "go/walk/drive/run past"
+    ],
+    "ex": [
+     "A bus went past without stopping.",
+     "She walked past without saying hello.",
+     "We watched the boats sail past.",
+     "A dog ran past with my shoe in its mouth!"
+    ],
+    "col": [
+     "go past",
+     "walk past",
+     "drive past",
+     "run past",
+     "rush past"
+    ]
+   },
+   {
+    "sp": "time",
+    "gram": [],
+    "en": "used to say that time is going by",
+    "pat": [
+     "go past",
+     "weeks/years go past"
+    ],
+    "ex": [
+     "The weeks went past quickly.",
+     "Ten years went past before I saw her again."
+    ],
+    "col": [
+     "go past"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "past",
+    "pos": "preposition"
+   },
+   {
+    "w": "past",
+    "pos": "noun"
+   },
+   {
+    "w": "past",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "past or passed?",
+    "text": "Past is used with verbs of movement: He walked past. Passed is the past of the verb pass: He passed me in the street. He passed the exam."
+   }
+  ],
+  "mistake": {
+   "bad": "The time past quickly.",
+   "good": "The time passed quickly.",
+   "why": "use passed, the past of the verb pass, as the main verb"
+  },
+  "batch": 123,
+  "rev": 2
+ },
+ {
+  "id": "please-adv",
+  "hw": "please",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "pliːz",
+   "us": "pliːz"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "asking",
+    "gram": [],
+    "en": "used to make a question or an order polite",
+    "pat": [
+     "please + verb",
+     "… , please",
+     "Can you …, please?"
+    ],
+    "ex": [
+     "Can you close the window, please?",
+     "Please sit down.",
+     "Two coffees, please.",
+     "Please don't touch the paintings."
+    ],
+    "col": [
+     "please sit down",
+     "yes, please",
+     "please don't",
+     "could you please"
+    ]
+   },
+   {
+    "sp": "accepting",
+    "gram": [],
+    "en": "used to say yes to something that somebody offers you",
+    "pat": [
+     "yes, please"
+    ],
+    "ex": [
+     "Would you like some tea? — Yes, please.",
+     "More rice? — Oh, yes please!"
+    ],
+    "col": [
+     "yes, please"
+    ],
+    "opp": [
+     "no, thank you"
+    ]
+   },
+   {
+    "sp": "strong feeling",
+    "gram": [
+     "spoken"
+    ],
+    "en": "used when you want something very much, or when you are annoyed",
+    "pat": [
+     "please, …",
+     "oh, please"
+    ],
+    "ex": [
+     "Please, Mum, can I go to the party?",
+     "Oh, please! That's not true."
+    ],
+    "col": [
+     "oh, please"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "please",
+    "pos": "verb"
+   },
+   {
+    "w": "pleased",
+    "pos": "adjective"
+   },
+   {
+    "w": "pleasant",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "Please you help me.",
+   "good": "Please help me.",
+   "why": "use please + verb, without you"
+  },
+  "batch": 123,
+  "rev": 2
+ },
+ {
+  "id": "quickly-adv",
+  "hw": "quickly",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈkwɪkli",
+   "us": "ˈkwɪkli"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "fast",
+    "gram": [],
+    "en": "at a high speed; fast",
+    "pat": [
+     "walk/move/speak quickly",
+     "as quickly as possible",
+     "very quickly"
+    ],
+    "ex": [
+     "He walked quickly to the bus stop.",
+     "Please don't speak so quickly.",
+     "Prices are rising quickly.",
+     "The news spread quickly around the school."
+    ],
+    "col": [
+     "very quickly",
+     "so quickly",
+     "as quickly as possible",
+     "grow quickly",
+     "quickly become"
+    ],
+    "syn": [
+     "fast"
+    ],
+    "opp": [
+     "slowly"
+    ]
+   },
+   {
+    "sp": "soon",
+    "gram": [],
+    "en": "after a very short time; without waiting",
+    "pat": [
+     "answer/reply quickly",
+     "quickly realise"
+    ],
+    "ex": [
+     "She replied quickly to my email.",
+     "I quickly realised that I was on the wrong train.",
+     "Can you come quickly? It's important."
+    ],
+    "col": [
+     "reply quickly",
+     "quickly realise",
+     "act quickly"
+    ]
+   },
+   {
+    "sp": "for a short time",
+    "gram": [],
+    "en": "for a short time",
+    "pat": [
+     "quickly + verb"
+    ],
+    "ex": [
+     "Can I quickly check my email?",
+     "Let me quickly show you the kitchen."
+    ],
+    "col": [
+     "quickly check",
+     "quickly look"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "quick",
+    "pos": "adjective"
+   },
+   {
+    "w": "quickness",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 123,
+  "rev": 2
+ },
+ {
+  "id": "real-adv",
+  "hw": "real",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "rɪəl, riːl",
+   "us": "ˈriːəl, riːl"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "AmE",
+     "informal"
+    ],
+    "en": "very; much more than usual",
+    "pat": [
+     "real + adjective/adverb"
+    ],
+    "ex": [
+     "That was real nice of you.",
+     "I'm real sorry about yesterday.",
+     "The test was real easy."
+    ],
+    "col": [
+     "real good",
+     "real nice",
+     "real easy"
+    ],
+    "syn": [
+     "really",
+     "very"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "real",
+    "pos": "adjective"
+   },
+   {
+    "w": "really",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "british-american",
+    "title": "real or really?",
+    "text": "Before an adjective or adverb, British English uses really: It was really good. Real is used this way only in informal American speech: It was real good. In writing, use really."
+   }
+  ],
+  "mistake": null,
+  "batch": 123,
+  "rev": 2
+ },
+ {
+  "id": "really-adv",
+  "hw": "really",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈrɪəli, ˈriːli",
+   "us": "ˈriːəli, ˈrɪli"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "very",
+    "gram": [],
+    "en": "very, or very much",
+    "pat": [
+     "really + adjective/adverb",
+     "really + verb"
+    ],
+    "ex": [
+     "The film was really good.",
+     "I really like your new haircut.",
+     "She speaks English really well.",
+     "It's really cold in Sa Pa in January."
+    ],
+    "col": [
+     "really good",
+     "really nice",
+     "really like",
+     "really want",
+     "really hard"
+    ],
+    "syn": [
+     "very",
+     "so"
+    ]
+   },
+   {
+    "sp": "in fact",
+    "gram": [],
+    "en": "used to say what is true, and not what people think or say",
+    "pat": [
+     "what really happened",
+     "be really …"
+    ],
+    "ex": [
+     "What really happened at the party?",
+     "He looks young, but he's really over fifty.",
+     "It looks expensive, but it's really quite cheap."
+    ],
+    "col": [
+     "what really happened",
+     "really quite"
+    ],
+    "syn": [
+     "actually",
+     "in fact"
+    ]
+   },
+   {
+    "sp": "surprise",
+    "gram": [
+     "spoken"
+    ],
+    "en": "used to show that you are interested or surprised",
+    "pat": [
+     "Really?",
+     "Oh, really?"
+    ],
+    "ex": [
+     "I'm moving to Australia. — Really? When?",
+     "He's 90 years old. — Really? He looks much younger."
+    ],
+    "col": [
+     "Really?",
+     "Oh, really?"
+    ]
+   },
+   {
+    "sp": "with not",
+    "gram": [],
+    "en": "used with not to make what you say less strong",
+    "pat": [
+     "not really",
+     "don't really"
+    ],
+    "ex": [
+     "I don't really want to go out tonight.",
+     "It's not really my kind of music."
+    ],
+    "col": [
+     "not really",
+     "don't really"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "real",
+    "pos": "adjective"
+   },
+   {
+    "w": "reality",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I real enjoyed the trip.",
+   "good": "I really enjoyed the trip.",
+   "why": "use really, not real, before a verb"
+  },
+  "batch": 123,
+  "rev": 2
+ },
+ {
+  "id": "right-adv",
+  "hw": "right",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "raɪt",
+   "us": "raɪt"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "direction",
+    "gram": [],
+    "en": "towards the side of your body that most people write with",
+    "pat": [
+     "turn/go/look right"
+    ],
+    "ex": [
+     "Turn right at the traffic lights.",
+     "Look left and right before you cross.",
+     "Go straight on, then right at the bank."
+    ],
+    "col": [
+     "turn right",
+     "go right",
+     "look right"
+    ],
+    "opp": [
+     "left"
+    ]
+   },
+   {
+    "sp": "exactly",
+    "gram": [],
+    "en": "exactly in a place or at a time",
+    "pat": [
+     "right in/at/behind …",
+     "right in the middle"
+    ],
+    "ex": [
+     "The hotel is right in the centre of the old town.",
+     "She was sitting right behind me.",
+     "The bus stopped right outside our house."
+    ],
+    "col": [
+     "right in the middle",
+     "right behind",
+     "right outside",
+     "right here"
+    ],
+    "syn": [
+     "exactly"
+    ]
+   },
+   {
+    "sp": "immediately",
+    "gram": [],
+    "en": "at once; without waiting",
+    "pat": [
+     "right now",
+     "right away",
+     "right after …"
+    ],
+    "ex": [
+     "I need to talk to you right now.",
+     "I'll do it right away.",
+     "We left right after lunch."
+    ],
+    "col": [
+     "right now",
+     "right away",
+     "right after",
+     "right back"
+    ],
+    "syn": [
+     "immediately"
+    ]
+   },
+   {
+    "sp": "correctly",
+    "gram": [],
+    "en": "correctly or in the way it should be",
+    "pat": [
+     "do/spell/guess something right",
+     "go right"
+    ],
+    "ex": [
+     "Did I spell your name right?",
+     "Nothing is going right today.",
+     "You guessed right — it's a book."
+    ],
+    "col": [
+     "do it right",
+     "get it right",
+     "guess right",
+     "go right"
+    ],
+    "syn": [
+     "correctly"
+    ],
+    "opp": [
+     "wrong"
+    ]
+   },
+   {
+    "sp": "all the way",
+    "gram": [],
+    "en": "all the way; completely",
+    "pat": [
+     "right to the end/top",
+     "right round"
+    ],
+    "ex": [
+     "We walked right to the top of the hill.",
+     "Read the story right to the end."
+    ],
+    "col": [
+     "right to the end",
+     "right to the top"
+    ]
+   },
+   {
+    "sp": "starting",
+    "gram": [
+     "spoken",
+     "BrE"
+    ],
+    "en": "used to get attention, or to show that you are ready to start or agree",
+    "pat": [
+     "Right, …",
+     "right then"
+    ],
+    "ex": [
+     "Right, let's begin.",
+     "Right then, who wants tea?"
+    ],
+    "col": [
+     "right then",
+     "right, let's"
+    ],
+    "syn": [
+     "OK"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "right",
+    "pos": "adjective"
+   },
+   {
+    "w": "right",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "Turn on the right at the corner.",
+   "good": "Turn right at the corner.",
+   "why": "say turn right, without on the"
+  },
+  "batch": 123,
+  "rev": 2
+ },
+ {
+  "id": "same-adv",
+  "hw": "same",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "seɪm",
+   "us": "seɪm"
+  },
+  "forms": [],
+  "note": "Usually used as the same.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "in a way that is not different; like somebody or something else",
+    "pat": [
+     "the same",
+     "look/feel/sound the same",
+     "think the same"
+    ],
+    "ex": [
+     "The two words sound the same.",
+     "I feel the same about the new rules.",
+     "We think the same about most things.",
+     "All the houses on this street look the same."
+    ],
+    "col": [
+     "look the same",
+     "sound the same",
+     "feel the same",
+     "exactly the same"
+    ],
+    "opp": [
+     "differently"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "same as",
+    "label": "informal",
+    "en": "in the same way as",
+    "ex": [
+     "Same as last year, we're spending Tet with my grandparents."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "same",
+    "pos": "adjective"
+   },
+   {
+    "w": "same",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 123,
+  "rev": 2
+ },
+ {
+  "id": "short-adv",
+  "hw": "short",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ʃɔːt",
+   "us": "ʃɔːrt"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "before the end",
+    "gram": [],
+    "en": "before the usual or planned end",
+    "pat": [
+     "cut something short",
+     "stop short of something"
+    ],
+    "ex": [
+     "We had to cut our holiday short because my dad was ill.",
+     "Bad weather cut the match short.",
+     "The meeting was cut short by a fire alarm."
+    ],
+    "col": [
+     "cut short",
+     "stop short"
+    ]
+   },
+   {
+    "sp": "suddenly",
+    "gram": [],
+    "en": "suddenly",
+    "pat": [
+     "stop short",
+     "pull up short"
+    ],
+    "ex": [
+     "She stopped short when she saw the snake.",
+     "The car stopped short just in front of the child."
+    ],
+    "col": [
+     "stop short"
+    ],
+    "syn": [
+     "suddenly"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "fall short (of something)",
+    "label": "",
+    "en": "to not be as good or as big as you hoped",
+    "ex": [
+     "The results fell short of what we expected."
+    ]
+   },
+   {
+    "idiom": "run short (of something)",
+    "label": "",
+    "en": "to not have enough of something",
+    "ex": [
+     "We ran short of water on the walk."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "short",
+    "pos": "adjective"
+   },
+   {
+    "w": "shortly",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 123,
+  "rev": 2
+ },
+ {
+  "id": "soon-adv",
+  "hw": "soon",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "suːn",
+   "us": "suːn"
+  },
+  "forms": [],
+  "note": "The forms are sooner and soonest.",
+  "senses": [
+   {
+    "sp": "after a short time",
+    "gram": [],
+    "en": "in a short time from now, or a short time after something",
+    "pat": [
+     "very soon",
+     "see you soon",
+     "soon after …",
+     "as soon as possible"
+    ],
+    "ex": [
+     "See you soon!",
+     "It will be dark soon.",
+     "Soon after we arrived, it started to rain.",
+     "Please reply as soon as possible."
+    ],
+    "col": [
+     "very soon",
+     "see you soon",
+     "soon after",
+     "as soon as possible",
+     "quite soon"
+    ]
+   },
+   {
+    "sp": "early",
+    "gram": [],
+    "en": "early, or quickly",
+    "pat": [
+     "how soon …?",
+     "too soon"
+    ],
+    "ex": [
+     "How soon can you finish the report?",
+     "It's too soon to know the results."
+    ],
+    "col": [
+     "how soon",
+     "too soon"
+    ],
+    "syn": [
+     "early"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "as soon as",
+    "label": "",
+    "en": "at the moment that; immediately after",
+    "ex": [
+     "Call me as soon as you get home."
+    ]
+   },
+   {
+    "idiom": "sooner or later",
+    "label": "",
+    "en": "at some time in the future",
+    "ex": [
+     "Sooner or later, you'll need a new laptop."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "I'll call you as soon as I will arrive.",
+   "good": "I'll call you as soon as I arrive.",
+   "why": "use the present simple after as soon as for the future"
+  },
+  "batch": 123,
+  "rev": 2
+ },
+ {
+  "id": "straight-adv",
+  "hw": "straight",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "streɪt",
+   "us": "streɪt"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "in a line",
+    "gram": [],
+    "en": "in a line that does not bend",
+    "pat": [
+     "go straight on/ahead",
+     "sit/stand up straight",
+     "look straight at somebody"
+    ],
+    "ex": [
+     "Go straight on and turn left at the lights.",
+     "Sit up straight at your desk.",
+     "She looked straight at me and smiled.",
+     "The road goes straight for ten kilometres."
+    ],
+    "col": [
+     "straight on",
+     "straight ahead",
+     "sit up straight",
+     "stand up straight",
+     "look straight at"
+    ]
+   },
+   {
+    "sp": "directly",
+    "gram": [],
+    "en": "directly, without stopping or doing anything else first",
+    "pat": [
+     "go straight home/to bed",
+     "straight away",
+     "straight after something"
+    ],
+    "ex": [
+     "I went straight to bed after the flight.",
+     "Come straight home after school.",
+     "I'll call you straight away."
+    ],
+    "col": [
+     "straight home",
+     "straight away",
+     "straight back",
+     "straight to bed"
+    ],
+    "syn": [
+     "directly",
+     "immediately"
+    ]
+   },
+   {
+    "sp": "honestly",
+    "gram": [],
+    "en": "clearly, and in a true way",
+    "pat": [
+     "tell somebody straight",
+     "think straight"
+    ],
+    "ex": [
+     "I'm so tired I can't think straight.",
+     "Tell me straight — do you like it or not?"
+    ],
+    "col": [
+     "think straight",
+     "tell somebody straight"
+    ],
+    "syn": [
+     "honestly"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "straight",
+    "pos": "adjective"
+   },
+   {
+    "w": "straighten",
+    "pos": "verb"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "british-american",
+    "title": "straight away",
+    "text": "British English often says straight away for immediately. American English usually says right away."
+   }
+  ],
+  "mistake": null,
+  "batch": 123,
+  "rev": 2
+ },
+ {
+  "id": "then-adv",
+  "hw": "then",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ðen",
+   "us": "ðen"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "at that time",
+    "gram": [],
+    "en": "at that time in the past or in the future",
+    "pat": [
+     "since then",
+     "by then",
+     "until then",
+     "just then"
+    ],
+    "ex": [
+     "I lived in Hue then, so I walked to school.",
+     "I'll see you at six. Until then, have a good day.",
+     "We met in 2015 and have been friends since then.",
+     "By then, the shops will be closed."
+    ],
+    "col": [
+     "since then",
+     "by then",
+     "until then",
+     "just then",
+     "back then"
+    ]
+   },
+   {
+    "sp": "next",
+    "gram": [],
+    "en": "after that; next",
+    "pat": [
+     "first …, then …",
+     "and then"
+    ],
+    "ex": [
+     "First wash the rice, then put it in the pot.",
+     "We had dinner and then went for a walk.",
+     "Turn left, then right."
+    ],
+    "col": [
+     "and then",
+     "then after that"
+    ],
+    "syn": [
+     "next",
+     "afterwards"
+    ]
+   },
+   {
+    "sp": "in that case",
+    "gram": [],
+    "en": "used to say what is true or what should happen because of something just said",
+    "pat": [
+     "if …, then …",
+     "OK then",
+     "…, then?"
+    ],
+    "ex": [
+     "If you're tired, then go to bed.",
+     "You're not hungry? Then I'll eat your cake.",
+     "OK then, let's meet tomorrow."
+    ],
+    "col": [
+     "OK then",
+     "right then",
+     "if … then"
+    ],
+    "syn": [
+     "so"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "now and then",
+    "label": "",
+    "en": "sometimes, but not often",
+    "ex": [
+     "I see my old classmates now and then."
+    ]
+   },
+   {
+    "idiom": "but then",
+    "label": "",
+    "en": "however; used to add something that makes the first idea less strong",
+    "ex": [
+     "The flat is small, but then it's cheap."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "then",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "then or than?",
+    "text": "Then is about time: We ate, then we left. Than is used in comparisons: She's taller than me."
+   }
+  ],
+  "mistake": {
+   "bad": "My brother is older then me.",
+   "good": "My brother is older than me.",
+   "why": "use than, not then, in comparisons"
+  },
+  "batch": 123,
+  "rev": 2
+ },
+ {
+  "id": "there-adv",
+  "hw": "there",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ðeə",
+   "us": "ðer"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "that place",
+    "gram": [],
+    "en": "in, at or to that place, not here",
+    "pat": [
+     "go there",
+     "over there",
+     "in/out there",
+     "get there"
+    ],
+    "ex": [
+     "I love Da Lat. I go there every summer.",
+     "Put the box over there, please.",
+     "How long does it take to get there?",
+     "Is anyone there?"
+    ],
+    "col": [
+     "over there",
+     "go there",
+     "get there",
+     "out there",
+     "there and back"
+    ],
+    "opp": [
+     "here"
+    ]
+   },
+   {
+    "sp": "giving",
+    "gram": [
+     "spoken"
+    ],
+    "en": "used when you give something to somebody or show them something",
+    "pat": [
+     "there you are",
+     "there you go",
+     "there it is"
+    ],
+    "ex": [
+     "There you are — your change.",
+     "My glasses! There they are, on the table."
+    ],
+    "col": [
+     "there you are",
+     "there you go"
+    ]
+   },
+   {
+    "sp": "at that point",
+    "gram": [],
+    "en": "at that point in a talk, a story or a situation",
+    "pat": [
+     "stop there",
+     "you're right there"
+    ],
+    "ex": [
+     "Let's stop there for today.",
+     "You're right there — I hadn't thought of that."
+    ],
+    "col": [
+     "stop there",
+     "right there"
+    ]
+   },
+   {
+    "sp": "calling attention",
+    "gram": [
+     "spoken"
+    ],
+    "en": "used to make somebody notice something",
+    "pat": [
+     "there's …",
+     "there goes …"
+    ],
+    "ex": [
+     "There's the bus — run!",
+     "There goes my phone again."
+    ],
+    "col": [
+     "there's",
+     "there goes"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "there is / there are",
+    "text": "Use there is with a singular noun and there are with a plural noun to say that something exists.",
+    "right": [
+     "There is a bank near here.",
+     "There are two banks near here."
+    ],
+    "wrong": [
+     "It has a bank near here."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I want to go to there.",
+   "good": "I want to go there.",
+   "why": "do not use to before there"
+  },
+  "batch": 123,
+  "rev": 2
+ },
+ {
+  "id": "today-adv",
+  "hw": "today",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "təˈdeɪ",
+   "us": "təˈdeɪ"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "this day",
+    "gram": [],
+    "en": "on this day",
+    "pat": [
+     "today + time",
+     "later today",
+     "a week today"
+    ],
+    "ex": [
+     "What are you doing today?",
+     "It's very hot today.",
+     "I have three classes today.",
+     "The results will be online later today."
+    ],
+    "col": [
+     "later today",
+     "earlier today",
+     "today's date"
+    ]
+   },
+   {
+    "sp": "these days",
+    "gram": [],
+    "en": "at the present time, not in the past",
+    "pat": [
+     "young people today",
+     "… today"
+    ],
+    "ex": [
+     "Children today spend a lot of time online.",
+     "Today, more people work from home.",
+     "Ho Chi Minh City today is very different from 30 years ago."
+    ],
+    "col": [
+     "people today",
+     "children today"
+    ],
+    "syn": [
+     "nowadays",
+     "now"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "today",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I went to the gym today morning.",
+   "good": "I went to the gym this morning.",
+   "why": "say this morning, not today morning"
+  },
+  "batch": 123,
+  "rev": 2
+ },
+ {
+  "id": "together-adv",
+  "hw": "together",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "təˈɡeðə",
+   "us": "təˈɡeðər"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "with each other",
+    "gram": [],
+    "en": "with each other; not alone",
+    "pat": [
+     "work/live/go together",
+     "together with somebody"
+    ],
+    "ex": [
+     "We studied together for the exam.",
+     "My grandparents have lived together for 60 years.",
+     "Let's go to the market together.",
+     "She came together with her two sisters."
+    ],
+    "col": [
+     "work together",
+     "live together",
+     "go together",
+     "together with",
+     "all together"
+    ],
+    "opp": [
+     "alone",
+     "apart"
+    ]
+   },
+   {
+    "sp": "joined",
+    "gram": [],
+    "en": "so that two or more things are joined or mixed",
+    "pat": [
+     "put/mix/add something together"
+    ],
+    "ex": [
+     "Mix the flour and the eggs together.",
+     "Add the numbers together.",
+     "Can you help me put the bed together?"
+    ],
+    "col": [
+     "mix together",
+     "put together",
+     "add together",
+     "stick together"
+    ],
+    "opp": [
+     "apart"
+    ]
+   },
+   {
+    "sp": "same time",
+    "gram": [],
+    "en": "at the same time",
+    "pat": [
+     "all together",
+     "sing/shout together"
+    ],
+    "ex": [
+     "Let's all sing together.",
+     "Don't all talk together!"
+    ],
+    "col": [
+     "all together"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "get together",
+    "label": "",
+    "en": "to meet in order to talk or have fun",
+    "ex": [
+     "Let's get together at the weekend."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "togetherness",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 123,
+  "rev": 2
+ },
+ {
+  "id": "tomorrow-adv",
+  "hw": "tomorrow",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "təˈmɒrəʊ",
+   "us": "təˈmɑːroʊ, təˈmɔːroʊ"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "on the day after this one",
+    "pat": [
+     "tomorrow morning/night",
+     "see you tomorrow",
+     "the day after tomorrow"
+    ],
+    "ex": [
+     "See you tomorrow!",
+     "I have an exam tomorrow morning.",
+     "It's going to rain tomorrow.",
+     "We're flying to Da Nang the day after tomorrow."
+    ],
+    "col": [
+     "see you tomorrow",
+     "tomorrow morning",
+     "tomorrow night",
+     "the day after tomorrow"
+    ],
+    "opp": [
+     "yesterday"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "tomorrow",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 123,
+  "rev": 2
+ },
+ {
+  "id": "tonight-adv",
+  "hw": "tonight",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "təˈnaɪt",
+   "us": "təˈnaɪt"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "during the evening or night of today",
+    "pat": [
+     "… tonight",
+     "later tonight"
+    ],
+    "ex": [
+     "What are you doing tonight?",
+     "There's a good film on TV tonight.",
+     "It will be cold tonight, so take a jacket.",
+     "I'll finish the essay later tonight."
+    ],
+    "col": [
+     "later tonight",
+     "out tonight",
+     "free tonight"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "tonight",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "Are you free this night?",
+   "good": "Are you free tonight?",
+   "why": "say tonight, not this night"
+  },
+  "batch": 123,
+  "rev": 2
+ },
+ {
+  "id": "too-adv",
+  "hw": "too",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "tuː",
+   "us": "tuː"
+  },
+  "forms": [],
+  "note": "In negative sentences, use either, not too (see either).",
+  "senses": [
+   {
+    "sp": "more than you want",
+    "gram": [],
+    "en": "more than is good, needed or possible",
+    "pat": [
+     "too + adjective/adverb",
+     "too … to do something",
+     "too … for somebody",
+     "too much/many"
+    ],
+    "ex": [
+     "This coffee is too hot to drink.",
+     "You're driving too fast!",
+     "These shoes are too small for me.",
+     "There are too many people on the bus."
+    ],
+    "col": [
+     "too much",
+     "too many",
+     "far too",
+     "much too",
+     "too late"
+    ]
+   },
+   {
+    "sp": "also",
+    "gram": [],
+    "en": "used at the end of a sentence to add another person or thing that is the same",
+    "pat": [
+     "… too",
+     "me too"
+    ],
+    "ex": [
+     "I love mangoes. — Me too!",
+     "She's a teacher, and her husband is too.",
+     "Nice to meet you. — Nice to meet you too."
+    ],
+    "col": [
+     "me too",
+     "you too"
+    ],
+    "syn": [
+     "also",
+     "as well"
+    ]
+   },
+   {
+    "sp": "very",
+    "gram": [],
+    "en": "very; used with not, or in some polite expressions",
+    "pat": [
+     "not too + adjective",
+     "only too happy"
+    ],
+    "ex": [
+     "The test wasn't too difficult.",
+     "I'd be only too happy to help."
+    ],
+    "col": [
+     "not too bad",
+     "not too difficult",
+     "only too happy"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "too or very?",
+    "text": "Very makes an adjective stronger. Too means more than is good, and often shows a problem. Too … to do something says that the problem stops you doing it.",
+    "right": [
+     "It's very hot today, but I like it.",
+     "This tea is too hot to drink."
+    ],
+    "wrong": [
+     "This tea is very hot to drink."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "This film is too good, I love it.",
+   "good": "This film is very good. I love it.",
+   "why": "too means more than is good; use very to praise"
+  },
+  "batch": 123,
+  "rev": 2
+ },
+ {
+  "id": "usually-adv",
+  "hw": "usually",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈjuːʒuəli",
+   "us": "ˈjuːʒuəli"
+  },
+  "forms": [],
+  "note": "Usually goes before the main verb, after be, or at the start of a sentence.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "in most cases; most of the time",
+    "pat": [
+     "usually + verb",
+     "be usually …",
+     "not usually"
+    ],
+    "ex": [
+     "I usually get up at six.",
+     "The bus is usually on time.",
+     "Usually we have pho for breakfast.",
+     "It doesn't usually rain in January."
+    ],
+    "col": [
+     "usually go",
+     "not usually",
+     "usually take"
+    ],
+    "syn": [
+     "normally",
+     "generally"
+    ],
+    "opp": [
+     "rarely"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "usual",
+    "pos": "adjective"
+   },
+   {
+    "w": "unusual",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "than usual",
+    "text": "Use than usual, not than usually, in comparisons.",
+    "right": [
+     "The traffic is worse than usual today."
+    ],
+    "wrong": [
+     "The traffic is worse than usually today."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I go usually to school by bike.",
+   "good": "I usually go to school by bike.",
+   "why": "put usually before the main verb"
+  },
+  "batch": 123,
+  "rev": 2
+ },
+ {
+  "id": "very-adv",
+  "hw": "very",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈveri",
+   "us": "ˈveri"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "stronger",
+    "gram": [],
+    "en": "used before a word such as good, much or quickly to make it stronger",
+    "pat": [
+     "very + adjective/adverb",
+     "very much",
+     "not very"
+    ],
+    "ex": [
+     "It's very hot in Ho Chi Minh City today.",
+     "Thank you very much.",
+     "She speaks very quickly.",
+     "The film wasn't very good."
+    ],
+    "col": [
+     "very much",
+     "very well",
+     "very good",
+     "not very"
+    ],
+    "syn": [
+     "really",
+     "extremely"
+    ]
+   },
+   {
+    "sp": "exactly",
+    "gram": [],
+    "en": "used before a superlative, or before first, last, next, own, etc., to make it stronger",
+    "pat": [
+     "the very best/first/last",
+     "your very own"
+    ],
+    "ex": [
+     "We stayed until the very end.",
+     "This is the very best pho in town.",
+     "At last I have my very own room."
+    ],
+    "col": [
+     "the very best",
+     "the very first",
+     "the very end",
+     "very own"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "very",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "very much",
+    "text": "Very does not go alone with a verb. Use very much after the verb and its object.",
+    "right": [
+     "I like it very much."
+    ],
+    "wrong": [
+     "I very like it."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "The food was very excellent.",
+   "good": "The food was really excellent.",
+   "why": "very is not used with strong adjectives like excellent, amazing or delicious; use really or absolutely"
+  },
+  "batch": 123,
+  "rev": 2
+ },
+ {
+  "id": "well-adv",
+  "hw": "well",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "wel",
+   "us": "wel"
+  },
+  "forms": [],
+  "note": "The forms are better and best.",
+  "senses": [
+   {
+    "sp": "in a good way",
+    "gram": [],
+    "en": "in a good, right or pleasing way",
+    "pat": [
+     "speak/sleep/do well",
+     "very well",
+     "go well"
+    ],
+    "ex": [
+     "She speaks English very well.",
+     "Did you sleep well?",
+     "The interview went well.",
+     "He did well in his exams."
+    ],
+    "col": [
+     "very well",
+     "speak well",
+     "go well",
+     "do well",
+     "sleep well"
+    ],
+    "opp": [
+     "badly"
+    ]
+   },
+   {
+    "sp": "a lot",
+    "gram": [],
+    "en": "a lot or completely",
+    "pat": [
+     "know somebody/something well",
+     "well before/after …"
+    ],
+    "ex": [
+     "I know Hanoi quite well.",
+     "Shake the bottle well before you open it.",
+     "We arrived well before the start of the show."
+    ],
+    "col": [
+     "know well",
+     "well before",
+     "well after",
+     "well worth"
+    ]
+   },
+   {
+    "sp": "probably",
+    "gram": [],
+    "en": "probably; used with may, might or could",
+    "pat": [
+     "may/might/could well"
+    ],
+    "ex": [
+     "It might well rain later.",
+     "She may well be right."
+    ],
+    "col": [
+     "may well",
+     "might well",
+     "could well"
+    ],
+    "syn": [
+     "probably"
+    ]
+   },
+   {
+    "sp": "starting to talk",
+    "gram": [
+     "spoken"
+    ],
+    "en": "used when you start to speak, or when you stop to think",
+    "pat": [
+     "Well, …",
+     "oh well"
+    ],
+    "ex": [
+     "Well, I think it's a good idea.",
+     "Do you like it? — Well, it's OK.",
+     "Oh well, we can try again next week."
+    ],
+    "col": [
+     "oh well",
+     "well, …"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "as well",
+    "label": "",
+    "en": "in addition; also",
+    "ex": [
+     "I'd like a sandwich, and a coffee as well."
+    ]
+   },
+   {
+    "idiom": "well done",
+    "label": "",
+    "en": "used to say that somebody has done something very well",
+    "ex": [
+     "You passed? Well done!"
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "well",
+    "pos": "adjective"
+   },
+   {
+    "w": "better",
+    "pos": "adverb"
+   },
+   {
+    "w": "best",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "She sings very good.",
+   "good": "She sings very well.",
+   "why": "use the adverb well after a verb"
+  },
+  "batch": 123,
+  "rev": 2
+ },
+ {
+  "id": "when-adv",
+  "hw": "when",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "wen",
+   "us": "wen"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "question",
+    "gram": [],
+    "en": "at what time; on what day, month, year, etc.",
+    "pat": [
+     "When …?",
+     "since/until when",
+     "say/know when"
+    ],
+    "ex": [
+     "When is your birthday?",
+     "When did you start learning English?",
+     "Do you know when the bus leaves?",
+     "Since when have you liked jazz?"
+    ],
+    "col": [
+     "since when",
+     "know when",
+     "tell me when",
+     "say when"
+    ]
+   },
+   {
+    "sp": "after a time",
+    "gram": [],
+    "en": "used after a word for a time to mean at which or on which",
+    "pat": [
+     "the day/time/year when …"
+    ],
+    "ex": [
+     "Do you remember the day when we met?",
+     "Tet is the time when families get together.",
+     "There are times when I want to live in the country."
+    ],
+    "col": [
+     "the day when",
+     "the time when",
+     "times when"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "when",
+    "pos": "conjunction"
+   },
+   {
+    "w": "whenever",
+    "pos": "conjunction"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "When you will come back?",
+   "good": "When will you come back?",
+   "why": "in a question, put will or do before the subject"
+  },
+  "batch": 123,
+  "rev": 2
+ },
+ {
+  "id": "where-adv",
+  "hw": "where",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "weə",
+   "us": "wer"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "question",
+    "gram": [],
+    "en": "in, at or to what place",
+    "pat": [
+     "Where …?",
+     "where to …",
+     "know/ask where"
+    ],
+    "ex": [
+     "Where do you live?",
+     "Where are you going?",
+     "I don't know where my keys are.",
+     "Can you tell me where the station is?"
+    ],
+    "col": [
+     "where from",
+     "know where",
+     "ask where",
+     "tell me where"
+    ]
+   },
+   {
+    "sp": "after a place",
+    "gram": [],
+    "en": "used after a word for a place to mean at which or in which",
+    "pat": [
+     "the place/house/city where …"
+    ],
+    "ex": [
+     "This is the house where I was born.",
+     "Da Nang is the city where we spent our holiday.",
+     "Is there a shop near here where I can buy water?"
+    ],
+    "col": [
+     "the place where",
+     "the city where",
+     "the house where"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "where",
+    "pos": "conjunction"
+   },
+   {
+    "w": "wherever",
+    "pos": "conjunction"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "Where … from?",
+    "text": "To ask about somebody's home town or country, put from at the end.",
+    "right": [
+     "Where are you from?"
+    ],
+    "wrong": [
+     "From where are you?"
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Can you tell me where is the bank?",
+   "good": "Can you tell me where the bank is?",
+   "why": "after Can you tell me / Do you know, put the subject before the verb"
+  },
+  "batch": 123,
+  "rev": 2
+ },
+ {
+  "id": "why-adv",
+  "hw": "why",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "waɪ",
+   "us": "waɪ"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "question",
+    "gram": [],
+    "en": "for what reason",
+    "pat": [
+     "Why …?",
+     "why not",
+     "the reason why"
+    ],
+    "ex": [
+     "Why are you late?",
+     "Why did you choose this school?",
+     "I don't know why she left.",
+     "That's the reason why I came."
+    ],
+    "col": [
+     "why not",
+     "the reason why",
+     "explain why",
+     "wonder why"
+    ]
+   },
+   {
+    "sp": "suggestion",
+    "gram": [],
+    "en": "used to make a suggestion or to agree to one",
+    "pat": [
+     "Why not …?",
+     "Why don't you/we …?",
+     "Why not?"
+    ],
+    "ex": [
+     "Why don't we go to the beach?",
+     "Why not ask your teacher?",
+     "Shall we eat out tonight? — Why not?"
+    ],
+    "col": [
+     "why don't we",
+     "why not"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "why",
+    "pos": "conjunction"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "Why you didn't call me?",
+   "good": "Why didn't you call me?",
+   "why": "in a question, put did or do before the subject"
+  },
+  "batch": 123,
+  "rev": 2
+ },
+ {
+  "id": "yes-adv",
+  "hw": "yes",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "jes",
+   "us": "jes"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "answer",
+    "gram": [],
+    "en": "used to say that something is true, or to agree or say that you will do something",
+    "pat": [
+     "yes, I do/am/can",
+     "yes, please",
+     "say yes"
+    ],
+    "ex": [
+     "Are you a student? — Yes, I am.",
+     "Can you help me? — Yes, of course.",
+     "Would you like some water? — Yes, please.",
+     "She asked me to marry her and I said yes!"
+    ],
+    "col": [
+     "yes, please",
+     "say yes",
+     "yes, of course"
+    ],
+    "opp": [
+     "no"
+    ]
+   },
+   {
+    "sp": "answering a call",
+    "gram": [
+     "spoken"
+    ],
+    "en": "used when you answer somebody who calls you, or to show you are listening",
+    "pat": [
+     "yes?"
+    ],
+    "ex": [
+     "Mr Long? — Yes? Can I help you?",
+     "Yes? Who is it?"
+    ],
+    "col": [
+     "yes?"
+    ]
+   },
+   {
+    "sp": "happy",
+    "gram": [
+     "spoken"
+    ],
+    "en": "used to show that you are very happy about something",
+    "pat": [
+     "Yes!"
+    ],
+    "ex": [
+     "Yes! We won the match!",
+     "Yes! I passed the test!"
+    ],
+    "col": [
+     "oh yes"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "yes",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "yes to a negative question",
+    "text": "Answer about the fact, not about the words of the question. If you are hungry, say Yes, I am, even when the question has not in it.",
+    "right": [
+     "Aren't you hungry? — Yes, I am. (= I am hungry)",
+     "Aren't you hungry? — No, I'm not. (= I'm not hungry)"
+    ]
+   }
+  ],
+  "mistake": null,
+  "batch": 123,
+  "rev": 2
+ },
+ {
+  "id": "yesterday-adv",
+  "hw": "yesterday",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈjestədeɪ, ˈjestədi",
+   "us": "ˈjestərdeɪ, ˈjestərdi"
+  },
+  "forms": [],
+  "note": "Use yesterday with past verbs.",
+  "senses": [
+   {
+    "sp": "day before",
+    "gram": [],
+    "en": "on the day before today",
+    "pat": [
+     "yesterday morning/afternoon",
+     "the day before yesterday"
+    ],
+    "ex": [
+     "I saw Lan at the market yesterday.",
+     "It rained all day yesterday.",
+     "Where were you yesterday afternoon?",
+     "We came back from Phu Quoc the day before yesterday."
+    ],
+    "col": [
+     "yesterday morning",
+     "yesterday afternoon",
+     "yesterday evening",
+     "the day before yesterday"
+    ],
+    "opp": [
+     "tomorrow"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "yesterday",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "yesterday night?",
+    "text": "Say last night, not yesterday night. But say yesterday morning, yesterday afternoon and yesterday evening.",
+    "right": [
+     "I went to bed early last night."
+    ],
+    "wrong": [
+     "I went to bed early yesterday night."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I have seen him yesterday.",
+   "good": "I saw him yesterday.",
+   "why": "use the past simple with yesterday"
+  },
+  "batch": 123,
+  "rev": 2
+ },
+ {
+  "id": "yet-adv",
+  "hw": "yet",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "jet",
+   "us": "jet"
+  },
+  "forms": [],
+  "note": "In questions and negatives, yet usually goes at the end of the sentence.",
+  "senses": [
+   {
+    "sp": "until now",
+    "gram": [],
+    "en": "used in questions and sentences with not to talk about something you expect to happen but that has not happened so far",
+    "pat": [
+     "not … yet",
+     "Have you … yet?",
+     "not yet"
+    ],
+    "ex": [
+     "Have you finished your homework yet?",
+     "I haven't had breakfast yet.",
+     "Is dinner ready? — Not yet.",
+     "The results aren't online yet."
+    ],
+    "col": [
+     "not yet",
+     "haven't … yet",
+     "… yet?"
+    ]
+   },
+   {
+    "sp": "still to come",
+    "gram": [],
+    "en": "used to say that something will happen or must be done in the future",
+    "pat": [
+     "have yet to do something",
+     "be yet to …"
+    ],
+    "ex": [
+     "We have yet to decide where to go for Tet.",
+     "The best is yet to come."
+    ],
+    "col": [
+     "have yet to",
+     "yet to come"
+    ],
+    "syn": [
+     "still"
+    ]
+   },
+   {
+    "sp": "even more",
+    "gram": [],
+    "en": "used to make a comparative or a word like another or again stronger",
+    "pat": [
+     "yet another …",
+     "yet again",
+     "yet more"
+    ],
+    "ex": [
+     "It's raining yet again!",
+     "There's yet another problem with the car."
+    ],
+    "col": [
+     "yet again",
+     "yet another",
+     "yet more"
+    ],
+    "syn": [
+     "even",
+     "still"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "yet",
+    "pos": "conjunction"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "yet or still?",
+    "text": "Yet looks forward to something you are waiting for: The bus hasn't come yet. Still says that something has not stopped or changed: I'm still waiting. Still goes before the main verb, so in a negative it comes before not and shows surprise or worry: He still hasn't called. For yet and already, see already.",
+    "right": [
+     "I haven't finished yet.",
+     "I still haven't finished.",
+     "I'm still working."
+    ],
+    "wrong": [
+     "I haven't still finished."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I didn't finish yet.",
+   "good": "I haven't finished yet.",
+   "why": "in British English, use yet with the present perfect"
+  },
+  "batch": 123,
+  "rev": 2
+ }
+]

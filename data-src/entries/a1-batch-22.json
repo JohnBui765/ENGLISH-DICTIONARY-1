@@ -1,0 +1,5713 @@
+[
+ {
+  "id": "thick-adj",
+  "hw": "thick",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "θɪk",
+   "us": "θɪk"
+  },
+  "forms": [
+   "thicker",
+   "thickest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "wide",
+    "gram": [],
+    "en": "having a lot of space between one side and the other",
+    "pat": [
+     "a thick book/wall/coat",
+     "… centimetres thick"
+    ],
+    "ex": [
+     "It's cold outside, so wear a thick jacket.",
+     "The old walls of the citadel are very thick.",
+     "She cut me a thick slice of bread.",
+     "The ice was ten centimetres thick."
+    ],
+    "col": [
+     "thick book",
+     "thick coat",
+     "thick wall",
+     "thick slice",
+     "thick glasses"
+    ],
+    "opp": [
+     "thin"
+    ]
+   },
+   {
+    "sp": "close together",
+    "gram": [],
+    "en": "having a lot of things growing or being close together",
+    "pat": [
+     "thick hair",
+     "a thick forest"
+    ],
+    "ex": [
+     "He has thick black hair.",
+     "We walked through a thick forest to the waterfall."
+    ],
+    "col": [
+     "thick hair",
+     "thick forest"
+    ],
+    "opp": [
+     "thin"
+    ]
+   },
+   {
+    "sp": "liquid",
+    "gram": [],
+    "en": "not running easily, because there is not much water in it",
+    "pat": [
+     "a thick soup/sauce"
+    ],
+    "ex": [
+     "The soup is too thick — add some water.",
+     "Stir the sauce until it gets thick."
+    ],
+    "col": [
+     "thick soup",
+     "thick sauce"
+    ],
+    "opp": [
+     "thin"
+    ]
+   },
+   {
+    "sp": "smoke/fog",
+    "gram": [],
+    "en": "difficult to see through",
+    "pat": [
+     "thick fog/smoke/cloud"
+    ],
+    "ex": [
+     "Thick fog closed the airport this morning.",
+     "Thick smoke came out of the building."
+    ],
+    "col": [
+     "thick fog",
+     "thick smoke",
+     "thick cloud"
+    ],
+    "syn": [
+     "dense"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "thickness",
+    "pos": "noun"
+   },
+   {
+    "w": "thicken",
+    "pos": "verb"
+   },
+   {
+    "w": "thickly",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "thin-adj",
+  "hw": "thin",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "θɪn",
+   "us": "θɪn"
+  },
+  "forms": [
+   "thinner",
+   "thinnest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "not wide",
+    "gram": [],
+    "en": "having very little space between one side and the other",
+    "pat": [
+     "a thin slice/layer/wall",
+     "thin paper"
+    ],
+    "ex": [
+     "Cut the meat into thin slices.",
+     "The walls are so thin that I can hear my neighbours.",
+     "This shirt is too thin for winter."
+    ],
+    "col": [
+     "thin slice",
+     "thin layer",
+     "thin wall",
+     "very thin"
+    ],
+    "opp": [
+     "thick"
+    ]
+   },
+   {
+    "sp": "body",
+    "gram": [],
+    "en": "having not much fat on the body",
+    "pat": [
+     "very/too thin",
+     "get/become thin"
+    ],
+    "ex": [
+     "She's very thin — I think she's been ill.",
+     "He got thin after a month in hospital.",
+     "The cat was thin and hungry."
+    ],
+    "col": [
+     "very thin",
+     "too thin",
+     "tall and thin",
+     "get thin"
+    ],
+    "syn": [
+     "slim"
+    ],
+    "opp": [
+     "fat"
+    ]
+   },
+   {
+    "sp": "hair",
+    "gram": [],
+    "en": "not having much hair",
+    "pat": [
+     "thin hair"
+    ],
+    "ex": [
+     "My dad's hair is getting thin.",
+     "Her hair is fine and thin."
+    ],
+    "col": [
+     "thin hair"
+    ],
+    "opp": [
+     "thick"
+    ]
+   },
+   {
+    "sp": "liquid",
+    "gram": [],
+    "en": "with a lot of water in it, so it runs easily",
+    "pat": [
+     "thin soup"
+    ],
+    "ex": [
+     "The soup was thin and had no taste.",
+     "Add more flour if the mixture is too thin."
+    ],
+    "col": [
+     "thin soup",
+     "too thin"
+    ],
+    "opp": [
+     "thick"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "thinly",
+    "pos": "adverb"
+   },
+   {
+    "w": "thinness",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "thin or slim?",
+    "text": "Slim means thin in a nice way: She's tall and slim. Thin can sound less kind, or mean too thin: He looks very thin after his illness."
+   }
+  ],
+  "mistake": null,
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "tight-adj",
+  "hw": "tight",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "taɪt",
+   "us": "taɪt"
+  },
+  "forms": [
+   "tighter",
+   "tightest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "clothes",
+    "gram": [],
+    "en": "fitting your body very closely, often too closely",
+    "pat": [
+     "tight jeans/shoes",
+     "too tight"
+    ],
+    "ex": [
+     "These shoes are too tight. Do you have a bigger size?",
+     "She was wearing tight jeans and a white top.",
+     "My trousers feel tight after that big lunch."
+    ],
+    "col": [
+     "too tight",
+     "tight jeans",
+     "tight shoes",
+     "a bit tight"
+    ],
+    "opp": [
+     "loose"
+    ]
+   },
+   {
+    "sp": "firm",
+    "gram": [],
+    "en": "closed or tied so well that it does not move or open easily",
+    "pat": [
+     "a tight knot",
+     "tight lid"
+    ],
+    "ex": [
+     "The lid is so tight I can't open the jar.",
+     "Make sure the knot is tight.",
+     "Keep a tight hold of my hand in the crowd."
+    ],
+    "col": [
+     "tight lid",
+     "tight knot",
+     "tight hold"
+    ],
+    "opp": [
+     "loose"
+    ]
+   },
+   {
+    "sp": "not much",
+    "gram": [],
+    "en": "with very little time or money, so it is difficult",
+    "pat": [
+     "money is tight",
+     "a tight budget",
+     "a tight schedule"
+    ],
+    "ex": [
+     "Money is tight this month.",
+     "We have a tight schedule, so please be on time.",
+     "They're building the school on a tight budget."
+    ],
+    "col": [
+     "tight budget",
+     "tight schedule",
+     "money is tight"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "tight",
+    "pos": "adverb"
+   },
+   {
+    "w": "tighten",
+    "pos": "verb"
+   },
+   {
+    "w": "tightly",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "tired-adj",
+  "hw": "tired",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈtaɪəd",
+   "us": "ˈtaɪərd"
+  },
+  "forms": [],
+  "note": "Use more tired and most tired.",
+  "senses": [
+   {
+    "sp": "needing rest",
+    "gram": [],
+    "en": "feeling that you want to sit down or sleep because you have done a lot",
+    "pat": [
+     "feel/look/get tired",
+     "tired after something",
+     "too tired to do something"
+    ],
+    "ex": [
+     "I'm really tired after the long flight.",
+     "You look tired — go to bed early tonight.",
+     "She was too tired to cook dinner.",
+     "Long meetings make me tired."
+    ],
+    "col": [
+     "very tired",
+     "feel tired",
+     "look tired",
+     "get tired",
+     "too tired"
+    ],
+    "syn": [
+     "sleepy",
+     "exhausted"
+    ]
+   },
+   {
+    "sp": "bored",
+    "gram": [
+     "not before noun"
+    ],
+    "en": "bored with something because you have had, seen or done it too much",
+    "pat": [
+     "tired of something",
+     "tired of doing something",
+     "sick and tired of"
+    ],
+    "ex": [
+     "I'm tired of eating noodles every day.",
+     "She's tired of hearing the same excuses.",
+     "Aren't you tired of this song?"
+    ],
+    "col": [
+     "tired of",
+     "sick and tired of"
+    ],
+    "syn": [
+     "bored with",
+     "fed up with",
+     "sick of"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "tire",
+    "pos": "verb"
+   },
+   {
+    "w": "tiring",
+    "pos": "adjective"
+   },
+   {
+    "w": "tiredness",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "tired or tiring?",
+    "text": "Tired is how you feel: I'm tired. Tiring is the thing that makes you feel tired: The journey was tiring."
+   }
+  ],
+  "mistake": {
+   "bad": "The trip was very tired.",
+   "good": "The trip was very tiring.",
+   "why": "use tiring for the thing that makes you tired"
+  },
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "true-adj",
+  "hw": "true",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "truː",
+   "us": "truː"
+  },
+  "forms": [
+   "truer",
+   "truest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "correct",
+    "gram": [],
+    "en": "right and based on facts, not invented or wrong",
+    "pat": [
+     "it is true that …",
+     "true or false"
+    ],
+    "ex": [
+     "Is it true that you're moving to Da Nang?",
+     "Read the sentences and write true or false.",
+     "The film is based on a true story.",
+     "What she said wasn't true."
+    ],
+    "col": [
+     "it's true",
+     "quite true",
+     "true story",
+     "true or false",
+     "not true"
+    ],
+    "syn": [
+     "correct",
+     "right"
+    ],
+    "opp": [
+     "false",
+     "untrue"
+    ]
+   },
+   {
+    "sp": "real",
+    "gram": [
+     "only before noun"
+    ],
+    "en": "real, and not just what it seems to be",
+    "pat": [
+     "a true friend",
+     "true love",
+     "the true reason"
+    ],
+    "ex": [
+     "A true friend helps you when things are hard.",
+     "Nobody knows the true cost of the project.",
+     "They say it was true love."
+    ],
+    "col": [
+     "true friend",
+     "true love",
+     "true cost",
+     "true meaning"
+    ],
+    "syn": [
+     "real",
+     "genuine"
+    ],
+    "opp": [
+     "false"
+    ]
+   },
+   {
+    "sp": "loyal",
+    "gram": [],
+    "en": "staying a good friend to somebody or keeping a promise",
+    "pat": [
+     "true to somebody/something",
+     "true to your word"
+    ],
+    "ex": [
+     "He was true to his word and paid me back.",
+     "She stayed true to her dream of being a doctor."
+    ],
+    "col": [
+     "true to your word",
+     "stay true to"
+    ],
+    "syn": [
+     "loyal",
+     "faithful"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "come true",
+    "label": "",
+    "en": "if a dream or wish comes true, it really happens",
+    "ex": [
+     "Her dream of studying abroad came true."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "truth",
+    "pos": "noun"
+   },
+   {
+    "w": "truly",
+    "pos": "adverb"
+   },
+   {
+    "w": "untrue",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "Is it truth that he left?",
+   "good": "Is it true that he left?",
+   "why": "truth is a noun; use the adjective true after is it"
+  },
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "ugly-adj",
+  "hw": "ugly",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈʌɡli",
+   "us": "ˈʌɡli"
+  },
+  "forms": [
+   "uglier",
+   "ugliest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "not nice to look at",
+    "gram": [],
+    "en": "not nice to look at",
+    "pat": [
+     "an ugly building/face/colour"
+    ],
+    "ex": [
+     "They built an ugly hotel right on the beach.",
+     "I think this jacket is a bit ugly.",
+     "The old bridge was ugly, but people loved it."
+    ],
+    "col": [
+     "really ugly",
+     "ugly building",
+     "quite ugly"
+    ],
+    "opp": [
+     "beautiful",
+     "pretty"
+    ]
+   },
+   {
+    "sp": "unpleasant",
+    "gram": [],
+    "en": "bad and making you feel worried, as if somebody might get hurt",
+    "pat": [
+     "an ugly scene/situation"
+    ],
+    "ex": [
+     "Things got ugly when the fans started fighting.",
+     "There was an ugly argument outside the bar."
+    ],
+    "col": [
+     "get ugly",
+     "ugly scene",
+     "ugly situation"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "ugliness",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "warm-adj",
+  "hw": "warm",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "wɔːm",
+   "us": "wɔːrm"
+  },
+  "forms": [
+   "warmer",
+   "warmest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "temperature",
+    "gram": [],
+    "en": "a little hot, in a way that feels nice",
+    "pat": [
+     "warm weather/water",
+     "keep warm",
+     "get warm"
+    ],
+    "ex": [
+     "It's warm and sunny in Da Lat today.",
+     "Wear a hat to keep warm.",
+     "The sea is warm enough for swimming.",
+     "Come in and get warm by the fire."
+    ],
+    "col": [
+     "nice and warm",
+     "keep warm",
+     "warm weather",
+     "warm water",
+     "get warm"
+    ],
+    "opp": [
+     "cool",
+     "cold"
+    ]
+   },
+   {
+    "sp": "clothes",
+    "gram": [],
+    "en": "used about clothes that stop you feeling cold",
+    "pat": [
+     "warm clothes",
+     "a warm coat/jumper"
+    ],
+    "ex": [
+     "Bring some warm clothes for Sa Pa — it's cold at night.",
+     "This coat is very warm."
+    ],
+    "col": [
+     "warm clothes",
+     "warm coat",
+     "warm jumper"
+    ]
+   },
+   {
+    "sp": "friendly",
+    "gram": [],
+    "en": "friendly and kind",
+    "pat": [
+     "a warm welcome/smile",
+     "a warm person"
+    ],
+    "ex": [
+     "The family gave us a warm welcome.",
+     "She has a warm smile.",
+     "Thank you for your warm words."
+    ],
+    "col": [
+     "warm welcome",
+     "warm smile",
+     "warm person"
+    ],
+    "syn": [
+     "friendly",
+     "kind"
+    ],
+    "opp": [
+     "cold",
+     "unfriendly"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "warmth",
+    "pos": "noun"
+   },
+   {
+    "w": "warm",
+    "pos": "verb"
+   },
+   {
+    "w": "warmly",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "well-adj",
+  "hw": "well",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "wel",
+   "us": "wel"
+  },
+  "forms": [
+   "better"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "healthy",
+    "gram": [
+     "not before noun"
+    ],
+    "en": "healthy; not ill",
+    "pat": [
+     "feel well",
+     "get well",
+     "look well",
+     "not very well"
+    ],
+    "ex": [
+     "I don't feel very well — I think I'll go home.",
+     "Get well soon!",
+     "Your grandmother looks well.",
+     "How are you? — Very well, thank you."
+    ],
+    "col": [
+     "feel well",
+     "get well",
+     "look well",
+     "very well"
+    ],
+    "syn": [
+     "healthy",
+     "fine"
+    ],
+    "opp": [
+     "ill",
+     "sick",
+     "unwell"
+    ]
+   },
+   {
+    "sp": "all right",
+    "gram": [
+     "not before noun"
+    ],
+    "en": "in a good or acceptable state",
+    "pat": [
+     "all is well",
+     "it is just as well (that) …"
+    ],
+    "ex": [
+     "I hope all is well with you and your family.",
+     "It's just as well we took an umbrella."
+    ],
+    "col": [
+     "all is well",
+     "just as well"
+    ],
+    "syn": [
+     "fine",
+     "all right"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "well",
+    "pos": "adverb"
+   },
+   {
+    "w": "unwell",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I hope you are good soon.",
+   "good": "I hope you get well soon.",
+   "why": "use get well for health"
+  },
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "white-adj",
+  "hw": "white",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "waɪt",
+   "us": "waɪt"
+  },
+  "forms": [
+   "whiter",
+   "whitest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "colour",
+    "gram": [],
+    "en": "having the colour of milk or snow",
+    "pat": [
+     "snow-white",
+     "pure white"
+    ],
+    "ex": [
+     "Students in Vietnam often wear white shirts to school.",
+     "The beach has soft white sand.",
+     "She wore a white ao dai for the photos."
+    ],
+    "col": [
+     "white shirt",
+     "white wall",
+     "pure white",
+     "white sand"
+    ],
+    "opp": [
+     "black"
+    ]
+   },
+   {
+    "sp": "face",
+    "gram": [],
+    "en": "having almost no colour because you are ill or afraid",
+    "pat": [
+     "go/turn white",
+     "white with fear"
+    ],
+    "ex": [
+     "His face went white when he heard the news.",
+     "She turned white and sat down."
+    ],
+    "col": [
+     "go white",
+     "turn white"
+    ],
+    "syn": [
+     "pale"
+    ]
+   },
+   {
+    "sp": "drink",
+    "gram": [
+     "BrE"
+    ],
+    "en": "with milk in it",
+    "pat": [
+     "white coffee/tea"
+    ],
+    "ex": [
+     "Two white coffees, please.",
+     "Do you take your tea black or white?"
+    ],
+    "col": [
+     "white coffee",
+     "white tea",
+     "take it white"
+    ],
+    "opp": [
+     "black"
+    ]
+   },
+   {
+    "sp": "wine",
+    "gram": [],
+    "en": "used about wine that is yellow in colour",
+    "pat": [
+     "white wine"
+    ],
+    "ex": [
+     "She ordered a glass of white wine with the fish.",
+     "This white wine goes well with seafood."
+    ],
+    "col": [
+     "white wine"
+    ],
+    "opp": [
+     "red"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "in black and white",
+    "label": "",
+    "en": "written down or printed, so it is clear",
+    "ex": [
+     "The rules are there in black and white."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "white",
+    "pos": "noun"
+   },
+   {
+    "w": "whiten",
+    "pos": "verb"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "wonderful-adj",
+  "hw": "wonderful",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈwʌndəfl",
+   "us": "ˈwʌndərfl"
+  },
+  "forms": [],
+  "note": "Use more wonderful and most wonderful.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "very good or nice, so that you like it a lot",
+    "pat": [
+     "a wonderful time/day/idea",
+     "it is wonderful to do something",
+     "feel wonderful"
+    ],
+    "ex": [
+     "We had a wonderful time in Hoi An.",
+     "What a wonderful idea!",
+     "It's wonderful to see you again.",
+     "The view from the top was wonderful."
+    ],
+    "col": [
+     "wonderful time",
+     "wonderful idea",
+     "absolutely wonderful",
+     "wonderful view",
+     "wonderful news"
+    ],
+    "syn": [
+     "great",
+     "fantastic",
+     "lovely"
+    ],
+    "opp": [
+     "terrible",
+     "awful"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "wonder",
+    "pos": "noun"
+   },
+   {
+    "w": "wonder",
+    "pos": "verb"
+   },
+   {
+    "w": "wonderfully",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "wrong-adj",
+  "hw": "wrong",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "rɒŋ",
+   "us": "rɔːŋ"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "not correct",
+    "gram": [],
+    "en": "not correct or not true",
+    "pat": [
+     "the wrong answer/number",
+     "be wrong about something",
+     "get something wrong"
+    ],
+    "ex": [
+     "Sorry, I think you have the wrong number.",
+     "Three of my answers were wrong.",
+     "I was wrong about the time — the film starts at eight.",
+     "We took the wrong bus and got lost."
+    ],
+    "col": [
+     "wrong answer",
+     "wrong number",
+     "wrong way",
+     "completely wrong",
+     "get something wrong"
+    ],
+    "syn": [
+     "incorrect"
+    ],
+    "opp": [
+     "right",
+     "correct"
+    ]
+   },
+   {
+    "sp": "problem",
+    "gram": [
+     "not before noun"
+    ],
+    "en": "causing a problem, or not working as it should",
+    "pat": [
+     "something is wrong (with …)",
+     "what's wrong?"
+    ],
+    "ex": [
+     "What's wrong? You look upset.",
+     "There's something wrong with my laptop.",
+     "Is anything wrong with the room?"
+    ],
+    "col": [
+     "what's wrong",
+     "something wrong",
+     "anything wrong"
+    ]
+   },
+   {
+    "sp": "not suitable",
+    "gram": [
+     "only before noun"
+    ],
+    "en": "not the best or not the one you need",
+    "pat": [
+     "the wrong time/place/person"
+    ],
+    "ex": [
+     "I think I said the wrong thing.",
+     "You came at the wrong time — we're just leaving.",
+     "She's the wrong person for this job."
+    ],
+    "col": [
+     "the wrong time",
+     "the wrong place",
+     "the wrong thing"
+    ],
+    "opp": [
+     "right"
+    ]
+   },
+   {
+    "sp": "bad",
+    "gram": [
+     "not before noun"
+    ],
+    "en": "bad, and not what a good person should do",
+    "pat": [
+     "it is wrong to do something",
+     "wrong of somebody"
+    ],
+    "ex": [
+     "It's wrong to take things that aren't yours.",
+     "It was wrong of me to shout at you."
+    ],
+    "col": [
+     "it's wrong to",
+     "wrong of you"
+    ],
+    "opp": [
+     "right"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "go wrong",
+    "label": "",
+    "en": "to stop working well, or to not happen in the way you wanted",
+    "ex": [
+     "Everything went wrong on our first day.",
+     "Something has gone wrong with the printer."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "wrong",
+    "pos": "adverb"
+   },
+   {
+    "w": "wrongly",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "What's wrong of your bike?",
+   "good": "What's wrong with your bike?",
+   "why": "say wrong with"
+  },
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "yellow-adj",
+  "hw": "yellow",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈjeləʊ",
+   "us": "ˈjeloʊ"
+  },
+  "forms": [
+   "yellower",
+   "yellowest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "having the colour of lemons or of the middle of an egg",
+    "pat": [
+     "bright/pale yellow",
+     "go/turn yellow"
+    ],
+    "ex": [
+     "Yellow apricot flowers are popular at Tet in the south.",
+     "The leaves turn yellow in autumn.",
+     "She painted the door bright yellow."
+    ],
+    "col": [
+     "bright yellow",
+     "pale yellow",
+     "turn yellow",
+     "yellow flowers"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "yellow",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "young-adj",
+  "hw": "young",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "jʌŋ",
+   "us": "jʌŋ"
+  },
+  "forms": [
+   "younger",
+   "youngest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "not old",
+    "gram": [],
+    "en": "having lived for only a short time; not old",
+    "pat": [
+     "young people/children",
+     "a young man/woman",
+     "when somebody was young"
+    ],
+    "ex": [
+     "Young people often move to the city for work.",
+     "My mother was very young when she got married.",
+     "When I was young, we didn't have a TV.",
+     "She's the youngest in her class."
+    ],
+    "col": [
+     "very young",
+     "young people",
+     "young children",
+     "young man",
+     "too young"
+    ],
+    "opp": [
+     "old"
+    ]
+   },
+   {
+    "sp": "seeming",
+    "gram": [],
+    "en": "looking or feeling not as old as you really are",
+    "pat": [
+     "look young",
+     "young at heart"
+    ],
+    "ex": [
+     "My grandad is 80, but he's young at heart.",
+     "You look young for your age."
+    ],
+    "col": [
+     "look young",
+     "young at heart"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "youth",
+    "pos": "noun"
+   },
+   {
+    "w": "youngster",
+    "pos": "noun"
+   },
+   {
+    "w": "young",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "younger or little, not small",
+    "text": "For brothers and sisters, say my younger brother or my little brother.",
+    "right": [
+     "My younger sister is ten."
+    ],
+    "wrong": [
+     "My small sister is ten."
+    ]
+   }
+  ],
+  "mistake": null,
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "a.m.-adv",
+  "hw": "a.m.",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˌeɪ ˈem",
+   "us": "ˌeɪ ˈem"
+  },
+  "forms": [],
+  "note": "Also written am or AM. Use it after a number.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used after a time to show that it is between 12 o'clock at night and 12 o'clock in the middle of the day",
+    "pat": [
+     "… a.m.",
+     "from … a.m. to … p.m."
+    ],
+    "ex": [
+     "The museum opens at 8 a.m.",
+     "My flight leaves at 6.30 a.m.",
+     "The shop is open from 9 a.m. to 9 p.m."
+    ],
+    "col": [
+     "6 a.m.",
+     "from 9 a.m."
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "p.m.",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "a.m. and o'clock",
+    "text": "Say 7 a.m. or seven o'clock, not 7 a.m. o'clock or seven o'clock a.m.",
+    "right": [
+     "I get up at 7 a.m."
+    ],
+    "wrong": [
+     "I get up at 7 a.m. o'clock."
+    ]
+   }
+  ],
+  "mistake": null,
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "about-adv",
+  "hw": "about",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "əˈbaʊt",
+   "us": "əˈbaʊt"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "not exactly",
+    "gram": [],
+    "en": "a little more or less than a number or time",
+    "pat": [
+     "about + number",
+     "at about … o'clock"
+    ],
+    "ex": [
+     "The trip takes about two hours.",
+     "There were about 50 people at the meeting.",
+     "Let's meet at about seven.",
+     "She's about my age."
+    ],
+    "col": [
+     "about two hours",
+     "at about",
+     "just about"
+    ],
+    "syn": [
+     "around",
+     "approximately"
+    ],
+    "opp": [
+     "exactly"
+    ]
+   },
+   {
+    "sp": "places",
+    "gram": [
+     "BrE"
+    ],
+    "en": "in many places or in different directions",
+    "pat": [
+     "run/walk/move about",
+     "lie about"
+    ],
+    "ex": [
+     "The children were running about in the park.",
+     "Don't leave your clothes lying about.",
+     "We spent the afternoon walking about in the old town."
+    ],
+    "col": [
+     "run about",
+     "walk about",
+     "lie about"
+    ],
+    "syn": [
+     "around"
+    ]
+   },
+   {
+    "sp": "near",
+    "gram": [
+     "BrE"
+    ],
+    "en": "near, or present in a place",
+    "pat": [
+     "be about",
+     "somewhere about"
+    ],
+    "ex": [
+     "Is Nam about? I need to talk to him.",
+     "There weren't many people about so early."
+    ],
+    "col": [
+     "be about",
+     "people about"
+    ],
+    "syn": [
+     "around"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "be about to do something",
+    "label": "",
+    "en": "to be going to do something very soon",
+    "ex": [
+     "We were about to leave when it started raining.",
+     "Hurry up — the film's about to start."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "about",
+    "pos": "preposition"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "about or around?",
+    "text": "For numbers and times, about and around both mean not exactly: about/around 10 o'clock. For moving in different directions, British English uses both, but American English uses around."
+   }
+  ],
+  "mistake": null,
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "above-adv",
+  "hw": "above",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "əˈbʌv",
+   "us": "əˈbʌv"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "higher",
+    "gram": [],
+    "en": "in or to a higher place",
+    "pat": [
+     "from above",
+     "the floor/room above",
+     "directly above"
+    ],
+    "ex": [
+     "The people in the flat above are very noisy.",
+     "Birds were flying high above.",
+     "From above, the river looks like a snake."
+    ],
+    "col": [
+     "from above",
+     "the flat above",
+     "high above",
+     "directly above"
+    ],
+    "opp": [
+     "below"
+    ]
+   },
+   {
+    "sp": "in writing",
+    "gram": [
+     "formal"
+    ],
+    "en": "in a part before this one in a piece of writing",
+    "pat": [
+     "see above",
+     "as mentioned above",
+     "the above"
+    ],
+    "ex": [
+     "See the table above for more details.",
+     "As I said above, the price includes breakfast.",
+     "Answer the questions above."
+    ],
+    "col": [
+     "see above",
+     "as shown above",
+     "mentioned above"
+    ],
+    "opp": [
+     "below"
+    ]
+   },
+   {
+    "sp": "more",
+    "gram": [],
+    "en": "more than a number or level",
+    "pat": [
+     "… and above"
+    ],
+    "ex": [
+     "The test is for children aged 12 and above.",
+     "Students who score 80% and above get a prize."
+    ],
+    "col": [
+     "and above"
+    ],
+    "syn": [
+     "over"
+    ],
+    "opp": [
+     "below"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "above",
+    "pos": "preposition"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "again-adv",
+  "hw": "again",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "əˈɡen, əˈɡeɪn",
+   "us": "əˈɡen"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "one more time",
+    "gram": [],
+    "en": "one more time; another time",
+    "pat": [
+     "do something again",
+     "once again",
+     "never again"
+    ],
+    "ex": [
+     "Can you say that again, please?",
+     "I'd love to visit Hue again.",
+     "She failed the test, so she has to take it again.",
+     "It's raining again!"
+    ],
+    "col": [
+     "once again",
+     "never again",
+     "try again",
+     "see you again",
+     "all over again"
+    ]
+   },
+   {
+    "sp": "as before",
+    "gram": [],
+    "en": "back to the way that something was before",
+    "pat": [
+     "be/feel well again",
+     "back again"
+    ],
+    "ex": [
+     "It's good to be home again.",
+     "I hope you're well again soon.",
+     "After the storm, the sky was blue again."
+    ],
+    "col": [
+     "well again",
+     "home again",
+     "back again"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "again and again",
+    "label": "",
+    "en": "many times",
+    "ex": [
+     "I've told you again and again — close the door!"
+    ]
+   },
+   {
+    "idiom": "now and again",
+    "label": "",
+    "en": "sometimes, but not often",
+    "ex": [
+     "We go to the beach now and again."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "Can you repeat again?",
+   "good": "Can you repeat that?",
+   "why": "repeat already means say again, so do not add again"
+  },
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "ago-adv",
+  "hw": "ago",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "əˈɡəʊ",
+   "us": "əˈɡoʊ"
+  },
+  "forms": [],
+  "note": "Use ago with the past simple. It goes after the time: three days ago.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used to say how much time has passed since something happened",
+    "pat": [
+     "… ago",
+     "a long time ago",
+     "How long ago …?"
+    ],
+    "ex": [
+     "I moved to Ho Chi Minh City two years ago.",
+     "She called you ten minutes ago.",
+     "How long ago did you start learning English?",
+     "The temple was built a long time ago."
+    ],
+    "col": [
+     "years ago",
+     "a long time ago",
+     "a few days ago",
+     "not long ago",
+     "a while ago"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "ago or for?",
+    "text": "Ago goes after the time and is used with the past simple: I came here two years ago. For says how long something has continued, and with the present perfect it means up to now: I've lived here for two years. For before or ago, see before.",
+    "right": [
+     "I met him three days ago.",
+     "I've known him for three days."
+    ],
+    "wrong": [
+     "I have met him three days ago."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I came to Hanoi since two years ago.",
+   "good": "I came to Hanoi two years ago.",
+   "why": "do not use since with ago"
+  },
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "all-right-adv",
+  "hw": "all right",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˌɔːl ˈraɪt",
+   "us": "ˌɔːl ˈraɪt"
+  },
+  "forms": [],
+  "note": "Also spelled alright in informal writing. In speech, people often say OK.",
+  "senses": [
+   {
+    "sp": "well enough",
+    "gram": [
+     "informal"
+    ],
+    "en": "well enough; in a way that is fine but not very good",
+    "pat": [
+     "go/work all right",
+     "do all right"
+    ],
+    "ex": [
+     "The test went all right, I think.",
+     "Is everything working all right?",
+     "She's doing all right at her new school."
+    ],
+    "col": [
+     "go all right",
+     "work all right",
+     "do all right"
+    ],
+    "syn": [
+     "OK",
+     "fine"
+    ]
+   },
+   {
+    "sp": "agreeing",
+    "gram": [
+     "spoken"
+    ],
+    "en": "used to say yes, or to agree to something",
+    "pat": [
+     "all right, …"
+    ],
+    "ex": [
+     "Can you help me? — All right, just a minute.",
+     "All right, let's start the lesson.",
+     "All right, I'll call you tomorrow."
+    ],
+    "col": [
+     "all right then"
+    ],
+    "syn": [
+     "OK",
+     "yes"
+    ]
+   },
+   {
+    "sp": "for sure",
+    "gram": [
+     "informal"
+    ],
+    "en": "used to say that something is certainly true",
+    "pat": [
+     "… all right"
+    ],
+    "ex": [
+     "It's hot today, all right!",
+     "That's her car all right — I know the number."
+    ],
+    "col": [
+     "all right"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "all right",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "almost-adv",
+  "hw": "almost",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈɔːlməʊst",
+   "us": "ˈɔːlmoʊst"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "not quite, but very close to it",
+    "pat": [
+     "almost + adjective/verb",
+     "almost all/every/always",
+     "almost certainly"
+    ],
+    "ex": [
+     "It's almost ten o'clock.",
+     "Dinner is almost ready.",
+     "I almost missed the bus this morning.",
+     "Almost all my friends have phones."
+    ],
+    "col": [
+     "almost all",
+     "almost every",
+     "almost always",
+     "almost ready",
+     "almost certainly"
+    ],
+    "syn": [
+     "nearly"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "almost or nearly?",
+    "text": "They usually mean the same: It's almost/nearly time to go. Use almost, not nearly, before no, nobody, never and nothing: Almost nobody came."
+   }
+  ],
+  "mistake": {
+   "bad": "Almost students passed the test.",
+   "good": "Almost all students passed the test.",
+   "why": "use almost all before a noun"
+  },
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "alone-adv",
+  "hw": "alone",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "əˈləʊn",
+   "us": "əˈloʊn"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "no other people",
+    "gram": [],
+    "en": "without any other people",
+    "pat": [
+     "live/travel/work alone",
+     "be left alone"
+    ],
+    "ex": [
+     "My grandfather lives alone in Hue.",
+     "She likes to travel alone.",
+     "Please don't leave me alone in this dark house.",
+     "I often eat lunch alone at my desk."
+    ],
+    "col": [
+     "live alone",
+     "travel alone",
+     "work alone",
+     "all alone",
+     "completely alone"
+    ],
+    "syn": [
+     "on your own",
+     "by yourself"
+    ]
+   },
+   {
+    "sp": "without help",
+    "gram": [],
+    "en": "without help from other people",
+    "pat": [
+     "do something alone"
+    ],
+    "ex": [
+     "He built the boat alone.",
+     "You can't carry that box alone — let me help."
+    ],
+    "col": [
+     "do something alone"
+    ],
+    "syn": [
+     "on your own",
+     "by yourself"
+    ]
+   },
+   {
+    "sp": "only",
+    "gram": [],
+    "en": "only; used after a noun to show that nobody or nothing else is included",
+    "pat": [
+     "noun + alone"
+    ],
+    "ex": [
+     "The ticket alone cost me two million dong.",
+     "In March alone, it rained on twenty days."
+    ],
+    "col": [
+     "the cost alone",
+     "that alone"
+    ],
+    "syn": [
+     "only"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "leave somebody/something alone",
+    "label": "",
+    "en": "to stop touching or annoying somebody or something",
+    "ex": [
+     "Leave your brother alone — he's doing his homework.",
+     "Leave that cake alone. It's for tonight."
+    ]
+   },
+   {
+    "idiom": "let alone",
+    "label": "",
+    "en": "used to say that the next thing is even less possible",
+    "ex": [
+     "I can't afford a bike, let alone a car."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "alone",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "alone or lonely?",
+    "text": "Alone means with no other people, and it can be good or bad. Lonely means sad because you are alone: I live alone, but I'm not lonely."
+   }
+  ],
+  "mistake": null,
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "along-adv",
+  "hw": "along",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "əˈlɒŋ",
+   "us": "əˈlɔːŋ"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "forward",
+    "gram": [],
+    "en": "forward, often with no special place in mind",
+    "pat": [
+     "walk/drive/move along",
+     "come along"
+    ],
+    "ex": [
+     "We were driving along, singing songs.",
+     "Move along, please — there are people waiting.",
+     "The bus came along after ten minutes."
+    ],
+    "col": [
+     "walk along",
+     "move along",
+     "drive along",
+     "come along"
+    ]
+   },
+   {
+    "sp": "with somebody",
+    "gram": [],
+    "en": "with somebody or bringing something with you",
+    "pat": [
+     "bring/take somebody/something along",
+     "come along"
+    ],
+    "ex": [
+     "We're going for coffee. Do you want to come along?",
+     "Bring your sister along to the party.",
+     "I took my camera along on the trip."
+    ],
+    "col": [
+     "come along",
+     "bring along",
+     "take along"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "along with",
+    "label": "",
+    "en": "together with; as well as",
+    "ex": [
+     "Along with English, she speaks French and Chinese."
+    ]
+   },
+   {
+    "idiom": "get along (with somebody)",
+    "label": "",
+    "en": "to have a friendly time with somebody",
+    "ex": [
+     "I get along well with my classmates."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "along",
+    "pos": "preposition"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "already-adv",
+  "hw": "already",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɔːlˈredi",
+   "us": "ɔːlˈredi"
+  },
+  "forms": [],
+  "note": "Already usually goes before the main verb, after be, or at the end.",
+  "senses": [
+   {
+    "sp": "before now",
+    "gram": [],
+    "en": "used to say that something happened before now or before a time, often sooner than expected",
+    "pat": [
+     "have already done something",
+     "be already …",
+     "… already"
+    ],
+    "ex": [
+     "I've already had lunch, thanks.",
+     "The film had already started when we arrived.",
+     "She's already finished her homework.",
+     "Is it ten o'clock already?"
+    ],
+    "col": [
+     "have already",
+     "already done",
+     "already finished",
+     "already know"
+    ]
+   },
+   {
+    "sp": "surprise",
+    "gram": [],
+    "en": "used in questions to show surprise that something has happened so soon",
+    "pat": [
+     "… already?"
+    ],
+    "ex": [
+     "Are you leaving already? It's only eight.",
+     "Have you already spent all your money?"
+    ],
+    "col": [
+     "already?"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "already or yet?",
+    "text": "Already says that something has happened, often sooner than you expected: I've already eaten. Yet asks or says whether something you are waiting for has happened, and usually goes at the end of a question or a negative: Have you eaten yet? I haven't eaten yet. Already in a question shows surprise: Have you eaten already? It's only eleven! For yet and still, see yet."
+   }
+  ],
+  "mistake": {
+   "bad": "I already have finished.",
+   "good": "I have already finished.",
+   "why": "put already after have"
+  },
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "also-adv",
+  "hw": "also",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈɔːlsəʊ",
+   "us": "ˈɔːlsoʊ"
+  },
+  "forms": [],
+  "note": "Also usually goes before the main verb or after be. It is less common at the end of a sentence.",
+  "senses": [
+   {
+    "sp": "in addition",
+    "gram": [],
+    "en": "used to add another fact, idea or thing",
+    "pat": [
+     "also + verb",
+     "be also …",
+     "not only … but also …"
+    ],
+    "ex": [
+     "She speaks English and also a little Japanese.",
+     "Hoi An is famous for its old town. It's also near the beach.",
+     "I'm tired, and I'm also hungry.",
+     "The course is not only cheap but also useful."
+    ],
+    "col": [
+     "but also",
+     "and also",
+     "is also",
+     "can also"
+    ],
+    "syn": [
+     "too",
+     "as well"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "also, too or as well?",
+    "text": "All three add something. Also usually goes before the main verb or after be: I also like tea. She's also a teacher. Too and as well usually go at the end: I like tea too. I like tea as well. As well is a little more British. In negative sentences, use either instead (see either).",
+    "right": [
+     "I also play the guitar.",
+     "I play the guitar too.",
+     "I play the guitar as well."
+    ],
+    "wrong": [
+     "I like also tea."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I also am a student.",
+   "good": "I am also a student.",
+   "why": "also goes after be, but before other main verbs"
+  },
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "always-adv",
+  "hw": "always",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈɔːlweɪz",
+   "us": "ˈɔːlweɪz"
+  },
+  "forms": [],
+  "note": "Always goes before the main verb or after be.",
+  "senses": [
+   {
+    "sp": "every time",
+    "gram": [],
+    "en": "every time; on every day or every time something happens",
+    "pat": [
+     "always + verb",
+     "be always …",
+     "not always"
+    ],
+    "ex": [
+     "I always walk to school.",
+     "She's always late for meetings.",
+     "We always eat banh chung at Tet.",
+     "The bus isn't always on time."
+    ],
+    "col": [
+     "almost always",
+     "not always",
+     "always remember"
+    ],
+    "opp": [
+     "never"
+    ]
+   },
+   {
+    "sp": "all the time",
+    "gram": [],
+    "en": "at all times; for all time, from the past until now or in the future",
+    "pat": [
+     "have always …",
+     "will always …"
+    ],
+    "ex": [
+     "I've always wanted to visit Japan.",
+     "I'll always remember that day.",
+     "They have always lived in this village."
+    ],
+    "col": [
+     "have always",
+     "will always",
+     "always wanted"
+    ],
+    "syn": [
+     "for ever"
+    ]
+   },
+   {
+    "sp": "too often",
+    "gram": [
+     "disapproving"
+    ],
+    "en": "again and again, in a way that annoys you; used with the progressive",
+    "pat": [
+     "be always doing something"
+    ],
+    "ex": [
+     "He's always losing his keys.",
+     "My sister is always borrowing my clothes."
+    ],
+    "col": [
+     "always losing",
+     "always complaining"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "as always",
+    "label": "",
+    "en": "in the same way as usual",
+    "ex": [
+     "As always, the food at Grandma's was wonderful."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "Always I get up at six.",
+   "good": "I always get up at six.",
+   "why": "always usually goes before the main verb, not at the start"
+  },
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "away-adv",
+  "hw": "away",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "əˈweɪ",
+   "us": "əˈweɪ"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "leaving",
+    "gram": [],
+    "en": "from a place, person or thing, to a different place",
+    "pat": [
+     "go/run/walk/drive away",
+     "move away (from …)"
+    ],
+    "ex": [
+     "The dog ran away when it saw us.",
+     "Please go away — I'm busy.",
+     "We moved away from Hanoi when I was ten.",
+     "She turned away and started to cry."
+    ],
+    "col": [
+     "go away",
+     "run away",
+     "walk away",
+     "drive away",
+     "move away"
+    ]
+   },
+   {
+    "sp": "distance",
+    "gram": [],
+    "en": "used to say how far it is to a place",
+    "pat": [
+     "… kilometres/minutes away",
+     "far away"
+    ],
+    "ex": [
+     "The beach is only five minutes away.",
+     "Da Nang is about 800 kilometres away from Hanoi.",
+     "My parents live far away."
+    ],
+    "col": [
+     "far away",
+     "minutes away",
+     "kilometres away",
+     "not far away"
+    ]
+   },
+   {
+    "sp": "not here",
+    "gram": [],
+    "en": "not at home or at work, because you are in another place",
+    "pat": [
+     "be away",
+     "away on holiday/business"
+    ],
+    "ex": [
+     "My boss is away this week.",
+     "We're going away for the weekend.",
+     "She's away on business in Singapore."
+    ],
+    "col": [
+     "be away",
+     "go away",
+     "away on holiday",
+     "away from home"
+    ]
+   },
+   {
+    "sp": "in a safe place",
+    "gram": [],
+    "en": "into the right place, or a place where people can't see it",
+    "pat": [
+     "put/keep something away"
+    ],
+    "ex": [
+     "Put your toys away before dinner.",
+     "Keep medicine away from children."
+    ],
+    "col": [
+     "put away",
+     "keep away"
+    ]
+   },
+   {
+    "sp": "future time",
+    "gram": [],
+    "en": "used to say how long it is until something happens",
+    "pat": [
+     "… days/weeks away"
+    ],
+    "ex": [
+     "Tet is only two weeks away.",
+     "The exam is still a month away."
+    ],
+    "col": [
+     "weeks away",
+     "days away"
+    ]
+   },
+   {
+    "sp": "not keeping",
+    "gram": [],
+    "en": "so that you do not have it any more",
+    "pat": [
+     "give/throw something away"
+    ],
+    "ex": [
+     "She gave all her old books away.",
+     "Don't throw that box away — I need it."
+    ],
+    "col": [
+     "give away",
+     "throw away"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "right away",
+    "label": "",
+    "en": "immediately",
+    "ex": [
+     "Call me right away if you need help."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "away",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "back-adv",
+  "hw": "back",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "bæk",
+   "us": "bæk"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "return",
+    "gram": [],
+    "en": "to the place, person or state where somebody or something was before",
+    "pat": [
+     "go/come/get back",
+     "be back",
+     "back home"
+    ],
+    "ex": [
+     "I'll be back in five minutes.",
+     "When did you get back from Da Lat?",
+     "Put the milk back in the fridge.",
+     "She went back to sleep."
+    ],
+    "col": [
+     "come back",
+     "go back",
+     "get back",
+     "be back",
+     "back home"
+    ]
+   },
+   {
+    "sp": "in return",
+    "gram": [],
+    "en": "in answer to something somebody did or gave",
+    "pat": [
+     "call/write/pay somebody back",
+     "give something back"
+    ],
+    "ex": [
+     "Can I call you back later?",
+     "I'll pay you back tomorrow.",
+     "Please give me my pen back."
+    ],
+    "col": [
+     "call back",
+     "pay back",
+     "give back",
+     "write back",
+     "smile back"
+    ]
+   },
+   {
+    "sp": "behind",
+    "gram": [],
+    "en": "towards the place behind you",
+    "pat": [
+     "look/step/move back"
+    ],
+    "ex": [
+     "Don't look back — just keep walking.",
+     "Please stand back from the door.",
+     "He stepped back to take a photo."
+    ],
+    "col": [
+     "look back",
+     "stand back",
+     "step back",
+     "move back"
+    ],
+    "opp": [
+     "forward"
+    ]
+   },
+   {
+    "sp": "past time",
+    "gram": [],
+    "en": "in or to a time in the past",
+    "pat": [
+     "back in …",
+     "… years back"
+    ],
+    "ex": [
+     "Back in 2010, there was no metro in the city.",
+     "This happened a few years back."
+    ],
+    "col": [
+     "back in",
+     "years back"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "back and forth",
+    "label": "",
+    "en": "moving from one place to another and then back again many times",
+    "ex": [
+     "He walked back and forth, waiting for the results."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "back",
+    "pos": "noun"
+   },
+   {
+    "w": "back",
+    "pos": "adjective"
+   },
+   {
+    "w": "back",
+    "pos": "verb"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I will return back next week.",
+   "good": "I will come back next week.",
+   "why": "return already means come back, so do not add back"
+  },
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "before-adv",
+  "hw": "before",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "bɪˈfɔː",
+   "us": "bɪˈfɔːr"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "at an earlier time",
+    "gram": [],
+    "en": "at some time in the past, or in the time until now",
+    "pat": [
+     "have done something before",
+     "never … before",
+     "the day/week before"
+    ],
+    "ex": [
+     "Have you been to Hoi An before?",
+     "I've never eaten durian before.",
+     "I met her the week before.",
+     "This road wasn't here before."
+    ],
+    "col": [
+     "never before",
+     "the day before",
+     "the night before",
+     "as before",
+     "long before"
+    ],
+    "syn": [
+     "earlier"
+    ],
+    "opp": [
+     "after",
+     "later"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "before",
+    "pos": "preposition"
+   },
+   {
+    "w": "before",
+    "pos": "conjunction"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "before or ago?",
+    "text": "Use ago with a time to count back from now: two years ago. Use before alone for any time in the past, or with a time to count back from another past time: She had left the week before.",
+    "right": [
+     "I saw him two days ago."
+    ],
+    "wrong": [
+     "I saw him before two days."
+    ]
+   }
+  ],
+  "mistake": null,
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "behind-adv",
+  "hw": "behind",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "bɪˈhaɪnd",
+   "us": "bɪˈhaɪnd"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "at the back",
+    "gram": [],
+    "en": "at or towards the back of somebody or something",
+    "pat": [
+     "from behind",
+     "walk/follow behind"
+    ],
+    "ex": [
+     "A car hit us from behind.",
+     "Go ahead — I'll follow behind.",
+     "She looked behind to see who was there."
+    ],
+    "col": [
+     "from behind",
+     "follow behind",
+     "close behind",
+     "not far behind"
+    ],
+    "opp": [
+     "in front",
+     "ahead"
+    ]
+   },
+   {
+    "sp": "staying",
+    "gram": [],
+    "en": "in the place where somebody or something was before",
+    "pat": [
+     "stay/leave something behind"
+    ],
+    "ex": [
+     "I left my umbrella behind in the taxi.",
+     "Can you stay behind after class?",
+     "The others went home, but I stayed behind."
+    ],
+    "col": [
+     "leave behind",
+     "stay behind"
+    ]
+   },
+   {
+    "sp": "late",
+    "gram": [],
+    "en": "slower or later than you should be",
+    "pat": [
+     "be/get/fall behind (with something)"
+    ],
+    "ex": [
+     "I'm behind with my homework.",
+     "He was ill and fell behind at school.",
+     "We're two weeks behind with the project."
+    ],
+    "col": [
+     "fall behind",
+     "get behind",
+     "be behind with"
+    ],
+    "opp": [
+     "ahead"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "behind",
+    "pos": "preposition"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "below-adv",
+  "hw": "below",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "bɪˈləʊ",
+   "us": "bɪˈloʊ"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "lower",
+    "gram": [],
+    "en": "in or to a lower place",
+    "pat": [
+     "the floor/flat below",
+     "down below",
+     "from below"
+    ],
+    "ex": [
+     "From the top of the tower, we could see the city below.",
+     "The people in the flat below are very quiet.",
+     "Look at the water below — it's so clear."
+    ],
+    "col": [
+     "the flat below",
+     "down below",
+     "from below",
+     "far below"
+    ],
+    "opp": [
+     "above"
+    ]
+   },
+   {
+    "sp": "in writing",
+    "gram": [],
+    "en": "later in a piece of writing",
+    "pat": [
+     "see below",
+     "the box below",
+     "as shown below"
+    ],
+    "ex": [
+     "Write your name in the box below.",
+     "See below for the full list of prices.",
+     "Read the text below and answer the questions."
+    ],
+    "col": [
+     "see below",
+     "the box below",
+     "shown below",
+     "listed below"
+    ],
+    "opp": [
+     "above"
+    ]
+   },
+   {
+    "sp": "less",
+    "gram": [],
+    "en": "less than a number or level",
+    "pat": [
+     "… and below",
+     "… degrees below (zero)"
+    ],
+    "ex": [
+     "The film is not for children aged 12 and below.",
+     "It was ten degrees below zero last night in Moscow."
+    ],
+    "col": [
+     "and below",
+     "degrees below"
+    ],
+    "syn": [
+     "under"
+    ],
+    "opp": [
+     "above"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "below",
+    "pos": "preposition"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "best-adv",
+  "hw": "best",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "best",
+   "us": "best"
+  },
+  "forms": [],
+  "note": "Best is the superlative of well.",
+  "senses": [
+   {
+    "sp": "most well",
+    "gram": [],
+    "en": "in the most excellent or most useful way",
+    "pat": [
+     "do something best",
+     "best of all"
+    ],
+    "ex": [
+     "Who sings best in your family?",
+     "She works best in the morning.",
+     "Which day works best for you?"
+    ],
+    "col": [
+     "work best",
+     "do best",
+     "best of all"
+    ],
+    "opp": [
+     "worst"
+    ]
+   },
+   {
+    "sp": "most",
+    "gram": [],
+    "en": "more than all the others",
+    "pat": [
+     "like something best",
+     "best known for …",
+     "best-paid"
+    ],
+    "ex": [
+     "Which subject do you like best?",
+     "Hue is best known for its old buildings.",
+     "I liked the last song best."
+    ],
+    "col": [
+     "like best",
+     "best known",
+     "best paid"
+    ],
+    "syn": [
+     "most"
+    ],
+    "opp": [
+     "least"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "had best do something",
+    "label": "",
+    "en": "should do something",
+    "ex": [
+     "You'd best leave now if you want to catch the train."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "best",
+    "pos": "adjective"
+   },
+   {
+    "w": "best",
+    "pos": "noun"
+   },
+   {
+    "w": "well",
+    "pos": "adverb"
+   },
+   {
+    "w": "better",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "Which food do you like the most best?",
+   "good": "Which food do you like best?",
+   "why": "best is already the most; do not use most with it"
+  },
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "both-adv",
+  "hw": "both",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "bəʊθ",
+   "us": "boʊθ"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used before two words or groups of words joined by and, to show that each one is true",
+    "pat": [
+     "both … and …"
+    ],
+    "ex": [
+     "She's both clever and kind.",
+     "The film is popular with both children and adults.",
+     "He speaks both English and Chinese.",
+     "This bag is both cheap and strong."
+    ],
+    "col": [
+     "both … and"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "both",
+    "pos": "determiner"
+   },
+   {
+    "w": "both",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "both … and …",
+    "text": "Use and, not or, after both.",
+    "right": [
+     "Both my mother and my father are teachers."
+    ],
+    "wrong": [
+     "Both my mother or my father are teachers."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Both of the two my sisters live in Hanoi.",
+   "good": "Both my sisters live in Hanoi.",
+   "why": "say both my sisters or both of my sisters"
+  },
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "carefully-adv",
+  "hw": "carefully",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈkeəfəli",
+   "us": "ˈkerfəli"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "in a way that pays attention to what you are doing so that you do not make a mistake, break something or get hurt",
+    "pat": [
+     "drive/listen/read carefully",
+     "think carefully about something",
+     "very carefully"
+    ],
+    "ex": [
+     "Read the questions carefully before you answer.",
+     "Please drive carefully — the roads are wet.",
+     "Think carefully before you decide.",
+     "She carefully put the glasses on the shelf."
+    ],
+    "col": [
+     "very carefully",
+     "listen carefully",
+     "read carefully",
+     "think carefully",
+     "drive carefully"
+    ],
+    "opp": [
+     "carelessly"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "careful",
+    "pos": "adjective"
+   },
+   {
+    "w": "care",
+    "pos": "noun"
+   },
+   {
+    "w": "care",
+    "pos": "verb"
+   },
+   {
+    "w": "careless",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "down-adv",
+  "hw": "down",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "daʊn",
+   "us": "daʊn"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "lower",
+    "gram": [],
+    "en": "from a higher place to a lower place",
+    "pat": [
+     "go/come/fall down",
+     "look down",
+     "sit/lie down"
+    ],
+    "ex": [
+     "Come down from that tree!",
+     "She fell down and hurt her knee.",
+     "Please sit down.",
+     "Don't look down if you're afraid of heights."
+    ],
+    "col": [
+     "sit down",
+     "lie down",
+     "fall down",
+     "come down",
+     "look down"
+    ],
+    "opp": [
+     "up"
+    ]
+   },
+   {
+    "sp": "less",
+    "gram": [],
+    "en": "to a lower level or number; smaller, quieter or weaker",
+    "pat": [
+     "turn something down",
+     "go down",
+     "slow down"
+    ],
+    "ex": [
+     "Can you turn the music down?",
+     "Prices have gone down this month.",
+     "Slow down — you're driving too fast."
+    ],
+    "col": [
+     "turn down",
+     "go down",
+     "slow down",
+     "calm down"
+    ],
+    "opp": [
+     "up"
+    ]
+   },
+   {
+    "sp": "on paper",
+    "gram": [],
+    "en": "on paper, so that you have a record of it",
+    "pat": [
+     "write/note something down"
+    ],
+    "ex": [
+     "Write down the new words in your notebook.",
+     "Can you write your phone number down for me?"
+    ],
+    "col": [
+     "write down",
+     "note down",
+     "put down"
+    ]
+   },
+   {
+    "sp": "south",
+    "gram": [],
+    "en": "in or towards the south, or away from the centre of something",
+    "pat": [
+     "go/come down to …",
+     "down south"
+    ],
+    "ex": [
+     "We're driving down to Ho Chi Minh City next week.",
+     "My cousins came down from Hanoi for the wedding."
+    ],
+    "col": [
+     "down south",
+     "go down to"
+    ],
+    "opp": [
+     "up"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "down",
+    "pos": "preposition"
+   },
+   {
+    "w": "down",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "early-adv",
+  "hw": "early",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈɜːli",
+   "us": "ˈɜːrli"
+  },
+  "forms": [],
+  "note": "The comparative and superlative are earlier and earliest.",
+  "senses": [
+   {
+    "sp": "before the usual time",
+    "gram": [],
+    "en": "before the usual or planned time",
+    "pat": [
+     "get up/arrive/leave early",
+     "too early"
+    ],
+    "ex": [
+     "I got up early to watch the sunrise.",
+     "The train arrived ten minutes early.",
+     "We left the party early because I was tired.",
+     "Please come early to get a good seat."
+    ],
+    "col": [
+     "get up early",
+     "arrive early",
+     "leave early",
+     "too early",
+     "very early"
+    ],
+    "opp": [
+     "late"
+    ]
+   },
+   {
+    "sp": "near the start",
+    "gram": [],
+    "en": "near the beginning of a day, a year, a period or an event",
+    "pat": [
+     "early in the morning/year",
+     "early on"
+    ],
+    "ex": [
+     "The market is busiest early in the morning.",
+     "We'll start the project early next year.",
+     "She knew early on that she wanted to be a doctor."
+    ],
+    "col": [
+     "early in the morning",
+     "early in the year",
+     "early on"
+    ],
+    "opp": [
+     "late"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "early bird",
+    "label": "informal",
+    "en": "a person who gets up or arrives very early",
+    "ex": [
+     "My dad is an early bird — he's up at five."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "early",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I go to bed earlier than usually.",
+   "good": "I go to bed earlier than usual.",
+   "why": "say than usual"
+  },
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "either-adv",
+  "hw": "either",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈaɪðə, ˈiːðə",
+   "us": "ˈiːðər, ˈaɪðər"
+  },
+  "forms": [],
+  "note": "Either as an adverb goes at the end of a negative sentence.",
+  "senses": [
+   {
+    "sp": "in negatives",
+    "gram": [],
+    "en": "used at the end of a sentence with not, to add another fact of the same kind",
+    "pat": [
+     "not … either",
+     "… doesn't/can't either"
+    ],
+    "ex": [
+     "I don't like coffee, and my wife doesn't either.",
+     "If you're not going, I'm not going either.",
+     "The food wasn't great, and it wasn't cheap either.",
+     "She can't swim, and her brother can't either."
+    ],
+    "col": [
+     "not … either",
+     "don't either",
+     "can't either"
+    ],
+    "syn": [
+     "neither"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "either",
+    "pos": "determiner"
+   },
+   {
+    "w": "either",
+    "pos": "pronoun"
+   },
+   {
+    "w": "either",
+    "pos": "conjunction"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "too or either?",
+    "text": "Too and as well add something in positive sentences. In negative sentences, use either at the end. In a short answer to a negative, people often say Me neither.",
+    "right": [
+     "I'm hungry too.",
+     "I'm not hungry either.",
+     "I'm not hungry. — Me neither."
+    ],
+    "wrong": [
+     "I'm not hungry too."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Either I don't like it.",
+   "good": "I don't like it either.",
+   "why": "the adverb either goes at the end of the sentence"
+  },
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "else-adv",
+  "hw": "else",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "els",
+   "us": "els"
+  },
+  "forms": [],
+  "note": "Else goes after words like what, who, where, anything, someone, nothing, everywhere.",
+  "senses": [
+   {
+    "sp": "other/more",
+    "gram": [],
+    "en": "used after question words and words such as somebody, anything or somewhere to mean other, different or more",
+    "pat": [
+     "something/anything/nothing else",
+     "who/what/where else",
+     "everyone else",
+     "somewhere else"
+    ],
+    "ex": [
+     "Do you need anything else?",
+     "Let's go somewhere else — it's too noisy here.",
+     "What else did she say?",
+     "Everyone else was at the party."
+    ],
+    "col": [
+     "anything else",
+     "something else",
+     "someone else",
+     "everyone else",
+     "somewhere else"
+    ]
+   },
+   {
+    "sp": "or else",
+    "gram": [],
+    "en": "used to say what will happen if somebody does not do something",
+    "pat": [
+     "or else …"
+    ],
+    "ex": [
+     "Hurry up, or else we'll miss the bus.",
+     "You need to study, or else you'll fail the exam."
+    ],
+    "col": [
+     "or else"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "somebody else's",
+    "text": "Use 's after else for things that belong to another person.",
+    "right": [
+     "This is somebody else's bag."
+    ],
+    "wrong": [
+     "This is somebody's else bag."
+    ]
+   }
+  ],
+  "mistake": null,
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "everywhere-adv",
+  "hw": "everywhere",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈevriweə",
+   "us": "ˈevriwer"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "in or to all places, or in a lot of places",
+    "pat": [
+     "look/search everywhere",
+     "everywhere you go",
+     "go everywhere"
+    ],
+    "ex": [
+     "I've looked everywhere for my keys.",
+     "There are motorbikes everywhere in Ho Chi Minh City.",
+     "Everywhere we went, people were friendly.",
+     "My dog follows me everywhere."
+    ],
+    "col": [
+     "look everywhere",
+     "almost everywhere",
+     "everywhere you go",
+     "everywhere else"
+    ],
+    "opp": [
+     "nowhere"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "everywhere",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "fast-adv",
+  "hw": "fast",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "fɑːst",
+   "us": "fæst"
+  },
+  "forms": [],
+  "note": "The forms are faster and fastest. There is no word fastly.",
+  "senses": [
+   {
+    "sp": "quickly",
+    "gram": [],
+    "en": "quickly; at a high speed",
+    "pat": [
+     "run/drive/walk fast",
+     "too fast",
+     "as fast as you can"
+    ],
+    "ex": [
+     "Don't drive so fast!",
+     "She can run really fast.",
+     "My teacher speaks too fast for me.",
+     "Prices are going up fast."
+    ],
+    "col": [
+     "very fast",
+     "too fast",
+     "drive fast",
+     "run fast",
+     "as fast as possible"
+    ],
+    "syn": [
+     "quickly"
+    ],
+    "opp": [
+     "slowly"
+    ]
+   },
+   {
+    "sp": "firmly",
+    "gram": [],
+    "en": "held so well that it can't move or come off",
+    "pat": [
+     "hold fast",
+     "stuck fast"
+    ],
+    "ex": [
+     "The boat was stuck fast in the mud.",
+     "Hold fast to the rope!"
+    ],
+    "col": [
+     "hold fast",
+     "stuck fast"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "fast asleep",
+    "label": "",
+    "en": "sleeping very well, so it is hard to wake you",
+    "ex": [
+     "The baby was fast asleep in my arms."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "fast",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "He drives very fastly.",
+   "good": "He drives very fast.",
+   "why": "fast is both the adjective and the adverb"
+  },
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "first-adv",
+  "hw": "first",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "fɜːst",
+   "us": "fɜːrst"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "before others",
+    "gram": [],
+    "en": "before anybody or anything else",
+    "pat": [
+     "come/go/arrive first",
+     "finish first",
+     "first of all"
+    ],
+    "ex": [
+     "You go first — I'll wait here.",
+     "She finished the race first.",
+     "Wash your hands first, then sit down.",
+     "First of all, I'd like to thank you for coming."
+    ],
+    "col": [
+     "come first",
+     "go first",
+     "first of all",
+     "finish first"
+    ],
+    "opp": [
+     "last"
+    ]
+   },
+   {
+    "sp": "the time before others",
+    "gram": [],
+    "en": "used to say when something happened the time before any other times",
+    "pat": [
+     "when somebody first …",
+     "first meet"
+    ],
+    "ex": [
+     "We first met at university.",
+     "When I first came to Hanoi, I didn't know anyone.",
+     "I first heard this song on the radio."
+    ],
+    "col": [
+     "first met",
+     "first came",
+     "when I first"
+    ]
+   },
+   {
+    "sp": "in a list",
+    "gram": [],
+    "en": "used to give the point or step that comes before all the others in a list",
+    "pat": [
+     "first, …; second, …"
+    ],
+    "ex": [
+     "First, cut the onions. Then fry them in oil.",
+     "There are two problems. First, it's too expensive."
+    ],
+    "col": [
+     "first, …",
+     "firstly"
+    ],
+    "syn": [
+     "firstly"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "at first",
+    "label": "",
+    "en": "at the beginning, before things change",
+    "ex": [
+     "At first I didn't like the city, but now I love it."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "first",
+    "pos": "adjective"
+   },
+   {
+    "w": "first",
+    "pos": "noun"
+   },
+   {
+    "w": "firstly",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "first or at first?",
+    "text": "First means before other things: First, open the box. At first means at the beginning of a situation that later changes: At first she was shy, but then she made friends."
+   }
+  ],
+  "mistake": null,
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "hard-adv",
+  "hw": "hard",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "hɑːd",
+   "us": "hɑːrd"
+  },
+  "forms": [],
+  "note": "The forms are harder and hardest. Hardly is a different word: it means almost not.",
+  "senses": [
+   {
+    "sp": "with effort",
+    "gram": [],
+    "en": "with a lot of effort, trying to do something well",
+    "pat": [
+     "work/study/try hard",
+     "think hard"
+    ],
+    "ex": [
+     "She studied hard for the IELTS test.",
+     "My parents work very hard.",
+     "Try hard and you'll do well.",
+     "Think hard before you answer."
+    ],
+    "col": [
+     "work hard",
+     "study hard",
+     "try hard",
+     "think hard",
+     "very hard"
+    ]
+   },
+   {
+    "sp": "with force",
+    "gram": [],
+    "en": "with a lot of force",
+    "pat": [
+     "hit/push/kick hard",
+     "rain hard"
+    ],
+    "ex": [
+     "It's raining hard outside.",
+     "Don't push the door so hard.",
+     "He kicked the ball hard into the net."
+    ],
+    "col": [
+     "rain hard",
+     "hit hard",
+     "push hard",
+     "kick hard"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "be hard on somebody",
+    "label": "",
+    "en": "to be strict with somebody or treat them in an unkind way",
+    "ex": [
+     "Don't be so hard on yourself — everyone makes mistakes."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "hard",
+    "pos": "adjective"
+   },
+   {
+    "w": "harden",
+    "pos": "verb"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "hard or hardly?",
+    "text": "Hard means with a lot of effort: He works hard. Hardly means almost not: He hardly works. (= He does very little work.)"
+   }
+  ],
+  "mistake": {
+   "bad": "I study very hardly.",
+   "good": "I study very hard.",
+   "why": "hardly means almost not; the adverb for effort is hard"
+  },
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "here-adv",
+  "hw": "here",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "hɪə",
+   "us": "hɪr"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "this place",
+    "gram": [],
+    "en": "in, at or to this place, where you are",
+    "pat": [
+     "come here",
+     "here in …",
+     "over here",
+     "near here"
+    ],
+    "ex": [
+     "Come here — I want to show you something.",
+     "I've lived here for five years.",
+     "Is there a bank near here?",
+     "It's very hot here in the summer."
+    ],
+    "col": [
+     "come here",
+     "near here",
+     "over here",
+     "live here"
+    ],
+    "opp": [
+     "there"
+    ]
+   },
+   {
+    "sp": "giving",
+    "gram": [
+     "spoken"
+    ],
+    "en": "used when you give something to somebody or show it to them",
+    "pat": [
+     "here you are",
+     "here it is",
+     "here's …"
+    ],
+    "ex": [
+     "Here you are — one iced coffee.",
+     "Here's your ticket.",
+     "Where's my phone? — Here it is, on the sofa."
+    ],
+    "col": [
+     "here you are",
+     "here it is",
+     "here's"
+    ]
+   },
+   {
+    "sp": "arriving",
+    "gram": [],
+    "en": "used to say that somebody or something has arrived or is ready",
+    "pat": [
+     "be here",
+     "here comes …",
+     "here is/are …"
+    ],
+    "ex": [
+     "The taxi is here.",
+     "Here comes the bus!",
+     "Summer is here at last."
+    ],
+    "col": [
+     "be here",
+     "here comes"
+    ]
+   },
+   {
+    "sp": "at this point",
+    "gram": [],
+    "en": "at this point in a talk, a situation or a piece of writing",
+    "pat": [
+     "here is …",
+     "here we …"
+    ],
+    "ex": [
+     "Here, the writer explains why she left.",
+     "I'll stop here — any questions?"
+    ],
+    "col": [
+     "stop here",
+     "here we"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "here and there",
+    "label": "",
+    "en": "in different places",
+    "ex": [
+     "There were a few clouds here and there."
+    ]
+   },
+   {
+    "idiom": "here we go",
+    "label": "spoken",
+    "en": "used when something is starting",
+    "ex": [
+     "OK, here we go — the race is starting."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "Come to here, please.",
+   "good": "Come here, please.",
+   "why": "do not use to before here"
+  },
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "how-adv",
+  "hw": "how",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "haʊ",
+   "us": "haʊ"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "way",
+    "gram": [],
+    "en": "in what way",
+    "pat": [
+     "how do you …?",
+     "how to do something",
+     "know how to do something"
+    ],
+    "ex": [
+     "How do you say this word in English?",
+     "Can you show me how to use this machine?",
+     "How did you get here — by bus?",
+     "I don't know how she does it."
+    ],
+    "col": [
+     "how to",
+     "know how",
+     "learn how",
+     "show somebody how"
+    ]
+   },
+   {
+    "sp": "health/feeling",
+    "gram": [],
+    "en": "used to ask about somebody's health or feelings, or about the result of something",
+    "pat": [
+     "how are you?",
+     "how is …?",
+     "how was …?"
+    ],
+    "ex": [
+     "Hi, Lan! How are you?",
+     "How was your trip to Phu Quoc?",
+     "How's your mother? Is she better now?"
+    ],
+    "col": [
+     "how are you",
+     "how was",
+     "how's it going"
+    ]
+   },
+   {
+    "sp": "amount/size",
+    "gram": [],
+    "en": "used before a word such as much, old or far to ask about size, age, time, number, etc.",
+    "pat": [
+     "how much/many",
+     "how old/long/far/often"
+    ],
+    "ex": [
+     "How much is this shirt?",
+     "How old is your daughter?",
+     "How far is it to the station?",
+     "How often do you go to the gym?"
+    ],
+    "col": [
+     "how much",
+     "how many",
+     "how old",
+     "how long",
+     "how far",
+     "how often"
+    ]
+   },
+   {
+    "sp": "emphasis",
+    "gram": [],
+    "en": "used to show a strong feeling about something",
+    "pat": [
+     "how + adjective!"
+    ],
+    "ex": [
+     "How beautiful the beach is!",
+     "How kind of you to help!"
+    ],
+    "col": [
+     "how nice",
+     "how kind",
+     "how beautiful"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "how about …?",
+    "label": "spoken",
+    "en": "used to make a suggestion",
+    "ex": [
+     "How about going to the cinema tonight?"
+    ]
+   },
+   {
+    "idiom": "how come?",
+    "label": "informal",
+    "en": "why?",
+    "ex": [
+     "How come you're not at work today?"
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "how",
+    "pos": "conjunction"
+   },
+   {
+    "w": "however",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "how or what … like?",
+    "text": "Use how to ask about somebody's health or feelings. Use What is … like? to ask somebody to describe a person or thing.",
+    "right": [
+     "How is your brother? — He's fine.",
+     "What is your brother like? — He's tall and funny."
+    ],
+    "wrong": [
+     "How is your brother like?"
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "How do you call this in English?",
+   "good": "What do you call this in English?",
+   "why": "use what with call"
+  },
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "just-adv",
+  "hw": "just",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "dʒʌst",
+   "us": "dʒʌst"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "very recently",
+    "gram": [],
+    "en": "a very short time ago",
+    "pat": [
+     "have just done something",
+     "just + past"
+    ],
+    "ex": [
+     "I've just finished my homework.",
+     "She's just left — you missed her.",
+     "We just got back from Da Nang."
+    ],
+    "col": [
+     "have just",
+     "just arrived",
+     "just finished",
+     "just left"
+    ]
+   },
+   {
+    "sp": "only",
+    "gram": [],
+    "en": "only; not more than",
+    "pat": [
+     "just a …",
+     "just one",
+     "just for …"
+    ],
+    "ex": [
+     "Just a small coffee, please.",
+     "It's just five minutes to the station.",
+     "I'm just looking, thanks.",
+     "She was just a child when she came here."
+    ],
+    "col": [
+     "just a little",
+     "just one",
+     "just for fun",
+     "just looking"
+    ],
+    "syn": [
+     "only"
+    ]
+   },
+   {
+    "sp": "exactly",
+    "gram": [],
+    "en": "exactly",
+    "pat": [
+     "just like …",
+     "just as …",
+     "just right"
+    ],
+    "ex": [
+     "You look just like your mother.",
+     "The water is just right for swimming.",
+     "That's just what I needed."
+    ],
+    "col": [
+     "just like",
+     "just right",
+     "just what",
+     "just the same"
+    ],
+    "syn": [
+     "exactly"
+    ]
+   },
+   {
+    "sp": "now",
+    "gram": [],
+    "en": "at this moment, or very soon",
+    "pat": [
+     "be just doing something",
+     "be just about to do something"
+    ],
+    "ex": [
+     "I'm just making dinner — can I call you back?",
+     "We were just leaving when you called."
+    ],
+    "col": [
+     "just about to",
+     "just leaving"
+    ]
+   },
+   {
+    "sp": "almost not",
+    "gram": [],
+    "en": "almost not; by very little",
+    "pat": [
+     "just in time",
+     "only just"
+    ],
+    "ex": [
+     "We got to the airport just in time.",
+     "I only just passed the test."
+    ],
+    "col": [
+     "just in time",
+     "only just",
+     "just enough"
+    ]
+   },
+   {
+    "sp": "polite/strong",
+    "gram": [
+     "spoken"
+    ],
+    "en": "used to make a request softer, or to make what you say stronger",
+    "pat": [
+     "just + imperative",
+     "just a minute"
+    ],
+    "ex": [
+     "Just a minute — I'm coming!",
+     "Can I just ask you one question?",
+     "The food was just wonderful."
+    ],
+    "col": [
+     "just a minute",
+     "just a second",
+     "just wonderful"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "just now",
+    "label": "",
+    "en": "a very short time ago, or at this moment",
+    "ex": [
+     "I saw him just now in the car park."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "just",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "just with the present perfect",
+    "text": "In British English, just usually goes with the present perfect to talk about something that happened a very short time ago. American English often uses the past simple.",
+    "right": [
+     "I've just eaten. (BrE)",
+     "I just ate. (AmE)"
+    ]
+   }
+  ],
+  "mistake": null,
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "late-adv",
+  "hw": "late",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "leɪt",
+   "us": "leɪt"
+  },
+  "forms": [],
+  "note": "The forms are later and latest. Lately is a different word: it means recently.",
+  "senses": [
+   {
+    "sp": "after the right time",
+    "gram": [],
+    "en": "after the time that was planned or expected",
+    "pat": [
+     "arrive/come/start late",
+     "too late"
+    ],
+    "ex": [
+     "The bus came late again this morning.",
+     "Sorry, I'm going to arrive late.",
+     "The concert started 30 minutes late.",
+     "We got there too late to buy tickets."
+    ],
+    "col": [
+     "arrive late",
+     "come late",
+     "start late",
+     "too late",
+     "run late"
+    ],
+    "opp": [
+     "early",
+     "on time"
+    ]
+   },
+   {
+    "sp": "near the end",
+    "gram": [],
+    "en": "near the end of a day, a period of time or somebody's life",
+    "pat": [
+     "late at night",
+     "late in the afternoon/year",
+     "stay up late"
+    ],
+    "ex": [
+     "I often stay up late to study.",
+     "The shop is open late on Fridays.",
+     "She started learning English late in life."
+    ],
+    "col": [
+     "late at night",
+     "stay up late",
+     "work late",
+     "late in the day"
+    ],
+    "opp": [
+     "early"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "late",
+    "pos": "adjective"
+   },
+   {
+    "w": "lately",
+    "pos": "adverb"
+   },
+   {
+    "w": "later",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "late or lately?",
+    "text": "Late means after the right time: He arrived late. Lately means recently: Have you seen her lately?"
+   }
+  ],
+  "mistake": {
+   "bad": "I came lately to class.",
+   "good": "I came late to class.",
+   "why": "lately means recently; use late for after the right time"
+  },
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "later-adv",
+  "hw": "later",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈleɪtə",
+   "us": "ˈleɪtər"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "after now",
+    "gram": [],
+    "en": "at a time in the future, or after the time you are talking about",
+    "pat": [
+     "later on",
+     "later today/this week",
+     "see you later"
+    ],
+    "ex": [
+     "I'm busy now. Can I call you later?",
+     "See you later!",
+     "We'll talk about it later on.",
+     "Two years later, they got married."
+    ],
+    "col": [
+     "see you later",
+     "later on",
+     "later today",
+     "a week later",
+     "years later"
+    ],
+    "syn": [
+     "afterwards"
+    ],
+    "opp": [
+     "earlier"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "late",
+    "pos": "adverb"
+   },
+   {
+    "w": "later",
+    "pos": "adjective"
+   },
+   {
+    "w": "latest",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "We met in 2019, and two years after we got married.",
+   "good": "We met in 2019, and two years later we got married.",
+   "why": "after a length of time, use later to mean \"after that time\""
+  },
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "little-adv",
+  "hw": "little",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈlɪtl",
+   "us": "ˈlɪtl"
+  },
+  "forms": [],
+  "note": "The forms are less and least.",
+  "senses": [
+   {
+    "sp": "a little",
+    "gram": [],
+    "en": "a bit, but not very much; used with a",
+    "pat": [
+     "a little + adjective/adverb",
+     "a little more/less"
+    ],
+    "ex": [
+     "I'm a little tired after the trip.",
+     "Can you speak a little more slowly?",
+     "The test was a little harder than I thought.",
+     "She sings a little, but not well."
+    ],
+    "col": [
+     "a little",
+     "a little bit",
+     "a little more",
+     "a little less"
+    ],
+    "syn": [
+     "a bit",
+     "slightly"
+    ]
+   },
+   {
+    "sp": "not much",
+    "gram": [],
+    "en": "not much, or not at all",
+    "pat": [
+     "little known",
+     "know/care little about something"
+    ],
+    "ex": [
+     "He slept very little last night.",
+     "We know little about this disease.",
+     "She cared little about money."
+    ],
+    "col": [
+     "very little",
+     "little known"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "little",
+    "pos": "adjective"
+   },
+   {
+    "w": "little",
+    "pos": "determiner"
+   },
+   {
+    "w": "little",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "a little or little?",
+    "text": "A little has a good meaning: some, not much: I speak a little Chinese. Little without a has a bad meaning: almost no: I have little time."
+   }
+  ],
+  "mistake": null,
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "lot-adv",
+  "hw": "lot",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "lɒt",
+   "us": "lɑːt"
+  },
+  "forms": [],
+  "note": "Always used with a: a lot. Lots is also used in speech.",
+  "senses": [
+   {
+    "sp": "very much",
+    "gram": [
+     "informal"
+    ],
+    "en": "very much or very often; always used with a",
+    "pat": [
+     "a lot",
+     "a lot + comparative",
+     "thanks a lot"
+    ],
+    "ex": [
+     "I like this song a lot.",
+     "My English is a lot better now.",
+     "We go to the beach a lot in the summer.",
+     "Thanks a lot for your help!"
+    ],
+    "col": [
+     "a lot",
+     "thanks a lot",
+     "a lot better",
+     "a lot more",
+     "quite a lot"
+    ],
+    "syn": [
+     "much",
+     "very much"
+    ],
+    "opp": [
+     "a little"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "lot",
+    "pos": "noun"
+   },
+   {
+    "w": "lot",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "a lot",
+    "text": "Put a lot after the verb and its object, not between them.",
+    "right": [
+     "I like football a lot."
+    ],
+    "wrong": [
+     "I like a lot football."
+    ]
+   }
+  ],
+  "mistake": null,
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "maybe-adv",
+  "hw": "maybe",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈmeɪbi",
+   "us": "ˈmeɪbi"
+  },
+  "forms": [],
+  "note": "Maybe usually goes at the start of a sentence. It is more informal than perhaps.",
+  "senses": [
+   {
+    "sp": "possible",
+    "gram": [],
+    "en": "used to say that something is possible but not certain",
+    "pat": [
+     "maybe + sentence",
+     "maybe not"
+    ],
+    "ex": [
+     "Maybe it will rain later.",
+     "Maybe she's at the library.",
+     "Are you coming tonight? — Maybe. I'm not sure yet.",
+     "Maybe not — let's wait and see."
+    ],
+    "col": [
+     "maybe not",
+     "maybe later"
+    ],
+    "syn": [
+     "perhaps",
+     "possibly"
+    ]
+   },
+   {
+    "sp": "suggesting",
+    "gram": [],
+    "en": "used to make a suggestion in a polite way",
+    "pat": [
+     "maybe we/you should …",
+     "maybe we could …"
+    ],
+    "ex": [
+     "Maybe we should take a taxi.",
+     "Maybe you could ask your teacher."
+    ],
+    "col": [
+     "maybe we should",
+     "maybe you could"
+    ],
+    "syn": [
+     "perhaps"
+    ]
+   },
+   {
+    "sp": "about a number",
+    "gram": [],
+    "en": "used to say that a number is not quite right",
+    "pat": [
+     "maybe + number"
+    ],
+    "ex": [
+     "There were maybe 30 people there.",
+     "It takes maybe an hour by bus."
+    ],
+    "col": [
+     "maybe an hour"
+    ],
+    "syn": [
+     "about",
+     "around"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "maybe or may be?",
+    "text": "Maybe (one word) is an adverb: Maybe he's ill. May be (two words) is a verb: He may be ill. Both mean the same here."
+   }
+  ],
+  "mistake": {
+   "bad": "May be she is at home.",
+   "good": "Maybe she is at home.",
+   "why": "at the start of a sentence, maybe is one word"
+  },
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "much-adv",
+  "hw": "much",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "mʌtʃ",
+   "us": "mʌtʃ"
+  },
+  "forms": [],
+  "note": "In positive sentences, very much and a lot are more usual than much alone.",
+  "senses": [
+   {
+    "sp": "a lot",
+    "gram": [],
+    "en": "a lot; to a great level",
+    "pat": [
+     "very much",
+     "not much",
+     "so/too much"
+    ],
+    "ex": [
+     "Thank you very much!",
+     "I don't watch TV much.",
+     "She loves her job very much.",
+     "Did you enjoy the party? — Not much."
+    ],
+    "col": [
+     "very much",
+     "not much",
+     "too much",
+     "so much",
+     "thank you very much"
+    ],
+    "syn": [
+     "a lot"
+    ]
+   },
+   {
+    "sp": "with comparatives",
+    "gram": [],
+    "en": "used before comparatives and too to make them stronger",
+    "pat": [
+     "much + comparative",
+     "much too + adjective"
+    ],
+    "ex": [
+     "The new phone is much faster.",
+     "This shirt is much too big for me.",
+     "I feel much better today.",
+     "Hanoi is much colder than Ho Chi Minh City in winter."
+    ],
+    "col": [
+     "much better",
+     "much more",
+     "much too",
+     "much bigger"
+    ],
+    "syn": [
+     "a lot",
+     "far"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "much the same",
+    "label": "",
+    "en": "nearly the same",
+    "ex": [
+     "The town looks much the same as ten years ago."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "much",
+    "pos": "determiner"
+   },
+   {
+    "w": "much",
+    "pos": "pronoun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "very much",
+    "text": "Put very much after the verb and its object.",
+    "right": [
+     "I like this book very much."
+    ],
+    "wrong": [
+     "I like very much this book."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "This is much more better.",
+   "good": "This is much better.",
+   "why": "better is already a comparative; do not add more"
+  },
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "never-adv",
+  "hw": "never",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈnevə",
+   "us": "ˈnevər"
+  },
+  "forms": [],
+  "note": "Never goes before the main verb or after be. Do not use not with never.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "not at any time; not even once",
+    "pat": [
+     "never + verb",
+     "have never done something",
+     "never again"
+    ],
+    "ex": [
+     "I've never been to Japan.",
+     "She never eats meat.",
+     "My brother is never on time.",
+     "I'll never forget this trip."
+    ],
+    "col": [
+     "never again",
+     "almost never",
+     "never ever",
+     "have never been"
+    ],
+    "opp": [
+     "always",
+     "ever"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "never mind",
+    "label": "spoken",
+    "en": "used to say that something is not important",
+    "ex": [
+     "I forgot your book. — Never mind, I don't need it today."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "never or ever?",
+    "text": "Never already means not ever. Use ever in questions and with not.",
+    "right": [
+     "I've never seen snow.",
+     "I haven't ever seen snow.",
+     "Have you ever seen snow?"
+    ],
+    "wrong": [
+     "I haven't never seen snow."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Never I eat breakfast.",
+   "good": "I never eat breakfast.",
+   "why": "never goes before the main verb"
+  },
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "no-adv",
+  "hw": "no",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "nəʊ",
+   "us": "noʊ"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "answer",
+    "gram": [],
+    "en": "used to give a negative answer or to say that you do not agree",
+    "pat": [
+     "no, thank you",
+     "no, I don't",
+     "oh no"
+    ],
+    "ex": [
+     "Do you want some more tea? — No, thank you.",
+     "Is she your sister? — No, she's my cousin.",
+     "Oh no! I've left my wallet at home.",
+     "No, that's not right."
+    ],
+    "col": [
+     "no, thanks",
+     "no, thank you",
+     "oh no",
+     "no way"
+    ],
+    "opp": [
+     "yes"
+    ]
+   },
+   {
+    "sp": "with comparatives",
+    "gram": [],
+    "en": "not at all; used before comparatives and different",
+    "pat": [
+     "no + comparative",
+     "no longer",
+     "no different"
+    ],
+    "ex": [
+     "The new flat is no bigger than the old one.",
+     "She no longer works here.",
+     "Life in the city is no different from life here."
+    ],
+    "col": [
+     "no longer",
+     "no more",
+     "no better",
+     "no different"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "no way",
+    "label": "informal",
+    "en": "used to say strongly that something will not happen, or that you are surprised",
+    "ex": [
+     "Give him my phone? No way!"
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "no",
+    "pos": "determiner"
+   },
+   {
+    "w": "no",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "No + short answer",
+    "text": "After no, use a short answer with the same verb as the question.",
+    "right": [
+     "Do you like it? — No, I don't.",
+     "Is it ready? — No, it isn't."
+    ],
+    "wrong": [
+     "Do you like it? — No, I not."
+    ]
+   }
+  ],
+  "mistake": null,
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "not-adv",
+  "hw": "not",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "nɒt",
+   "us": "nɑːt"
+  },
+  "forms": [],
+  "note": "Not goes after be, have, do and modal verbs such as can and will. In speech and informal writing it is often n't: isn't, don't, can't.",
+  "senses": [
+   {
+    "sp": "negative",
+    "gram": [],
+    "en": "used to make a sentence or word mean the opposite",
+    "pat": [
+     "be/do/have + not",
+     "not + adjective/noun",
+     "not to do something"
+    ],
+    "ex": [
+     "I'm not hungry.",
+     "She does not eat fish.",
+     "This is not my bag.",
+     "Try not to be late."
+    ],
+    "col": [
+     "not at all",
+     "not yet",
+     "not really",
+     "not very",
+     "not only"
+    ]
+   },
+   {
+    "sp": "short answers",
+    "gram": [],
+    "en": "used in short answers and after verbs like hope, think and be afraid",
+    "pat": [
+     "I hope not",
+     "I think not",
+     "I'm afraid not",
+     "why not?",
+     "or not"
+    ],
+    "ex": [
+     "Is it going to rain? — I hope not.",
+     "Can you come? — I'm afraid not.",
+     "Let's go to the beach. — Why not?",
+     "I don't know if he's coming or not."
+    ],
+    "col": [
+     "I hope not",
+     "I'm afraid not",
+     "why not",
+     "or not",
+     "certainly not"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "not at all",
+    "label": "",
+    "en": "used as a polite answer when somebody thanks you",
+    "ex": [
+     "Thanks for your help. — Not at all."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "not with do",
+    "text": "In the present and past simple, use do, does or did with not before the main verb.",
+    "right": [
+     "I don't like it.",
+     "He didn't come."
+    ],
+    "wrong": [
+     "I not like it.",
+     "He not came."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "She not is a student.",
+   "good": "She is not a student.",
+   "why": "put not after be"
+  },
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "now-adv",
+  "hw": "now",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "naʊ",
+   "us": "naʊ"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "at this time",
+    "gram": [],
+    "en": "at this moment or at the present time",
+    "pat": [
+     "right now",
+     "just now",
+     "for now",
+     "until now",
+     "by now"
+    ],
+    "ex": [
+     "Where are you now?",
+     "I'm busy right now — can I call you back?",
+     "She lives in Da Nang now.",
+     "They should be home by now."
+    ],
+    "col": [
+     "right now",
+     "until now",
+     "by now",
+     "for now"
+    ]
+   },
+   {
+    "sp": "immediately",
+    "gram": [],
+    "en": "at once; without waiting",
+    "pat": [
+     "do something now",
+     "now, please"
+    ],
+    "ex": [
+     "We have to leave now or we'll miss the train.",
+     "Stop talking and start writing now.",
+     "Call the doctor now!"
+    ],
+    "col": [
+     "right now",
+     "leave now",
+     "do it now"
+    ],
+    "syn": [
+     "immediately"
+    ]
+   },
+   {
+    "sp": "starting to talk",
+    "gram": [
+     "spoken"
+    ],
+    "en": "used to get attention or to change to a new subject",
+    "pat": [
+     "now, …",
+     "now then"
+    ],
+    "ex": [
+     "Now, open your books at page 20.",
+     "Now then, who wants some cake?"
+    ],
+    "col": [
+     "now then",
+     "now, listen"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "now and then",
+    "label": "",
+    "en": "sometimes, but not often",
+    "ex": [
+     "We still see each other now and then."
+    ]
+   },
+   {
+    "idiom": "from now on",
+    "label": "",
+    "en": "starting now and continuing in the future",
+    "ex": [
+     "From now on, I'll get up earlier."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "now",
+    "pos": "conjunction"
+   },
+   {
+    "w": "nowadays",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "o'clock-adv",
+  "hw": "o'clock",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "əˈklɒk",
+   "us": "əˈklɑːk"
+  },
+  "forms": [],
+  "note": "Use o'clock only for exact hours: three o'clock, not three thirty o'clock.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "used after the numbers one to twelve to say the hour, with no minutes",
+    "pat": [
+     "at … o'clock",
+     "… o'clock in the morning/afternoon"
+    ],
+    "ex": [
+     "The lesson starts at nine o'clock.",
+     "It's six o'clock — time for dinner.",
+     "I woke up at four o'clock in the morning.",
+     "Let's meet at the cafe at two o'clock."
+    ],
+    "col": [
+     "at … o'clock",
+     "one o'clock",
+     "twelve o'clock"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "The film starts at 7.30 o'clock.",
+   "good": "The film starts at 7.30.",
+   "why": "do not use o'clock with minutes"
+  },
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "often-adv",
+  "hw": "often",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈɒfn, ˈɒftən",
+   "us": "ˈɔːfn, ˈɔːftən"
+  },
+  "forms": [],
+  "note": "Often usually goes before the main verb or after be. The forms are more often and most often; oftener is rare.",
+  "senses": [
+   {
+    "sp": "many times",
+    "gram": [],
+    "en": "many times; regularly",
+    "pat": [
+     "often + verb",
+     "how often …?",
+     "quite/very often",
+     "not often"
+    ],
+    "ex": [
+     "I often go swimming after work.",
+     "How often do you visit your grandparents?",
+     "It's often very hot in April.",
+     "We don't often eat out."
+    ],
+    "col": [
+     "very often",
+     "quite often",
+     "how often",
+     "not often",
+     "more often"
+    ],
+    "syn": [
+     "frequently"
+    ],
+    "opp": [
+     "rarely",
+     "seldom"
+    ]
+   },
+   {
+    "sp": "in many cases",
+    "gram": [],
+    "en": "in many cases or situations",
+    "pat": [
+     "often + verb"
+    ],
+    "ex": [
+     "Young people often find it hard to buy a flat.",
+     "Students often make this mistake."
+    ],
+    "col": [
+     "often find",
+     "often say"
+    ],
+    "syn": [
+     "commonly"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "every so often",
+    "label": "",
+    "en": "sometimes, but not regularly",
+    "ex": [
+     "Every so often we go to the cinema."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "how often?",
+    "text": "Answer how often with words like always, often, sometimes, never, or with phrases like once a week and twice a month.",
+    "right": [
+     "How often do you exercise? — Three times a week."
+    ]
+   }
+  ],
+  "mistake": null,
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "ok-adv",
+  "hw": "OK",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˌəʊˈkeɪ",
+   "us": "ˌoʊˈkeɪ"
+  },
+  "forms": [],
+  "note": "Also spelled okay. Informal.",
+  "senses": [
+   {
+    "sp": "well enough",
+    "gram": [
+     "informal"
+    ],
+    "en": "quite well; well enough",
+    "pat": [
+     "go OK",
+     "do OK",
+     "work OK"
+    ],
+    "ex": [
+     "Did the interview go OK?",
+     "The printer's working OK now.",
+     "She's doing OK at her new school."
+    ],
+    "col": [
+     "go OK",
+     "do OK",
+     "work OK"
+    ],
+    "syn": [
+     "all right",
+     "fine"
+    ]
+   },
+   {
+    "sp": "agreeing",
+    "gram": [
+     "spoken"
+    ],
+    "en": "used to say yes, or that you understand or agree",
+    "pat": [
+     "OK, …",
+     "OK then"
+    ],
+    "ex": [
+     "Can you bring some drinks? — OK.",
+     "OK, let's start.",
+     "OK then, see you tomorrow."
+    ],
+    "col": [
+     "OK then",
+     "OK, fine"
+    ],
+    "syn": [
+     "all right",
+     "yes"
+    ]
+   },
+   {
+    "sp": "checking",
+    "gram": [
+     "spoken"
+    ],
+    "en": "used at the end of a sentence to check that somebody agrees or understands",
+    "pat": [
+     "…, OK?"
+    ],
+    "ex": [
+     "I'll meet you at six, OK?",
+     "Don't tell anyone, OK?"
+    ],
+    "col": [
+     "…, OK?"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "OK",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "once-adv",
+  "hw": "once",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "wʌns",
+   "us": "wʌns"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "one time",
+    "gram": [],
+    "en": "one time only",
+    "pat": [
+     "once a day/week/year",
+     "only once",
+     "more than once"
+    ],
+    "ex": [
+     "I go to the gym once a week.",
+     "I've only been to Hanoi once.",
+     "Take this medicine once a day.",
+     "I've told you more than once!"
+    ],
+    "col": [
+     "once a week",
+     "once a day",
+     "only once",
+     "more than once",
+     "once more"
+    ]
+   },
+   {
+    "sp": "in the past",
+    "gram": [],
+    "en": "at some time in the past, but not now",
+    "pat": [
+     "once + verb",
+     "once upon a time"
+    ],
+    "ex": [
+     "This hotel was once a French school.",
+     "My grandfather once lived in Paris.",
+     "Once upon a time, there was a poor fisherman."
+    ],
+    "col": [
+     "once upon a time",
+     "was once"
+    ],
+    "syn": [
+     "formerly"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "at once",
+    "label": "",
+    "en": "immediately",
+    "ex": [
+     "Come here at once!"
+    ]
+   },
+   {
+    "idiom": "once again",
+    "label": "",
+    "en": "one more time",
+    "ex": [
+     "Once again, thank you for coming."
+    ]
+   },
+   {
+    "idiom": "once in a while",
+    "label": "",
+    "en": "sometimes, but not often",
+    "ex": [
+     "We eat out once in a while."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "once",
+    "pos": "conjunction"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "only-adv",
+  "hw": "only",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈəʊnli",
+   "us": "ˈoʊnli"
+  },
+  "forms": [],
+  "note": "Only usually goes before the word or phrase it is about.",
+  "senses": [
+   {
+    "sp": "no more",
+    "gram": [],
+    "en": "no more than; and nobody or nothing else",
+    "pat": [
+     "only + number",
+     "only + noun/phrase",
+     "only for …"
+    ],
+    "ex": [
+     "The tickets are only 50,000 dong.",
+     "Only five students came to class today.",
+     "This room is for teachers only.",
+     "I only want a small piece."
+    ],
+    "col": [
+     "only one",
+     "only a few",
+     "only for",
+     "only just"
+    ],
+    "syn": [
+     "just"
+    ]
+   },
+   {
+    "sp": "recently",
+    "gram": [],
+    "en": "not long ago",
+    "pat": [
+     "only just",
+     "only yesterday"
+    ],
+    "ex": [
+     "I only arrived yesterday.",
+     "She's only just started her new job."
+    ],
+    "col": [
+     "only just",
+     "only yesterday"
+    ],
+    "syn": [
+     "just"
+    ]
+   },
+   {
+    "sp": "not until",
+    "gram": [],
+    "en": "not before a time or until something happens",
+    "pat": [
+     "only then",
+     "only when/after …"
+    ],
+    "ex": [
+     "The shop only opens at ten.",
+     "Only then did I understand the problem."
+    ],
+    "col": [
+     "only then",
+     "only when"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "not only … but also",
+    "label": "",
+    "en": "used to add a second, often more surprising, fact",
+    "ex": [
+     "She's not only my teacher but also my friend."
+    ]
+   },
+   {
+    "idiom": "if only",
+    "label": "",
+    "en": "used to say that you wish something were true",
+    "ex": [
+     "If only I had more time!"
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "only",
+    "pos": "adjective"
+   },
+   {
+    "w": "only",
+    "pos": "conjunction"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "Only I have one sister.",
+   "good": "I only have one sister.",
+   "why": "put only before the word it is about"
+  },
+  "batch": 122,
+  "rev": 2
+ },
+ {
+  "id": "out-adv",
+  "hw": "out",
+  "pos": "adverb",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "aʊt",
+   "us": "aʊt"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "leaving a place",
+    "gram": [],
+    "en": "away from the inside of a place or thing",
+    "pat": [
+     "go/come/get out",
+     "out of something",
+     "take something out"
+    ],
+    "ex": [
+     "She opened the door and went out.",
+     "Get out of the car carefully.",
+     "He took his phone out of his pocket.",
+     "Let the cat out, please."
+    ],
+    "col": [
+     "go out",
+     "get out",
+     "come out",
+     "take out",
+     "out of"
+    ],
+    "opp": [
+     "in"
+    ]
+   },
+   {
+    "sp": "not at home",
+    "gram": [],
+    "en": "not at home or not at your place of work",
+    "pat": [
+     "be out",
+     "go out (for dinner)",
+     "eat out"
+    ],
+    "ex": [
+     "Sorry, my mum's out at the moment.",
+     "We're going out for dinner tonight.",
+     "Let's eat out this weekend."
+    ],
+    "col": [
+     "be out",
+     "go out",
+     "eat out",
+     "night out"
+    ],
+    "opp": [
+     "in"
+    ]
+   },
+   {
+    "sp": "away/far",
+    "gram": [],
+    "en": "far away from a town, the land or the centre",
+    "pat": [
+     "out at sea",
+     "out in the country"
+    ],
+    "ex": [
+     "The fishermen were out at sea for three days.",
+     "They live out in the country, far from the city."
+    ],
+    "col": [
+     "out at sea",
+     "out in the country"
+    ]
+   },
+   {
+    "sp": "seen/known",
+    "gram": [],
+    "en": "so that people can see, buy or know it",
+    "pat": [
+     "come out",
+     "be out"
+    ],
+    "ex": [
+     "The sun came out after the rain.",
+     "Her new book is out next month.",
+     "The secret is out — everyone knows."
+    ],
+    "col": [
+     "come out",
+     "be out"
+    ]
+   },
+   {
+    "sp": "not burning",
+    "gram": [],
+    "en": "no longer burning or giving light",
+    "pat": [
+     "go out",
+     "put something out"
+    ],
+    "ex": [
+     "The fire went out in the night.",
+     "Put the candles out before you go to bed."
+    ],
+    "col": [
+     "go out",
+     "put out"
+    ]
+   },
+   {
+    "sp": "to the end",
+    "gram": [],
+    "en": "completely, or until the end",
+    "pat": [
+     "clean/sort something out",
+     "run out (of something)"
+    ],
+    "ex": [
+     "We've run out of milk.",
+     "I need to clean out my wardrobe.",
+     "I need to sort out my notes before the exam."
+    ],
+    "col": [
+     "run out",
+     "clean out",
+     "sort out"
+    ]
+   },
+   {
+    "sp": "loud",
+    "gram": [],
+    "en": "loudly, so that people can hear",
+    "pat": [
+     "read/call/shout out",
+     "out loud"
+    ],
+    "ex": [
+     "Read the sentence out loud.",
+     "She called out my name across the room."
+    ],
+    "col": [
+     "out loud",
+     "call out",
+     "read out",
+     "shout out"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "out",
+    "pos": "preposition"
+   },
+   {
+    "w": "out",
+    "pos": "adjective"
+   },
+   {
+    "w": "outside",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "out or out of?",
+    "text": "Use out of before a noun: She ran out of the room. Use out alone at the end: She ran out. In American English, out without of is also used before some nouns, such as door and window.",
+    "right": [
+     "He walked out of the shop."
+    ],
+    "wrong": [
+     "He walked out the shop."
+    ]
+   }
+  ],
+  "mistake": null,
+  "batch": 122,
+  "rev": 2
+ }
+]
