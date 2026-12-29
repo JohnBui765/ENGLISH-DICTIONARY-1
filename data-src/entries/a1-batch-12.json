@@ -1,0 +1,5040 @@
+[
+ {
+  "id": "dream-n",
+  "hw": "dream",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "driːm",
+   "us": "driːm"
+  },
+  "forms": [
+   "dreams"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "sleep",
+    "gram": [
+     "C"
+    ],
+    "en": "the pictures and events that you see in your mind while you are asleep",
+    "pat": [
+     "have a dream (about something)",
+     "in a dream"
+    ],
+    "ex": [
+     "I had a strange dream about my old school last night.",
+     "In my dream, I was flying over Hanoi.",
+     "Do you usually remember your dreams in the morning?"
+    ],
+    "col": [
+     "have a dream",
+     "bad dream",
+     "strange dream",
+     "in a dream"
+    ]
+   },
+   {
+    "sp": "hope",
+    "gram": [
+     "C"
+    ],
+    "en": "something that you want very much to have or do in the future",
+    "pat": [
+     "somebody's dream is to do something",
+     "a dream of (doing) something",
+     "dream + noun"
+    ],
+    "ex": [
+     "Her dream is to open a small café by the sea.",
+     "He finally achieved his dream of studying abroad.",
+     "Living in the countryside is my parents' dream.",
+     "She got her dream job at a design company."
+    ],
+    "col": [
+     "achieve a dream",
+     "follow your dream",
+     "lifelong dream",
+     "dream job",
+     "dream house"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "a dream come true",
+    "label": "",
+    "en": "something that you wanted very much and that has now really happened",
+    "ex": [
+     "Seeing snow for the first time was a dream come true for the children."
+    ]
+   },
+   {
+    "idiom": "in your dreams",
+    "label": "informal, spoken",
+    "en": "used to tell somebody that the thing they hope for will not happen",
+    "ex": [
+     "'I'll beat you easily.' 'In your dreams!'"
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "dreamer",
+    "pos": "noun"
+   },
+   {
+    "w": "dreamy",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "dress-n",
+  "hw": "dress",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "dres",
+   "us": "dres"
+  },
+  "forms": [
+   "dresses"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "clothing",
+    "gram": [
+     "C"
+    ],
+    "en": "a piece of clothing for a woman or girl that covers the top of the body and goes down over the legs",
+    "pat": [
+     "wear a dress",
+     "in a dress"
+    ],
+    "ex": [
+     "She wore a long red dress to the wedding.",
+     "I bought a cotton summer dress at the market.",
+     "The girl in the blue dress is my cousin."
+    ],
+    "col": [
+     "long dress",
+     "short dress",
+     "wedding dress",
+     "summer dress",
+     "wear a dress"
+    ]
+   },
+   {
+    "sp": "type of clothes",
+    "gram": [
+     "U"
+    ],
+    "en": "clothes of a certain kind, for example for a special event or from a certain country",
+    "pat": [
+     "traditional/formal/casual dress",
+     "in … dress"
+    ],
+    "ex": [
+     "The dancers performed in traditional dress.",
+     "The invitation says that formal dress is required.",
+     "Casual dress is fine at our office on Fridays."
+    ],
+    "col": [
+     "traditional dress",
+     "formal dress",
+     "casual dress",
+     "national dress"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "drink-n",
+  "hw": "drink",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "drɪŋk",
+   "us": "drɪŋk"
+  },
+  "forms": [
+   "drinks"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "liquid",
+    "gram": [
+     "C, U"
+    ],
+    "en": "water, tea, juice or something else that you have when you are thirsty, or a glass or cup of it",
+    "pat": [
+     "a drink of something",
+     "have a drink",
+     "get somebody a drink"
+    ],
+    "ex": [
+     "Can I get you a drink?",
+     "We stopped for a cold drink in the shade.",
+     "Food and drink are not allowed in the library.",
+     "He took a long drink of water after the race."
+    ],
+    "col": [
+     "cold drink",
+     "hot drink",
+     "soft drink",
+     "have a drink",
+     "food and drink"
+    ]
+   },
+   {
+    "sp": "alcohol",
+    "gram": [
+     "C, U"
+    ],
+    "en": "alcohol, or a glass of beer, wine or something similar",
+    "pat": [
+     "go for a drink",
+     "buy somebody a drink"
+    ],
+    "ex": [
+     "Let's go for a drink after work on Friday.",
+     "He never has a drink when he's driving.",
+     "Can I buy you a drink to say thank you?"
+    ],
+    "col": [
+     "go for a drink",
+     "buy somebody a drink",
+     "have a drink",
+     "drink problem"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "drinker",
+    "pos": "noun"
+   },
+   {
+    "w": "drinkable",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "drive-n",
+  "hw": "drive",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "draɪv",
+   "us": "draɪv"
+  },
+  "forms": [
+   "drives"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "journey",
+    "gram": [
+     "C"
+    ],
+    "en": "a journey in a car",
+    "pat": [
+     "go for a drive",
+     "a two-hour drive",
+     "an hour's drive (from somewhere)"
+    ],
+    "ex": [
+     "It's a two-hour drive from Ho Chi Minh City to Vung Tau.",
+     "Let's go for a drive along the coast.",
+     "The drive to the airport took longer than we expected.",
+     "The hotel is only ten minutes' drive from the beach."
+    ],
+    "col": [
+     "long drive",
+     "short drive",
+     "go for a drive",
+     "an hour's drive"
+    ]
+   },
+   {
+    "sp": "road to a house",
+    "gram": [
+     "C"
+    ],
+    "en": "a short private road between a street and a house, where you can leave a car",
+    "pat": [
+     "in/on the drive"
+    ],
+    "ex": [
+     "Dad parked the car in the drive.",
+     "There were three cars on their drive, so we knew they were home."
+    ],
+    "col": [
+     "park in the drive",
+     "on the drive"
+    ],
+    "syn": [
+     "driveway"
+    ]
+   },
+   {
+    "sp": "computer",
+    "gram": [
+     "C"
+    ],
+    "en": "the part of a computer, or a small thing that you put into it, that keeps information",
+    "pat": [
+     "on a drive",
+     "save something to a drive"
+    ],
+    "ex": [
+     "Save the file to the D drive.",
+     "I keep a copy of all my photos on an external drive.",
+     "The hard drive in my old laptop is almost full."
+    ],
+    "col": [
+     "hard drive",
+     "external drive",
+     "USB drive"
+    ]
+   },
+   {
+    "sp": "energy",
+    "gram": [
+     "U"
+    ],
+    "en": "a strong wish to work hard and do well",
+    "pat": [
+     "the drive to do something"
+    ],
+    "ex": [
+     "She has the drive to become a top doctor.",
+     "The new manager brought energy and drive to the team."
+    ],
+    "col": [
+     "lack drive",
+     "energy and drive"
+    ]
+   },
+   {
+    "sp": "group effort",
+    "gram": [
+     "C"
+    ],
+    "en": "a plan by a group of people to get something done, for example to collect money or change something",
+    "pat": [
+     "a drive to do something",
+     "a drive for something"
+    ],
+    "ex": [
+     "The city has started a drive to cut plastic waste.",
+     "The school held a drive to collect books for children in the mountains."
+    ],
+    "col": [
+     "start a drive",
+     "fund-raising drive"
+    ],
+    "syn": [
+     "campaign"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "driver",
+    "pos": "noun"
+   },
+   {
+    "w": "driveway",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "driver-n",
+  "hw": "driver",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈdraɪvə",
+   "us": "ˈdraɪvər"
+  },
+  "forms": [
+   "drivers"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "vehicle",
+    "gram": [
+     "C"
+    ],
+    "en": "a person who controls a car, bus, taxi or lorry, often as their job",
+    "pat": [
+     "a bus/taxi/lorry driver",
+     "a careful/good driver"
+    ],
+    "ex": [
+     "The taxi driver took us straight to the hotel.",
+     "My dad is a very careful driver.",
+     "The bus driver waited for an old man to get on.",
+     "Drivers must slow down near schools."
+    ],
+    "col": [
+     "bus driver",
+     "taxi driver",
+     "careful driver",
+     "learner driver",
+     "driver's seat"
+    ]
+   },
+   {
+    "sp": "computer",
+    "gram": [
+     "C",
+     "technical"
+    ],
+    "en": "a piece of software that lets a computer work with another machine, such as a printer",
+    "pat": [
+     "install/update a driver"
+    ],
+    "ex": [
+     "You may need to install a new driver for the printer.",
+     "Try updating your drivers if the sound stops working."
+    ],
+    "col": [
+     "install a driver",
+     "update a driver",
+     "printer driver"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "drum-n",
+  "hw": "drum",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "drʌm",
+   "us": "drʌm"
+  },
+  "forms": [
+   "drums"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "music",
+    "gram": [
+     "C"
+    ],
+    "en": "a round musical instrument that you hit with your hands or with special sticks",
+    "pat": [
+     "play the drums",
+     "on drums",
+     "beat a drum"
+    ],
+    "ex": [
+     "My brother plays the drums in a rock band.",
+     "We could hear drums from the festival two streets away.",
+     "The lion dancers move to the beat of the drums at Tet.",
+     "Tuan is on drums tonight, and Lan is singing."
+    ],
+    "col": [
+     "play the drums",
+     "beat a drum",
+     "drum kit",
+     "bass drum"
+    ]
+   },
+   {
+    "sp": "container",
+    "gram": [
+     "C"
+    ],
+    "en": "a large round container for oil, water or other things",
+    "pat": [
+     "an oil drum",
+     "a drum of something"
+    ],
+    "ex": [
+     "The workers rolled the empty oil drums onto the lorry.",
+     "They collect rainwater in a big plastic drum behind the house."
+    ],
+    "col": [
+     "oil drum",
+     "plastic drum",
+     "metal drum"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "drummer",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I play drum every weekend.",
+   "good": "I play the drums every weekend.",
+   "why": "say play the drums, with the and a plural"
+  },
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "dvd-n",
+  "hw": "DVD",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˌdiː viː ˈdiː",
+   "us": "ˌdiː viː ˈdiː"
+  },
+  "forms": [
+   "DVDs"
+  ],
+  "note": "Short for digital versatile disc.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "a thin, round piece of plastic with a film, music or other information on it, that you play on a computer or a special machine",
+    "pat": [
+     "on DVD",
+     "watch a DVD"
+    ],
+    "ex": [
+     "We watched an old cartoon on DVD last night.",
+     "The course book comes with a DVD of listening practice.",
+     "Hardly anyone buys DVDs now; most people watch films online.",
+     "My grandparents still have a DVD player in the living room."
+    ],
+    "col": [
+     "watch a DVD",
+     "on DVD",
+     "DVD player",
+     "burn a DVD"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "ear-n",
+  "hw": "ear",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɪə",
+   "us": "ɪr"
+  },
+  "forms": [
+   "ears"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "body part",
+    "gram": [
+     "C"
+    ],
+    "en": "one of the two parts on the sides of your head that you hear with",
+    "pat": [
+     "in somebody's ear",
+     "in one ear"
+    ],
+    "ex": [
+     "She said something quietly in my ear.",
+     "He wears a small silver ring in one ear.",
+     "My ears always hurt when the plane comes down.",
+     "The dog's ears went up when it heard the door."
+    ],
+    "col": [
+     "left ear",
+     "right ear",
+     "pierced ears",
+     "ear infection"
+    ]
+   },
+   {
+    "sp": "hearing",
+    "gram": [
+     "usually singular"
+    ],
+    "en": "the ability to hear the difference between sounds and to copy them well, especially in music or languages",
+    "pat": [
+     "an ear for something",
+     "a good ear"
+    ],
+    "ex": [
+     "She has a good ear for music.",
+     "You need a good ear to learn the tones in Vietnamese.",
+     "He has no ear for languages, but he works very hard."
+    ],
+    "col": [
+     "a good ear",
+     "an ear for music",
+     "an ear for languages"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "be all ears",
+    "label": "informal",
+    "en": "to be ready and keen to listen to somebody",
+    "ex": [
+     "Go on, tell me what happened — I'm all ears."
+    ]
+   },
+   {
+    "idiom": "play it by ear",
+    "label": "informal",
+    "en": "to decide what to do as things happen, and not plan everything before",
+    "ex": [
+     "We don't know what the weather will be like, so let's play it by ear."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "earache",
+    "pos": "noun"
+   },
+   {
+    "w": "earring",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "egg-n",
+  "hw": "egg",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "eɡ",
+   "us": "eɡ"
+  },
+  "forms": [
+   "eggs"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "food",
+    "gram": [
+     "C, U"
+    ],
+    "en": "the round thing with a hard shell that comes from a chicken or duck, which people cook and eat",
+    "pat": [
+     "boil/fry an egg",
+     "a boiled/fried egg"
+    ],
+    "ex": [
+     "I had two boiled eggs for breakfast.",
+     "Add the eggs to the flour and mix well.",
+     "There's a bit of egg on your shirt.",
+     "Do you want your eggs fried or boiled?"
+    ],
+    "col": [
+     "boiled egg",
+     "fried egg",
+     "scrambled eggs",
+     "a dozen eggs",
+     "egg yolk"
+    ]
+   },
+   {
+    "sp": "baby animal",
+    "gram": [
+     "C"
+    ],
+    "en": "the round thing that a female bird, fish, snake or insect makes, and from which a baby animal comes out",
+    "pat": [
+     "lay an egg",
+     "eggs hatch"
+    ],
+    "ex": [
+     "The bird laid three eggs in the nest.",
+     "Sea turtles come to this beach at night to lay their eggs.",
+     "The eggs hatch after about two weeks."
+    ],
+    "col": [
+     "lay an egg",
+     "eggs hatch",
+     "bird's egg"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "put all your eggs in one basket",
+    "label": "",
+    "en": "to put all your money, time or hope into one plan, so that you could lose everything if it fails",
+    "ex": [
+     "Apply to a few universities — don't put all your eggs in one basket."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "eggshell",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "email-n",
+  "hw": "email",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈiːmeɪl",
+   "us": "ˈiːmeɪl"
+  },
+  "forms": [
+   "emails"
+  ],
+  "note": "Also written e-mail.",
+  "senses": [
+   {
+    "sp": "message",
+    "gram": [
+     "C"
+    ],
+    "en": "a message that you write on a computer or phone and send to somebody through the internet",
+    "pat": [
+     "send somebody an email",
+     "an email from/to somebody",
+     "an email about something"
+    ],
+    "ex": [
+     "I'll send you an email with all the details.",
+     "Did you get my email about the meeting?",
+     "She answers her emails before she starts work.",
+     "I got an email from my old teacher yesterday."
+    ],
+    "col": [
+     "send an email",
+     "get an email",
+     "reply to an email",
+     "check your emails",
+     "work email"
+    ]
+   },
+   {
+    "sp": "system",
+    "gram": [
+     "U"
+    ],
+    "en": "the system for sending messages from one computer or phone to another through the internet",
+    "pat": [
+     "by email"
+    ],
+    "ex": [
+     "We'll contact you by email when your order is ready.",
+     "Most of my work is done by email these days.",
+     "What's your email address?"
+    ],
+    "col": [
+     "by email",
+     "email address",
+     "email account"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "email as a verb",
+    "text": "Email is also a verb: you can email somebody or email something to somebody.",
+    "right": [
+     "I'll email you the photos tonight."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I will send you a mail tonight.",
+   "good": "I will send you an email tonight.",
+   "why": "say an email for one message; mail usually means letters that come by post"
+  },
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "end-n",
+  "hw": "end",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "end",
+   "us": "end"
+  },
+  "forms": [
+   "ends"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "last part",
+    "gram": [
+     "C",
+     "usually singular"
+    ],
+    "en": "the last part of a period of time, an event, a story or an activity",
+    "pat": [
+     "at the end (of something)",
+     "by the end (of something)",
+     "until the end",
+     "towards the end"
+    ],
+    "ex": [
+     "I'll pay you back at the end of the month.",
+     "The end of the film was really sad.",
+     "By the end of the course, you'll be able to order food in English.",
+     "We stayed until the very end of the concert."
+    ],
+    "col": [
+     "at the end",
+     "by the end",
+     "until the end",
+     "the very end",
+     "towards the end"
+    ],
+    "opp": [
+     "beginning",
+     "start"
+    ]
+   },
+   {
+    "sp": "stop",
+    "gram": [
+     "usually singular"
+    ],
+    "en": "the time when something stops and does not happen any more",
+    "pat": [
+     "come to an end",
+     "put an end to something",
+     "bring something to an end"
+    ],
+    "ex": [
+     "The holiday came to an end far too quickly.",
+     "The new law should put an end to the noise from the bars.",
+     "Both sides want to bring the fighting to an end."
+    ],
+    "col": [
+     "come to an end",
+     "put an end to",
+     "bring something to an end"
+    ]
+   },
+   {
+    "sp": "furthest part",
+    "gram": [
+     "C"
+    ],
+    "en": "the place where a street, a line or another long thing stops, or the part near it",
+    "pat": [
+     "at the end of something",
+     "the other/far end",
+     "from one end to the other"
+    ],
+    "ex": [
+     "Our house is at the end of the street.",
+     "Hold the other end of the rope, please.",
+     "The toilets are at the far end of the hall.",
+     "We walked from one end of the beach to the other."
+    ],
+    "col": [
+     "the other end",
+     "the far end",
+     "both ends",
+     "end of the street"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "in the end",
+    "label": "",
+    "en": "after a long time, or after a lot of thinking or problems",
+    "ex": [
+     "We looked at lots of flats, and in the end we chose the small one."
+    ]
+   },
+   {
+    "idiom": "make ends meet",
+    "label": "",
+    "en": "to have just enough money to pay for the things you need",
+    "ex": [
+     "With rents going up, many young families find it hard to make ends meet."
+    ]
+   },
+   {
+    "idiom": "for hours/days on end",
+    "label": "",
+    "en": "for many hours or days without stopping",
+    "ex": [
+     "It rained for days on end, and the streets were full of water."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "ending",
+    "pos": "noun"
+   },
+   {
+    "w": "endless",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "at the end or in the end?",
+    "text": "At the end (of something) means at the last point or part of it: at the end of the lesson. In the end means finally, after some time or some problems: In the end, we took a taxi."
+   }
+  ],
+  "mistake": {
+   "bad": "In the end of the lesson, we played a game.",
+   "good": "At the end of the lesson, we played a game.",
+   "why": "use at the end of something; in the end means finally"
+  },
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "engineer-n",
+  "hw": "engineer",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˌendʒɪˈnɪə",
+   "us": "ˌendʒɪˈnɪr"
+  },
+  "forms": [
+   "engineers"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "job",
+    "gram": [
+     "C"
+    ],
+    "en": "a person who has studied science and plans, builds or repairs machines, roads, bridges, buildings or computer systems",
+    "pat": [
+     "a software/civil engineer",
+     "work as an engineer"
+    ],
+    "ex": [
+     "My cousin works as a software engineer in Ho Chi Minh City.",
+     "Engineers are checking the bridge for damage after the storm.",
+     "She wants to become an engineer and build safer roads.",
+     "An engineer came to fix our internet connection."
+    ],
+    "col": [
+     "software engineer",
+     "civil engineer",
+     "electrical engineer",
+     "mechanical engineer"
+    ]
+   },
+   {
+    "sp": "train",
+    "gram": [
+     "C",
+     "AmE"
+    ],
+    "en": "a person whose job is to drive a train",
+    "pat": [
+     "a train engineer"
+    ],
+    "ex": [
+     "The engineer slowed the train as it came into the station.",
+     "The train engineer waved to the children by the track."
+    ],
+    "col": [
+     "train engineer"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "engineering",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "evening-n",
+  "hw": "evening",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈiːvnɪŋ",
+   "us": "ˈiːvnɪŋ"
+  },
+  "forms": [
+   "evenings"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "time of day",
+    "gram": [
+     "C, U"
+    ],
+    "en": "the part of the day between the end of the afternoon and the time when you go to bed",
+    "pat": [
+     "in the evening",
+     "on Monday/Friday evening",
+     "this/yesterday/tomorrow evening",
+     "every evening"
+    ],
+    "ex": [
+     "What are you doing this evening?",
+     "We usually have dinner at seven in the evening.",
+     "I go to my English class on Tuesday evenings.",
+     "It was a warm, quiet summer evening."
+    ],
+    "col": [
+     "this evening",
+     "every evening",
+     "Friday evening",
+     "spend the evening",
+     "late evening"
+    ]
+   },
+   {
+    "sp": "event",
+    "gram": [
+     "C"
+    ],
+    "en": "a party, concert or other planned event that happens after about six o'clock",
+    "pat": [
+     "a music/quiz evening",
+     "a lovely evening"
+    ],
+    "ex": [
+     "The school is holding a music evening for parents.",
+     "Thank you for a lovely evening — the food was wonderful."
+    ],
+    "col": [
+     "music evening",
+     "quiz evening",
+     "a lovely evening"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "good evening",
+    "label": "formal",
+    "en": "used to say hello to somebody in the evening",
+    "ex": [
+     "Good evening, everyone, and welcome to the show."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "evening or night?",
+    "text": "Evening is from about six o'clock until you go to bed. Night is the time when it is dark and most people sleep. Say Good evening to say hello. Good night is only for saying goodbye late in the day or before bed."
+   }
+  ],
+  "mistake": {
+   "bad": "We arrived at the party and said, 'Good night, everyone!'",
+   "good": "We arrived at the party and said, 'Good evening, everyone!'",
+   "why": "Good night is only for saying goodbye or before bed"
+  },
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "event-n",
+  "hw": "event",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɪˈvent",
+   "us": "ɪˈvent"
+  },
+  "forms": [
+   "events"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "happening",
+    "gram": [
+     "C"
+    ],
+    "en": "something that happens, especially something important or unusual",
+    "pat": [
+     "a major/important event",
+     "the events of …"
+    ],
+    "ex": [
+     "Getting married is one of the biggest events in a person's life.",
+     "The evening news covers the main events of the day.",
+     "Police are trying to find out about the events that led to the accident."
+    ],
+    "col": [
+     "major event",
+     "important event",
+     "recent events",
+     "sporting events"
+    ]
+   },
+   {
+    "sp": "planned activity",
+    "gram": [
+     "C"
+    ],
+    "en": "a party, concert, sports competition or other planned activity for a lot of people",
+    "pat": [
+     "hold/organise an event",
+     "an event for somebody"
+    ],
+    "ex": [
+     "The company holds a big event for its customers every year.",
+     "Tickets for the event sold out in two hours.",
+     "Our school is organising a charity event at Christmas."
+    ],
+    "col": [
+     "hold an event",
+     "organise an event",
+     "charity event",
+     "social event",
+     "music event"
+    ]
+   },
+   {
+    "sp": "sport",
+    "gram": [
+     "C"
+    ],
+    "en": "one of the separate competitions at a big sports meeting",
+    "pat": [
+     "win an event",
+     "the 100 metres event"
+    ],
+    "ex": [
+     "The 100 metres is the last event of the day.",
+     "She won gold medals in two swimming events."
+    ],
+    "col": [
+     "win an event",
+     "swimming event",
+     "main event"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "in the event of something",
+    "label": "formal",
+    "en": "if something happens",
+    "ex": [
+     "In the event of a fire, leave the building by the stairs."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "eventful",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "example-n",
+  "hw": "example",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɪɡˈzɑːmpl",
+   "us": "ɪɡˈzæmpl"
+  },
+  "forms": [
+   "examples"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "one of a kind",
+    "gram": [
+     "C"
+    ],
+    "en": "one thing that shows what other things of the same kind are like, or that shows how a rule works",
+    "pat": [
+     "an example of something",
+     "give an example",
+     "a good example"
+    ],
+    "ex": [
+     "Can you give me an example of a healthy breakfast?",
+     "Pho is a good example of Vietnamese street food.",
+     "The teacher wrote three examples on the board.",
+     "The old post office in Ho Chi Minh City is a fine example of French architecture."
+    ],
+    "col": [
+     "give an example",
+     "good example",
+     "clear example",
+     "typical example"
+    ]
+   },
+   {
+    "sp": "model to copy",
+    "gram": [
+     "C"
+    ],
+    "en": "a person, or something that a person does, that is good and that other people should copy",
+    "pat": [
+     "set an example (to/for somebody)",
+     "follow somebody's example",
+     "an example to somebody"
+    ],
+    "ex": [
+     "Parents should set a good example for their children.",
+     "She works so hard — she's an example to all of us.",
+     "I followed my sister's example and started cycling to work."
+    ],
+    "col": [
+     "set an example",
+     "set a good example",
+     "follow somebody's example"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "for example",
+    "label": "",
+    "en": "used when you give one thing that shows what you mean",
+    "ex": [
+     "Some fruits, for example mangoes and lychees, are much cheaper in summer."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "Can you make an example?",
+   "good": "Can you give an example?",
+   "why": "say give an example, not make an example"
+  },
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "excuse-n",
+  "hw": "excuse",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɪkˈskjuːs",
+   "us": "ɪkˈskjuːs"
+  },
+  "forms": [
+   "excuses"
+  ],
+  "note": "The noun ends with an s sound; the verb excuse ends with a z sound.",
+  "senses": [
+   {
+    "sp": "reason for doing wrong",
+    "gram": [
+     "C"
+    ],
+    "en": "a reason, true or not, that you give to explain why you did something wrong or did not do something",
+    "pat": [
+     "an excuse for (doing) something",
+     "make an excuse",
+     "no excuse for something"
+    ],
+    "ex": [
+     "What's your excuse for being late this time?",
+     "He made an excuse and left the party early.",
+     "There's no excuse for being rude to the staff.",
+     "Stop making excuses and start studying."
+    ],
+    "col": [
+     "make an excuse",
+     "good excuse",
+     "poor excuse",
+     "no excuse"
+    ]
+   },
+   {
+    "sp": "reason to do",
+    "gram": [
+     "C"
+    ],
+    "en": "a reason that lets you do something that you want to do",
+    "pat": [
+     "an excuse to do something",
+     "an excuse for something"
+    ],
+    "ex": [
+     "The rain was a good excuse to stay in and watch films.",
+     "I'm looking for an excuse to visit Da Nang again.",
+     "Her birthday is the perfect excuse for a party."
+    ],
+    "col": [
+     "a good excuse",
+     "the perfect excuse",
+     "any excuse"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "inexcusable",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "excuse or apology?",
+    "text": "An apology is when you say you are sorry. An excuse is the reason you give for doing something wrong: I'm sorry I'm late (apology) — my bike broke down (excuse)."
+   }
+  ],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "eye-n",
+  "hw": "eye",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "aɪ",
+   "us": "aɪ"
+  },
+  "forms": [
+   "eyes"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "body part",
+    "gram": [
+     "C"
+    ],
+    "en": "one of the two parts of your face that you see with",
+    "pat": [
+     "open/close your eyes",
+     "brown/blue eyes"
+    ],
+    "ex": [
+     "She has big dark eyes and long hair.",
+     "Close your eyes and make a wish.",
+     "My eyes are tired after looking at a screen all day.",
+     "He opened one eye and looked at the clock."
+    ],
+    "col": [
+     "brown eyes",
+     "close your eyes",
+     "open your eyes",
+     "tired eyes",
+     "eye test"
+    ]
+   },
+   {
+    "sp": "ability",
+    "gram": [
+     "usually singular"
+    ],
+    "en": "the ability to see quickly what is good, interesting or wrong",
+    "pat": [
+     "an eye for something",
+     "a good eye"
+    ],
+    "ex": [
+     "He has a good eye for colour.",
+     "You need an eye for detail to work as an editor."
+    ],
+    "col": [
+     "a good eye",
+     "an eye for detail"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "keep an eye on somebody/something",
+    "label": "",
+    "en": "to watch somebody or something to make sure that they are safe or that nothing bad happens",
+    "ex": [
+     "Can you keep an eye on my bag while I go to the toilet?"
+    ]
+   },
+   {
+    "idiom": "catch somebody's eye",
+    "label": "",
+    "en": "to make somebody notice you or look at something",
+    "ex": [
+     "A small blue painting in the corner caught my eye."
+    ]
+   },
+   {
+    "idiom": "see eye to eye (with somebody)",
+    "label": "",
+    "en": "to agree with somebody",
+    "ex": [
+     "My brother and I don't always see eye to eye about money."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "eyesight",
+    "pos": "noun"
+   },
+   {
+    "w": "eyebrow",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "face-n",
+  "hw": "face",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "feɪs",
+   "us": "feɪs"
+  },
+  "forms": [
+   "faces"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "front of head",
+    "gram": [
+     "C"
+    ],
+    "en": "the front part of the head, where the eyes, nose and mouth are",
+    "pat": [
+     "wash your face",
+     "a smile on somebody's face"
+    ],
+    "ex": [
+     "She has a round, friendly face.",
+     "Wash your face before you go to bed.",
+     "He had a big smile on his face.",
+     "Wear a hat to keep the sun off your face."
+    ],
+    "col": [
+     "round face",
+     "friendly face",
+     "wash your face",
+     "smile on somebody's face"
+    ]
+   },
+   {
+    "sp": "look",
+    "gram": [
+     "C"
+    ],
+    "en": "the way somebody looks that shows how they feel",
+    "pat": [
+     "somebody's face goes red",
+     "a happy/sad face"
+    ],
+    "ex": [
+     "You should have seen her face when she opened the present!",
+     "His face went red when the teacher called his name.",
+     "The children's happy faces made the long trip worth it."
+    ],
+    "col": [
+     "happy face",
+     "sad face",
+     "somebody's face goes red"
+    ]
+   },
+   {
+    "sp": "side",
+    "gram": [
+     "C"
+    ],
+    "en": "the front of a clock or watch, or one side of a mountain or building",
+    "pat": [
+     "the face of a clock",
+     "the north/south face"
+    ],
+    "ex": [
+     "The face of my watch is cracked.",
+     "They climbed the north face of the mountain."
+    ],
+    "col": [
+     "clock face",
+     "north face",
+     "rock face"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "face to face",
+    "label": "",
+    "en": "if two people meet face to face, they are in the same place and can see each other",
+    "ex": [
+     "We've only chatted online — we've never met face to face."
+    ]
+   },
+   {
+    "idiom": "pull/make a face",
+    "label": "",
+    "en": "to move your face in a funny way, often to show that you do not like something",
+    "ex": [
+     "The child pulled a face when she tasted the bitter melon."
+    ]
+   },
+   {
+    "idiom": "lose face",
+    "label": "",
+    "en": "to lose the respect of other people because of something you did",
+    "ex": [
+     "He didn't want to lose face in front of his staff."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "facial",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "factory-n",
+  "hw": "factory",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈfæktri, ˈfæktəri",
+   "us": "ˈfæktəri"
+  },
+  "forms": [
+   "factories"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "a building or group of buildings where people use machines to make large numbers of things to sell",
+    "pat": [
+     "work in a factory",
+     "a shoe/car factory"
+    ],
+    "ex": [
+     "My aunt works in a shoe factory near Ho Chi Minh City.",
+     "The factory makes about five hundred bikes a day.",
+     "Many factories have moved out of the city centre.",
+     "Smoke from the factories makes the air dirty."
+    ],
+    "col": [
+     "car factory",
+     "shoe factory",
+     "factory worker",
+     "work in a factory",
+     "build a factory"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "fairy-n",
+  "hw": "fairy",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈfeəri",
+   "us": "ˈferi"
+  },
+  "forms": [
+   "fairies"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "in stories, a very small person with wings who can do magic",
+    "pat": [
+     "a good fairy",
+     "a fairy tale/story"
+    ],
+    "ex": [
+     "In the story, a fairy gives the poor boy three wishes.",
+     "The little girl dressed up as a fairy for her birthday party.",
+     "My grandmother used to tell me stories about fairies living in the forest."
+    ],
+    "col": [
+     "fairy tale",
+     "fairy story",
+     "good fairy",
+     "fairy wings"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "family-n",
+  "hw": "family",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈfæməli, ˈfæmli",
+   "us": "ˈfæməli, ˈfæmli"
+  },
+  "forms": [
+   "families"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "parents and children",
+    "gram": [
+     "C"
+    ],
+    "en": "a group of people made up of parents and their children",
+    "pat": [
+     "in somebody's family",
+     "a big/small family",
+     "a family of four"
+    ],
+    "ex": [
+     "There are five people in my family.",
+     "She comes from a big family in Can Tho.",
+     "We always spend Tet with my family in Hue.",
+     "This flat is perfect for a young family."
+    ],
+    "col": [
+     "big family",
+     "young family",
+     "family member",
+     "family life",
+     "family of four"
+    ]
+   },
+   {
+    "sp": "children",
+    "gram": [
+     "C",
+     "usually singular"
+    ],
+    "en": "the children of a person or of a couple",
+    "pat": [
+     "start a family",
+     "bring up a family",
+     "have a family"
+    ],
+    "ex": [
+     "They want to start a family next year.",
+     "It's hard to bring up a family on one small salary.",
+     "With a young family to feed, they rarely eat out."
+    ],
+    "col": [
+     "start a family",
+     "bring up a family",
+     "raise a family"
+    ]
+   },
+   {
+    "sp": "relatives",
+    "gram": [
+     "C"
+    ],
+    "en": "a bigger group that includes your grandparents, aunts, uncles, cousins and so on",
+    "pat": [
+     "the whole family",
+     "somebody's family has done something"
+    ],
+    "ex": [
+     "My whole family came to the wedding, even my cousins from Canada.",
+     "His family has lived in this village for two hundred years.",
+     "We have family in Australia, so we visit every few years."
+    ],
+    "col": [
+     "whole family",
+     "extended family",
+     "family tree",
+     "family history"
+    ]
+   },
+   {
+    "sp": "group of things",
+    "gram": [
+     "C"
+    ],
+    "en": "a group of animals, plants, languages or other things that are the same in some ways",
+    "pat": [
+     "the … family",
+     "a family of languages"
+    ],
+    "ex": [
+     "Lions and tigers belong to the cat family.",
+     "English and German come from the same family of languages."
+    ],
+    "col": [
+     "the cat family",
+     "family of languages"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "run in the family",
+    "label": "",
+    "en": "if something runs in the family, many people in the family have it",
+    "ex": [
+     "Good singing voices run in the family — my mother and both my aunts sing."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "family + singular or plural verb",
+    "text": "In British English, family can take a singular or a plural verb when you mean the people in it. Use a singular verb when you mean the family as one unit.",
+    "right": [
+     "My family are all coming for dinner.",
+     "The average family has two children."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "My family has four people.",
+   "good": "There are four people in my family.",
+   "why": "this sounds unnatural in English; to give the number, say there are … people in my family"
+  },
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "fan-n",
+  "hw": "fan",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "fæn",
+   "us": "fæn"
+  },
+  "forms": [
+   "fans"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "supporter",
+    "gram": [
+     "C"
+    ],
+    "en": "a person who likes a certain sport, team, singer or kind of music very much and follows them closely",
+    "pat": [
+     "a fan of somebody/something",
+     "a big fan",
+     "a football/music fan"
+    ],
+    "ex": [
+     "Thousands of football fans filled the streets after the match.",
+     "I'm a big fan of Korean dramas.",
+     "The singer stopped to take photos with her fans.",
+     "He's not a fan of spicy food."
+    ],
+    "col": [
+     "big fan",
+     "huge fan",
+     "football fan",
+     "music fan",
+     "fan club"
+    ]
+   },
+   {
+    "sp": "machine",
+    "gram": [
+     "C"
+    ],
+    "en": "a machine with parts that turn round fast to move the air and make a room cooler, or a thing that you wave in your hand to do this",
+    "pat": [
+     "turn on/off the fan",
+     "switch on/off the fan"
+    ],
+    "ex": [
+     "Can you turn on the fan? It's so hot in here.",
+     "Most homes in the village have a ceiling fan, not air conditioning.",
+     "She waved a paper fan in front of her face.",
+     "The fan in my laptop is making a strange noise."
+    ],
+    "col": [
+     "electric fan",
+     "ceiling fan",
+     "paper fan",
+     "turn on the fan"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "It's hot. Please open the fan.",
+   "good": "It's hot. Please turn on the fan.",
+   "why": "say turn on or switch on a fan, a light or a machine"
+  },
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "farm-n",
+  "hw": "farm",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "fɑːm",
+   "us": "fɑːrm"
+  },
+  "forms": [
+   "farms"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "an area of land, with its buildings, where people grow plants for food or keep animals",
+    "pat": [
+     "on a farm",
+     "work on a farm",
+     "a fish/dairy farm"
+    ],
+    "ex": [
+     "My grandparents have a small farm in the Mekong Delta.",
+     "She grew up on a farm and loves animals.",
+     "The school trip was to a farm, where we helped feed the cows.",
+     "There are several fish farms along the river."
+    ],
+    "col": [
+     "on a farm",
+     "work on a farm",
+     "small farm",
+     "fish farm",
+     "farm animals"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "farmer",
+    "pos": "noun"
+   },
+   {
+    "w": "farming",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "My uncle works in a farm.",
+   "good": "My uncle works on a farm.",
+   "why": "use on with a farm"
+  },
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "farmer-n",
+  "hw": "farmer",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈfɑːmə",
+   "us": "ˈfɑːrmər"
+  },
+  "forms": [
+   "farmers"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "a person whose job is growing plants for food or keeping animals on a piece of land",
+    "pat": [
+     "a rice/dairy farmer",
+     "a local farmer"
+    ],
+    "ex": [
+     "Rice farmers in the Mekong Delta are worried about the dry season.",
+     "My uncle is a farmer; he keeps pigs and chickens.",
+     "Local farmers sell their vegetables at the market every morning.",
+     "The heavy rain destroyed many farmers' crops this year."
+    ],
+    "col": [
+     "rice farmer",
+     "dairy farmer",
+     "local farmer",
+     "small farmer",
+     "farmers' market"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "farm",
+    "pos": "noun"
+   },
+   {
+    "w": "farming",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "father-n",
+  "hw": "father",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈfɑːðə",
+   "us": "ˈfɑːðər"
+  },
+  "forms": [
+   "fathers"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "parent",
+    "gram": [
+     "C"
+    ],
+    "en": "a man who has a child; your male parent",
+    "pat": [
+     "somebody's father",
+     "become a father"
+    ],
+    "ex": [
+     "My father works as a bus driver.",
+     "He became a father at the age of twenty-five.",
+     "She looks just like her father.",
+     "Many fathers now take time off work when a baby is born."
+    ],
+    "col": [
+     "become a father",
+     "proud father",
+     "father and son",
+     "single father",
+     "Father's Day"
+    ]
+   },
+   {
+    "sp": "priest",
+    "gram": [
+     "C"
+    ],
+    "en": "a title for some men who lead a church",
+    "pat": [
+     "Father + name"
+    ],
+    "ex": [
+     "Father Thomas visits the hospital every Sunday.",
+     "We asked Father Paul to say a few words at the wedding."
+    ],
+    "col": [
+     "Father + name"
+    ]
+   },
+   {
+    "sp": "first person",
+    "gram": [
+     "C"
+    ],
+    "en": "the first man to start an important idea or a new way of doing something",
+    "pat": [
+     "the father of something"
+    ],
+    "ex": [
+     "He is often called the father of modern science.",
+     "The museum tells the story of the father of modern printing."
+    ],
+    "col": [
+     "the father of modern …"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "fatherhood",
+    "pos": "noun"
+   },
+   {
+    "w": "fatherly",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "favorite-n",
+  "hw": "favorite",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈfeɪvərɪt",
+   "us": "ˈfeɪvərɪt"
+  },
+  "forms": [
+   "favourites"
+  ],
+  "note": "BrE favourite, favourites; AmE favorite, favorites. Favourite is also very common as an adjective: my favourite colour.",
+  "senses": [
+   {
+    "sp": "thing you like",
+    "gram": [
+     "C"
+    ],
+    "en": "a person or thing that you like more than all the others of the same kind",
+    "pat": [
+     "somebody's favourite",
+     "a favourite with/of somebody"
+    ],
+    "ex": [
+     "Of all her songs, this one is my favourite.",
+     "Which of these dishes is your favourite?",
+     "Mango ice cream is a big favourite with children.",
+     "Good teachers don't have favourites in the class."
+    ],
+    "col": [
+     "my favourite",
+     "a big favourite",
+     "an old favourite",
+     "have favourites"
+    ]
+   },
+   {
+    "sp": "likely winner",
+    "gram": [
+     "C"
+    ],
+    "en": "the person, team or animal that most people think will win",
+    "pat": [
+     "the favourite to win something",
+     "the favourite for something"
+    ],
+    "ex": [
+     "Brazil are the favourites to win the cup.",
+     "The young runner beat the favourite in the final.",
+     "She's the clear favourite for the top job."
+    ],
+    "col": [
+     "the favourite to win",
+     "clear favourite",
+     "hot favourite"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "favouritism",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "british-american",
+    "title": "favourite or favorite?",
+    "text": "British English writes favourite; American English writes favorite. They sound the same. The examples here use the British spelling."
+   }
+  ],
+  "mistake": {
+   "bad": "Pho is my most favourite food.",
+   "good": "Pho is my favourite food.",
+   "why": "favourite already means 'liked the most', so don't add most"
+  },
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "february-n",
+  "hw": "February",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈfebruəri, ˈfebjuəri",
+   "us": "ˈfebrueri, ˈfebjueri"
+  },
+  "forms": [
+   "Februaries"
+  ],
+  "note": "Always write February with a capital letter.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C, U"
+    ],
+    "en": "the second month of the year, between January and March",
+    "pat": [
+     "in February",
+     "on 14 February / on February 14th",
+     "last/next February"
+    ],
+    "ex": [
+     "Tet usually falls in late January or in February.",
+     "Hanoi is often cold and grey in February.",
+     "My contract ends on 28 February.",
+     "February is the shortest month of the year."
+    ],
+    "col": [
+     "in February",
+     "early February",
+     "late February",
+     "last February"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "We met in Febuary.",
+   "good": "We met in February.",
+   "why": "remember the r after the b, even when people don't say it"
+  },
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "feed-n",
+  "hw": "feed",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "fiːd",
+   "us": "fiːd"
+  },
+  "forms": [
+   "feeds"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "animal food",
+    "gram": [
+     "C, U"
+    ],
+    "en": "food for farm animals or pets",
+    "pat": [
+     "animal/chicken/fish feed"
+    ],
+    "ex": [
+     "The farmer buys feed for his pigs every week.",
+     "The price of chicken feed has gone up again.",
+     "Too much fish feed can make the water in the pond dirty."
+    ],
+    "col": [
+     "animal feed",
+     "chicken feed",
+     "fish feed"
+    ]
+   },
+   {
+    "sp": "online",
+    "gram": [
+     "C"
+    ],
+    "en": "a list of new posts, news or photos on a website or on your phone that changes all the time",
+    "pat": [
+     "in/on your feed",
+     "a news/live feed"
+    ],
+    "ex": [
+     "I saw your holiday photos in my news feed.",
+     "I spend too much time looking through my feed before bed.",
+     "The website shows a live feed of the match."
+    ],
+    "col": [
+     "news feed",
+     "live feed",
+     "social media feed"
+    ]
+   },
+   {
+    "sp": "baby's meal",
+    "gram": [
+     "C",
+     "BrE"
+    ],
+    "en": "a meal of milk for a baby",
+    "pat": [
+     "a night feed",
+     "give a baby a feed"
+    ],
+    "ex": [
+     "The baby has a feed every three hours.",
+     "She gave her son his last feed at midnight."
+    ],
+    "col": [
+     "night feed",
+     "last feed"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "feeling-n",
+  "hw": "feeling",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈfiːlɪŋ",
+   "us": "ˈfiːlɪŋ"
+  },
+  "forms": [
+   "feelings"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "in your mind",
+    "gram": [
+     "C"
+    ],
+    "en": "something that happens in your mind, such as being happy, angry or afraid",
+    "pat": [
+     "a feeling of something",
+     "a good/great/strange feeling"
+    ],
+    "ex": [
+     "It's a wonderful feeling to finish a long race.",
+     "I had a feeling of joy when I saw my family at the airport.",
+     "There's no better feeling than a cold shower after a hot day."
+    ],
+    "col": [
+     "a great feeling",
+     "a strange feeling",
+     "a feeling of joy",
+     "a feeling of fear"
+    ]
+   },
+   {
+    "sp": "emotions",
+    "gram": [
+     "plural"
+    ],
+    "en": "what a person feels inside, especially when this can easily be made sad or angry",
+    "pat": [
+     "hurt somebody's feelings",
+     "show/hide your feelings",
+     "feelings for somebody"
+    ],
+    "ex": [
+     "I'm sorry — I didn't mean to hurt your feelings.",
+     "He never shows his feelings in public.",
+     "She finds it hard to talk about her feelings."
+    ],
+    "col": [
+     "hurt somebody's feelings",
+     "show your feelings",
+     "hide your feelings",
+     "strong feelings"
+    ]
+   },
+   {
+    "sp": "in your body",
+    "gram": [
+     "C, U"
+    ],
+    "en": "something that you notice in your body, such as heat or cold",
+    "pat": [
+     "a feeling in something",
+     "no feeling in something"
+    ],
+    "ex": [
+     "I had a strange feeling in my stomach before the exam.",
+     "After sitting for so long, there was no feeling in my left leg."
+    ],
+    "col": [
+     "no feeling",
+     "a strange feeling in"
+    ]
+   },
+   {
+    "sp": "idea",
+    "gram": [
+     "C",
+     "usually singular"
+    ],
+    "en": "an idea that you can't explain or be sure about",
+    "pat": [
+     "have a feeling (that) …",
+     "a feeling about something"
+    ],
+    "ex": [
+     "I have a feeling it's going to rain later.",
+     "I had a funny feeling that someone was watching me.",
+     "I've got a good feeling about this interview."
+    ],
+    "col": [
+     "have a feeling",
+     "a funny feeling",
+     "a strong feeling",
+     "a good feeling about"
+    ]
+   },
+   {
+    "sp": "opinion",
+    "gram": [
+     "C, U"
+    ],
+    "en": "what a person thinks about something",
+    "pat": [
+     "feelings about/on something",
+     "strong feeling against something"
+    ],
+    "ex": [
+     "What are your feelings about moving abroad?",
+     "There is strong feeling in the village against the new road."
+    ],
+    "col": [
+     "strong feeling",
+     "feelings about",
+     "mixed feelings"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "festival-n",
+  "hw": "festival",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈfestɪvl",
+   "us": "ˈfestɪvl"
+  },
+  "forms": [
+   "festivals"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "celebration",
+    "gram": [
+     "C"
+    ],
+    "en": "a special day or time of year when people celebrate something, often with old customs",
+    "pat": [
+     "celebrate a festival",
+     "the … Festival"
+    ],
+    "ex": [
+     "Tet is the most important festival in Vietnam.",
+     "Children carry lanterns at the Mid-Autumn Festival.",
+     "Every village here has its own spring festival."
+    ],
+    "col": [
+     "spring festival",
+     "religious festival",
+     "Mid-Autumn Festival",
+     "celebrate a festival"
+    ]
+   },
+   {
+    "sp": "event",
+    "gram": [
+     "C"
+    ],
+    "en": "a group of concerts, films, plays or other events that happen in one place over a few days",
+    "pat": [
+     "a music/film/food festival",
+     "hold a festival"
+    ],
+    "ex": [
+     "We went to a music festival in the mountains last summer.",
+     "The city holds a film festival every November.",
+     "The food festival had dishes from all over the country."
+    ],
+    "col": [
+     "music festival",
+     "film festival",
+     "food festival",
+     "hold a festival",
+     "arts festival"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "festive",
+    "pos": "adjective"
+   },
+   {
+    "w": "festivity",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "fever-n",
+  "hw": "fever",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈfiːvə",
+   "us": "ˈfiːvər"
+  },
+  "forms": [
+   "fevers"
+  ],
+  "note": "In British English, people also say have a temperature.",
+  "senses": [
+   {
+    "sp": "high temperature",
+    "gram": [
+     "C, U"
+    ],
+    "en": "a body temperature that is higher than normal because you are ill",
+    "pat": [
+     "have a fever",
+     "a high fever"
+    ],
+    "ex": [
+     "She stayed home from school with a fever.",
+     "Drink lots of water if you have a high fever.",
+     "The baby has had a fever since last night.",
+     "Fever and a sore throat are common signs of flu."
+    ],
+    "col": [
+     "have a fever",
+     "high fever",
+     "slight fever",
+     "run a fever"
+    ]
+   },
+   {
+    "sp": "excitement",
+    "gram": [
+     "U"
+    ],
+    "en": "a time when a lot of people are very excited about something",
+    "pat": [
+     "football/World Cup fever"
+    ],
+    "ex": [
+     "Football fever has taken over the city before the final.",
+     "Election fever is starting to grow."
+    ],
+    "col": [
+     "football fever",
+     "World Cup fever"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "feverish",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I'm fever, so I can't come to class.",
+   "good": "I have a fever, so I can't come to class.",
+   "why": "fever is a noun, so say have a fever"
+  },
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "field-n",
+  "hw": "field",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "fiːld",
+   "us": "fiːld"
+  },
+  "forms": [
+   "fields"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "farm land",
+    "gram": [
+     "C"
+    ],
+    "en": "an area of land for growing plants for food or keeping animals, often with a fence or trees around it",
+    "pat": [
+     "in a field",
+     "a rice/corn field"
+    ],
+    "ex": [
+     "Cows were eating grass in the field next to the road.",
+     "Green rice fields go all the way to the mountains.",
+     "The farmers are out working in the fields."
+    ],
+    "col": [
+     "rice field",
+     "green fields",
+     "in the fields",
+     "open field"
+    ]
+   },
+   {
+    "sp": "sport",
+    "gram": [
+     "C"
+    ],
+    "en": "an area of grass where people play a sport",
+    "pat": [
+     "on the field",
+     "a football/sports field"
+    ],
+    "ex": [
+     "The children are playing football on the field behind the school.",
+     "The players ran onto the field to loud cheers."
+    ],
+    "col": [
+     "football field",
+     "sports field",
+     "playing field"
+    ]
+   },
+   {
+    "sp": "subject",
+    "gram": [
+     "C"
+    ],
+    "en": "a subject that people study or an area of work",
+    "pat": [
+     "in the field of something",
+     "an expert in the field"
+    ],
+    "ex": [
+     "She's a leading expert in the field of medicine.",
+     "He wants a job in the field of education.",
+     "Which field do you work in?"
+    ],
+    "col": [
+     "in the field of",
+     "field of study",
+     "expert in the field"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "in a field / on a field",
+    "text": "Use in for a farm field: The sheep are in the field. Use on for a sports field: The players are on the field."
+   }
+  ],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "fight-n",
+  "hw": "fight",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "faɪt",
+   "us": "faɪt"
+  },
+  "forms": [
+   "fights"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "using force",
+    "gram": [
+     "C"
+    ],
+    "en": "a situation in which people try to hurt each other, for example by hitting or kicking",
+    "pat": [
+     "a fight with somebody",
+     "a fight between A and B",
+     "get into a fight"
+    ],
+    "ex": [
+     "Two boys got into a fight in the playground.",
+     "A fight broke out outside the bar late last night.",
+     "He hurt his hand in a fight with his brother."
+    ],
+    "col": [
+     "get into a fight",
+     "start a fight",
+     "break up a fight",
+     "a fight breaks out"
+    ]
+   },
+   {
+    "sp": "argument",
+    "gram": [
+     "C",
+     "informal"
+    ],
+    "en": "an angry talk between people who do not agree",
+    "pat": [
+     "have a fight (with somebody)",
+     "a fight about/over something"
+    ],
+    "ex": [
+     "My parents had a big fight about money.",
+     "We had a fight over who should do the washing-up."
+    ],
+    "col": [
+     "have a fight",
+     "big fight",
+     "a fight about money"
+    ],
+    "syn": [
+     "argument"
+    ]
+   },
+   {
+    "sp": "effort",
+    "gram": [
+     "usually singular"
+    ],
+    "en": "a long effort to stop something bad or to get something you want",
+    "pat": [
+     "the fight against something",
+     "the fight for something"
+    ],
+    "ex": [
+     "The city is leading the fight against plastic waste.",
+     "Workers continued their fight for better pay.",
+     "Scientists have made progress in the fight against cancer."
+    ],
+    "col": [
+     "the fight against",
+     "the fight for",
+     "join the fight"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "fighter",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "file-n",
+  "hw": "file",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "faɪl",
+   "us": "faɪl"
+  },
+  "forms": [
+   "files"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "computer",
+    "gram": [
+     "C"
+    ],
+    "en": "a piece of writing, a picture or other information that has its own name and is kept on a computer",
+    "pat": [
+     "open/save/delete a file",
+     "send somebody a file"
+    ],
+    "ex": [
+     "Can you send me the file by email?",
+     "I deleted the file with all my notes by mistake.",
+     "Save the file before you close the window.",
+     "This video file is too big to upload."
+    ],
+    "col": [
+     "open a file",
+     "save a file",
+     "delete a file",
+     "send a file",
+     "file name"
+    ]
+   },
+   {
+    "sp": "papers",
+    "gram": [
+     "C"
+    ],
+    "en": "a box or cover for keeping papers together and in order",
+    "pat": [
+     "in a file"
+    ],
+    "ex": [
+     "Put the letters in the blue file on my desk.",
+     "She carried a file full of exam papers."
+    ],
+    "col": [
+     "put something in a file",
+     "plastic file"
+    ],
+    "syn": [
+     "folder"
+    ]
+   },
+   {
+    "sp": "information",
+    "gram": [
+     "C"
+    ],
+    "en": "a set of papers or information about a person or subject",
+    "pat": [
+     "a file on somebody/something",
+     "keep a file",
+     "on file"
+    ],
+    "ex": [
+     "The doctor looked at my file before she spoke.",
+     "The school keeps a file on every student.",
+     "We'll keep your details on file."
+    ],
+    "col": [
+     "keep a file",
+     "medical file",
+     "on file"
+    ],
+    "syn": [
+     "record"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "in single file",
+    "label": "",
+    "en": "in a line, one behind another",
+    "ex": [
+     "The children walked in single file across the narrow bridge."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "finish-n",
+  "hw": "finish",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈfɪnɪʃ",
+   "us": "ˈfɪnɪʃ"
+  },
+  "forms": [
+   "finishes"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "end",
+    "gram": [
+     "C",
+     "usually singular"
+    ],
+    "en": "the last part or end of something, especially in sport",
+    "pat": [
+     "from start to finish",
+     "an exciting/close finish"
+    ],
+    "ex": [
+     "It was an exciting finish to the match.",
+     "She led the race from start to finish.",
+     "The runners raced towards the finish line."
+    ],
+    "col": [
+     "close finish",
+     "exciting finish",
+     "from start to finish",
+     "finish line"
+    ]
+   },
+   {
+    "sp": "look of surface",
+    "gram": [
+     "C, U"
+    ],
+    "en": "the way the outside of something such as wood, metal or a photo looks or feels after it has been painted or made smooth",
+    "pat": [
+     "a … finish"
+    ],
+    "ex": [
+     "The table has a dark wood finish.",
+     "Would you like your photos printed with a shiny or a matt finish?"
+    ],
+    "col": [
+     "wood finish",
+     "shiny finish",
+     "matt finish"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "fire-n",
+  "hw": "fire",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈfaɪə",
+   "us": "ˈfaɪər"
+  },
+  "forms": [
+   "fires"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "burning",
+    "gram": [
+     "U"
+    ],
+    "en": "the hot bright light, and the heat, that come from something that is burning",
+    "pat": [
+     "on fire",
+     "catch fire",
+     "set fire to something"
+    ],
+    "ex": [
+     "Look — that house is on fire!",
+     "Most animals are afraid of fire.",
+     "Dry leaves catch fire very easily.",
+     "Someone set fire to the rubbish behind the market."
+    ],
+    "col": [
+     "on fire",
+     "catch fire",
+     "set fire to",
+     "fire spreads"
+    ]
+   },
+   {
+    "sp": "event",
+    "gram": [
+     "C"
+    ],
+    "en": "an event when a building, a forest or something else burns by accident",
+    "pat": [
+     "a fire breaks out",
+     "put out a fire",
+     "a fire in something"
+    ],
+    "ex": [
+     "A fire broke out in a shop on Le Loi Street last night.",
+     "Firefighters put out the fire in two hours.",
+     "Forest fires are common in the dry season."
+    ],
+    "col": [
+     "forest fire",
+     "a fire breaks out",
+     "put out a fire",
+     "start a fire"
+    ]
+   },
+   {
+    "sp": "for heat/cooking",
+    "gram": [
+     "C"
+    ],
+    "en": "wood or other things that you burn to cook or keep warm, or a machine that heats a room",
+    "pat": [
+     "light a fire",
+     "sit by/round the fire"
+    ],
+    "ex": [
+     "We sat round the fire on the beach and told stories.",
+     "They lit a fire to cook the fish they had caught.",
+     "Turn on the fire if you're cold."
+    ],
+    "col": [
+     "light a fire",
+     "open fire",
+     "gas fire",
+     "electric fire",
+     "sit by the fire"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "fiery",
+    "pos": "adjective"
+   },
+   {
+    "w": "firefighter",
+    "pos": "noun"
+   },
+   {
+    "w": "fireplace",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "fish-n",
+  "hw": "fish",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "fɪʃ",
+   "us": "fɪʃ"
+  },
+  "forms": [
+   "fish",
+   "fishes"
+  ],
+  "note": "The plural is usually fish. Fishes is sometimes used for different kinds of fish.",
+  "senses": [
+   {
+    "sp": "animal",
+    "gram": [
+     "C"
+    ],
+    "en": "an animal that lives and swims in water and can't live on land",
+    "pat": [
+     "catch a fish",
+     "fish swim"
+    ],
+    "ex": [
+     "There are lots of colourful fish around the island.",
+     "We caught three fish in the river this morning.",
+     "Many fish are dying because the river is dirty.",
+     "How many fish do you have in your pond?"
+    ],
+    "col": [
+     "catch a fish",
+     "sea fish",
+     "tropical fish",
+     "freshwater fish"
+    ]
+   },
+   {
+    "sp": "food",
+    "gram": [
+     "U"
+    ],
+    "en": "the meat of these animals, which people cook and eat",
+    "pat": [
+     "fresh/fried/grilled fish"
+    ],
+    "ex": [
+     "We usually have fish and rice for dinner.",
+     "I don't eat meat, but I eat fish.",
+     "Fish sauce is used in almost every Vietnamese dish.",
+     "Is this fish fresh today?"
+    ],
+    "col": [
+     "fresh fish",
+     "fried fish",
+     "grilled fish",
+     "fish sauce"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "like a fish out of water",
+    "label": "",
+    "en": "uncomfortable because you are in a place or situation that is very new or different for you",
+    "ex": [
+     "On my first day at the new office, I felt like a fish out of water."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "fishing",
+    "pos": "noun"
+   },
+   {
+    "w": "fisherman",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "fish: countable and uncountable",
+    "text": "For the animals, the plural is usually fish. For the food, fish is uncountable.",
+    "right": [
+     "I caught two fish.",
+     "I'd like some fish, please."
+    ],
+    "wrong": [
+     "I caught two fishes."
+    ]
+   }
+  ],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "fishing-n",
+  "hw": "fishing",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈfɪʃɪŋ",
+   "us": "ˈfɪʃɪŋ"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "U"
+    ],
+    "en": "the activity of catching animals from the sea, rivers or lakes, as a hobby or as a job",
+    "pat": [
+     "go fishing",
+     "fishing + noun"
+    ],
+    "ex": [
+     "My grandfather loves fishing on Sunday mornings.",
+     "Let's go fishing at the lake this weekend.",
+     "Fishing is still the main job in many villages along the coast.",
+     "Fishing is not allowed in this part of the river."
+    ],
+    "col": [
+     "go fishing",
+     "fishing boat",
+     "fishing village",
+     "fishing rod",
+     "fishing net"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "fish",
+    "pos": "noun"
+   },
+   {
+    "w": "fisherman",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "We went to fishing yesterday.",
+   "good": "We went fishing yesterday.",
+   "why": "say go fishing, with no to"
+  },
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "flag-n",
+  "hw": "flag",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "flæɡ",
+   "us": "flæɡ"
+  },
+  "forms": [
+   "flags"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "a piece of cloth with colours or a picture on it that is the sign of a country or group, or that is used to give a sign",
+    "pat": [
+     "wave a flag",
+     "fly a flag",
+     "the flag of a country"
+    ],
+    "ex": [
+     "The Vietnamese flag is red with a yellow star.",
+     "Flags were flying from every house on National Day.",
+     "The fans waved flags and sang all through the match.",
+     "The race starts when the man drops the flag."
+    ],
+    "col": [
+     "national flag",
+     "wave a flag",
+     "fly a flag",
+     "raise a flag"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "a red flag",
+    "label": "informal",
+    "en": "a sign that there may be a problem",
+    "ex": [
+     "A job that asks you to pay money first is a big red flag."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "flat-n",
+  "hw": "flat",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "flæt",
+   "us": "flæt"
+  },
+  "forms": [
+   "flats"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "home",
+    "gram": [
+     "C",
+     "BrE"
+    ],
+    "en": "a set of rooms for living in, usually on one floor of a large building",
+    "pat": [
+     "live in a flat",
+     "rent/share a flat",
+     "a two-bedroom flat"
+    ],
+    "ex": [
+     "They live in a two-bedroom flat in the city centre.",
+     "Our flat is on the fifth floor, and the lift is often broken.",
+     "I share a flat with two friends from university.",
+     "Rents for flats near the university are very high."
+    ],
+    "col": [
+     "rent a flat",
+     "share a flat",
+     "block of flats",
+     "two-bedroom flat",
+     "ground-floor flat"
+    ],
+    "syn": [
+     "apartment"
+    ]
+   },
+   {
+    "sp": "tyre",
+    "gram": [
+     "C",
+     "informal"
+    ],
+    "en": "a wheel on a car or bike that has lost its air",
+    "pat": [
+     "get a flat",
+     "fix a flat"
+    ],
+    "ex": [
+     "I got a flat on the way to work and had to push my bike.",
+     "Do you know how to fix a flat?"
+    ],
+    "col": [
+     "get a flat",
+     "fix a flat"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "flatmate",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "british-american",
+    "title": "flat or apartment?",
+    "text": "In British English, flat is the usual word; apartment is also used, often for an expensive or holiday home. In American English, people say apartment."
+   }
+  ],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "floor-n",
+  "hw": "floor",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "flɔː",
+   "us": "flɔːr"
+  },
+  "forms": [
+   "floors"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "surface",
+    "gram": [
+     "C",
+     "usually singular"
+    ],
+    "en": "the flat part of a room that you walk on",
+    "pat": [
+     "on the floor",
+     "clean/sweep the floor"
+    ],
+    "ex": [
+     "Please take your shoes off — I've just cleaned the floor.",
+     "There were toys all over the bedroom floor.",
+     "We sat on the floor and ate dinner together.",
+     "The old house has a wooden floor that makes a noise when you walk."
+    ],
+    "col": [
+     "on the floor",
+     "clean the floor",
+     "sweep the floor",
+     "wooden floor",
+     "kitchen floor"
+    ]
+   },
+   {
+    "sp": "level",
+    "gram": [
+     "C"
+    ],
+    "en": "one of the parts of a building that are one above the other, each with its own rooms",
+    "pat": [
+     "on the first/second/top floor"
+    ],
+    "ex": [
+     "Our office is on the third floor.",
+     "The lift stopped between two floors.",
+     "The shop sells clothes on the ground floor and shoes upstairs.",
+     "We live on the top floor, so we have a great view."
+    ],
+    "col": [
+     "ground floor",
+     "first floor",
+     "top floor",
+     "on the third floor"
+    ]
+   },
+   {
+    "sp": "bottom",
+    "gram": [
+     "C",
+     "usually singular"
+    ],
+    "en": "the ground at the bottom of the sea or under the trees in a forest",
+    "pat": [
+     "the sea/ocean/forest floor"
+    ],
+    "ex": [
+     "Strange fish live on the ocean floor.",
+     "The forest floor was covered in dry leaves."
+    ],
+    "col": [
+     "ocean floor",
+     "sea floor",
+     "forest floor"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "british-american",
+    "title": "ground floor or first floor?",
+    "text": "In British English, the floor at street level is the ground floor, and the one above it is the first floor. In American English, the floor at street level is the first floor."
+   }
+  ],
+  "mistake": {
+   "bad": "My flat is in the fifth floor.",
+   "good": "My flat is on the fifth floor.",
+   "why": "use on with the floors of a building"
+  },
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "flower-n",
+  "hw": "flower",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈflaʊə",
+   "us": "ˈflaʊər"
+  },
+  "forms": [
+   "flowers"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "part of plant",
+    "gram": [
+     "C"
+    ],
+    "en": "the coloured part of a plant, from which the seeds or fruit grow",
+    "pat": [
+     "in flower",
+     "flowers open"
+    ],
+    "ex": [
+     "The tree is covered in white flowers in spring.",
+     "Bees move from flower to flower all day.",
+     "The lotus flowers open early in the morning."
+    ],
+    "col": [
+     "white flowers",
+     "the flowers open",
+     "in flower"
+    ]
+   },
+   {
+    "sp": "plant",
+    "gram": [
+     "C"
+    ],
+    "en": "a plant that people grow because its coloured parts are beautiful",
+    "pat": [
+     "a bunch of flowers",
+     "grow/pick flowers"
+    ],
+    "ex": [
+     "He bought her a bunch of flowers for her birthday.",
+     "My mother grows flowers on the balcony.",
+     "The flower market in Hanoi is very busy before Tet.",
+     "Please don't pick the flowers in the park."
+    ],
+    "col": [
+     "bunch of flowers",
+     "fresh flowers",
+     "grow flowers",
+     "pick flowers",
+     "flower shop"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "flowery",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "fly-n",
+  "hw": "fly",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "flaɪ",
+   "us": "flaɪ"
+  },
+  "forms": [
+   "flies"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "insect",
+    "gram": [
+     "C"
+    ],
+    "en": "a small insect with two wings, often found near food",
+    "pat": [
+     "a fly lands on something"
+    ],
+    "ex": [
+     "Cover the food, or the flies will get on it.",
+     "A fly kept going round and round my head.",
+     "Flies can carry dirt from rubbish to our food.",
+     "A fly landed on the cake."
+    ],
+    "col": [
+     "house fly",
+     "a fly lands",
+     "kill a fly"
+    ]
+   },
+   {
+    "sp": "on trousers",
+    "gram": [
+     "C"
+    ],
+    "en": "the opening at the front of trousers, closed with a zip or buttons",
+    "pat": [
+     "your fly/flies"
+    ],
+    "ex": [
+     "Excuse me — your flies are undone.",
+     "These jeans have buttons, not a zip, on the fly."
+    ],
+    "col": [
+     "your flies are undone",
+     "do up your fly"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "wouldn't hurt a fly",
+    "label": "informal",
+    "en": "used to say that somebody is very gentle and would never hurt anyone",
+    "ex": [
+     "Our dog looks scary, but he wouldn't hurt a fly."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "food-n",
+  "hw": "food",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "fuːd",
+   "us": "fuːd"
+  },
+  "forms": [
+   "foods"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "things to eat",
+    "gram": [
+     "U"
+    ],
+    "en": "the things that people and animals eat",
+    "pat": [
+     "buy/cook food",
+     "Vietnamese/Italian food"
+    ],
+    "ex": [
+     "We need to buy some food for the weekend.",
+     "Vietnamese food uses a lot of fresh herbs.",
+     "The food at the hotel was excellent.",
+     "Food prices have gone up again this year."
+    ],
+    "col": [
+     "fast food",
+     "street food",
+     "healthy food",
+     "junk food",
+     "food and drink"
+    ]
+   },
+   {
+    "sp": "kind",
+    "gram": [
+     "C"
+    ],
+    "en": "a certain kind of thing to eat",
+    "pat": [
+     "sugary/fatty/healthy foods"
+    ],
+    "ex": [
+     "Try to eat fewer sugary foods.",
+     "Rice is a basic food in much of Asia.",
+     "This shop sells frozen foods from all over the world."
+    ],
+    "col": [
+     "healthy foods",
+     "sugary foods",
+     "frozen foods",
+     "baby food"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "food for thought",
+    "label": "",
+    "en": "an idea or a fact that makes you think carefully about something",
+    "ex": [
+     "The talk on climate change gave us all food for thought."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "We bought a lot of foods for the party.",
+   "good": "We bought a lot of food for the party.",
+   "why": "food is usually uncountable; use foods only for different kinds"
+  },
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "football-n",
+  "hw": "football",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈfʊtbɔːl",
+   "us": "ˈfʊtbɔːl"
+  },
+  "forms": [
+   "footballs"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "game",
+    "gram": [
+     "U"
+    ],
+    "en": "a game in which two teams of eleven players kick a round ball and try to get it into the other team's goal",
+    "pat": [
+     "play football",
+     "a football match/team/fan"
+    ],
+    "ex": [
+     "The boys play football in the park after school.",
+     "Football is the most popular sport in Vietnam.",
+     "Do you watch football on TV?",
+     "He's in the school football team."
+    ],
+    "col": [
+     "play football",
+     "football match",
+     "football team",
+     "football fan",
+     "football club"
+    ],
+    "syn": [
+     "soccer"
+    ]
+   },
+   {
+    "sp": "ball",
+    "gram": [
+     "C"
+    ],
+    "en": "the ball used in this game",
+    "pat": [
+     "kick a football"
+    ],
+    "ex": [
+     "He kicked the football over the wall.",
+     "We need a new football for PE lessons."
+    ],
+    "col": [
+     "kick a football",
+     "new football"
+    ]
+   },
+   {
+    "sp": "American game",
+    "gram": [
+     "U",
+     "AmE"
+    ],
+    "en": "in the US, a game in which two teams carry, throw and kick a ball that is not round",
+    "pat": [
+     "play football"
+    ],
+    "ex": [
+     "He played football for his college in Texas.",
+     "In the US, football is very different from the game in Europe."
+    ],
+    "col": [
+     "American football",
+     "college football"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "footballer",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "british-american",
+    "title": "football or soccer?",
+    "text": "In British English, football is the game played with a round ball that you kick. In American English, that game is called soccer, and football means American football."
+   }
+  ],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "foreigner-n",
+  "hw": "foreigner",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈfɒrɪnə",
+   "us": "ˈfɔːrɪnər"
+  },
+  "forms": [
+   "foreigners"
+  ],
+  "note": "Some people feel that foreigner sounds unfriendly. Visitor, tourist or people from other countries can sound more polite.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "a person who comes from another country",
+    "pat": [
+     "as a foreigner",
+     "foreigners living in …"
+    ],
+    "ex": [
+     "Lots of foreigners come to Hoi An to see the old town.",
+     "As a foreigner, you need a visa to work here.",
+     "Local people are very friendly to foreigners.",
+     "There are more foreigners living in Da Nang now."
+    ],
+    "col": [
+     "many foreigners",
+     "foreigners living in",
+     "welcome foreigners"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "foreign",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "form-n",
+  "hw": "form",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "fɔːm",
+   "us": "fɔːrm"
+  },
+  "forms": [
+   "forms"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "paper",
+    "gram": [
+     "C"
+    ],
+    "en": "a printed paper or a page on a website with spaces where you write information",
+    "pat": [
+     "fill in/out a form",
+     "complete a form",
+     "an application/booking form"
+    ],
+    "ex": [
+     "Please fill in this form and sign it at the bottom.",
+     "You can complete the application form online.",
+     "I filled out a form at the hospital desk.",
+     "Send the booking form back to us by Friday."
+    ],
+    "col": [
+     "fill in a form",
+     "application form",
+     "booking form",
+     "online form",
+     "sign a form"
+    ]
+   },
+   {
+    "sp": "type",
+    "gram": [
+     "C"
+    ],
+    "en": "a type or kind of something",
+    "pat": [
+     "a form of something"
+    ],
+    "ex": [
+     "Motorbikes are the main form of transport in Ho Chi Minh City.",
+     "Swimming is a great form of exercise.",
+     "Some forms of plastic are hard to recycle."
+    ],
+    "col": [
+     "form of transport",
+     "form of exercise",
+     "art form"
+    ],
+    "syn": [
+     "kind",
+     "type"
+    ]
+   },
+   {
+    "sp": "shape",
+    "gram": [
+     "C"
+    ],
+    "en": "the shape of something or somebody",
+    "pat": [
+     "in the form of something"
+    ],
+    "ex": [
+     "She made a birthday cake in the form of a heart.",
+     "We could see a dark form moving in the fog."
+    ],
+    "col": [
+     "in the form of"
+    ]
+   },
+   {
+    "sp": "of a word",
+    "gram": [
+     "C"
+    ],
+    "en": "a way that a word is written or said, for example in the past or the plural",
+    "pat": [
+     "the past/plural form (of something)"
+    ],
+    "ex": [
+     "'Went' is the past form of 'go'.",
+     "Write the plural form of each noun.",
+     "'Don't' is the short form of 'do not'."
+    ],
+    "col": [
+     "past form",
+     "plural form",
+     "short form"
+    ]
+   },
+   {
+    "sp": "how well",
+    "gram": [
+     "U"
+    ],
+    "en": "how well a person or team is playing or doing at a certain time",
+    "pat": [
+     "in good/great form",
+     "on form",
+     "out of form"
+    ],
+    "ex": [
+     "The team is in great form this season.",
+     "She was on top form in the final and won easily."
+    ],
+    "col": [
+     "in good form",
+     "on form",
+     "out of form"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "formal",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "Please write this form.",
+   "good": "Please fill in this form.",
+   "why": "say fill in (BrE) or fill out a form"
+  },
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "friday-n",
+  "hw": "Friday",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈfraɪdeɪ, ˈfraɪdi",
+   "us": "ˈfraɪdeɪ, ˈfraɪdi"
+  },
+  "forms": [
+   "Fridays"
+  ],
+  "note": "Always write Friday with a capital letter.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C, U"
+    ],
+    "en": "the day of the week after Thursday and before Saturday",
+    "pat": [
+     "on Friday",
+     "on Fridays",
+     "last/next Friday",
+     "Friday morning/night"
+    ],
+    "ex": [
+     "I'll see you on Friday.",
+     "We have English on Fridays.",
+     "The office closes early on Friday afternoons.",
+     "Let's meet next Friday at the café."
+    ],
+    "col": [
+     "on Friday",
+     "every Friday",
+     "next Friday",
+     "Friday night",
+     "Friday afternoon"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "The concert is in Friday.",
+   "good": "The concert is on Friday.",
+   "why": "use on with days of the week"
+  },
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "friend-n",
+  "hw": "friend",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "frend",
+   "us": "frend"
+  },
+  "forms": [
+   "friends"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "person you like",
+    "gram": [
+     "C"
+    ],
+    "en": "a person that you know well and like, and who is not part of your family",
+    "pat": [
+     "a friend of mine/yours",
+     "be friends (with somebody)",
+     "make friends (with somebody)"
+    ],
+    "ex": [
+     "She's been my best friend since primary school.",
+     "I'm going out with some friends tonight.",
+     "We've been friends for over ten years.",
+     "It's easy to make friends at a summer camp."
+    ],
+    "col": [
+     "best friend",
+     "close friend",
+     "old friend",
+     "make friends",
+     "a friend of mine"
+    ]
+   },
+   {
+    "sp": "online",
+    "gram": [
+     "C"
+    ],
+    "en": "a person that you have added to your list on a website where people share news and photos",
+    "pat": [
+     "a friend request",
+     "friends on/online"
+    ],
+    "ex": [
+     "He sent me a friend request after the meeting.",
+     "I have hundreds of friends online, but I only know a few of them well."
+    ],
+    "col": [
+     "friend request",
+     "friends online"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "friendly",
+    "pos": "adjective"
+   },
+   {
+    "w": "friendship",
+    "pos": "noun"
+   },
+   {
+    "w": "unfriendly",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "a friend of mine",
+    "text": "Say a friend of mine, yours, his or hers, not a friend of me.",
+    "right": [
+     "A friend of mine lives in Hue."
+    ],
+    "wrong": [
+     "A friend of me lives in Hue."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I'm friend with him.",
+   "good": "I'm friends with him.",
+   "why": "use the plural: be friends with somebody"
+  },
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "frog-n",
+  "hw": "frog",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "frɒɡ",
+   "us": "frɑːɡ, frɔːɡ"
+  },
+  "forms": [
+   "frogs"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "a small green or brown animal with long back legs for jumping, that lives in or near water",
+    "pat": [
+     "frogs croak",
+     "frogs jump"
+    ],
+    "ex": [
+     "We could hear frogs in the rice fields all night.",
+     "The frog jumped into the pond with a splash.",
+     "Fried frog legs are a popular dish in some parts of Vietnam."
+    ],
+    "col": [
+     "green frog",
+     "frogs jump",
+     "frog legs"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "have a frog in your throat",
+    "label": "informal",
+    "en": "to find it hard to speak clearly because your throat feels dry or rough",
+    "ex": [
+     "Sorry — I've got a frog in my throat this morning."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "fruit-n",
+  "hw": "fruit",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "fruːt",
+   "us": "fruːt"
+  },
+  "forms": [
+   "fruit",
+   "fruits"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "food",
+    "gram": [
+     "C, U"
+    ],
+    "en": "the part of a plant that has seeds in it and that you can eat, such as an apple, a banana or an orange",
+    "pat": [
+     "fresh fruit",
+     "a piece of fruit"
+    ],
+    "ex": [
+     "Try to eat more fresh fruit and vegetables.",
+     "The market sells tropical fruits from the south.",
+     "Would you like a piece of fruit after dinner?",
+     "Dragon fruit grows well in Binh Thuan."
+    ],
+    "col": [
+     "fresh fruit",
+     "tropical fruit",
+     "fruit juice",
+     "a piece of fruit",
+     "fruit and vegetables"
+    ]
+   },
+   {
+    "sp": "result",
+    "gram": [
+     "C",
+     "usually plural"
+    ],
+    "en": "the good result of hard work",
+    "pat": [
+     "the fruit(s) of something"
+    ],
+    "ex": [
+     "She is now enjoying the fruits of her hard work.",
+     "The new library is the fruit of ten years of planning."
+    ],
+    "col": [
+     "the fruits of your work",
+     "the fruit of years of"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "fruity",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "fruit: countable or uncountable?",
+    "text": "Fruit is usually uncountable. Use fruits to talk about different kinds, and a piece of fruit for one.",
+    "right": [
+     "I eat a lot of fruit.",
+     "Would you like a piece of fruit?"
+    ],
+    "wrong": [
+     "Would you like a fruit?"
+    ]
+   }
+  ],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "fun-n",
+  "hw": "fun",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "fʌn",
+   "us": "fʌn"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "U"
+    ],
+    "en": "a good time when you enjoy yourself, or something that makes you enjoy yourself",
+    "pat": [
+     "have fun (doing something)",
+     "be fun",
+     "it's no fun doing something"
+    ],
+    "ex": [
+     "Have fun at the party!",
+     "We had so much fun at the beach.",
+     "Learning English can be fun.",
+     "It's no fun being ill on holiday."
+    ],
+    "col": [
+     "have fun",
+     "great fun",
+     "a lot of fun",
+     "no fun"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "make fun of somebody/something",
+    "label": "",
+    "en": "to say unkind or silly things about somebody or something to make other people laugh",
+    "ex": [
+     "The other kids made fun of his accent."
+    ]
+   },
+   {
+    "idiom": "(just) for fun",
+    "label": "",
+    "en": "because you enjoy it, and for no other reason",
+    "ex": [
+     "She paints just for fun, not to sell her pictures."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "funny",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "fun or funny?",
+    "text": "Fun means that you enjoy something: The trip was fun. Funny means that something makes you laugh: The film was funny."
+   }
+  ],
+  "mistake": {
+   "bad": "We had a lot of funs at the festival.",
+   "good": "We had a lot of fun at the festival.",
+   "why": "fun is uncountable, so it has no plural"
+  },
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "future-n",
+  "hw": "future",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈfjuːtʃə",
+   "us": "ˈfjuːtʃər"
+  },
+  "forms": [
+   "futures"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "time to come",
+    "gram": [
+     "usually singular"
+    ],
+    "en": "the time that will come after now",
+    "pat": [
+     "in the future",
+     "in the near future",
+     "plan for the future"
+    ],
+    "ex": [
+     "Nobody knows what will happen in the future.",
+     "In the near future, most buses here will be electric.",
+     "We need to save money for the future.",
+     "What are your plans for the future?"
+    ],
+    "col": [
+     "in the future",
+     "near future",
+     "plan for the future",
+     "distant future"
+    ],
+    "opp": [
+     "past"
+    ]
+   },
+   {
+    "sp": "what will happen",
+    "gram": [
+     "C"
+    ],
+    "en": "what will happen to a person or thing in the time after now",
+    "pat": [
+     "somebody's future",
+     "a bright future",
+     "a future in something"
+    ],
+    "ex": [
+     "Parents always worry about their children's future.",
+     "She has a great future as a singer.",
+     "The future of the old market is not clear.",
+     "Is there a future in this kind of job?"
+    ],
+    "col": [
+     "bright future",
+     "children's future",
+     "a future in",
+     "decide your future"
+    ]
+   },
+   {
+    "sp": "grammar",
+    "gram": [
+     "usually singular"
+    ],
+    "en": "the form of a verb that talks about the time after now",
+    "pat": [
+     "in the future"
+    ],
+    "ex": [
+     "Put the verbs in brackets into the future.",
+     "We often use the future with 'will' for quick decisions."
+    ],
+    "col": [
+     "future tense",
+     "future simple"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "in future",
+    "label": "BrE",
+    "en": "from now on",
+    "ex": [
+     "In future, please knock before you come into my office."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "in the future or in future?",
+    "text": "In the future means at some time later: In the future, people may live on the moon. In British English, in future means from now on: In future, please be on time."
+   }
+  ],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "game-n",
+  "hw": "game",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɡeɪm",
+   "us": "ɡeɪm"
+  },
+  "forms": [
+   "games"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "activity with rules",
+    "gram": [
+     "C"
+    ],
+    "en": "an activity or sport with rules, in which people play against each other",
+    "pat": [
+     "play a game",
+     "a game of something"
+    ],
+    "ex": [
+     "Chess is a game for two players.",
+     "Let's play a card game while we wait.",
+     "The children played a game of hide-and-seek in the garden."
+    ],
+    "col": [
+     "play a game",
+     "card game",
+     "board game",
+     "ball game",
+     "a game of chess"
+    ]
+   },
+   {
+    "sp": "one match",
+    "gram": [
+     "C"
+    ],
+    "en": "one time that a sport or competition is played from start to end",
+    "pat": [
+     "win/lose a game",
+     "watch a game"
+    ],
+    "ex": [
+     "Did you watch the game last night?",
+     "Our team won the game 2–1.",
+     "We lost the first game but won the next two."
+    ],
+    "col": [
+     "win a game",
+     "lose a game",
+     "watch a game",
+     "home game",
+     "big game"
+    ]
+   },
+   {
+    "sp": "on a screen",
+    "gram": [
+     "C"
+    ],
+    "en": "an activity with rules that you play on a computer, phone or TV",
+    "pat": [
+     "play games on something",
+     "a video/computer/online game"
+    ],
+    "ex": [
+     "He spends hours playing games on his phone.",
+     "This new game is very popular with teenagers.",
+     "My little sister is learning to code her own game."
+    ],
+    "col": [
+     "video game",
+     "computer game",
+     "online game",
+     "mobile game"
+    ]
+   },
+   {
+    "sp": "big sports event",
+    "gram": [
+     "plural"
+    ],
+    "en": "a big sports event with many different competitions",
+    "pat": [
+     "the … Games"
+    ],
+    "ex": [
+     "The Asian Games will take place in four years' time.",
+     "She won two medals at the last Games."
+    ],
+    "col": [
+     "the Olympic Games",
+     "the Asian Games"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "game over",
+    "label": "informal",
+    "en": "used to say that something has ended and there is no chance of success",
+    "ex": [
+     "If we miss this train, it's game over."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [
+   {
+    "type": "british-american",
+    "title": "game or match?",
+    "text": "In British English, people often say a football match or a tennis match. In American English, people usually say a game."
+   }
+  ],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "garbage-n",
+  "hw": "garbage",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈɡɑːbɪdʒ",
+   "us": "ˈɡɑːrbɪdʒ"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "waste",
+    "gram": [
+     "U",
+     "AmE"
+    ],
+    "en": "things that you throw away because you do not want them any more, such as old food and paper",
+    "pat": [
+     "take out the garbage",
+     "garbage + noun"
+    ],
+    "ex": [
+     "Don't forget to take out the garbage tonight.",
+     "The garbage is collected on Tuesdays and Fridays.",
+     "Plastic garbage is a big problem on our beaches.",
+     "Put the garbage bags by the door."
+    ],
+    "col": [
+     "take out the garbage",
+     "garbage can",
+     "garbage truck",
+     "garbage bag"
+    ],
+    "syn": [
+     "rubbish",
+     "trash"
+    ]
+   },
+   {
+    "sp": "nonsense",
+    "gram": [
+     "U",
+     "informal"
+    ],
+    "en": "something that is silly, wrong or not true",
+    "pat": [
+     "talk garbage",
+     "complete garbage"
+    ],
+    "ex": [
+     "Don't believe him — he's talking garbage.",
+     "Honestly, that film was complete garbage."
+    ],
+    "col": [
+     "talk garbage",
+     "complete garbage"
+    ],
+    "syn": [
+     "rubbish",
+     "nonsense"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "british-american",
+    "title": "rubbish, garbage, trash",
+    "text": "British English usually says rubbish for the things you throw away, and puts it in a bin. American English says garbage or trash, and puts it in a garbage can or trash can."
+   }
+  ],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "garden-n",
+  "hw": "garden",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈɡɑːdn",
+   "us": "ˈɡɑːrdn"
+  },
+  "forms": [
+   "gardens"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "by a house",
+    "gram": [
+     "C",
+     "BrE"
+    ],
+    "en": "a piece of land next to a house where people grow flowers and vegetables or sit outside",
+    "pat": [
+     "in the garden",
+     "the back/front garden"
+    ],
+    "ex": [
+     "We grow tomatoes and herbs in the back garden.",
+     "The children are playing in the garden.",
+     "Our flat has no garden, only a small balcony.",
+     "She spends every Sunday working in the garden."
+    ],
+    "col": [
+     "back garden",
+     "front garden",
+     "in the garden",
+     "vegetable garden",
+     "flower garden"
+    ]
+   },
+   {
+    "sp": "public place",
+    "gram": [
+     "C",
+     "usually plural"
+    ],
+    "en": "a public place with flowers, trees and paths where people can walk",
+    "pat": [
+     "the … Gardens",
+     "in the gardens"
+    ],
+    "ex": [
+     "We had a picnic in the botanical gardens.",
+     "The palace gardens are open to visitors in the afternoon."
+    ],
+    "col": [
+     "botanical gardens",
+     "public gardens",
+     "palace gardens"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "gardener",
+    "pos": "noun"
+   },
+   {
+    "w": "gardening",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "british-american",
+    "title": "garden or yard?",
+    "text": "In British English, the land next to a house is a garden, even if it is mostly grass. In American English, it is a yard; the garden is only the part where you grow flowers or vegetables."
+   }
+  ],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "ghost-n",
+  "hw": "ghost",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɡəʊst",
+   "us": "ɡoʊst"
+  },
+  "forms": [
+   "ghosts"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "a dead person who some people believe they can see or hear",
+    "pat": [
+     "believe in ghosts",
+     "see a ghost",
+     "a ghost story"
+    ],
+    "ex": [
+     "Do you believe in ghosts?",
+     "My little brother is afraid of ghosts.",
+     "People say a ghost lives in the empty house on the hill.",
+     "We told ghost stories around the fire."
+    ],
+    "col": [
+     "believe in ghosts",
+     "see a ghost",
+     "ghost story"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "a ghost town",
+    "label": "",
+    "en": "a town where very few or no people live now",
+    "ex": [
+     "After the mine closed, the town became a ghost town."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "ghostly",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "gift-n",
+  "hw": "gift",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɡɪft",
+   "us": "ɡɪft"
+  },
+  "forms": [
+   "gifts"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "present",
+    "gram": [
+     "C"
+    ],
+    "en": "something that you give to somebody, for example on a special day",
+    "pat": [
+     "a gift for somebody",
+     "a gift from somebody",
+     "give somebody a gift"
+    ],
+    "ex": [
+     "Thank you for the lovely gift!",
+     "We bought some gifts for our family in Hanoi.",
+     "Lucky money in a red envelope is a common Tet gift.",
+     "The shop will wrap your gifts for free."
+    ],
+    "col": [
+     "birthday gift",
+     "wedding gift",
+     "gift shop",
+     "free gift"
+    ],
+    "syn": [
+     "present"
+    ]
+   },
+   {
+    "sp": "ability",
+    "gram": [
+     "C"
+    ],
+    "en": "a special ability to do something well, that you did not have to learn",
+    "pat": [
+     "a gift for (doing) something"
+    ],
+    "ex": [
+     "She has a gift for languages.",
+     "He has a real gift for making people laugh."
+    ],
+    "col": [
+     "a real gift",
+     "a natural gift",
+     "a gift for languages"
+    ],
+    "syn": [
+     "talent"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "gifted",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "gift or present?",
+    "text": "Present is more common in everyday British English: a birthday present. Gift is a little more formal and is common in shops and in writing: a gift shop, a free gift."
+   }
+  ],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "girl-n",
+  "hw": "girl",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɡɜːl",
+   "us": "ɡɜːrl"
+  },
+  "forms": [
+   "girls"
+  ],
+  "note": "Some adult women do not like to be called girls, except in friendly, informal talk.",
+  "senses": [
+   {
+    "sp": "child",
+    "gram": [
+     "C"
+    ],
+    "en": "a female child, or a young woman",
+    "pat": [
+     "a little/young girl"
+    ],
+    "ex": [
+     "There are fifteen girls and twelve boys in my class.",
+     "When I was a little girl, I wanted to be a doctor.",
+     "The girl with the red bag is my neighbour."
+    ],
+    "col": [
+     "little girl",
+     "young girl",
+     "teenage girl",
+     "girls' school"
+    ]
+   },
+   {
+    "sp": "daughter",
+    "gram": [
+     "C"
+    ],
+    "en": "a daughter",
+    "pat": [
+     "somebody's girl",
+     "a baby girl"
+    ],
+    "ex": [
+     "They have two girls and a boy.",
+     "My sister has just had a baby girl."
+    ],
+    "col": [
+     "baby girl",
+     "eldest girl",
+     "youngest girl"
+    ]
+   },
+   {
+    "sp": "woman friend",
+    "gram": [
+     "C",
+     "informal"
+    ],
+    "en": "a woman, often one of a group of women friends",
+    "pat": [
+     "the girls"
+    ],
+    "ex": [
+     "I'm going out with the girls on Saturday.",
+     "Come on, girls, the taxi's here!"
+    ],
+    "col": [
+     "a night out with the girls"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "girlfriend",
+    "pos": "noun"
+   },
+   {
+    "w": "girlhood",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ },
+ {
+  "id": "girlfriend-n",
+  "hw": "girlfriend",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈɡɜːlfrend",
+   "us": "ˈɡɜːrlfrend"
+  },
+  "forms": [
+   "girlfriends"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "partner",
+    "gram": [
+     "C"
+    ],
+    "en": "a girl or woman that somebody loves and goes out with, but is not married to",
+    "pat": [
+     "somebody's girlfriend",
+     "have a girlfriend"
+    ],
+    "ex": [
+     "Have you got a girlfriend?",
+     "He's taking his girlfriend to Da Lat for her birthday.",
+     "My brother met his girlfriend at university."
+    ],
+    "col": [
+     "new girlfriend",
+     "ex-girlfriend",
+     "have a girlfriend"
+    ]
+   },
+   {
+    "sp": "female friend",
+    "gram": [
+     "C",
+     "AmE"
+    ],
+    "en": "a woman's female friend",
+    "pat": [
+     "somebody's girlfriends"
+    ],
+    "ex": [
+     "She went shopping with her girlfriends at the weekend.",
+     "My mother still meets her old girlfriends from school every month."
+    ],
+    "col": [
+     "old girlfriends",
+     "go out with your girlfriends"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 112,
+  "rev": 2
+ }
+]
