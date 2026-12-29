@@ -6,7 +6,7 @@
 // PREFIX (the repo name). Entry packs (data/packs/, data/open/basic/) are not
 // cached here: the app keeps them in IndexedDB.
 const PREFIX = 'english-dictionary-1-';
-const VERSION = '27255efdb7';
+const VERSION = '14ac44ab82';
 const CACHE = PREFIX + VERSION;
 const PRECACHE = [
   './',

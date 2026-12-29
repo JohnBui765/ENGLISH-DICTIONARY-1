@@ -1,0 +1,5127 @@
+[
+ {
+  "id": "tv-n",
+  "hw": "TV",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˌtiːˈviː",
+   "us": "ˌtiːˈviː"
+  },
+  "forms": [
+   "TVs"
+  ],
+  "note": "TV is short for television and is the word most people use in speech.",
+  "senses": [
+   {
+    "sp": "programmes",
+    "gram": [
+     "U"
+    ],
+    "en": "the programmes that you can watch on a screen at home",
+    "pat": [
+     "watch TV",
+     "on TV",
+     "see something on TV"
+    ],
+    "ex": [
+     "We usually watch TV after dinner.",
+     "Is there anything good on TV tonight?",
+     "I saw a programme about Ha Long Bay on TV.",
+     "My parents don't let me watch too much TV."
+    ],
+    "col": [
+     "watch TV",
+     "on TV",
+     "live on TV",
+     "TV show",
+     "TV news"
+    ]
+   },
+   {
+    "sp": "machine",
+    "gram": [
+     "C"
+    ],
+    "en": "a machine with a screen that shows pictures and sound sent from far away",
+    "pat": [
+     "turn/switch the TV on/off",
+     "a TV in the living room"
+    ],
+    "ex": [
+     "Can you turn the TV down? I'm on the phone.",
+     "We bought a new TV with a bigger screen.",
+     "There's a small TV in the hotel room."
+    ],
+    "col": [
+     "turn on the TV",
+     "switch off the TV",
+     "big-screen TV",
+     "smart TV"
+    ],
+    "syn": [
+     "television"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "television",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I saw it in TV.",
+   "good": "I saw it on TV.",
+   "why": "use on with TV, radio and the internet"
+  },
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "type-n",
+  "hw": "type",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "taɪp",
+   "us": "taɪp"
+  },
+  "forms": [
+   "types"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "kind",
+    "gram": [
+     "C"
+    ],
+    "en": "a group of people or things that are the same in some way",
+    "pat": [
+     "a type of something",
+     "this/that type of something",
+     "all types of something"
+    ],
+    "ex": [
+     "What type of music do you like?",
+     "This type of bag is very popular with students.",
+     "There are many different types of rice in Vietnam.",
+     "We need a new type of battery for the camera."
+    ],
+    "col": [
+     "different types",
+     "all types of",
+     "same type",
+     "blood type"
+    ],
+    "syn": [
+     "kind",
+     "sort"
+    ]
+   },
+   {
+    "sp": "person",
+    "gram": [
+     "C",
+     "informal"
+    ],
+    "en": "a person of a certain kind",
+    "pat": [
+     "the outdoor/sporty type",
+     "not somebody's type"
+    ],
+    "ex": [
+     "He's the quiet type who reads a lot.",
+     "She's not really the sporty type.",
+     "I don't think he's my type."
+    ],
+    "col": [
+     "the quiet type",
+     "the sporty type",
+     "somebody's type"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "type",
+    "pos": "verb"
+   },
+   {
+    "w": "typical",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "What type of the phone do you have?",
+   "good": "What type of phone do you have?",
+   "why": "do not use the after type of"
+  },
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "umbrella-n",
+  "hw": "umbrella",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ʌmˈbrelə",
+   "us": "ʌmˈbrelə"
+  },
+  "forms": [
+   "umbrellas"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "a thing that you hold over your head to keep you dry when it rains; it opens and closes",
+    "pat": [
+     "put up/open an umbrella",
+     "under an umbrella",
+     "take an umbrella"
+    ],
+    "ex": [
+     "Take an umbrella — it's going to rain.",
+     "We stood under her umbrella and waited for the bus.",
+     "I left my umbrella on the train again.",
+     "The wind turned his umbrella inside out."
+    ],
+    "col": [
+     "open an umbrella",
+     "put up an umbrella",
+     "beach umbrella",
+     "folding umbrella"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "uncle-n",
+  "hw": "uncle",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈʌŋkl",
+   "us": "ˈʌŋkl"
+  },
+  "forms": [
+   "uncles"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "the brother of your mother or father, or the husband of your aunt",
+    "pat": [
+     "somebody's uncle",
+     "Uncle + name"
+    ],
+    "ex": [
+     "My uncle lives in Da Nang with his family.",
+     "We're staying with Uncle Minh for Tet.",
+     "She has three uncles on her father's side.",
+     "My uncle taught me how to fish."
+    ],
+    "col": [
+     "favourite uncle",
+     "rich uncle",
+     "visit your uncle"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "underline-n",
+  "hw": "underline",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈʌndəlaɪn",
+   "us": "ˈʌndərlaɪn"
+  },
+  "forms": [
+   "underlines"
+  ],
+  "note": "Underline is much more common as a verb: underline the new words.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "a line under a word or words, often to show that they are important",
+    "pat": [
+     "add/remove an underline",
+     "a double underline"
+    ],
+    "ex": [
+     "The links on this page have a blue underline.",
+     "Put a double underline under your final answer.",
+     "Click this button to remove the underline."
+    ],
+    "col": [
+     "add an underline",
+     "remove the underline",
+     "double underline"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "underline",
+    "pos": "verb"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "vacation-n",
+  "hw": "vacation",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "vəˈkeɪʃn",
+   "us": "veɪˈkeɪʃn"
+  },
+  "forms": [
+   "vacations"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "holiday",
+    "gram": [
+     "C, U",
+     "AmE"
+    ],
+    "en": "a time when you do not go to work or school and often travel somewhere",
+    "pat": [
+     "on vacation",
+     "go on vacation",
+     "take a vacation"
+    ],
+    "ex": [
+     "We went on vacation to Phu Quoc last summer.",
+     "She's on vacation until Monday.",
+     "I'm taking two weeks' vacation in August.",
+     "How was your vacation?"
+    ],
+    "col": [
+     "summer vacation",
+     "family vacation",
+     "go on vacation",
+     "take a vacation"
+    ],
+    "syn": [
+     "holiday"
+    ]
+   },
+   {
+    "sp": "university",
+    "gram": [
+     "C",
+     "BrE"
+    ],
+    "en": "the time when a university is closed for students",
+    "pat": [
+     "the summer/Christmas vacation",
+     "during the vacation"
+    ],
+    "ex": [
+     "Many students find jobs during the summer vacation.",
+     "The library stays open in the vacation."
+    ],
+    "col": [
+     "the summer vacation",
+     "the long vacation"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "british-american",
+    "title": "vacation or holiday?",
+    "text": "In British English, people go on holiday. In American English, people go on vacation. In British English, vacation is used mainly for the time when universities are closed."
+   }
+  ],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "vase-n",
+  "hw": "vase",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "vɑːz",
+   "us": "veɪs, veɪz"
+  },
+  "forms": [
+   "vases"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "a container, usually made of glass, that you put flowers in or use to make a room look nice",
+    "pat": [
+     "a vase of flowers",
+     "put something in a vase"
+    ],
+    "ex": [
+     "She put the roses in a vase of water.",
+     "There was a vase of peach blossom on the table for Tet.",
+     "The cat knocked the vase off the shelf.",
+     "This old Chinese vase is very valuable."
+    ],
+    "col": [
+     "a vase of flowers",
+     "glass vase",
+     "flower vase",
+     "fill a vase"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "vegetable-n",
+  "hw": "vegetable",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈvedʒtəbl",
+   "us": "ˈvedʒtəbl, ˈvedʒətəbl"
+  },
+  "forms": [
+   "vegetables"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "a plant, or part of a plant, that you eat, for example a carrot or a potato",
+    "pat": [
+     "eat (your) vegetables",
+     "fresh/green vegetables"
+    ],
+    "ex": [
+     "You should eat more fruit and vegetables.",
+     "My grandmother grows vegetables in the garden.",
+     "Fried rice with vegetables, please.",
+     "Green vegetables are good for you."
+    ],
+    "col": [
+     "fresh vegetables",
+     "green vegetables",
+     "vegetable soup",
+     "grow vegetables"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "vegetarian",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "vegetable is countable",
+    "text": "We usually use vegetables in the plural when we talk about food in general.",
+    "right": [
+     "Eat more vegetables."
+    ],
+    "wrong": [
+     "Eat more vegetable."
+    ]
+   }
+  ],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "video-n",
+  "hw": "video",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈvɪdiəʊ",
+   "us": "ˈvɪdioʊ"
+  },
+  "forms": [
+   "videos"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "film",
+    "gram": [
+     "C"
+    ],
+    "en": "a short film that you watch on a phone, computer or TV, often on the internet",
+    "pat": [
+     "make/watch a video",
+     "a video of something",
+     "a video about something"
+    ],
+    "ex": [
+     "She posted a video of her cat online.",
+     "We watched a video about climate change in class.",
+     "This cooking video has a million views.",
+     "Send me the video from the wedding."
+    ],
+    "col": [
+     "watch a video",
+     "make a video",
+     "music video",
+     "online video",
+     "post a video"
+    ]
+   },
+   {
+    "sp": "recording",
+    "gram": [
+     "U"
+    ],
+    "en": "the way of recording moving pictures and sound so that you can watch them later",
+    "pat": [
+     "on video",
+     "catch something on video"
+    ],
+    "ex": [
+     "The whole accident was caught on video.",
+     "The concert is available on video."
+    ],
+    "col": [
+     "on video",
+     "video camera",
+     "video call"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "video call",
+    "label": "",
+    "en": "a phone call in which you can see the other person on a screen",
+    "ex": [
+     "I have a video call with my parents every Sunday."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "visit-n",
+  "hw": "visit",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈvɪzɪt",
+   "us": "ˈvɪzɪt"
+  },
+  "forms": [
+   "visits"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "to a person or place",
+    "gram": [
+     "C"
+    ],
+    "en": "a time when you go to see a person or place for a short time",
+    "pat": [
+     "a visit to somewhere",
+     "pay somebody a visit",
+     "on a visit"
+    ],
+    "ex": [
+     "This is my first visit to Hanoi.",
+     "We paid my grandparents a visit at the weekend.",
+     "She's here on a short visit from Australia.",
+     "The school trip includes a visit to the museum."
+    ],
+    "col": [
+     "first visit",
+     "short visit",
+     "pay a visit",
+     "family visit",
+     "school visit"
+    ]
+   },
+   {
+    "sp": "to a doctor etc.",
+    "gram": [
+     "C"
+    ],
+    "en": "a time when you go to see a doctor or other person for help",
+    "pat": [
+     "a visit to the doctor/dentist"
+    ],
+    "ex": [
+     "My last visit to the dentist was a year ago.",
+     "The nurse makes home visits to old people."
+    ],
+    "col": [
+     "home visit",
+     "visit to the doctor"
+    ]
+   },
+   {
+    "sp": "website",
+    "gram": [
+     "C"
+    ],
+    "en": "a time when somebody looks at a website",
+    "pat": [
+     "a visit to a website"
+    ],
+    "ex": [
+     "The site gets about 5,000 visits a day.",
+     "Thank you for your visit — come back soon!"
+    ],
+    "col": [
+     "number of visits",
+     "daily visits"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "visit",
+    "pos": "verb"
+   },
+   {
+    "w": "visitor",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "volleyball-n",
+  "hw": "volleyball",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈvɒlibɔːl",
+   "us": "ˈvɑːlibɔːl"
+  },
+  "forms": [
+   "volleyballs"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "game",
+    "gram": [
+     "U"
+    ],
+    "en": "a game in which two teams hit a ball with their hands over a high net",
+    "pat": [
+     "play volleyball"
+    ],
+    "ex": [
+     "We play volleyball on the beach every evening.",
+     "Volleyball is very popular in Vietnam.",
+     "She's in the school volleyball team."
+    ],
+    "col": [
+     "play volleyball",
+     "beach volleyball",
+     "volleyball team",
+     "volleyball match"
+    ]
+   },
+   {
+    "sp": "ball",
+    "gram": [
+     "C"
+    ],
+    "en": "the ball used in this game",
+    "pat": [
+     "a volleyball"
+    ],
+    "ex": [
+     "Can you bring a volleyball to the park?",
+     "The volleyball went over the net and into the sea."
+    ],
+    "col": [
+     "new volleyball"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "vote-n",
+  "hw": "vote",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "vəʊt",
+   "us": "voʊt"
+  },
+  "forms": [
+   "votes"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "choice",
+    "gram": [
+     "C"
+    ],
+    "en": "a choice that you show, for example by putting a mark on paper or raising your hand, when a group decides something or chooses a person",
+    "pat": [
+     "a vote for/against somebody/something",
+     "cast a vote"
+    ],
+    "ex": [
+     "She got 60% of the votes.",
+     "Every vote counts in a close election.",
+     "I'm going to give my vote to the new candidate.",
+     "There were ten votes for and three against."
+    ],
+    "col": [
+     "get votes",
+     "win votes",
+     "count the votes",
+     "a vote for"
+    ]
+   },
+   {
+    "sp": "decision",
+    "gram": [
+     "C"
+    ],
+    "en": "a time when a group of people decide something by showing their choice, for example by raising their hands",
+    "pat": [
+     "have/take/hold a vote",
+     "a vote on something"
+    ],
+    "ex": [
+     "Let's have a vote on where to go for the class trip.",
+     "The vote will take place next Tuesday.",
+     "After a vote, the club chose a new name."
+    ],
+    "col": [
+     "have a vote",
+     "take a vote",
+     "hold a vote",
+     "a vote on"
+    ]
+   },
+   {
+    "sp": "right",
+    "gram": [
+     "usually singular"
+    ],
+    "en": "the right to choose people for the government, together with everybody else",
+    "pat": [
+     "have/get the vote"
+    ],
+    "ex": [
+     "In some countries, women did not get the vote until the 1970s.",
+     "In most countries, you get the vote at eighteen."
+    ],
+    "col": [
+     "have the vote",
+     "get the vote"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "vote",
+    "pos": "verb"
+   },
+   {
+    "w": "voter",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "waiter-n",
+  "hw": "waiter",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈweɪtə",
+   "us": "ˈweɪtər"
+  },
+  "forms": [
+   "waiters"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "a person whose job is to bring food and drinks to people at their tables in a restaurant or cafe",
+    "pat": [
+     "ask the waiter",
+     "work as a waiter"
+    ],
+    "ex": [
+     "Can you ask the waiter for the bill?",
+     "He works as a waiter in a cafe near the river.",
+     "The waiter brought us two glasses of iced tea.",
+     "Our waiter was very friendly."
+    ],
+    "col": [
+     "ask the waiter",
+     "call the waiter",
+     "head waiter",
+     "work as a waiter"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "wait",
+    "pos": "verb"
+   },
+   {
+    "w": "waitress",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "waiter or server?",
+    "text": "Waiter is the usual word in British English. Waitress is used for a woman, but many people now say waiter for everyone. In American English, server is also common."
+   }
+  ],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "waitress-n",
+  "hw": "waitress",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈweɪtrəs",
+   "us": "ˈweɪtrəs"
+  },
+  "forms": [
+   "waitresses"
+  ],
+  "note": "Many people now use waiter for both men and women.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "a woman whose job is to bring food and drinks to people at their tables in a restaurant or cafe",
+    "pat": [
+     "work as a waitress"
+    ],
+    "ex": [
+     "My sister works as a waitress at the weekends.",
+     "The waitress took our order and smiled.",
+     "Ask the waitress if they have a menu in English."
+    ],
+    "col": [
+     "work as a waitress",
+     "ask the waitress"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "waiter",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "wake-n",
+  "hw": "wake",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "weɪk",
+   "us": "weɪk"
+  },
+  "forms": [
+   "wakes"
+  ],
+  "note": "Wake is much more common as a verb: I wake up at six.",
+  "senses": [
+   {
+    "sp": "after an event",
+    "gram": [
+     "usually singular"
+    ],
+    "en": "if something happens in the wake of an event, it happens after it and often because of it",
+    "pat": [
+     "in the wake of something"
+    ],
+    "ex": [
+     "Prices went up in the wake of the storm.",
+     "In the wake of the accident, the city made the road safer."
+    ],
+    "col": [
+     "in the wake of"
+    ]
+   },
+   {
+    "sp": "behind a boat",
+    "gram": [
+     "C"
+    ],
+    "en": "the lines of moving water behind a boat as it moves",
+    "pat": [
+     "in the wake of a boat",
+     "leave a wake"
+    ],
+    "ex": [
+     "The fast boat left a wide wake behind it.",
+     "Small boats moved up and down in the wake of the ship."
+    ],
+    "col": [
+     "leave a wake",
+     "boat's wake"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "wake",
+    "pos": "verb"
+   },
+   {
+    "w": "awake",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "walk-n",
+  "hw": "walk",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "wɔːk",
+   "us": "wɔːk"
+  },
+  "forms": [
+   "walks"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "journey on foot",
+    "gram": [
+     "C"
+    ],
+    "en": "a trip that you make using your legs, often for exercise or because you enjoy it",
+    "pat": [
+     "go for a walk",
+     "take/have a walk",
+     "a walk in the park"
+    ],
+    "ex": [
+     "Let's go for a walk after lunch.",
+     "We had a long walk along the beach.",
+     "I take the dog for a walk every morning.",
+     "A short walk every day is good for your health."
+    ],
+    "col": [
+     "go for a walk",
+     "take a walk",
+     "long walk",
+     "short walk",
+     "evening walk"
+    ]
+   },
+   {
+    "sp": "distance",
+    "gram": [
+     "usually singular"
+    ],
+    "en": "how far it is, or how long it takes, to get somewhere using your legs",
+    "pat": [
+     "a five-minute walk",
+     "within walking distance",
+     "a short walk from somewhere"
+    ],
+    "ex": [
+     "The hotel is a ten-minute walk from the station.",
+     "It's only a short walk to school.",
+     "Is the market a long walk from here?"
+    ],
+    "col": [
+     "a five-minute walk",
+     "a short walk from",
+     "a long walk"
+    ]
+   },
+   {
+    "sp": "path",
+    "gram": [
+     "C"
+    ],
+    "en": "a path that people go along for pleasure, often in the country",
+    "pat": [
+     "a walk along/around somewhere"
+    ],
+    "ex": [
+     "There's a lovely walk around the lake.",
+     "The guidebook lists ten easy walks in the mountains."
+    ],
+    "col": [
+     "coastal walk",
+     "forest walk",
+     "easy walk"
+    ]
+   },
+   {
+    "sp": "way of walking",
+    "gram": [
+     "usually singular"
+    ],
+    "en": "the way that somebody moves on their legs",
+    "pat": [
+     "somebody's walk"
+    ],
+    "ex": [
+     "I knew it was my brother from his walk.",
+     "She has a slow, careful walk."
+    ],
+    "col": [
+     "a slow walk",
+     "a funny walk"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "walk of life",
+    "label": "",
+    "en": "the job or position that somebody has in society",
+    "ex": [
+     "People from all walks of life came to the meeting."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "walk",
+    "pos": "verb"
+   },
+   {
+    "w": "walker",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "Let's go to a walk.",
+   "good": "Let's go for a walk.",
+   "why": "use go for a walk"
+  },
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "wall-n",
+  "hw": "wall",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "wɔːl",
+   "us": "wɔːl"
+  },
+  "forms": [
+   "walls"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "of a room",
+    "gram": [
+     "C"
+    ],
+    "en": "one of the sides of a room or building",
+    "pat": [
+     "on the wall",
+     "paint a wall",
+     "hang something on the wall"
+    ],
+    "ex": [
+     "There's a map of Vietnam on the wall.",
+     "We painted the walls of the kitchen yellow.",
+     "Can you hang this picture on that wall?",
+     "The walls in our flat are very thin."
+    ],
+    "col": [
+     "on the wall",
+     "paint the walls",
+     "thin walls",
+     "bedroom wall"
+    ]
+   },
+   {
+    "sp": "outside",
+    "gram": [
+     "C"
+    ],
+    "en": "a long, high structure, often made of stone, around or between areas of land",
+    "pat": [
+     "a wall around/between something",
+     "over the wall"
+    ],
+    "ex": [
+     "A high wall goes around the old city.",
+     "The children climbed over the garden wall.",
+     "Thick stone walls surround the old city of Hue."
+    ],
+    "col": [
+     "high wall",
+     "stone wall",
+     "garden wall",
+     "city wall",
+     "build a wall"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "drive somebody up the wall",
+    "label": "informal",
+    "en": "to make somebody very annoyed",
+    "ex": [
+     "That noise is driving me up the wall."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "The picture is in the wall.",
+   "good": "The picture is on the wall.",
+   "why": "use on for things hanging on a wall"
+  },
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "war-n",
+  "hw": "war",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "wɔː",
+   "us": "wɔːr"
+  },
+  "forms": [
+   "wars"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "fighting",
+    "gram": [
+     "C, U"
+    ],
+    "en": "a time when countries or groups fight each other for a long time, using soldiers and guns",
+    "pat": [
+     "at war (with somebody)",
+     "go to war",
+     "a war between countries",
+     "during the war"
+    ],
+    "ex": [
+     "My grandfather told us stories about the war.",
+     "The two countries were at war for ten years.",
+     "Many people left their homes during the war.",
+     "Nobody wants another war."
+    ],
+    "col": [
+     "world war",
+     "civil war",
+     "go to war",
+     "win a war",
+     "end a war",
+     "after the war"
+    ],
+    "opp": [
+     "peace"
+    ]
+   },
+   {
+    "sp": "against a problem",
+    "gram": [
+     "C, U"
+    ],
+    "en": "a strong effort over a long time to stop something bad",
+    "pat": [
+     "a war on/against something"
+    ],
+    "ex": [
+     "The city has started a war on plastic waste.",
+     "The government is fighting a war against drugs."
+    ],
+    "col": [
+     "war on drugs",
+     "war on waste",
+     "fight a war against"
+    ]
+   },
+   {
+    "sp": "competition",
+    "gram": [
+     "C"
+    ],
+    "en": "a situation in which people or companies try hard to win against each other",
+    "pat": [
+     "a price war"
+    ],
+    "ex": [
+     "The two phone companies are in a price war.",
+     "A price war between supermarkets means cheaper food for us."
+    ],
+    "col": [
+     "price war"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "warrior",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "They made a war.",
+   "good": "They went to war.",
+   "why": "say go to war or fight a war, not make a war"
+  },
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "wash-n",
+  "hw": "wash",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "wɒʃ",
+   "us": "wɑːʃ, wɔːʃ"
+  },
+  "forms": [
+   "washes"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "cleaning yourself",
+    "gram": [
+     "usually singular",
+     "BrE"
+    ],
+    "en": "the act of cleaning your body, especially your face and hands, with water",
+    "pat": [
+     "have a wash",
+     "give somebody a wash"
+    ],
+    "ex": [
+     "I'll just have a quick wash before dinner.",
+     "Go and give your face a wash."
+    ],
+    "col": [
+     "have a wash",
+     "quick wash",
+     "give something a wash"
+    ]
+   },
+   {
+    "sp": "cleaning things",
+    "gram": [
+     "C",
+     "usually singular"
+    ],
+    "en": "the act of cleaning something with water",
+    "pat": [
+     "give something a wash",
+     "in the wash"
+    ],
+    "ex": [
+     "The car needs a good wash.",
+     "Give the rice a quick wash before you cook it.",
+     "Your white shirt is in the wash."
+    ],
+    "col": [
+     "a good wash",
+     "a quick wash",
+     "in the wash"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "wash",
+    "pos": "verb"
+   },
+   {
+    "w": "washing",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "watch-n",
+  "hw": "watch",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "wɒtʃ",
+   "us": "wɑːtʃ"
+  },
+  "forms": [
+   "watches"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "clock",
+    "gram": [
+     "C"
+    ],
+    "en": "a small clock that you wear on your arm",
+    "pat": [
+     "look at your watch",
+     "wear a watch",
+     "by my watch"
+    ],
+    "ex": [
+     "She looked at her watch and ran for the bus.",
+     "My dad gave me a watch for my birthday.",
+     "My watch is five minutes fast.",
+     "It's half past six by my watch."
+    ],
+    "col": [
+     "look at your watch",
+     "wear a watch",
+     "digital watch",
+     "my watch is fast/slow"
+    ]
+   },
+   {
+    "sp": "looking carefully",
+    "gram": [
+     "usually singular"
+    ],
+    "en": "the act of looking carefully at somebody or something so that you notice any danger or problem",
+    "pat": [
+     "keep (a) watch",
+     "keep watch on/over somebody/something"
+    ],
+    "ex": [
+     "Two soldiers kept watch at the gate all night.",
+     "The police kept a close watch on the house."
+    ],
+    "col": [
+     "keep watch",
+     "keep a close watch"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "watch",
+    "pos": "verb"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "water-n",
+  "hw": "water",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈwɔːtə",
+   "us": "ˈwɔːtər, ˈwɑːtər"
+  },
+  "forms": [
+   "waters"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "liquid",
+    "gram": [
+     "U"
+    ],
+    "en": "the clear liquid that falls as rain and is in rivers and seas; people and animals drink it",
+    "pat": [
+     "a glass/bottle of water",
+     "drink water",
+     "hot/cold water"
+    ],
+    "ex": [
+     "Can I have a glass of water, please?",
+     "Drink plenty of water when it's hot.",
+     "Don't drink the water from the tap.",
+     "The water in the pool is quite warm."
+    ],
+    "col": [
+     "drinking water",
+     "tap water",
+     "bottled water",
+     "hot water",
+     "clean water",
+     "a glass of water"
+    ]
+   },
+   {
+    "sp": "river, sea, etc.",
+    "gram": [
+     "U"
+    ],
+    "en": "the sea, a lake or a river",
+    "pat": [
+     "in/into the water",
+     "under water",
+     "by the water"
+    ],
+    "ex": [
+     "The children jumped into the water.",
+     "We had dinner at a restaurant by the water.",
+     "The water was too rough for swimming.",
+     "She can stay under water for a whole minute."
+    ],
+    "col": [
+     "in the water",
+     "into the water",
+     "deep water",
+     "under water",
+     "by the water"
+    ]
+   },
+   {
+    "sp": "area of sea",
+    "gram": [
+     "plural"
+    ],
+    "en": "the sea near a country or in a certain area",
+    "pat": [
+     "Vietnamese/British waters",
+     "coastal waters"
+    ],
+    "ex": [
+     "The ship was in Vietnamese waters.",
+     "Many fish live in these warm waters."
+    ],
+    "col": [
+     "coastal waters",
+     "in Vietnamese waters"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "water",
+    "pos": "verb"
+   },
+   {
+    "w": "watery",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "Can I have a water?",
+   "good": "Can I have some water?",
+   "why": "water is uncountable: say some water or a glass of water"
+  },
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "way-n",
+  "hw": "way",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "weɪ",
+   "us": "weɪ"
+  },
+  "forms": [
+   "ways"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "method",
+    "gram": [
+     "C"
+    ],
+    "en": "how you do something",
+    "pat": [
+     "a way of doing something",
+     "a way to do something",
+     "the best way",
+     "in a … way"
+    ],
+    "ex": [
+     "What's the best way to learn English?",
+     "There are many ways of cooking rice.",
+     "Cycling is a cheap way to get around the city.",
+     "She found a way to fix the problem."
+    ],
+    "col": [
+     "the best way",
+     "the right way",
+     "an easy way",
+     "find a way",
+     "the only way"
+    ],
+    "syn": [
+     "method"
+    ]
+   },
+   {
+    "sp": "route",
+    "gram": [
+     "C",
+     "usually singular"
+    ],
+    "en": "the road or path that you take to get somewhere",
+    "pat": [
+     "the way to somewhere",
+     "on the way",
+     "lose your way",
+     "ask the way"
+    ],
+    "ex": [
+     "Can you tell me the way to the station?",
+     "I bought some bread on the way home.",
+     "We lost our way in the old town.",
+     "This is the quickest way to the airport."
+    ],
+    "col": [
+     "the way to",
+     "on the way",
+     "lose your way",
+     "ask the way",
+     "way home",
+     "way out"
+    ]
+   },
+   {
+    "sp": "direction",
+    "gram": [
+     "C",
+     "usually singular"
+    ],
+    "en": "a direction or side",
+    "pat": [
+     "this/that way",
+     "the wrong way",
+     "which way"
+    ],
+    "ex": [
+     "Which way is the beach?",
+     "Come this way, please.",
+     "I think we're going the wrong way.",
+     "Look both ways before you cross the road."
+    ],
+    "col": [
+     "this way",
+     "that way",
+     "the wrong way",
+     "the other way",
+     "both ways"
+    ]
+   },
+   {
+    "sp": "distance",
+    "gram": [
+     "usually singular"
+    ],
+    "en": "how far it is to a place, or how long until something happens",
+    "pat": [
+     "a long way (from somewhere)",
+     "all the way"
+    ],
+    "ex": [
+     "Ho Chi Minh City is a long way from Hanoi.",
+     "We walked all the way to the top.",
+     "The exams are still a long way off."
+    ],
+    "col": [
+     "a long way",
+     "all the way",
+     "a little way"
+    ]
+   },
+   {
+    "sp": "manner",
+    "gram": [
+     "usually singular"
+    ],
+    "en": "how somebody acts or how something happens",
+    "pat": [
+     "the way (that) somebody does something",
+     "in a … way"
+    ],
+    "ex": [
+     "I don't like the way he talks to his sister.",
+     "Things are changing in a good way.",
+     "That's just the way she is."
+    ],
+    "col": [
+     "the way somebody talks",
+     "in a nice way",
+     "in a strange way"
+    ]
+   },
+   {
+    "sp": "part or detail",
+    "gram": [
+     "C"
+    ],
+    "en": "a part or side of something that you think about",
+    "pat": [
+     "in some/many ways",
+     "in a way",
+     "in every way"
+    ],
+    "ex": [
+     "In some ways, life in a small town is better.",
+     "The new phone is better in every way.",
+     "In a way, I'm glad it happened."
+    ],
+    "col": [
+     "in some ways",
+     "in many ways",
+     "in every way",
+     "in a way"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "by the way",
+    "label": "spoken",
+    "en": "used when you start to talk about something new",
+    "ex": [
+     "By the way, have you seen my keys?"
+    ]
+   },
+   {
+    "idiom": "in the way",
+    "label": "",
+    "en": "stopping somebody from moving or doing something",
+    "ex": [
+     "Please move your bike — it's in the way."
+    ]
+   },
+   {
+    "idiom": "no way",
+    "label": "informal, spoken",
+    "en": "used to say strongly that you will not do something or that something is not possible",
+    "ex": [
+     "'Will you lend him money?' 'No way!'"
+    ]
+   },
+   {
+    "idiom": "on the/your way",
+    "label": "",
+    "en": "going or coming to a place now",
+    "ex": [
+     "I'm on my way — see you in ten minutes."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "way to do / way of doing",
+    "text": "You can say the way to do something or the way of doing something. Both mean the same.",
+    "right": [
+     "the best way to save money",
+     "the best way of saving money"
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "Can you tell me the way to go to the bank?",
+   "good": "Can you tell me the way to the bank?",
+   "why": "say the way to a place"
+  },
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "weather-n",
+  "hw": "weather",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈweðə",
+   "us": "ˈweðər"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "U"
+    ],
+    "en": "how hot, cold, wet, dry or windy it is outside on a certain day or at a certain time",
+    "pat": [
+     "the weather in somewhere",
+     "in hot/cold/bad weather",
+     "the weather is …"
+    ],
+    "ex": [
+     "What's the weather like in Da Nang today?",
+     "The weather was lovely all week.",
+     "We stayed at home because of the bad weather.",
+     "In hot weather, I always carry a bottle of water."
+    ],
+    "col": [
+     "good weather",
+     "bad weather",
+     "hot weather",
+     "the weather forecast",
+     "the weather changes"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "under the weather",
+    "label": "informal",
+    "en": "a little ill",
+    "ex": [
+     "I'm feeling a bit under the weather today."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "no a with weather",
+    "text": "Weather is uncountable. Do not use a in front of it.",
+    "right": [
+     "We had lovely weather."
+    ],
+    "wrong": [
+     "We had a lovely weather."
+    ]
+   }
+  ],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "wednesday-n",
+  "hw": "Wednesday",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈwenzdeɪ, ˈwenzdi",
+   "us": "ˈwenzdeɪ, ˈwenzdi"
+  },
+  "forms": [
+   "Wednesdays"
+  ],
+  "note": "Always write it with a capital W. The first d is not said.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C, U"
+    ],
+    "en": "the day of the week after Tuesday and before Thursday",
+    "pat": [
+     "on Wednesday",
+     "on Wednesdays",
+     "next/last Wednesday",
+     "Wednesday morning"
+    ],
+    "ex": [
+     "I have an English lesson on Wednesday.",
+     "The shop is closed on Wednesdays.",
+     "See you next Wednesday!",
+     "The meeting is on Wednesday afternoon."
+    ],
+    "col": [
+     "on Wednesday",
+     "next Wednesday",
+     "last Wednesday",
+     "every Wednesday",
+     "Wednesday morning"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "I'll see you in Wednesday.",
+   "good": "I'll see you on Wednesday.",
+   "why": "use on with days of the week"
+  },
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "week-n",
+  "hw": "week",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "wiːk",
+   "us": "wiːk"
+  },
+  "forms": [
+   "weeks"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "seven days",
+    "gram": [
+     "C"
+    ],
+    "en": "a time of seven days, usually from Monday to Sunday",
+    "pat": [
+     "this/next/last week",
+     "once a week",
+     "a week ago",
+     "for a week",
+     "in a week"
+    ],
+    "ex": [
+     "I go swimming twice a week.",
+     "We're going to Hue next week.",
+     "She was ill for a week.",
+     "I saw him a week ago."
+    ],
+    "col": [
+     "this week",
+     "next week",
+     "last week",
+     "every week",
+     "once a week",
+     "a week ago"
+    ]
+   },
+   {
+    "sp": "work days",
+    "gram": [
+     "C"
+    ],
+    "en": "the days when people go to work or school, usually Monday to Friday",
+    "pat": [
+     "during the week",
+     "a working week"
+    ],
+    "ex": [
+     "I don't go out during the week.",
+     "He works a 40-hour week.",
+     "My week starts at six on Monday."
+    ],
+    "col": [
+     "during the week",
+     "working week",
+     "school week"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "weekly",
+    "pos": "adjective"
+   },
+   {
+    "w": "weekend",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "the week after next",
+    "text": "Use the week after next for the week that comes after next week, and the week before last for the week before last week.",
+    "right": [
+     "We fly home the week after next."
+    ]
+   }
+  ],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "weekend-n",
+  "hw": "weekend",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˌwiːkˈend",
+   "us": "ˈwiːkend"
+  },
+  "forms": [
+   "weekends"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "Saturday and Sunday, when many people do not work or go to school",
+    "pat": [
+     "at the weekend",
+     "on the weekend",
+     "this/next/last weekend",
+     "at weekends"
+    ],
+    "ex": [
+     "What are you doing at the weekend?",
+     "We went to Vung Tau last weekend.",
+     "I like to sleep late at weekends.",
+     "Have a nice weekend!"
+    ],
+    "col": [
+     "at the weekend",
+     "this weekend",
+     "next weekend",
+     "long weekend",
+     "weekend trip"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "british-american",
+    "title": "at the weekend or on the weekend?",
+    "text": "British people usually say at the weekend. American people say on the weekend."
+   }
+  ],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "wheel-n",
+  "hw": "wheel",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "wiːl",
+   "us": "wiːl"
+  },
+  "forms": [
+   "wheels"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "on a vehicle",
+    "gram": [
+     "C"
+    ],
+    "en": "one of the round things under a car, bike, etc. that turn and help it to move",
+    "pat": [
+     "the front/back wheel",
+     "on wheels"
+    ],
+    "ex": [
+     "The front wheel of my bike is bent.",
+     "The suitcase has four wheels, so it's easy to pull.",
+     "A wheel came off the cart.",
+     "We had to change a wheel on the way to Vung Tau."
+    ],
+    "col": [
+     "front wheel",
+     "back wheel",
+     "change a wheel",
+     "on wheels"
+    ]
+   },
+   {
+    "sp": "for driving",
+    "gram": [
+     "C",
+     "usually singular"
+    ],
+    "en": "the round thing that you hold and turn to drive a car or bus",
+    "pat": [
+     "at/behind the wheel",
+     "turn the wheel"
+    ],
+    "ex": [
+     "Keep both hands on the wheel.",
+     "My mum was at the wheel when it happened.",
+     "Turn the wheel to the left."
+    ],
+    "col": [
+     "at the wheel",
+     "behind the wheel",
+     "steering wheel",
+     "turn the wheel"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "wheelchair",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "white-n",
+  "hw": "white",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "waɪt",
+   "us": "waɪt"
+  },
+  "forms": [
+   "whites"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "colour",
+    "gram": [
+     "C, U"
+    ],
+    "en": "the colour of snow or milk",
+    "pat": [
+     "in white",
+     "dressed in white"
+    ],
+    "ex": [
+     "The bride was dressed in white.",
+     "She often wears white in the summer.",
+     "White is a popular colour for cars in hot countries."
+    ],
+    "col": [
+     "in white",
+     "bright white",
+     "off-white"
+    ],
+    "opp": [
+     "black"
+    ]
+   },
+   {
+    "sp": "of an egg",
+    "gram": [
+     "C, U"
+    ],
+    "en": "the clear part of an egg around the yellow part; it changes colour when you cook it",
+    "pat": [
+     "egg white",
+     "the white of an egg"
+    ],
+    "ex": [
+     "Mix two egg whites with the sugar.",
+     "I only eat the white of the egg."
+    ],
+    "col": [
+     "egg white"
+    ]
+   },
+   {
+    "sp": "of the eye",
+    "gram": [
+     "C",
+     "usually plural"
+    ],
+    "en": "the part of your eye around the coloured middle",
+    "pat": [
+     "the whites of somebody's eyes"
+    ],
+    "ex": [
+     "The whites of her eyes were red because she was tired.",
+     "If the white of your eye turns yellow, see a doctor."
+    ],
+    "col": [
+     "the whites of your eyes"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "white",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "wife-n",
+  "hw": "wife",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "waɪf",
+   "us": "waɪf"
+  },
+  "forms": [
+   "wives"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "the woman that a person is married to",
+    "pat": [
+     "somebody's wife",
+     "husband and wife"
+    ],
+    "ex": [
+     "This is my wife, Lan.",
+     "He met his wife at university.",
+     "They have been husband and wife for forty years.",
+     "My uncle and his wife live in Can Tho."
+    ],
+    "col": [
+     "my wife",
+     "his wife",
+     "husband and wife",
+     "ex-wife",
+     "future wife"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "husband",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "All the wifes came to the party.",
+   "good": "All the wives came to the party.",
+   "why": "the plural of wife is wives"
+  },
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "wind-n",
+  "hw": "wind",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "wɪnd",
+   "us": "wɪnd"
+  },
+  "forms": [
+   "winds"
+  ],
+  "note": "Do not mix it up with the verb wind /waɪnd/ (wind a clock).",
+  "senses": [
+   {
+    "sp": "moving air",
+    "gram": [
+     "C, U"
+    ],
+    "en": "air that moves quickly outside",
+    "pat": [
+     "a strong/cold wind",
+     "the wind blows",
+     "in the wind"
+    ],
+    "ex": [
+     "The wind is very strong today.",
+     "A cold wind was blowing from the north.",
+     "The trees were moving in the wind.",
+     "The storm brought heavy rain and high winds."
+    ],
+    "col": [
+     "strong wind",
+     "cold wind",
+     "high winds",
+     "the wind blows",
+     "a light wind"
+    ],
+    "syn": [
+     "breeze"
+    ]
+   },
+   {
+    "sp": "in your stomach",
+    "gram": [
+     "U",
+     "BrE"
+    ],
+    "en": "air that you swallow when you eat, which can make your stomach hurt",
+    "pat": [
+     "have wind",
+     "give somebody wind"
+    ],
+    "ex": [
+     "Babies often get wind after they drink milk.",
+     "Eating too fast can give you wind."
+    ],
+    "col": [
+     "have wind",
+     "bring up wind"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "windy",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "It's very wind today.",
+   "good": "It's very windy today.",
+   "why": "use the adjective windy after be"
+  },
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "window-n",
+  "hw": "window",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈwɪndəʊ",
+   "us": "ˈwɪndoʊ"
+  },
+  "forms": [
+   "windows"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "in a wall",
+    "gram": [
+     "C"
+    ],
+    "en": "an opening in the wall of a building or the side of a car, with glass in it, that lets in light and air",
+    "pat": [
+     "open/close a window",
+     "out of the window",
+     "through the window"
+    ],
+    "ex": [
+     "Can you open the window? It's hot in here.",
+     "She looked out of the window at the rain.",
+     "Our room has a big window that looks out over the sea.",
+     "Somebody broke my car window last night."
+    ],
+    "col": [
+     "open the window",
+     "close the window",
+     "look out of the window",
+     "bedroom window",
+     "car window"
+    ]
+   },
+   {
+    "sp": "on a computer",
+    "gram": [
+     "C"
+    ],
+    "en": "an area on a computer screen where a file or a page is open",
+    "pat": [
+     "open/close a window",
+     "in a new window"
+    ],
+    "ex": [
+     "Close all the windows and restart your laptop.",
+     "The page opens in a new window."
+    ],
+    "col": [
+     "open a window",
+     "new window",
+     "pop-up window"
+    ]
+   },
+   {
+    "sp": "in a shop",
+    "gram": [
+     "C"
+    ],
+    "en": "the glass at the front of a shop where things are put so people outside can see them",
+    "pat": [
+     "in the window"
+    ],
+    "ex": [
+     "I saw a lovely dress in the shop window.",
+     "Is the bag in the window for sale?"
+    ],
+    "col": [
+     "shop window",
+     "in the window"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "windowsill",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "winter-n",
+  "hw": "winter",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈwɪntə",
+   "us": "ˈwɪntər"
+  },
+  "forms": [
+   "winters"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C, U"
+    ],
+    "en": "the coldest time of the year, between autumn and spring",
+    "pat": [
+     "in (the) winter",
+     "this/next/last winter",
+     "winter clothes"
+    ],
+    "ex": [
+     "It gets quite cold in Hanoi in winter.",
+     "We went skiing last winter.",
+     "The winters in the north are long and dark.",
+     "I need a new coat for the winter."
+    ],
+    "col": [
+     "in winter",
+     "last winter",
+     "cold winter",
+     "winter clothes",
+     "winter holiday"
+    ],
+    "opp": [
+     "summer"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "wish-n",
+  "hw": "wish",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "wɪʃ",
+   "us": "wɪʃ"
+  },
+  "forms": [
+   "wishes"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "want",
+    "gram": [
+     "C"
+    ],
+    "en": "a feeling that you want something or want to do something",
+    "pat": [
+     "a wish to do something",
+     "a wish for something",
+     "against somebody's wishes"
+    ],
+    "ex": [
+     "Her wish is to study abroad.",
+     "He married her against his parents' wishes.",
+     "I have no wish to see that film again."
+    ],
+    "col": [
+     "have a wish",
+     "no wish to",
+     "against somebody's wishes",
+     "last wish"
+    ]
+   },
+   {
+    "sp": "magic",
+    "gram": [
+     "C"
+    ],
+    "en": "something you ask for in your mind, hoping that it will come true by magic or good luck",
+    "pat": [
+     "make a wish",
+     "get your wish"
+    ],
+    "ex": [
+     "Close your eyes and make a wish!",
+     "She blew out the candles and made a wish.",
+     "In the story, the girl is given three wishes."
+    ],
+    "col": [
+     "make a wish",
+     "three wishes",
+     "your wish comes true"
+    ]
+   },
+   {
+    "sp": "kind words",
+    "gram": [
+     "plural"
+    ],
+    "en": "kind words that you say or write to somebody to hope that they will be happy or well",
+    "pat": [
+     "best wishes",
+     "good wishes",
+     "give somebody my best wishes"
+    ],
+    "ex": [
+     "Best wishes for the new year!",
+     "Please give your mother my best wishes.",
+     "Thank you for all your good wishes."
+    ],
+    "col": [
+     "best wishes",
+     "good wishes",
+     "send your best wishes"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "wish",
+    "pos": "verb"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "woman-n",
+  "hw": "woman",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈwʊmən",
+   "us": "ˈwʊmən"
+  },
+  "forms": [
+   "women"
+  ],
+  "note": "The plural women is said /ˈwɪmɪn/.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "an adult female person",
+    "pat": [
+     "a young/old woman",
+     "men and women"
+    ],
+    "ex": [
+     "A young woman helped me with my bags.",
+     "There are more women than men in my office.",
+     "The woman at the desk gave us our keys.",
+     "She was the first woman to win the prize."
+    ],
+    "col": [
+     "young woman",
+     "old woman",
+     "men and women",
+     "elderly woman"
+    ],
+    "opp": [
+     "man"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "womanhood",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "There are three womans in the team.",
+   "good": "There are three women in the team.",
+   "why": "the plural of woman is women"
+  },
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "word-n",
+  "hw": "word",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "wɜːd",
+   "us": "wɜːrd"
+  },
+  "forms": [
+   "words"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "unit of language",
+    "gram": [
+     "C"
+    ],
+    "en": "a single unit of language that has a meaning and is written with a space on each side",
+    "pat": [
+     "a word for something",
+     "in other words",
+     "the word …",
+     "say/spell a word"
+    ],
+    "ex": [
+     "What's the English word for 'banh mi'?",
+     "I learn ten new words every day.",
+     "How do you spell that word?",
+     "Write your answer in no more than fifty words."
+    ],
+    "col": [
+     "new word",
+     "learn words",
+     "spell a word",
+     "the right word",
+     "English word"
+    ]
+   },
+   {
+    "sp": "short talk",
+    "gram": [
+     "usually singular"
+    ],
+    "en": "a short talk with somebody",
+    "pat": [
+     "have a word (with somebody)"
+    ],
+    "ex": [
+     "Can I have a word with you after class?",
+     "I'll have a word with the manager about it."
+    ],
+    "col": [
+     "have a word with",
+     "a quick word"
+    ]
+   },
+   {
+    "sp": "promise",
+    "gram": [
+     "usually singular"
+    ],
+    "en": "a promise",
+    "pat": [
+     "give/keep/break your word",
+     "take somebody's word for it"
+    ],
+    "ex": [
+     "I'll be there — you have my word.",
+     "He always keeps his word.",
+     "She broke her word and told everyone."
+    ],
+    "col": [
+     "keep your word",
+     "break your word",
+     "give your word"
+    ],
+    "syn": [
+     "promise"
+    ]
+   },
+   {
+    "sp": "news",
+    "gram": [
+     "U"
+    ],
+    "en": "news or information about something",
+    "pat": [
+     "word of something",
+     "word gets around"
+    ],
+    "ex": [
+     "We're waiting for word from the hospital.",
+     "Word got around that the shop was closing."
+    ],
+    "col": [
+     "no word from",
+     "word gets around"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "in other words",
+    "label": "",
+    "en": "used when you say something again in a different and simpler way",
+    "ex": [
+     "He's not coming. In other words, we need a new player."
+    ]
+   },
+   {
+    "idiom": "word for word",
+    "label": "",
+    "en": "using exactly the same words",
+    "ex": [
+     "Don't copy the text word for word."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "wording",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "work-n",
+  "hw": "work",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "wɜːk",
+   "us": "wɜːrk"
+  },
+  "forms": [
+   "works"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "job",
+    "gram": [
+     "U"
+    ],
+    "en": "the job that you do to get money",
+    "pat": [
+     "at work",
+     "go to work",
+     "start/finish work",
+     "out of work",
+     "look for work"
+    ],
+    "ex": [
+     "What time do you start work?",
+     "I go to work by motorbike.",
+     "She's looking for work in a hotel.",
+     "He's been out of work for six months."
+    ],
+    "col": [
+     "go to work",
+     "start work",
+     "finish work",
+     "look for work",
+     "full-time work",
+     "out of work"
+    ],
+    "syn": [
+     "job"
+    ]
+   },
+   {
+    "sp": "place",
+    "gram": [
+     "U"
+    ],
+    "en": "the place where you do your job",
+    "pat": [
+     "at work",
+     "to/from work",
+     "leave work"
+    ],
+    "ex": [
+     "I'm still at work — I'll call you later.",
+     "She usually leaves work at five.",
+     "It takes me an hour to get to work."
+    ],
+    "col": [
+     "at work",
+     "get to work",
+     "leave work",
+     "drive to work"
+    ]
+   },
+   {
+    "sp": "things to do",
+    "gram": [
+     "U"
+    ],
+    "en": "the things that you have to do, using your body or your mind",
+    "pat": [
+     "do some work",
+     "hard work",
+     "a lot of work"
+    ],
+    "ex": [
+     "I have a lot of work to do this weekend.",
+     "Cleaning the whole house is hard work.",
+     "Good work, everyone!",
+     "Making a film takes months of work."
+    ],
+    "col": [
+     "hard work",
+     "a lot of work",
+     "do some work",
+     "good work"
+    ]
+   },
+   {
+    "sp": "things made",
+    "gram": [
+     "C, U"
+    ],
+    "en": "something that a person makes, writes or paints, for example a book or a picture",
+    "pat": [
+     "a work of art",
+     "the works of somebody"
+    ],
+    "ex": [
+     "The museum has works by many Vietnamese artists.",
+     "This painting is her best work.",
+     "The teacher put our work on the wall."
+    ],
+    "col": [
+     "work of art",
+     "great work",
+     "written work",
+     "the complete works"
+    ]
+   },
+   {
+    "sp": "building or repairs",
+    "gram": [
+     "plural",
+     "BrE"
+    ],
+    "en": "building or repairs on a road or building",
+    "pat": [
+     "building works",
+     "the works"
+    ],
+    "ex": [
+     "There are building works next door, so it's very noisy.",
+     "The works on the main road will finish in March."
+    ],
+    "col": [
+     "building works",
+     "roadworks"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "get to work",
+    "label": "",
+    "en": "to start doing something",
+    "ex": [
+     "We need to get to work on the project now."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "work",
+    "pos": "verb"
+   },
+   {
+    "w": "worker",
+    "pos": "noun"
+   },
+   {
+    "w": "workplace",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "work or job?",
+    "text": "Work is uncountable, so you cannot say a work for a job. Use a job.",
+    "right": [
+     "I've found a job.",
+     "I've found work."
+    ],
+    "wrong": [
+     "I've found a work."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I have many works to do.",
+   "good": "I have a lot of work to do.",
+   "why": "work meaning tasks is uncountable"
+  },
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "worker-n",
+  "hw": "worker",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈwɜːkə",
+   "us": "ˈwɜːrkər"
+  },
+  "forms": [
+   "workers"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "person with a job",
+    "gram": [
+     "C"
+    ],
+    "en": "a person who has a job, especially a certain kind of job, or who is not a manager",
+    "pat": [
+     "a factory/office/farm worker",
+     "workers at a company"
+    ],
+    "ex": [
+     "The factory has 300 workers.",
+     "Many office workers eat lunch at their desks.",
+     "Health workers are asking for better pay.",
+     "Farm workers start very early in the morning."
+    ],
+    "col": [
+     "factory worker",
+     "office worker",
+     "health worker",
+     "farm worker",
+     "part-time worker"
+    ]
+   },
+   {
+    "sp": "how somebody works",
+    "gram": [
+     "C"
+    ],
+    "en": "a person who does their job in a certain way",
+    "pat": [
+     "a hard/quick/careful worker"
+    ],
+    "ex": [
+     "She's a hard worker and never stops.",
+     "He's a slow but careful worker."
+    ],
+    "col": [
+     "hard worker",
+     "good worker",
+     "fast worker"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "work",
+    "pos": "verb"
+   },
+   {
+    "w": "work",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "world-n",
+  "hw": "world",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "wɜːld",
+   "us": "wɜːrld"
+  },
+  "forms": [
+   "worlds"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "the earth",
+    "gram": [
+     "usually singular"
+    ],
+    "en": "the earth, with all its countries and people",
+    "pat": [
+     "in the world",
+     "around the world",
+     "all over the world",
+     "the whole world"
+    ],
+    "ex": [
+     "English is spoken all over the world.",
+     "Which is the longest river in the world?",
+     "She wants to travel around the world.",
+     "Mount Everest is the highest mountain in the world."
+    ],
+    "col": [
+     "around the world",
+     "all over the world",
+     "in the world",
+     "the whole world",
+     "the modern world"
+    ]
+   },
+   {
+    "sp": "area of life",
+    "gram": [
+     "C",
+     "usually singular"
+    ],
+    "en": "a certain area of life or activity, and the people in it",
+    "pat": [
+     "the world of something",
+     "the … world"
+    ],
+    "ex": [
+     "She's well known in the world of fashion.",
+     "The music world was shocked by the news.",
+     "The online world can be dangerous for children."
+    ],
+    "col": [
+     "the world of fashion",
+     "the music world",
+     "the business world",
+     "the online world"
+    ]
+   },
+   {
+    "sp": "somebody's life",
+    "gram": [
+     "C",
+     "usually singular"
+    ],
+    "en": "the life and experiences of a person",
+    "pat": [
+     "somebody's world",
+     "in your own world"
+    ],
+    "ex": [
+     "His children are his whole world.",
+     "He was in his own world and didn't hear me."
+    ],
+    "col": [
+     "your whole world",
+     "in your own world"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "mean the world to somebody",
+    "label": "",
+    "en": "to be very important to somebody",
+    "ex": [
+     "My grandmother means the world to me."
+    ]
+   },
+   {
+    "idiom": "out of this world",
+    "label": "informal",
+    "en": "very, very good",
+    "ex": [
+     "The pho at that little cafe is out of this world."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "worldwide",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "worry-n",
+  "hw": "worry",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈwʌri",
+   "us": "ˈwɜːri, ˈwʌri"
+  },
+  "forms": [
+   "worries"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "feeling",
+    "gram": [
+     "U"
+    ],
+    "en": "the feeling of thinking about problems or bad things that might happen",
+    "pat": [
+     "worry about something",
+     "with worry"
+    ],
+    "ex": [
+     "Worry about money kept him awake at night.",
+     "There's no cause for worry — the test results are fine.",
+     "She looked at the sky with worry as the storm came closer."
+    ],
+    "col": [
+     "cause for worry",
+     "full of worry",
+     "cause worry"
+    ]
+   },
+   {
+    "sp": "problem",
+    "gram": [
+     "C"
+    ],
+    "en": "a problem, or something that you keep thinking about because it might go wrong",
+    "pat": [
+     "a worry for somebody",
+     "a worry about something",
+     "my main/biggest worry"
+    ],
+    "ex": [
+     "My biggest worry is finding a job.",
+     "The cost of the trip is a big worry for us.",
+     "Forget your worries and enjoy the holiday."
+    ],
+    "col": [
+     "biggest worry",
+     "main worry",
+     "money worries",
+     "health worries"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "no worries",
+    "label": "informal",
+    "en": "used to say that something is not a problem, or to answer thanks",
+    "ex": [
+     "'Thanks for the lift.' 'No worries!'"
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "worry",
+    "pos": "verb"
+   },
+   {
+    "w": "worried",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "writer-n",
+  "hw": "writer",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈraɪtə",
+   "us": "ˈraɪtər"
+  },
+  "forms": [
+   "writers"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "a person who makes books, stories or articles, especially as a job",
+    "pat": [
+     "a writer of something",
+     "a famous/young writer"
+    ],
+    "ex": [
+     "Nguyen Du is one of Vietnam's most famous writers.",
+     "She's a writer for a travel magazine.",
+     "My dream is to become a writer.",
+     "The writer of the article lives in Da Nang."
+    ],
+    "col": [
+     "famous writer",
+     "young writer",
+     "travel writer",
+     "become a writer",
+     "science-fiction writer"
+    ],
+    "syn": [
+     "author"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "write",
+    "pos": "verb"
+   },
+   {
+    "w": "writing",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "yard-n",
+  "hw": "yard",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "jɑːd",
+   "us": "jɑːrd"
+  },
+  "forms": [
+   "yards"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "area by a building",
+    "gram": [
+     "C"
+    ],
+    "en": "an area with a hard floor and no roof next to or between buildings",
+    "pat": [
+     "in the yard",
+     "a schoolyard",
+     "the back yard"
+    ],
+    "ex": [
+     "At break time the children play in the yard.",
+     "We keep our motorbikes in the yard behind the house.",
+     "There's a small yard at the back of the restaurant."
+    ],
+    "col": [
+     "schoolyard",
+     "back yard",
+     "front yard",
+     "in the yard"
+    ]
+   },
+   {
+    "sp": "garden",
+    "gram": [
+     "C",
+     "AmE"
+    ],
+    "en": "the land around a house, usually with grass on it",
+    "pat": [
+     "in the yard",
+     "the front/back yard"
+    ],
+    "ex": [
+     "The kids are playing in the back yard.",
+     "We have a big yard with two trees."
+    ],
+    "col": [
+     "back yard",
+     "front yard"
+    ],
+    "syn": [
+     "garden"
+    ]
+   },
+   {
+    "sp": "for work",
+    "gram": [
+     "C"
+    ],
+    "en": "an area of land used for a certain kind of work or for keeping things",
+    "pat": [
+     "a builder's yard",
+     "a boatyard"
+    ],
+    "ex": [
+     "He works in a yard that repairs boats.",
+     "The old cars are kept in a yard outside town."
+    ],
+    "col": [
+     "builder's yard",
+     "boatyard",
+     "scrap yard"
+    ]
+   },
+   {
+    "sp": "measure",
+    "gram": [
+     "C"
+    ],
+    "en": "a unit for how long something is, a little less than one metre",
+    "pat": [
+     "… yards long/away"
+    ],
+    "ex": [
+     "The hotel is about a hundred yards from the beach.",
+     "The ball stopped a few yards from the line."
+    ],
+    "col": [
+     "a few yards",
+     "a hundred yards"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "british-american",
+    "title": "yard or garden?",
+    "text": "In British English, a garden is land next to a house with grass, flowers or vegetables, and a yard has a hard floor. In American English, yard is the usual word for the land around a house, and garden is the part where you grow flowers or vegetables."
+   }
+  ],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "year-n",
+  "hw": "year",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "jɪə, jɜː",
+   "us": "jɪr"
+  },
+  "forms": [
+   "years"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "12 months",
+    "gram": [
+     "C"
+    ],
+    "en": "a time of twelve months, from 1 January to 31 December, or any time of twelve months",
+    "pat": [
+     "this/next/last year",
+     "in (the year) 2025",
+     "a year ago",
+     "for a year",
+     "once a year"
+    ],
+    "ex": [
+     "We moved to Ho Chi Minh City last year.",
+     "I visit my grandparents twice a year.",
+     "She has worked here for three years.",
+     "Tet is the most important holiday of the year."
+    ],
+    "col": [
+     "this year",
+     "next year",
+     "last year",
+     "every year",
+     "a year ago",
+     "the new year"
+    ]
+   },
+   {
+    "sp": "age",
+    "gram": [
+     "C"
+    ],
+    "en": "used to say how old somebody or something is",
+    "pat": [
+     "… years old",
+     "a … -year-old"
+    ],
+    "ex": [
+     "My brother is ten years old.",
+     "She has a six-year-old daughter.",
+     "This temple is about 900 years old."
+    ],
+    "col": [
+     "years old",
+     "year-old"
+    ]
+   },
+   {
+    "sp": "at school etc.",
+    "gram": [
+     "C"
+    ],
+    "en": "a time of twelve months in the life of a school, university or company, or a group of students who start at the same time",
+    "pat": [
+     "the school/academic year",
+     "in Year 9",
+     "first-year student"
+    ],
+    "ex": [
+     "The school year starts in September in Vietnam.",
+     "He's in his second year at university.",
+     "My sister is in Year 7.",
+     "The company had a very good year."
+    ],
+    "col": [
+     "school year",
+     "academic year",
+     "first year",
+     "final year",
+     "in Year 9"
+    ]
+   },
+   {
+    "sp": "a long time",
+    "gram": [
+     "plural"
+    ],
+    "en": "a long time",
+    "pat": [
+     "for years",
+     "in years",
+     "years ago"
+    ],
+    "ex": [
+     "I haven't seen her for years.",
+     "We met years ago, at school.",
+     "It took years to build the bridge."
+    ],
+    "col": [
+     "for years",
+     "years ago",
+     "in years",
+     "many years"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "all year round",
+    "label": "",
+    "en": "at every time of the year",
+    "ex": [
+     "The weather in Ho Chi Minh City is warm all year round."
+    ]
+   },
+   {
+    "idiom": "Happy New Year!",
+    "label": "",
+    "en": "what you say to people at the start of a new year",
+    "ex": [
+     "Happy New Year, everyone!"
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "yearly",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I am 15 years.",
+   "good": "I am 15 / I am 15 years old.",
+   "why": "say years old, or just the number"
+  },
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "yellow-n",
+  "hw": "yellow",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈjeləʊ",
+   "us": "ˈjeloʊ"
+  },
+  "forms": [
+   "yellows"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C, U"
+    ],
+    "en": "the colour of lemons or the middle of an egg",
+    "pat": [
+     "in yellow",
+     "bright/pale yellow"
+    ],
+    "ex": [
+     "The walls were painted a bright yellow.",
+     "Yellow is my favourite colour.",
+     "She looked lovely in yellow."
+    ],
+    "col": [
+     "bright yellow",
+     "pale yellow",
+     "in yellow",
+     "dark yellow"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "yellow",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "yogurt-n",
+  "hw": "yogurt",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈjɒɡət",
+   "us": "ˈjoʊɡərt"
+  },
+  "forms": [
+   "yogurts"
+  ],
+  "note": "Also spelled yoghurt in British English; both spellings are common and the meaning is the same.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C, U"
+    ],
+    "en": "a thick white food made from milk, often with fruit in it",
+    "pat": [
+     "a pot of yogurt",
+     "natural/fruit yogurt"
+    ],
+    "ex": [
+     "I have yogurt and fruit for breakfast.",
+     "Can you get two strawberry yogurts from the shop?",
+     "Vietnamese yogurt is often eaten with ice.",
+     "Natural yogurt has no sugar in it."
+    ],
+    "col": [
+     "natural yogurt",
+     "fruit yogurt",
+     "Greek yogurt",
+     "a pot of yogurt"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "zoo-n",
+  "hw": "zoo",
+  "pos": "noun",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "zuː",
+   "us": "zuː"
+  },
+  "forms": [
+   "zoos"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "C"
+    ],
+    "en": "a place where wild animals are kept so that people can go and look at them",
+    "pat": [
+     "at the zoo",
+     "go to the zoo",
+     "take somebody to the zoo"
+    ],
+    "ex": [
+     "We took the children to the zoo on Sunday.",
+     "The zoo in Ho Chi Minh City is very old.",
+     "We saw tigers and elephants at the zoo.",
+     "My son wants to work in a zoo."
+    ],
+    "col": [
+     "go to the zoo",
+     "city zoo",
+     "zoo animals",
+     "visit the zoo"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "zookeeper",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "afraid-adj",
+  "hw": "afraid",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "əˈfreɪd",
+   "us": "əˈfreɪd"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "frightened",
+    "gram": [
+     "not before noun"
+    ],
+    "en": "if a person is afraid, they feel fear because they think something bad or dangerous will happen",
+    "pat": [
+     "afraid of somebody/something",
+     "afraid of doing something",
+     "afraid to do something"
+    ],
+    "ex": [
+     "My little sister is afraid of dogs.",
+     "Don't be afraid to ask questions in class.",
+     "I was afraid of falling off the bike.",
+     "There's nothing to be afraid of."
+    ],
+    "col": [
+     "very afraid",
+     "a little afraid",
+     "afraid of the dark",
+     "afraid of heights"
+    ],
+    "syn": [
+     "scared",
+     "frightened"
+    ]
+   },
+   {
+    "sp": "worried",
+    "gram": [
+     "not before noun"
+    ],
+    "en": "worried that something bad might happen",
+    "pat": [
+     "afraid (that) …",
+     "afraid for somebody"
+    ],
+    "ex": [
+     "She was afraid that she would miss the train.",
+     "He's afraid he might lose his job.",
+     "I was afraid for my parents during the storm."
+    ],
+    "col": [
+     "afraid that",
+     "afraid for somebody"
+    ],
+    "syn": [
+     "worried"
+    ]
+   },
+   {
+    "sp": "saying sorry",
+    "gram": [
+     "not before noun",
+     "spoken"
+    ],
+    "en": "if you say you are afraid (that) something is true, you are saying politely that you are sorry about it",
+    "pat": [
+     "I'm afraid (that) …",
+     "I'm afraid so/not"
+    ],
+    "ex": [
+     "I'm afraid I can't come to your party.",
+     "I'm afraid we're closed on Mondays.",
+     "'Is it going to rain?' 'I'm afraid so.'"
+    ],
+    "col": [
+     "I'm afraid not",
+     "I'm afraid so"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "fear",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "afraid is not used before a noun",
+    "text": "Use afraid after a verb. Before a noun, use frightened or scared.",
+    "right": [
+     "The child was afraid.",
+     "a frightened child"
+    ],
+    "wrong": [
+     "an afraid child"
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I'm afraid from snakes.",
+   "good": "I'm afraid of snakes.",
+   "why": "use afraid of"
+  },
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "all-right-adj",
+  "hw": "all right",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˌɔːl ˈraɪt",
+   "us": "ˌɔːl ˈraɪt"
+  },
+  "forms": [],
+  "note": "Also written alright, which is common in informal writing but some people think it is wrong.",
+  "senses": [
+   {
+    "sp": "OK",
+    "gram": [
+     "not before noun",
+     "informal"
+    ],
+    "en": "good enough but not very good",
+    "pat": [
+     "be all right",
+     "seem all right"
+    ],
+    "ex": [
+     "The food was all right, but not great.",
+     "'How was the film?' 'It was all right.'",
+     "Is the coffee all right for you?"
+    ],
+    "col": [
+     "just all right",
+     "seem all right"
+    ],
+    "syn": [
+     "OK",
+     "fine"
+    ]
+   },
+   {
+    "sp": "safe or well",
+    "gram": [
+     "not before noun"
+    ],
+    "en": "safe, well or not hurt",
+    "pat": [
+     "be/feel all right",
+     "Are you all right?"
+    ],
+    "ex": [
+     "Are you all right? You look tired.",
+     "She fell off her bike, but she's all right.",
+     "I hope everyone at home is all right."
+    ],
+    "col": [
+     "feel all right",
+     "be all right",
+     "Are you all right?"
+    ],
+    "syn": [
+     "OK",
+     "fine",
+     "well"
+    ]
+   },
+   {
+    "sp": "allowed",
+    "gram": [
+     "not before noun"
+    ],
+    "en": "acceptable or allowed",
+    "pat": [
+     "it's all right to do something",
+     "it's all right if …",
+     "all right with somebody"
+    ],
+    "ex": [
+     "Is it all right if I open the window?",
+     "It's all right to make mistakes when you're learning.",
+     "Is Friday all right with you?"
+    ],
+    "col": [
+     "it's all right if",
+     "all right with you"
+    ],
+    "syn": [
+     "OK"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "angry-adj",
+  "hw": "angry",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈæŋɡri",
+   "us": "ˈæŋɡri"
+  },
+  "forms": [
+   "angrier",
+   "angriest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "if a person is angry, they have a strong feeling that makes them want to shout at or hurt somebody because something bad or wrong has happened",
+    "pat": [
+     "angry with/at somebody",
+     "angry about/at something",
+     "angry that …"
+    ],
+    "ex": [
+     "My dad was angry with me for coming home late.",
+     "People are angry about the rise in prices.",
+     "She was angry that nobody had told her.",
+     "Many angry customers called the company."
+    ],
+    "col": [
+     "very angry",
+     "get angry",
+     "make somebody angry",
+     "angry with",
+     "angry voice"
+    ],
+    "syn": [
+     "cross",
+     "annoyed"
+    ],
+    "opp": [
+     "calm"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "anger",
+    "pos": "noun"
+   },
+   {
+    "w": "angrily",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "She was angry on me.",
+   "good": "She was angry with me.",
+   "why": "use angry with or angry at a person"
+  },
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "awake-adj",
+  "hw": "awake",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "əˈweɪk",
+   "us": "əˈweɪk"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "not before noun"
+    ],
+    "en": "not sleeping",
+    "pat": [
+     "be/stay/keep awake",
+     "wide awake",
+     "lie awake"
+    ],
+    "ex": [
+     "Are you still awake? It's after midnight.",
+     "I drank coffee to stay awake.",
+     "The noise kept me awake all night.",
+     "I lay awake thinking about the exam."
+    ],
+    "col": [
+     "stay awake",
+     "keep somebody awake",
+     "wide awake",
+     "lie awake",
+     "fully awake"
+    ],
+    "opp": [
+     "asleep"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "wake",
+    "pos": "verb"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "There was an awake baby in the room.",
+   "good": "There was a baby in the room who was awake.",
+   "why": "awake is not used before a noun"
+  },
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "bad-adj",
+  "hw": "bad",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "bæd",
+   "us": "bæd"
+  },
+  "forms": [
+   "worse",
+   "worst"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "not good",
+    "gram": [],
+    "en": "not good or not nice",
+    "pat": [
+     "a bad idea/time/day",
+     "bad news"
+    ],
+    "ex": [
+     "I've had a really bad day.",
+     "I'm afraid I have some bad news.",
+     "The weather was so bad that we stayed in.",
+     "It's a bad time to buy a house."
+    ],
+    "col": [
+     "bad news",
+     "bad weather",
+     "bad idea",
+     "bad day",
+     "bad luck"
+    ],
+    "opp": [
+     "good"
+    ]
+   },
+   {
+    "sp": "not skilful",
+    "gram": [],
+    "en": "not good at doing something",
+    "pat": [
+     "bad at something",
+     "bad at doing something"
+    ],
+    "ex": [
+     "I'm really bad at maths.",
+     "He's bad at remembering names.",
+     "She's a very bad driver."
+    ],
+    "col": [
+     "bad at",
+     "a bad driver",
+     "bad at sport"
+    ],
+    "opp": [
+     "good"
+    ]
+   },
+   {
+    "sp": "serious",
+    "gram": [],
+    "en": "big and causing a lot of harm",
+    "pat": [
+     "a bad accident/cold/headache"
+    ],
+    "ex": [
+     "There was a bad accident on the motorway.",
+     "I've got a bad cold.",
+     "The traffic is bad today."
+    ],
+    "col": [
+     "bad accident",
+     "bad cold",
+     "bad headache",
+     "bad mistake"
+    ],
+    "opp": [
+     "minor"
+    ]
+   },
+   {
+    "sp": "harmful",
+    "gram": [],
+    "en": "harmful to your body",
+    "pat": [
+     "bad for somebody/something"
+    ],
+    "ex": [
+     "Smoking is bad for your health.",
+     "Too much sugar is bad for your teeth.",
+     "Staring at a screen all day is bad for your eyes."
+    ],
+    "col": [
+     "bad for you",
+     "bad for your health"
+    ],
+    "opp": [
+     "good"
+    ]
+   },
+   {
+    "sp": "food",
+    "gram": [],
+    "en": "not fresh and not safe to eat",
+    "pat": [
+     "go bad"
+    ],
+    "ex": [
+     "The milk has gone bad.",
+     "Don't eat that fish — it smells bad."
+    ],
+    "col": [
+     "go bad",
+     "smell bad"
+    ]
+   },
+   {
+    "sp": "sorry",
+    "gram": [
+     "not before noun"
+    ],
+    "en": "sorry or unhappy about something you did",
+    "pat": [
+     "feel bad about something"
+    ],
+    "ex": [
+     "I feel bad about forgetting her birthday.",
+     "Don't feel bad — it wasn't your fault."
+    ],
+    "col": [
+     "feel bad",
+     "feel bad about"
+    ],
+    "syn": [
+     "sorry"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "not bad",
+    "label": "spoken",
+    "en": "quite good, or better than you expected",
+    "ex": [
+     "'How was the test?' 'Not bad, thanks.'"
+    ]
+   },
+   {
+    "idiom": "too bad",
+    "label": "informal",
+    "en": "used to say that you are sorry about something, or that something cannot be changed",
+    "ex": [
+     "It's too bad you can't come with us."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "badly",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "This film is badder than the last one.",
+   "good": "This film is worse than the last one.",
+   "why": "the comparative of bad is worse"
+  },
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "beautiful-adj",
+  "hw": "beautiful",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈbjuːtɪfl",
+   "us": "ˈbjuːtɪfl"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "very nice to look at, listen to or enjoy",
+    "pat": [
+     "a beautiful place/day/view",
+     "look beautiful"
+    ],
+    "ex": [
+     "Ha Long Bay is a beautiful place.",
+     "What a beautiful day for a walk!",
+     "She has a beautiful voice.",
+     "You look beautiful in that dress."
+    ],
+    "col": [
+     "beautiful place",
+     "beautiful view",
+     "beautiful day",
+     "beautiful woman",
+     "really beautiful"
+    ],
+    "syn": [
+     "lovely",
+     "pretty"
+    ],
+    "opp": [
+     "ugly"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "beauty",
+    "pos": "noun"
+   },
+   {
+    "w": "beautifully",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "beautiful, pretty or handsome?",
+    "text": "Use beautiful for people, places and things that are very nice to look at. Pretty is often used for women, girls and small things. Handsome is usually used for men."
+   }
+  ],
+  "mistake": {
+   "bad": "She is a beautifull girl.",
+   "good": "She is a beautiful girl.",
+   "why": "beautiful has only one l at the end"
+  },
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "best-adj",
+  "hw": "best",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "best",
+   "us": "best"
+  },
+  "forms": [],
+  "note": "Best is the superlative of good. It is usually used with the: the best, my best.",
+  "senses": [
+   {
+    "sp": "most good",
+    "gram": [],
+    "en": "of the highest level, or more useful or more fun than all others",
+    "pat": [
+     "the best … (in/of …)",
+     "the best … ever"
+    ],
+    "ex": [
+     "This is the best pho in Hanoi.",
+     "She's the best student in our class.",
+     "It was the best day of my life.",
+     "What's the best way to get to the airport?"
+    ],
+    "col": [
+     "the best way",
+     "the best time",
+     "the best place",
+     "the best thing"
+    ],
+    "opp": [
+     "worst"
+    ]
+   },
+   {
+    "sp": "most suitable",
+    "gram": [],
+    "en": "most right or most useful for a situation",
+    "pat": [
+     "it is best to do something"
+    ],
+    "ex": [
+     "It's best to book the tickets early.",
+     "The best thing to do is wait.",
+     "Which day is best for you?"
+    ],
+    "col": [
+     "it's best to",
+     "best for you"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "best friend",
+    "label": "",
+    "en": "the friend that you like most",
+    "ex": [
+     "Mai has been my best friend since primary school."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "He is the most good player.",
+   "good": "He is the best player.",
+   "why": "the superlative of good is best"
+  },
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "better-adj",
+  "hw": "better",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈbetə",
+   "us": "ˈbetər"
+  },
+  "forms": [],
+  "note": "Better is the comparative of good and of well.",
+  "senses": [
+   {
+    "sp": "more good",
+    "gram": [],
+    "en": "of a higher level, or more useful or more fun, than somebody or something else",
+    "pat": [
+     "better than somebody/something",
+     "much/a lot/far better"
+    ],
+    "ex": [
+     "This phone is better than my old one.",
+     "Your English is much better now.",
+     "We need a better plan.",
+     "The weather is better in the south."
+    ],
+    "col": [
+     "much better",
+     "a lot better",
+     "far better",
+     "even better",
+     "better than"
+    ],
+    "opp": [
+     "worse"
+    ]
+   },
+   {
+    "sp": "less ill",
+    "gram": [
+     "not before noun"
+    ],
+    "en": "less ill than before, or well again",
+    "pat": [
+     "feel/get better",
+     "be better"
+    ],
+    "ex": [
+     "I hope you get better soon.",
+     "Are you feeling better today?",
+     "My leg is a lot better now."
+    ],
+    "col": [
+     "feel better",
+     "get better",
+     "much better"
+    ],
+    "opp": [
+     "worse"
+    ]
+   },
+   {
+    "sp": "more suitable",
+    "gram": [],
+    "en": "more right or more useful in a situation",
+    "pat": [
+     "it is better to do something"
+    ],
+    "ex": [
+     "It's better to leave early.",
+     "It would be better for you to take a taxi."
+    ],
+    "col": [
+     "it's better to",
+     "would be better"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "had better (do something)",
+    "label": "",
+    "en": "used to say what somebody should do",
+    "ex": [
+     "You'd better hurry or you'll miss the bus."
+    ]
+   }
+  ],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "This book is more better.",
+   "good": "This book is better.",
+   "why": "do not use more with better"
+  },
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "big-adj",
+  "hw": "big",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "bɪɡ",
+   "us": "bɪɡ"
+  },
+  "forms": [
+   "bigger",
+   "biggest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "large",
+    "gram": [],
+    "en": "large in size or number",
+    "pat": [
+     "a big house/city/family"
+    ],
+    "ex": [
+     "They live in a big house near the river.",
+     "Ho Chi Minh City is the biggest city in Vietnam.",
+     "Do you have this shirt in a bigger size?",
+     "She comes from a big family."
+    ],
+    "col": [
+     "big city",
+     "big house",
+     "big family",
+     "really big",
+     "big enough"
+    ],
+    "syn": [
+     "large"
+    ],
+    "opp": [
+     "small",
+     "little"
+    ]
+   },
+   {
+    "sp": "important",
+    "gram": [],
+    "en": "important, or very bad",
+    "pat": [
+     "a big decision/problem/day"
+    ],
+    "ex": [
+     "Moving abroad is a big decision.",
+     "Tomorrow is a big day for my sister — it's her wedding.",
+     "We have a big problem with the computers."
+    ],
+    "col": [
+     "big decision",
+     "big problem",
+     "big day",
+     "big mistake",
+     "big change"
+    ],
+    "syn": [
+     "important"
+    ]
+   },
+   {
+    "sp": "older",
+    "gram": [
+     "only before noun",
+     "informal"
+    ],
+    "en": "older",
+    "pat": [
+     "a big brother/sister"
+    ],
+    "ex": [
+     "My big sister helps me with my homework.",
+     "He has two big brothers."
+    ],
+    "col": [
+     "big brother",
+     "big sister"
+    ],
+    "syn": [
+     "older"
+    ],
+    "opp": [
+     "little"
+    ]
+   },
+   {
+    "sp": "doing a lot",
+    "gram": [
+     "only before noun",
+     "informal"
+    ],
+    "en": "doing something a lot, or liking something very much",
+    "pat": [
+     "a big eater/fan"
+    ],
+    "ex": [
+     "I'm a big fan of Vietnamese food.",
+     "He's a big eater."
+    ],
+    "col": [
+     "big fan",
+     "big eater"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "big or large?",
+    "text": "Big is more common in everyday English. Large is a little more formal and is often used for sizes of clothes and food: small, medium or large. Do not use large for important things: say a big decision, not a large decision."
+   }
+  ],
+  "mistake": {
+   "bad": "The shirt is too much big.",
+   "good": "The shirt is too big.",
+   "why": "use too, not too much, before an adjective"
+  },
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "black-adj",
+  "hw": "black",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "blæk",
+   "us": "blæk"
+  },
+  "forms": [
+   "blacker",
+   "blackest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "colour",
+    "gram": [],
+    "en": "having the darkest colour, like the sky at night when there is no light",
+    "pat": [
+     "black hair/shoes/clothes"
+    ],
+    "ex": [
+     "She has long black hair.",
+     "He was wearing a black jacket and jeans.",
+     "Write your name in black ink.",
+     "The sky went black before the storm."
+    ],
+    "col": [
+     "black hair",
+     "black shoes",
+     "jet black",
+     "black and white"
+    ],
+    "opp": [
+     "white"
+    ]
+   },
+   {
+    "sp": "drinks",
+    "gram": [],
+    "en": "if coffee or tea is black, it has no milk in it",
+    "pat": [
+     "black coffee/tea",
+     "drink something black"
+    ],
+    "ex": [
+     "I'll have a black coffee, please.",
+     "Do you take your tea black?",
+     "Vietnamese black coffee is very strong."
+    ],
+    "col": [
+     "black coffee",
+     "black tea"
+    ],
+    "opp": [
+     "white"
+    ]
+   },
+   {
+    "sp": "dark",
+    "gram": [],
+    "en": "with no light",
+    "pat": [
+     "a black night",
+     "pitch black"
+    ],
+    "ex": [
+     "It was a black night with no moon.",
+     "The room was pitch black, so I couldn't see anything."
+    ],
+    "col": [
+     "pitch black",
+     "black night"
+    ],
+    "syn": [
+     "dark"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "black",
+    "pos": "noun"
+   },
+   {
+    "w": "blacken",
+    "pos": "verb"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "blank-adj",
+  "hw": "blank",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "blæŋk",
+   "us": "blæŋk"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "empty",
+    "gram": [],
+    "en": "with no writing, pictures or marks on it",
+    "pat": [
+     "a blank page/sheet/screen",
+     "leave something blank"
+    ],
+    "ex": [
+     "Take a blank sheet of paper.",
+     "Don't leave any questions blank.",
+     "The computer screen suddenly went blank.",
+     "She stared at the blank page for an hour."
+    ],
+    "col": [
+     "blank page",
+     "blank sheet",
+     "blank screen",
+     "leave something blank",
+     "go blank"
+    ],
+    "syn": [
+     "empty"
+    ]
+   },
+   {
+    "sp": "no expression",
+    "gram": [],
+    "en": "showing no feeling or understanding",
+    "pat": [
+     "a blank look/face",
+     "look blank"
+    ],
+    "ex": [
+     "He gave me a blank look when I asked him the question.",
+     "Her face was blank — she didn't understand."
+    ],
+    "col": [
+     "blank look",
+     "blank face",
+     "blank expression"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "go blank",
+    "label": "",
+    "en": "if your mind goes blank, you suddenly cannot remember anything",
+    "ex": [
+     "In the exam my mind went blank."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "blank",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "blue-adj",
+  "hw": "blue",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "bluː",
+   "us": "bluː"
+  },
+  "forms": [
+   "bluer",
+   "bluest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "colour",
+    "gram": [],
+    "en": "having the colour of the sky on a clear day or of the sea",
+    "pat": [
+     "blue eyes/sky",
+     "dark/light blue"
+    ],
+    "ex": [
+     "The sky was blue and the sea was warm.",
+     "He has blue eyes and fair hair.",
+     "My school uniform is dark blue.",
+     "The water in Nha Trang is so blue!"
+    ],
+    "col": [
+     "blue sky",
+     "blue eyes",
+     "dark blue",
+     "light blue",
+     "bright blue"
+    ]
+   },
+   {
+    "sp": "sad",
+    "gram": [
+     "not before noun",
+     "informal"
+    ],
+    "en": "a little sad",
+    "pat": [
+     "feel blue"
+    ],
+    "ex": [
+     "I've been feeling a bit blue since my friend moved away.",
+     "Rainy days make me feel blue."
+    ],
+    "col": [
+     "feel blue",
+     "a bit blue"
+    ],
+    "syn": [
+     "sad"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "out of the blue",
+    "label": "informal",
+    "en": "suddenly, when you do not expect it",
+    "ex": [
+     "My old teacher called me out of the blue last week."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "blue",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "boring-adj",
+  "hw": "boring",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈbɔːrɪŋ",
+   "us": "ˈbɔːrɪŋ"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "not interesting, so it makes you feel tired and you want it to end",
+    "pat": [
+     "a boring film/job/lesson",
+     "find something boring"
+    ],
+    "ex": [
+     "The film was so boring that I fell asleep.",
+     "I find long meetings really boring.",
+     "He has a boring job in an office.",
+     "There's nothing to do here — it's boring."
+    ],
+    "col": [
+     "really boring",
+     "boring job",
+     "boring film",
+     "find something boring",
+     "a bit boring"
+    ],
+    "syn": [
+     "dull"
+    ],
+    "opp": [
+     "interesting",
+     "exciting"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "bore",
+    "pos": "verb"
+   },
+   {
+    "w": "bored",
+    "pos": "adjective"
+   },
+   {
+    "w": "boredom",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "bored or boring?",
+    "text": "Boring describes the thing that makes you feel this way: a boring lesson. Bored describes how you feel: I was bored in the lesson. Do not say I am boring when you mean I am bored."
+   }
+  ],
+  "mistake": {
+   "bad": "I'm boring. Let's go out.",
+   "good": "I'm bored. Let's go out.",
+   "why": "use bored for how you feel"
+  },
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "bright-adj",
+  "hw": "bright",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "braɪt",
+   "us": "braɪt"
+  },
+  "forms": [
+   "brighter",
+   "brightest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "light",
+    "gram": [],
+    "en": "full of light or giving out a lot of light",
+    "pat": [
+     "bright light/sun",
+     "a bright room"
+    ],
+    "ex": [
+     "The sun is very bright today.",
+     "Our new flat is bright and clean.",
+     "The bright lights of the city kept me awake."
+    ],
+    "col": [
+     "bright light",
+     "bright sun",
+     "bright room",
+     "bright day"
+    ],
+    "opp": [
+     "dark"
+    ]
+   },
+   {
+    "sp": "colour",
+    "gram": [],
+    "en": "strong and easy to see",
+    "pat": [
+     "bright colours",
+     "bright red/blue/yellow"
+    ],
+    "ex": [
+     "The children painted the wall in bright colours.",
+     "She was wearing a bright red dress.",
+     "Bright clothes are easy to see at night."
+    ],
+    "col": [
+     "bright colours",
+     "bright red",
+     "bright green"
+    ],
+    "opp": [
+     "dark",
+     "pale"
+    ]
+   },
+   {
+    "sp": "clever",
+    "gram": [],
+    "en": "clever and quick to learn",
+    "pat": [
+     "a bright child/student/idea"
+    ],
+    "ex": [
+     "She's a very bright student.",
+     "He had a bright idea to save money."
+    ],
+    "col": [
+     "bright student",
+     "bright child",
+     "bright idea"
+    ],
+    "syn": [
+     "clever"
+    ]
+   },
+   {
+    "sp": "future",
+    "gram": [],
+    "en": "likely to be good or successful",
+    "pat": [
+     "a bright future"
+    ],
+    "ex": [
+     "You have a bright future ahead of you.",
+     "The future looks bright for the company."
+    ],
+    "col": [
+     "bright future",
+     "look bright"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "brightly",
+    "pos": "adverb"
+   },
+   {
+    "w": "brightness",
+    "pos": "noun"
+   },
+   {
+    "w": "brighten",
+    "pos": "verb"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 119,
+  "rev": 2
+ },
+ {
+  "id": "broken-adj",
+  "hw": "broken",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈbrəʊkən",
+   "us": "ˈbroʊkən"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "in pieces",
+    "gram": [],
+    "en": "in two or more pieces because it was hit or dropped",
+    "pat": [
+     "a broken window/glass/bone",
+     "a broken leg/arm"
+    ],
+    "ex": [
+     "Be careful — there's broken glass on the floor.",
+     "He has a broken leg and can't walk.",
+     "Somebody threw a stone and now we have a broken window."
+    ],
+    "col": [
+     "broken glass",
+     "broken window",
+     "broken leg",
+     "broken arm",
+     "broken bone"
+    ]
+   },
+   {
+    "sp": "not working",
+    "gram": [],
+    "en": "not working because something is wrong with it",
+    "pat": [
+     "be broken",
+     "a broken phone/lift"
+    ],
+    "ex": [
+     "The lift is broken, so we'll take the stairs.",
+     "My phone is broken again.",
+     "We couldn't sleep because of the broken air conditioner."
+    ],
+    "col": [
+     "completely broken"
+    ],
+    "opp": [
+     "working"
+    ]
+   },
+   {
+    "sp": "not kept",
+    "gram": [
+     "only before noun"
+    ],
+    "en": "if a promise is broken, somebody did not do what they said they would do",
+    "pat": [
+     "a broken promise"
+    ],
+    "ex": [
+     "She was tired of his broken promises.",
+     "After so many broken promises, nobody believed him."
+    ],
+    "col": [
+     "broken promise"
+    ]
+   },
+   {
+    "sp": "language",
+    "gram": [
+     "only before noun"
+    ],
+    "en": "said slowly and with many mistakes, by somebody who does not know the language well",
+    "pat": [
+     "in broken English/French"
+    ],
+    "ex": [
+     "The tourist asked for directions in broken Vietnamese.",
+     "He spoke to us in broken English."
+    ],
+    "col": [
+     "broken English"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "break",
+    "pos": "verb"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "My computer is break.",
+   "good": "My computer is broken.",
+   "why": "use broken, the past participle, as the adjective"
+  },
+  "batch": 119,
+  "rev": 2
+ }
+]

@@ -1,0 +1,5629 @@
+[
+ {
+  "id": "brown-adj",
+  "hw": "brown",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "braʊn",
+   "us": "braʊn"
+  },
+  "forms": [
+   "browner",
+   "brownest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "colour",
+    "gram": [],
+    "en": "having the colour of earth, wood or coffee",
+    "pat": [
+     "brown eyes/hair",
+     "dark/light brown"
+    ],
+    "ex": [
+     "She has brown eyes and black hair.",
+     "I'd like a loaf of brown bread, please.",
+     "The leaves turn brown in autumn.",
+     "He was wearing brown shoes."
+    ],
+    "col": [
+     "brown eyes",
+     "brown hair",
+     "dark brown",
+     "light brown",
+     "brown bread",
+     "brown rice"
+    ]
+   },
+   {
+    "sp": "skin",
+    "gram": [],
+    "en": "if a person is brown, the sun has made their body darker",
+    "pat": [
+     "go brown"
+    ],
+    "ex": [
+     "You're very brown after your holiday!",
+     "Her arms went brown in the sun."
+    ],
+    "col": [
+     "go brown"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "brown",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "busy-adj",
+  "hw": "busy",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈbɪzi",
+   "us": "ˈbɪzi"
+  },
+  "forms": [
+   "busier",
+   "busiest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "person",
+    "gram": [],
+    "en": "having a lot of things to do, so you do not have free time",
+    "pat": [
+     "busy with something",
+     "busy doing something",
+     "too busy to do something"
+    ],
+    "ex": [
+     "I'm busy this weekend — I have exams on Monday.",
+     "She's busy cooking dinner.",
+     "He was too busy to answer the phone.",
+     "Mum is busy with the new baby."
+    ],
+    "col": [
+     "very busy",
+     "too busy",
+     "busy with",
+     "busy doing",
+     "keep somebody busy"
+    ],
+    "opp": [
+     "free"
+    ]
+   },
+   {
+    "sp": "time",
+    "gram": [],
+    "en": "full of work or activity",
+    "pat": [
+     "a busy day/week/life"
+    ],
+    "ex": [
+     "I've had a really busy day at work.",
+     "December is the busiest time of the year for shops."
+    ],
+    "col": [
+     "busy day",
+     "busy week",
+     "busy life",
+     "busy time"
+    ]
+   },
+   {
+    "sp": "place",
+    "gram": [],
+    "en": "full of people or traffic",
+    "pat": [
+     "a busy street/road/market"
+    ],
+    "ex": [
+     "Ben Thanh Market is always busy.",
+     "Be careful when you cross that busy road.",
+     "The restaurant gets very busy at lunchtime."
+    ],
+    "col": [
+     "busy street",
+     "busy road",
+     "busy city",
+     "get busy"
+    ],
+    "syn": [
+     "crowded"
+    ],
+    "opp": [
+     "quiet"
+    ]
+   },
+   {
+    "sp": "phone",
+    "gram": [
+     "AmE"
+    ],
+    "en": "if a phone line is busy, somebody is already using it",
+    "pat": [
+     "the line is busy"
+    ],
+    "ex": [
+     "I called her twice but the line was busy.",
+     "Her phone was busy all morning."
+    ],
+    "col": [
+     "the line is busy"
+    ],
+    "syn": [
+     "engaged"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "busily",
+    "pos": "adverb"
+   },
+   {
+    "w": "business",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "busy + -ing",
+    "text": "Use busy doing something, not busy to do something, when you mean that somebody is doing it now.",
+    "right": [
+     "She's busy writing an email."
+    ],
+    "wrong": [
+     "She's busy to write an email."
+    ]
+   }
+  ],
+  "mistake": null,
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "careful-adj",
+  "hw": "careful",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈkeəfl",
+   "us": "ˈkerfl"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "avoiding danger",
+    "gram": [],
+    "en": "thinking about what you are doing so that you do not hurt yourself, have an accident or make a mistake",
+    "pat": [
+     "be careful (not) to do something",
+     "be careful with something",
+     "be careful of something"
+    ],
+    "ex": [
+     "Be careful — the floor is wet.",
+     "Please be careful with that glass.",
+     "Be careful not to wake the baby.",
+     "She's a very careful driver."
+    ],
+    "col": [
+     "be careful",
+     "very careful",
+     "careful driver",
+     "careful with money"
+    ],
+    "opp": [
+     "careless"
+    ]
+   },
+   {
+    "sp": "giving attention",
+    "gram": [],
+    "en": "giving a lot of attention to details",
+    "pat": [
+     "careful work/planning",
+     "a careful look"
+    ],
+    "ex": [
+     "After careful thought, I said yes.",
+     "Take a careful look at the map before you leave.",
+     "The trip needs careful planning."
+    ],
+    "col": [
+     "careful planning",
+     "careful thought",
+     "a careful look",
+     "careful study"
+    ],
+    "opp": [
+     "careless"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "care",
+    "pos": "noun"
+   },
+   {
+    "w": "carefully",
+    "pos": "adverb"
+   },
+   {
+    "w": "careless",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "Be carefully on the stairs!",
+   "good": "Be careful on the stairs!",
+   "why": "use the adjective careful after be; carefully is the adverb"
+  },
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "clean-adj",
+  "hw": "clean",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "kliːn",
+   "us": "kliːn"
+  },
+  "forms": [
+   "cleaner",
+   "cleanest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "not dirty",
+    "gram": [],
+    "en": "not dirty, with no marks on it",
+    "pat": [
+     "clean clothes/hands",
+     "keep something clean"
+    ],
+    "ex": [
+     "Wash your hands — make sure they're clean.",
+     "I've put clean sheets on your bed.",
+     "Please keep the kitchen clean.",
+     "Is this glass clean?"
+    ],
+    "col": [
+     "clean clothes",
+     "clean hands",
+     "keep something clean",
+     "spotlessly clean"
+    ],
+    "opp": [
+     "dirty"
+    ]
+   },
+   {
+    "sp": "water and air",
+    "gram": [],
+    "en": "without things in it that make it harmful or unpleasant",
+    "pat": [
+     "clean water/air"
+    ],
+    "ex": [
+     "Many villages still don't have clean water.",
+     "The air is much cleaner in the mountains."
+    ],
+    "col": [
+     "clean water",
+     "clean air",
+     "clean energy"
+    ],
+    "opp": [
+     "dirty"
+    ]
+   },
+   {
+    "sp": "paper",
+    "gram": [],
+    "en": "with no writing on it",
+    "pat": [
+     "a clean sheet of paper"
+    ],
+    "ex": [
+     "Start again on a clean sheet of paper.",
+     "I need a clean page for my notes."
+    ],
+    "col": [
+     "clean sheet",
+     "clean page"
+    ],
+    "syn": [
+     "blank"
+    ]
+   },
+   {
+    "sp": "not rude",
+    "gram": [],
+    "en": "not rude, and fine for children to hear or see",
+    "pat": [
+     "a clean joke"
+    ],
+    "ex": [
+     "Tell a clean joke — there are children here.",
+     "The film is clean enough for the whole family."
+    ],
+    "col": [
+     "clean joke",
+     "clean fun"
+    ],
+    "opp": [
+     "dirty"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "clean",
+    "pos": "verb"
+   },
+   {
+    "w": "cleaner",
+    "pos": "noun"
+   },
+   {
+    "w": "cleanliness",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "clever-adj",
+  "hw": "clever",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈklevə",
+   "us": "ˈklevər"
+  },
+  "forms": [
+   "cleverer",
+   "cleverest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "person",
+    "gram": [],
+    "en": "good at learning and understanding things quickly and easily",
+    "pat": [
+     "clever at something",
+     "clever of somebody (to do something)"
+    ],
+    "ex": [
+     "She's very clever — she always gets top marks.",
+     "He's clever at fixing computers.",
+     "It was clever of you to bring an umbrella."
+    ],
+    "col": [
+     "very clever",
+     "really clever",
+     "clever student",
+     "clever at"
+    ],
+    "syn": [
+     "intelligent",
+     "smart",
+     "bright"
+    ],
+    "opp": [
+     "stupid"
+    ]
+   },
+   {
+    "sp": "idea or thing",
+    "gram": [],
+    "en": "done or made in a new and smart way",
+    "pat": [
+     "a clever idea/plan/trick"
+    ],
+    "ex": [
+     "What a clever idea!",
+     "This app has some clever features.",
+     "The story has a very clever ending."
+    ],
+    "col": [
+     "clever idea",
+     "clever way",
+     "clever trick",
+     "clever plan"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "cleverly",
+    "pos": "adverb"
+   },
+   {
+    "w": "cleverness",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "british-american",
+    "title": "clever or smart?",
+    "text": "In British English, clever is very common for people and ideas. In American English, smart is more common, and clever often describes ideas and things more than people."
+   }
+  ],
+  "mistake": null,
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "close-adj",
+  "hw": "close",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "kləʊs",
+   "us": "kloʊs"
+  },
+  "forms": [
+   "closer",
+   "closest"
+  ],
+  "note": "This adjective is said /kləʊs/, with an s sound. The verb close is said /kləʊz/.",
+  "senses": [
+   {
+    "sp": "near",
+    "gram": [
+     "not before noun"
+    ],
+    "en": "near in place or time",
+    "pat": [
+     "close to somebody/something",
+     "close together",
+     "close by"
+    ],
+    "ex": [
+     "Our flat is close to the station.",
+     "The school is close enough to walk to.",
+     "Stay close to me in the crowd.",
+     "Tet is getting close now."
+    ],
+    "col": [
+     "very close",
+     "close to",
+     "close by",
+     "close together",
+     "quite close"
+    ],
+    "syn": [
+     "near"
+    ],
+    "opp": [
+     "far"
+    ]
+   },
+   {
+    "sp": "friend or family",
+    "gram": [],
+    "en": "knowing somebody very well and liking them a lot",
+    "pat": [
+     "a close friend",
+     "close to somebody",
+     "close family"
+    ],
+    "ex": [
+     "Linh is one of my closest friends.",
+     "I'm very close to my older brother.",
+     "Only close family came to the wedding."
+    ],
+    "col": [
+     "close friend",
+     "close family",
+     "very close",
+     "close relationship"
+    ]
+   },
+   {
+    "sp": "careful",
+    "gram": [
+     "only before noun"
+    ],
+    "en": "careful and looking at all the details",
+    "pat": [
+     "take a close look",
+     "keep a close eye on somebody/something"
+    ],
+    "ex": [
+     "Take a close look at this photo.",
+     "The teacher kept a close eye on the students during the test."
+    ],
+    "col": [
+     "close look",
+     "keep a close eye on"
+    ]
+   },
+   {
+    "sp": "competition",
+    "gram": [],
+    "en": "if a game is close, the two teams or players finish almost the same",
+    "pat": [
+     "a close game/race/result"
+    ],
+    "ex": [
+     "It was a close game, but we won 2–1.",
+     "The result was very close."
+    ],
+    "col": [
+     "close game",
+     "close race",
+     "close result"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "closely",
+    "pos": "adverb"
+   },
+   {
+    "w": "closeness",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "close or near?",
+    "text": "Both mean not far away. Use close to before a noun (close to the bank). Near usually needs no to (near the bank). Close, not near, is used for people you love: a close friend."
+   }
+  ],
+  "mistake": {
+   "bad": "My house is close the river.",
+   "good": "My house is close to the river.",
+   "why": "use close to before a place"
+  },
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "closed-adj",
+  "hw": "closed",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "kləʊzd",
+   "us": "kloʊzd"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "not open for business",
+    "gram": [
+     "not before noun"
+    ],
+    "en": "if a shop, bank, etc. is closed, it is not open and people can't go in",
+    "pat": [
+     "closed on Sundays",
+     "closed for something"
+    ],
+    "ex": [
+     "The museum is closed on Mondays.",
+     "Sorry, we're closed for the Tet holiday.",
+     "All the shops were closed when we arrived."
+    ],
+    "col": [
+     "closed on",
+     "closed for",
+     "closed to the public"
+    ],
+    "syn": [
+     "shut"
+    ],
+    "opp": [
+     "open"
+    ]
+   },
+   {
+    "sp": "not open",
+    "gram": [],
+    "en": "not open, so you can't go through or see inside",
+    "pat": [
+     "a closed door/window",
+     "with your eyes closed"
+    ],
+    "ex": [
+     "Keep the windows closed when the air conditioner is on.",
+     "He was lying on the bed with his eyes closed.",
+     "Please keep this door closed — the cat gets out."
+    ],
+    "col": [
+     "closed door",
+     "closed window",
+     "eyes closed",
+     "keep something closed"
+    ],
+    "syn": [
+     "shut"
+    ],
+    "opp": [
+     "open"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "close",
+    "pos": "verb"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "The bank is close today.",
+   "good": "The bank is closed today.",
+   "why": "use closed, not close, for not open"
+  },
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "cloudy-adj",
+  "hw": "cloudy",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈklaʊdi",
+   "us": "ˈklaʊdi"
+  },
+  "forms": [
+   "cloudier",
+   "cloudiest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "weather",
+    "gram": [],
+    "en": "if it is cloudy, the sky is grey or white and you can't see much sun",
+    "pat": [
+     "a cloudy day/sky",
+     "cloudy and cold"
+    ],
+    "ex": [
+     "It was cloudy all day, but it didn't rain.",
+     "Tomorrow will be cloudy in the north.",
+     "We couldn't see the stars because of the cloudy sky."
+    ],
+    "col": [
+     "cloudy day",
+     "cloudy sky",
+     "cloudy weather",
+     "grey and cloudy"
+    ],
+    "opp": [
+     "sunny",
+     "clear"
+    ]
+   },
+   {
+    "sp": "liquid",
+    "gram": [],
+    "en": "not clear, so it is hard to see through",
+    "pat": [
+     "cloudy water"
+    ],
+    "ex": [
+     "The water in the river was brown and cloudy.",
+     "Don't drink the juice if it looks cloudy."
+    ],
+    "col": [
+     "cloudy water"
+    ],
+    "opp": [
+     "clear"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "cloud",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "cold-adj",
+  "hw": "cold",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "kəʊld",
+   "us": "koʊld"
+  },
+  "forms": [
+   "colder",
+   "coldest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "temperature",
+    "gram": [],
+    "en": "having a low temperature; not warm or hot",
+    "pat": [
+     "cold weather/water",
+     "feel/get cold",
+     "freezing cold"
+    ],
+    "ex": [
+     "It's very cold in Sa Pa in winter.",
+     "Close the door — I'm cold.",
+     "Would you like a cold drink?",
+     "Your dinner's getting cold."
+    ],
+    "col": [
+     "cold weather",
+     "cold water",
+     "cold drink",
+     "feel cold",
+     "get cold",
+     "freezing cold"
+    ],
+    "opp": [
+     "hot",
+     "warm"
+    ]
+   },
+   {
+    "sp": "unfriendly",
+    "gram": [],
+    "en": "not friendly or kind",
+    "pat": [
+     "cold towards somebody"
+    ],
+    "ex": [
+     "She gave me a cold look and walked away.",
+     "He was very cold towards us at the meeting."
+    ],
+    "col": [
+     "cold look",
+     "cold voice"
+    ],
+    "syn": [
+     "unfriendly"
+    ],
+    "opp": [
+     "warm",
+     "friendly"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "cold",
+    "pos": "noun"
+   },
+   {
+    "w": "coldly",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "cold or cool?",
+    "text": "Cold means a low temperature that is often not nice. Cool means a little cold, often in a nice way: a cool evening after a hot day."
+   }
+  ],
+  "mistake": {
+   "bad": "I have cold.",
+   "good": "I am cold.",
+   "why": "use be cold for how your body feels; I have a cold means you are ill"
+  },
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "cool-adj",
+  "hw": "cool",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "kuːl",
+   "us": "kuːl"
+  },
+  "forms": [
+   "cooler",
+   "coolest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "a little cold",
+    "gram": [],
+    "en": "a little cold, often in a pleasant way",
+    "pat": [
+     "a cool breeze/drink",
+     "keep something cool"
+    ],
+    "ex": [
+     "It's nice and cool in here.",
+     "Keep the medicine in a cool place.",
+     "We sat in the cool evening air by the lake.",
+     "I'd love a cool drink."
+    ],
+    "col": [
+     "cool air",
+     "cool evening",
+     "cool drink",
+     "keep cool",
+     "nice and cool"
+    ],
+    "opp": [
+     "warm"
+    ]
+   },
+   {
+    "sp": "good",
+    "gram": [
+     "informal"
+    ],
+    "en": "very good, interesting or modern",
+    "pat": [
+     "look cool",
+     "a cool idea/place"
+    ],
+    "ex": [
+     "Your new jacket looks really cool.",
+     "There's a cool cafe near my school.",
+     "That's a cool idea!"
+    ],
+    "col": [
+     "really cool",
+     "look cool",
+     "so cool"
+    ],
+    "syn": [
+     "great"
+    ]
+   },
+   {
+    "sp": "agreeing",
+    "gram": [
+     "informal",
+     "spoken"
+    ],
+    "en": "used to say that you agree or that something is OK",
+    "pat": [
+     "that's cool",
+     "be cool with something"
+    ],
+    "ex": [
+     "'I'll meet you at six.' 'Cool.'",
+     "Are you cool with eating at my place?"
+    ],
+    "col": [
+     "that's cool",
+     "cool with"
+    ],
+    "syn": [
+     "OK"
+    ]
+   },
+   {
+    "sp": "calm",
+    "gram": [],
+    "en": "not worried or angry, even when there is a problem",
+    "pat": [
+     "stay/keep cool",
+     "cool and calm"
+    ],
+    "ex": [
+     "She stayed cool when the fire started.",
+     "Try to keep cool in the exam."
+    ],
+    "col": [
+     "stay cool",
+     "keep cool"
+    ],
+    "syn": [
+     "calm"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "cool",
+    "pos": "verb"
+   },
+   {
+    "w": "coolness",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "correct-adj",
+  "hw": "correct",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "kəˈrekt",
+   "us": "kəˈrekt"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "right",
+    "gram": [],
+    "en": "with no mistakes; true",
+    "pat": [
+     "the correct answer/spelling",
+     "correct about something"
+    ],
+    "ex": [
+     "Is this the correct answer?",
+     "Check that the spelling of your name is correct.",
+     "You were correct about the date of the test.",
+     "Make sure your passport details are correct."
+    ],
+    "col": [
+     "correct answer",
+     "correct spelling",
+     "absolutely correct",
+     "quite correct"
+    ],
+    "syn": [
+     "right"
+    ],
+    "opp": [
+     "wrong",
+     "incorrect"
+    ]
+   },
+   {
+    "sp": "suitable",
+    "gram": [],
+    "en": "right for a certain situation",
+    "pat": [
+     "the correct way to do something"
+    ],
+    "ex": [
+     "What's the correct way to hold chopsticks?",
+     "Please put the books back in the correct order."
+    ],
+    "col": [
+     "correct way",
+     "correct order"
+    ],
+    "syn": [
+     "right",
+     "proper"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "correct",
+    "pos": "verb"
+   },
+   {
+    "w": "correctly",
+    "pos": "adverb"
+   },
+   {
+    "w": "correction",
+    "pos": "noun"
+   },
+   {
+    "w": "incorrect",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "cute-adj",
+  "hw": "cute",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "kjuːt",
+   "us": "kjuːt"
+  },
+  "forms": [
+   "cuter",
+   "cutest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "informal"
+    ],
+    "en": "pretty and nice, often because it is small or young",
+    "pat": [
+     "a cute baby/puppy/dress"
+    ],
+    "ex": [
+     "What a cute little puppy!",
+     "Your baby is so cute.",
+     "She bought a cute dress for the party.",
+     "There are lots of cute cafes in Da Lat."
+    ],
+    "col": [
+     "really cute",
+     "so cute",
+     "cute baby",
+     "cute little"
+    ],
+    "syn": [
+     "sweet",
+     "pretty"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "british-american",
+    "title": "cute in American English",
+    "text": "In American English, cute is also often used for good-looking young men and women."
+   }
+  ],
+  "mistake": null,
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "dark-adj",
+  "hw": "dark",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "dɑːk",
+   "us": "dɑːrk"
+  },
+  "forms": [
+   "darker",
+   "darkest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "no light",
+    "gram": [],
+    "en": "with no light or very little light",
+    "pat": [
+     "get dark",
+     "a dark room/night",
+     "too dark to …"
+    ],
+    "ex": [
+     "It gets dark at about six in winter.",
+     "The room was too dark to read in.",
+     "Don't walk home alone on dark streets."
+    ],
+    "col": [
+     "get dark",
+     "dark night",
+     "dark room",
+     "completely dark"
+    ],
+    "opp": [
+     "light",
+     "bright"
+    ]
+   },
+   {
+    "sp": "colour",
+    "gram": [],
+    "en": "near to black in colour",
+    "pat": [
+     "dark blue/green/brown"
+    ],
+    "ex": [
+     "He was wearing a dark blue suit.",
+     "She has dark hair and brown eyes.",
+     "Dark clothes are hard to see at night."
+    ],
+    "col": [
+     "dark blue",
+     "dark green",
+     "dark hair",
+     "dark clothes",
+     "dark colours"
+    ],
+    "opp": [
+     "light",
+     "pale"
+    ]
+   },
+   {
+    "sp": "sad or bad",
+    "gram": [],
+    "en": "sad, without hope, or bad",
+    "pat": [
+     "a dark time",
+     "dark days"
+    ],
+    "ex": [
+     "The war was a dark time for the country.",
+     "The story has a dark ending."
+    ],
+    "col": [
+     "dark time",
+     "dark days",
+     "dark side"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "dark",
+    "pos": "noun"
+   },
+   {
+    "w": "darkness",
+    "pos": "noun"
+   },
+   {
+    "w": "darken",
+    "pos": "verb"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "It's getting darkness.",
+   "good": "It's getting dark.",
+   "why": "dark is the adjective; darkness is the noun"
+  },
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "dear-adj",
+  "hw": "dear",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "dɪə",
+   "us": "dɪr"
+  },
+  "forms": [
+   "dearer",
+   "dearest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "letters",
+    "gram": [
+     "only before noun"
+    ],
+    "en": "used at the start of a letter or email before the name of the person you are writing to",
+    "pat": [
+     "Dear + name"
+    ],
+    "ex": [
+     "Dear Mr Nam, Thank you for your email.",
+     "Dear Sir or Madam,",
+     "She started the letter 'Dear Grandma'."
+    ],
+    "col": [
+     "Dear Sir or Madam",
+     "Dear Mr/Mrs …"
+    ]
+   },
+   {
+    "sp": "loved",
+    "gram": [],
+    "en": "loved very much",
+    "pat": [
+     "a dear friend",
+     "dear to somebody"
+    ],
+    "ex": [
+     "She's a very dear friend of mine.",
+     "This old house is very dear to me."
+    ],
+    "col": [
+     "dear friend",
+     "dear to somebody"
+    ]
+   },
+   {
+    "sp": "costing a lot",
+    "gram": [
+     "BrE"
+    ],
+    "en": "costing a lot of money",
+    "pat": [
+     "too dear"
+    ],
+    "ex": [
+     "Fruit is very dear at the moment.",
+     "I didn't buy it — it was too dear."
+    ],
+    "col": [
+     "too dear",
+     "quite dear"
+    ],
+    "syn": [
+     "expensive"
+    ],
+    "opp": [
+     "cheap"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "oh dear",
+    "label": "spoken",
+    "en": "used when you are a little sad, surprised or worried",
+    "ex": [
+     "Oh dear, I've left my keys at home."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "dearly",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "delicious-adj",
+  "hw": "delicious",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "dɪˈlɪʃəs",
+   "us": "dɪˈlɪʃəs, dəˈlɪʃəs"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "if food or drink is delicious, it is very, very good to eat or drink",
+    "pat": [
+     "taste/smell/look delicious"
+    ],
+    "ex": [
+     "This pho is delicious!",
+     "The cake smells delicious.",
+     "We had a delicious meal by the river.",
+     "Thank you — that was absolutely delicious."
+    ],
+    "col": [
+     "absolutely delicious",
+     "really delicious",
+     "delicious food",
+     "delicious meal",
+     "taste delicious"
+    ],
+    "syn": [
+     "tasty",
+     "lovely"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [],
+  "mistake": {
+   "bad": "The soup is very delicious.",
+   "good": "The soup is really delicious.",
+   "why": "delicious already means very good"
+  },
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "different-adj",
+  "hw": "different",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈdɪfrənt",
+   "us": "ˈdɪfrənt"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "not the same",
+    "gram": [],
+    "en": "not the same as somebody or something else",
+    "pat": [
+     "different from somebody/something",
+     "different to somebody/something",
+     "very/quite different"
+    ],
+    "ex": [
+     "Life in the city is very different from life in the village.",
+     "My brother and I are completely different.",
+     "The new phone looks different to the old one.",
+     "Can we try a different restaurant this time?"
+    ],
+    "col": [
+     "very different",
+     "completely different",
+     "quite different",
+     "different from",
+     "look different"
+    ],
+    "opp": [
+     "same",
+     "similar"
+    ]
+   },
+   {
+    "sp": "many kinds",
+    "gram": [
+     "only before noun"
+    ],
+    "en": "of many kinds; separate",
+    "pat": [
+     "different kinds/types of …"
+    ],
+    "ex": [
+     "The shop sells twenty different kinds of tea.",
+     "We stayed in three different hotels.",
+     "Students come from many different countries."
+    ],
+    "col": [
+     "different kinds",
+     "different types",
+     "many different"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "difference",
+    "pos": "noun"
+   },
+   {
+    "w": "differ",
+    "pos": "verb"
+   },
+   {
+    "w": "differently",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "british-american",
+    "title": "different from, to or than?",
+    "text": "Different from is correct everywhere. In British English, different to is also common. In American English, different than is common."
+   }
+  ],
+  "mistake": {
+   "bad": "My idea is different with yours.",
+   "good": "My idea is different from yours.",
+   "why": "use different from, not different with"
+  },
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "difficult-adj",
+  "hw": "difficult",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈdɪfɪkəlt",
+   "us": "ˈdɪfɪkəlt"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "not easy",
+    "gram": [],
+    "en": "not easy; needing a lot of work or thinking to do or understand",
+    "pat": [
+     "difficult to do something",
+     "difficult for somebody (to do something)",
+     "find something difficult"
+    ],
+    "ex": [
+     "The exam was really difficult.",
+     "It's difficult to find a cheap flat in the centre.",
+     "I find English spelling difficult.",
+     "It's difficult for my grandmother to walk far."
+    ],
+    "col": [
+     "very difficult",
+     "really difficult",
+     "find something difficult",
+     "difficult question",
+     "difficult decision"
+    ],
+    "syn": [
+     "hard"
+    ],
+    "opp": [
+     "easy"
+    ]
+   },
+   {
+    "sp": "person",
+    "gram": [],
+    "en": "not friendly and hard to please",
+    "pat": [
+     "a difficult person/customer"
+    ],
+    "ex": [
+     "He can be very difficult when he's tired.",
+     "She was a difficult child."
+    ],
+    "col": [
+     "difficult person",
+     "difficult customer"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "difficulty",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I am difficult to understand English.",
+   "good": "I find English difficult to understand.",
+   "why": "use it is difficult for me or I find something difficult"
+  },
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "dirty-adj",
+  "hw": "dirty",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈdɜːti",
+   "us": "ˈdɜːrti"
+  },
+  "forms": [
+   "dirtier",
+   "dirtiest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "not clean",
+    "gram": [],
+    "en": "not clean; with marks on it, for example from earth or food",
+    "pat": [
+     "dirty clothes/hands/dishes",
+     "get dirty"
+    ],
+    "ex": [
+     "Put your dirty clothes in the washing machine.",
+     "Your shoes are dirty — take them off at the door.",
+     "There's a pile of dirty dishes in the sink.",
+     "The children got dirty playing in the garden."
+    ],
+    "col": [
+     "dirty clothes",
+     "dirty dishes",
+     "dirty hands",
+     "get dirty",
+     "very dirty"
+    ],
+    "opp": [
+     "clean"
+    ]
+   },
+   {
+    "sp": "air or water",
+    "gram": [],
+    "en": "with harmful things in it",
+    "pat": [
+     "dirty air/water"
+    ],
+    "ex": [
+     "The river is too dirty to swim in.",
+     "Dirty air is a big problem in many cities."
+    ],
+    "col": [
+     "dirty water",
+     "dirty air"
+    ],
+    "opp": [
+     "clean"
+    ]
+   },
+   {
+    "sp": "rude",
+    "gram": [
+     "informal"
+    ],
+    "en": "rude, and not good for children to hear",
+    "pat": [
+     "a dirty joke"
+    ],
+    "ex": [
+     "He told a dirty joke and nobody laughed.",
+     "Don't use dirty words in front of the kids."
+    ],
+    "col": [
+     "dirty joke",
+     "dirty word"
+    ],
+    "syn": [
+     "rude"
+    ],
+    "opp": [
+     "clean"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "dirt",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "dry-adj",
+  "hw": "dry",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "draɪ",
+   "us": "draɪ"
+  },
+  "forms": [
+   "drier",
+   "driest"
+  ],
+  "note": "Dryer and dryest are sometimes used for the comparative and superlative, but drier and driest are more usual.",
+  "senses": [
+   {
+    "sp": "not wet",
+    "gram": [],
+    "en": "with no water in it or on it",
+    "pat": [
+     "dry clothes",
+     "keep something dry",
+     "get dry"
+    ],
+    "ex": [
+     "Are the clothes dry yet?",
+     "Keep your phone dry in this bag.",
+     "Get dry and put on warm clothes.",
+     "My skin gets very dry in winter."
+    ],
+    "col": [
+     "dry clothes",
+     "keep dry",
+     "get dry",
+     "completely dry",
+     "dry skin"
+    ],
+    "opp": [
+     "wet"
+    ]
+   },
+   {
+    "sp": "weather",
+    "gram": [],
+    "en": "with very little rain",
+    "pat": [
+     "the dry season",
+     "a dry summer"
+    ],
+    "ex": [
+     "The dry season in the south is from December to April.",
+     "It's been a very dry summer."
+    ],
+    "col": [
+     "dry season",
+     "dry weather",
+     "dry summer"
+    ],
+    "opp": [
+     "wet",
+     "rainy"
+    ]
+   },
+   {
+    "sp": "wine",
+    "gram": [],
+    "en": "not sweet",
+    "pat": [
+     "dry wine"
+    ],
+    "ex": [
+     "Would you like red wine or dry white wine?",
+     "This wine is too dry for me."
+    ],
+    "col": [
+     "dry wine"
+    ],
+    "opp": [
+     "sweet"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "dry",
+    "pos": "verb"
+   },
+   {
+    "w": "dryer",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "due-adj",
+  "hw": "due",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "djuː",
+   "us": "duː"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "expected",
+    "gram": [
+     "not before noun"
+    ],
+    "en": "expected to happen or arrive at a certain time",
+    "pat": [
+     "due to do something",
+     "due at/on/in …",
+     "be due"
+    ],
+    "ex": [
+     "The train is due at 10.30.",
+     "Our baby is due in March.",
+     "The new bridge is due to open next year.",
+     "When is your essay due?"
+    ],
+    "col": [
+     "due at",
+     "due in",
+     "due to open",
+     "due back"
+    ],
+    "syn": [
+     "expected"
+    ]
+   },
+   {
+    "sp": "money",
+    "gram": [
+     "not before noun"
+    ],
+    "en": "if money is due, you must pay it now or by a certain day",
+    "pat": [
+     "due on/by …",
+     "be due"
+    ],
+    "ex": [
+     "The rent is due on the first of every month.",
+     "The bill is due next Friday."
+    ],
+    "col": [
+     "due on",
+     "fall due"
+    ]
+   },
+   {
+    "sp": "because of",
+    "gram": [],
+    "en": "if something happens due to something else, it happens because of it",
+    "pat": [
+     "due to something"
+    ],
+    "ex": [
+     "The match was stopped due to heavy rain.",
+     "The flight was late due to bad weather.",
+     "Due to the holiday, the office is closed."
+    ],
+    "col": [
+     "due to"
+    ],
+    "syn": [
+     "because of"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "duly",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "The flight was cancelled due to it rained.",
+   "good": "The flight was cancelled due to the rain.",
+   "why": "due to is followed by a noun, not a sentence"
+  },
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "easy-adj",
+  "hw": "easy",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈiːzi",
+   "us": "ˈiːzi"
+  },
+  "forms": [
+   "easier",
+   "easiest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "not difficult",
+    "gram": [],
+    "en": "not difficult; needing little work or thinking",
+    "pat": [
+     "easy to do something",
+     "easy for somebody (to do something)",
+     "make something easy"
+    ],
+    "ex": [
+     "The first question was easy.",
+     "This app is easy to use.",
+     "It isn't easy for me to get up early.",
+     "The new bridge makes the trip much easier."
+    ],
+    "col": [
+     "very easy",
+     "quite easy",
+     "easy to use",
+     "easy question",
+     "easy way",
+     "make something easier"
+    ],
+    "syn": [
+     "simple"
+    ],
+    "opp": [
+     "difficult",
+     "hard"
+    ]
+   },
+   {
+    "sp": "relaxed",
+    "gram": [],
+    "en": "comfortable and relaxed, with no worries",
+    "pat": [
+     "an easy life",
+     "an easy time"
+    ],
+    "ex": [
+     "My grandparents have an easy life in the countryside.",
+     "After the exams, we had an easy week with no homework."
+    ],
+    "col": [
+     "easy life",
+     "easy time"
+    ],
+    "syn": [
+     "relaxed"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "take it easy",
+    "label": "informal",
+    "en": "to relax and not work too hard",
+    "ex": [
+     "The doctor told me to take it easy for a week."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "easily",
+    "pos": "adverb"
+   },
+   {
+    "w": "ease",
+    "pos": "noun"
+   },
+   {
+    "w": "easy-going",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "elementary-adj",
+  "hw": "elementary",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˌelɪˈmentri",
+   "us": "ˌelɪˈmentri, ˌelɪˈmentəri"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "basic",
+    "gram": [],
+    "en": "at the first level, for people who are just starting to learn something",
+    "pat": [
+     "an elementary course/level",
+     "elementary English"
+    ],
+    "ex": [
+     "She's taking an elementary English course.",
+     "This book is for students at elementary level.",
+     "I only have elementary Japanese."
+    ],
+    "col": [
+     "elementary level",
+     "elementary course",
+     "elementary student"
+    ],
+    "syn": [
+     "basic"
+    ],
+    "opp": [
+     "advanced"
+    ]
+   },
+   {
+    "sp": "simple",
+    "gram": [],
+    "en": "very simple and easy",
+    "pat": [
+     "an elementary mistake/question"
+    ],
+    "ex": [
+     "That was an elementary mistake — check your work.",
+     "The question was quite elementary."
+    ],
+    "col": [
+     "elementary mistake",
+     "elementary question"
+    ],
+    "syn": [
+     "simple",
+     "basic"
+    ]
+   },
+   {
+    "sp": "school",
+    "gram": [
+     "only before noun",
+     "AmE"
+    ],
+    "en": "for children from about 5 to 11 years old, in their first school",
+    "pat": [
+     "elementary school"
+    ],
+    "ex": [
+     "My son is in his second year of elementary school.",
+     "She teaches at an elementary school."
+    ],
+    "col": [
+     "elementary school",
+     "elementary teacher"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "british-american",
+    "title": "elementary school or primary school?",
+    "text": "In American English, children aged about 5 to 11 go to elementary school. In British English, this is primary school."
+   }
+  ],
+  "mistake": null,
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "everyday-adj",
+  "hw": "everyday",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈevrideɪ",
+   "us": "ˈevrideɪ"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "only before noun"
+    ],
+    "en": "normal and used or happening every day",
+    "pat": [
+     "everyday life",
+     "everyday English",
+     "everyday clothes"
+    ],
+    "ex": [
+     "Phones are part of everyday life.",
+     "This course teaches everyday English for travel.",
+     "Wear your everyday clothes — it's not a party.",
+     "Stress is an everyday problem for many workers."
+    ],
+    "col": [
+     "everyday life",
+     "everyday English",
+     "everyday clothes",
+     "everyday things",
+     "everyday use"
+    ],
+    "syn": [
+     "normal",
+     "usual"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "everyday or every day?",
+    "text": "Everyday (one word) is an adjective and comes before a noun: everyday life. Every day (two words) means each day: I go running every day."
+   }
+  ],
+  "mistake": {
+   "bad": "I go to school everyday.",
+   "good": "I go to school every day.",
+   "why": "use every day (two words) to mean each day"
+  },
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "excellent-adj",
+  "hw": "excellent",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈeksələnt",
+   "us": "ˈeksələnt"
+  },
+  "forms": [],
+  "note": "Excellent already means very good, so do not use very before it.",
+  "senses": [
+   {
+    "sp": "very good",
+    "gram": [],
+    "en": "very, very good",
+    "pat": [
+     "excellent at something",
+     "an excellent example/idea"
+    ],
+    "ex": [
+     "The food at this hotel is excellent.",
+     "She's an excellent teacher.",
+     "Your English is excellent!",
+     "The museum is an excellent place to learn about history."
+    ],
+    "col": [
+     "excellent idea",
+     "excellent example",
+     "excellent food",
+     "excellent service",
+     "in excellent condition"
+    ],
+    "syn": [
+     "great",
+     "wonderful"
+    ],
+    "opp": [
+     "terrible",
+     "poor"
+    ]
+   },
+   {
+    "sp": "saying yes",
+    "gram": [
+     "spoken"
+    ],
+    "en": "used to show that you are very pleased about something",
+    "pat": [
+     "Excellent!"
+    ],
+    "ex": [
+     "'We've got the tickets.' 'Excellent!'",
+     "Excellent — let's start then."
+    ],
+    "col": [
+     "Oh, excellent!"
+    ],
+    "syn": [
+     "great"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "excellence",
+    "pos": "noun"
+   },
+   {
+    "w": "excel",
+    "pos": "verb"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "excited-adj",
+  "hw": "excited",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɪkˈsaɪtɪd",
+   "us": "ɪkˈsaɪtɪd"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "very happy and waiting for something good that is going to happen",
+    "pat": [
+     "excited about something",
+     "excited to do something",
+     "excited that …"
+    ],
+    "ex": [
+     "The kids are so excited about Tet.",
+     "I'm really excited to start my new job.",
+     "We were excited that she was coming home.",
+     "There was a crowd of excited fans outside."
+    ],
+    "col": [
+     "very excited",
+     "really excited",
+     "excited about",
+     "get excited",
+     "excited fans"
+    ],
+    "opp": [
+     "bored"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "excite",
+    "pos": "verb"
+   },
+   {
+    "w": "exciting",
+    "pos": "adjective"
+   },
+   {
+    "w": "excitement",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "excited or exciting?",
+    "text": "Excited describes how you feel: I'm excited about the trip. Exciting describes the thing that makes you feel this way: The trip will be exciting."
+   }
+  ],
+  "mistake": {
+   "bad": "I'm exciting about the concert.",
+   "good": "I'm excited about the concert.",
+   "why": "use excited for how you feel"
+  },
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "exciting-adj",
+  "hw": "exciting",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɪkˈsaɪtɪŋ",
+   "us": "ɪkˈsaɪtɪŋ"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "making you feel very happy and interested",
+    "pat": [
+     "an exciting game/time/trip",
+     "it is exciting to do something"
+    ],
+    "ex": [
+     "It was an exciting game — we won in the last minute.",
+     "Starting university is an exciting time.",
+     "It's exciting to travel to a new country.",
+     "Ho Chi Minh City is an exciting place to live."
+    ],
+    "col": [
+     "very exciting",
+     "really exciting",
+     "exciting time",
+     "exciting news",
+     "exciting game"
+    ],
+    "syn": [
+     "thrilling"
+    ],
+    "opp": [
+     "boring",
+     "dull"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "excite",
+    "pos": "verb"
+   },
+   {
+    "w": "excited",
+    "pos": "adjective"
+   },
+   {
+    "w": "excitement",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "exciting or excited?",
+    "text": "Exciting describes the thing: an exciting film. Excited describes how a person feels: I was excited before the film started."
+   }
+  ],
+  "mistake": null,
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "expensive-adj",
+  "hw": "expensive",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɪkˈspensɪv",
+   "us": "ɪkˈspensɪv"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "costing a lot of money",
+    "pat": [
+     "expensive to do something",
+     "too expensive (for somebody)"
+    ],
+    "ex": [
+     "Flats in the city centre are very expensive.",
+     "It's expensive to eat in hotels.",
+     "That phone is too expensive for me.",
+     "She always wears expensive clothes."
+    ],
+    "col": [
+     "very expensive",
+     "too expensive",
+     "expensive restaurant",
+     "expensive hotel",
+     "quite expensive"
+    ],
+    "syn": [
+     "dear"
+    ],
+    "opp": [
+     "cheap"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "expense",
+    "pos": "noun"
+   },
+   {
+    "w": "inexpensive",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "The price is very expensive.",
+   "good": "The price is very high.",
+   "why": "use high or low with price; the thing itself is expensive"
+  },
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "fair-adj",
+  "hw": "fair",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "feə",
+   "us": "fer"
+  },
+  "forms": [
+   "fairer",
+   "fairest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "right",
+    "gram": [],
+    "en": "right, because everybody is given the same chance or the same thing",
+    "pat": [
+     "fair to/on somebody",
+     "it is fair to do something",
+     "a fair price"
+    ],
+    "ex": [
+     "It's not fair! She got more than me.",
+     "The teacher is fair to all the students.",
+     "That's a fair price for a used bike.",
+     "Is it fair to ask him to work on Sunday?"
+    ],
+    "col": [
+     "not fair",
+     "fair price",
+     "fair chance",
+     "fair to somebody",
+     "fair share"
+    ],
+    "opp": [
+     "unfair"
+    ]
+   },
+   {
+    "sp": "hair or skin",
+    "gram": [],
+    "en": "light in colour",
+    "pat": [
+     "fair hair/skin"
+    ],
+    "ex": [
+     "She has fair hair and blue eyes.",
+     "People with fair skin get burnt easily."
+    ],
+    "col": [
+     "fair hair",
+     "fair skin"
+    ],
+    "opp": [
+     "dark"
+    ]
+   },
+   {
+    "sp": "quite large or good",
+    "gram": [
+     "only before noun"
+    ],
+    "en": "quite large in size or number, or quite good",
+    "pat": [
+     "a fair amount/number/size"
+    ],
+    "ex": [
+     "We still have a fair way to go.",
+     "There were a fair number of people at the meeting."
+    ],
+    "col": [
+     "a fair number",
+     "a fair way"
+    ]
+   },
+   {
+    "sp": "weather",
+    "gram": [
+     "old-fashioned"
+    ],
+    "en": "bright and not raining",
+    "pat": [
+     "fair weather"
+    ],
+    "ex": [
+     "The weather will be fair for the weekend.",
+     "We sailed out in fair weather."
+    ],
+    "col": [
+     "fair weather"
+    ],
+    "syn": [
+     "fine"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "fairly",
+    "pos": "adverb"
+   },
+   {
+    "w": "fairness",
+    "pos": "noun"
+   },
+   {
+    "w": "unfair",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "It's not fare!",
+   "good": "It's not fair!",
+   "why": "fare is the money you pay for a bus or train ticket"
+  },
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "false-adj",
+  "hw": "false",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "fɔːls",
+   "us": "fɔːls"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "not true",
+    "gram": [],
+    "en": "not true or not correct",
+    "pat": [
+     "true or false",
+     "a false name/idea"
+    ],
+    "ex": [
+     "Decide if these sentences are true or false.",
+     "He gave the police a false name.",
+     "Some of the information on that website is false."
+    ],
+    "col": [
+     "true or false",
+     "false name",
+     "false information",
+     "completely false"
+    ],
+    "syn": [
+     "untrue",
+     "wrong"
+    ],
+    "opp": [
+     "true"
+    ]
+   },
+   {
+    "sp": "not real",
+    "gram": [],
+    "en": "not real, but made to look real",
+    "pat": [
+     "false teeth",
+     "false eyelashes"
+    ],
+    "ex": [
+     "My grandfather has false teeth.",
+     "The bag had a false bottom."
+    ],
+    "col": [
+     "false teeth",
+     "false eyelashes"
+    ],
+    "syn": [
+     "fake"
+    ],
+    "opp": [
+     "real"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "false alarm",
+    "label": "",
+    "en": "a warning about something bad that does not happen",
+    "ex": [
+     "We all left the building, but it was a false alarm."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "falsely",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "famous-adj",
+  "hw": "famous",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈfeɪməs",
+   "us": "ˈfeɪməs"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "known by a lot of people",
+    "pat": [
+     "famous for something",
+     "famous as something",
+     "world-famous"
+    ],
+    "ex": [
+     "Hoi An is famous for its old buildings.",
+     "She became famous as a singer.",
+     "He wants to be rich and famous.",
+     "This is one of the most famous temples in Asia."
+    ],
+    "col": [
+     "very famous",
+     "world-famous",
+     "become famous",
+     "famous for",
+     "famous singer"
+    ],
+    "syn": [
+     "well known"
+    ],
+    "opp": [
+     "unknown"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "fame",
+    "pos": "noun"
+   },
+   {
+    "w": "famously",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "Hanoi is famous with its lakes.",
+   "good": "Hanoi is famous for its lakes.",
+   "why": "use famous for"
+  },
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "fast-adj",
+  "hw": "fast",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "fɑːst",
+   "us": "fæst"
+  },
+  "forms": [
+   "faster",
+   "fastest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "quick",
+    "gram": [],
+    "en": "moving or happening quickly",
+    "pat": [
+     "a fast car/train",
+     "fast food"
+    ],
+    "ex": [
+     "This is the fastest train in the country.",
+     "He's a very fast runner.",
+     "Our internet is fast at home.",
+     "I don't eat much fast food."
+    ],
+    "col": [
+     "fast car",
+     "fast train",
+     "fast food",
+     "fast internet",
+     "very fast"
+    ],
+    "syn": [
+     "quick",
+     "rapid"
+    ],
+    "opp": [
+     "slow"
+    ]
+   },
+   {
+    "sp": "clock",
+    "gram": [
+     "not before noun"
+    ],
+    "en": "if a clock or watch is fast, it shows a time later than the real time",
+    "pat": [
+     "five minutes fast"
+    ],
+    "ex": [
+     "My watch is five minutes fast.",
+     "That clock is always fast."
+    ],
+    "col": [
+     "minutes fast"
+    ],
+    "opp": [
+     "slow"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "fast",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "fast or quick?",
+    "text": "Fast is often used for speed of movement: a fast car. Quick is often used for things that take a short time: a quick question, a quick shower."
+   }
+  ],
+  "mistake": null,
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "fat-adj",
+  "hw": "fat",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "fæt",
+   "us": "fæt"
+  },
+  "forms": [
+   "fatter",
+   "fattest"
+  ],
+  "note": "It is not polite to call a person fat. Big or overweight sounds kinder.",
+  "senses": [
+   {
+    "sp": "body",
+    "gram": [],
+    "en": "big and heavy, with more weight on the body than is good",
+    "pat": [
+     "get fat",
+     "too fat"
+    ],
+    "ex": [
+     "Our cat is getting fat because she eats too much.",
+     "Eating too much sugar can make you fat."
+    ],
+    "col": [
+     "get fat",
+     "too fat",
+     "a fat cat",
+     "grow fat"
+    ],
+    "syn": [
+     "overweight"
+    ],
+    "opp": [
+     "thin",
+     "slim"
+    ]
+   },
+   {
+    "sp": "thick",
+    "gram": [],
+    "en": "thick or large",
+    "pat": [
+     "a fat book/wallet"
+    ],
+    "ex": [
+     "She was reading a fat book about history.",
+     "He took out a fat wallet full of money."
+    ],
+    "col": [
+     "fat book",
+     "fat wallet"
+    ],
+    "syn": [
+     "thick"
+    ],
+    "opp": [
+     "thin"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "fat",
+    "pos": "noun"
+   },
+   {
+    "w": "fatty",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "favorite-adj",
+  "hw": "favorite",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈfeɪvərɪt",
+   "us": "ˈfeɪvərɪt"
+  },
+  "forms": [],
+  "note": "BrE favourite; AmE favorite. The meaning is the same.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "only before noun"
+    ],
+    "en": "liked more than all the others of the same kind",
+    "pat": [
+     "somebody's favourite …"
+    ],
+    "ex": [
+     "What's your favourite food?",
+     "Blue is my favourite colour.",
+     "This is my favourite cafe in Hanoi.",
+     "Who is your favourite singer?"
+    ],
+    "col": [
+     "my favourite",
+     "all-time favourite",
+     "favourite food",
+     "favourite place"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "favorite",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "british-american",
+    "title": "favourite or favorite?",
+    "text": "British English writes favourite; American English writes favorite. They sound the same. The examples here use the British spelling."
+   }
+  ],
+  "mistake": {
+   "bad": "This is my most favourite song.",
+   "good": "This is my favourite song.",
+   "why": "favourite already means liked the most, so do not use most"
+  },
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "fine-adj",
+  "hw": "fine",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "faɪn",
+   "us": "faɪn"
+  },
+  "forms": [
+   "finer",
+   "finest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "well",
+    "gram": [
+     "not before noun"
+    ],
+    "en": "healthy and well",
+    "pat": [
+     "feel fine",
+     "I'm fine"
+    ],
+    "ex": [
+     "'How are you?' 'Fine, thanks.'",
+     "I had a cold, but I'm fine now.",
+     "Don't worry — the baby is fine."
+    ],
+    "col": [
+     "I'm fine",
+     "feel fine",
+     "perfectly fine"
+    ],
+    "syn": [
+     "well",
+     "OK"
+    ]
+   },
+   {
+    "sp": "OK",
+    "gram": [],
+    "en": "good enough; acceptable",
+    "pat": [
+     "be fine with somebody",
+     "that's fine"
+    ],
+    "ex": [
+     "'Is tea OK?' 'Tea's fine.'",
+     "Friday is fine with me.",
+     "Your answer is fine, but try to write more."
+    ],
+    "col": [
+     "that's fine",
+     "fine with me",
+     "fine by me"
+    ],
+    "syn": [
+     "OK",
+     "all right"
+    ]
+   },
+   {
+    "sp": "weather",
+    "gram": [
+     "BrE"
+    ],
+    "en": "bright and sunny, with no rain",
+    "pat": [
+     "a fine day"
+    ],
+    "ex": [
+     "It's a fine day — let's go to the beach.",
+     "If it's fine tomorrow, we'll have lunch outside."
+    ],
+    "col": [
+     "fine day",
+     "fine weather"
+    ],
+    "syn": [
+     "sunny"
+    ]
+   },
+   {
+    "sp": "very thin",
+    "gram": [],
+    "en": "very thin or made of very small pieces",
+    "pat": [
+     "fine hair/sand"
+    ],
+    "ex": [
+     "She has very fine hair.",
+     "The beach has soft, fine sand."
+    ],
+    "col": [
+     "fine hair",
+     "fine sand",
+     "fine line"
+    ],
+    "syn": [
+     "thin"
+    ],
+    "opp": [
+     "thick"
+    ]
+   },
+   {
+    "sp": "high quality",
+    "gram": [
+     "only before noun"
+    ],
+    "en": "of very good quality",
+    "pat": [
+     "fine food/wine"
+    ],
+    "ex": [
+     "The restaurant serves fine food.",
+     "That's a fine example of old Hue houses."
+    ],
+    "col": [
+     "fine food",
+     "fine example"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "finely",
+    "pos": "adverb"
+   },
+   {
+    "w": "fine",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "first-adj",
+  "hw": "first",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "fɜːst",
+   "us": "fɜːrst"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "number 1",
+    "gram": [],
+    "en": "coming before all others in time or order",
+    "pat": [
+     "the first … (to do something)",
+     "for the first time",
+     "first + noun"
+    ],
+    "ex": [
+     "January is the first month of the year.",
+     "She was the first person to arrive.",
+     "I went to Da Lat for the first time last year.",
+     "My first teacher was very kind."
+    ],
+    "col": [
+     "the first time",
+     "first day",
+     "first week",
+     "first name",
+     "first prize"
+    ],
+    "opp": [
+     "last"
+    ]
+   },
+   {
+    "sp": "most important",
+    "gram": [
+     "only before noun"
+    ],
+    "en": "most important or best",
+    "pat": [
+     "first prize/place"
+    ],
+    "ex": [
+     "Our team won first prize.",
+     "Her first choice is a university in Hanoi.",
+     "Safety is our first concern."
+    ],
+    "col": [
+     "first prize",
+     "first place",
+     "first choice"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "at first",
+    "label": "",
+    "en": "at the start, before something changed",
+    "ex": [
+     "At first I didn't like the city, but now I love it."
+    ]
+   },
+   {
+    "idiom": "first thing",
+    "label": "",
+    "en": "very early in the morning, before you do anything else",
+    "ex": [
+     "I'll call you first thing tomorrow."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "first",
+    "pos": "adverb"
+   },
+   {
+    "w": "firstly",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "It's the first time I go to Hanoi.",
+   "good": "It's the first time I've been to Hanoi.",
+   "why": "after it's the first time, use the present perfect"
+  },
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "foggy-adj",
+  "hw": "foggy",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈfɒɡi",
+   "us": "ˈfɑːɡi, ˈfɔːɡi"
+  },
+  "forms": [
+   "foggier",
+   "foggiest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "if it is foggy, there is thick cloud near the ground and it is difficult to see",
+    "pat": [
+     "a foggy day/morning"
+    ],
+    "ex": [
+     "It's often foggy in Sa Pa in the morning.",
+     "Drive slowly — it's very foggy.",
+     "On a foggy day, you can't see the mountains."
+    ],
+    "col": [
+     "foggy morning",
+     "foggy day",
+     "foggy weather",
+     "very foggy"
+    ],
+    "syn": [
+     "misty"
+    ],
+    "opp": [
+     "clear"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "not have the foggiest (idea)",
+    "label": "informal",
+    "en": "to not know anything at all about something",
+    "ex": [
+     "I haven't the foggiest idea where my keys are."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "fog",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "following-adj",
+  "hw": "following",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈfɒləʊɪŋ",
+   "us": "ˈfɑːloʊɪŋ"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "next",
+    "gram": [
+     "only before noun"
+    ],
+    "en": "coming next, after something",
+    "pat": [
+     "the following day/week/year"
+    ],
+    "ex": [
+     "We arrived on Monday and left the following day.",
+     "The following year, she moved to Can Tho.",
+     "The answers are on the following page."
+    ],
+    "col": [
+     "the following day",
+     "the following week",
+     "the following year",
+     "the following morning"
+    ],
+    "syn": [
+     "next"
+    ],
+    "opp": [
+     "previous"
+    ]
+   },
+   {
+    "sp": "about to be named",
+    "gram": [
+     "only before noun"
+    ],
+    "en": "that you are going to see or hear next in a list",
+    "pat": [
+     "the following …"
+    ],
+    "ex": [
+     "Answer the following questions.",
+     "You will need the following things: a pen, a ruler and paper.",
+     "Please read the following text carefully."
+    ],
+    "col": [
+     "the following questions",
+     "the following list",
+     "the following example"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "follow",
+    "pos": "verb"
+   },
+   {
+    "w": "following",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "foreign-adj",
+  "hw": "foreign",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈfɒrən, ˈfɒrɪn",
+   "us": "ˈfɔːrən, ˈfɔːrɪn"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "from another country",
+    "gram": [],
+    "en": "from or in a country that is not your own",
+    "pat": [
+     "a foreign language/country",
+     "foreign tourists"
+    ],
+    "ex": [
+     "Do you speak any foreign languages?",
+     "Many foreign tourists visit Hoi An.",
+     "She has lived in a foreign country for ten years.",
+     "My dad likes watching foreign films."
+    ],
+    "col": [
+     "foreign language",
+     "foreign country",
+     "foreign tourist",
+     "foreign student",
+     "foreign food"
+    ],
+    "opp": [
+     "local"
+    ]
+   },
+   {
+    "sp": "between countries",
+    "gram": [
+     "only before noun"
+    ],
+    "en": "about other countries, or between countries",
+    "pat": [
+     "foreign news/policy"
+    ],
+    "ex": [
+     "He works for the Ministry of Foreign Affairs.",
+     "The newspaper has a page of foreign news."
+    ],
+    "col": [
+     "foreign news",
+     "foreign affairs",
+     "foreign trade"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "foreigner",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I like learning foreign language.",
+   "good": "I like learning foreign languages.",
+   "why": "language is countable: use languages or a foreign language"
+  },
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "free-adj",
+  "hw": "free",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "friː",
+   "us": "friː"
+  },
+  "forms": [
+   "freer",
+   "freest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "costing nothing",
+    "gram": [],
+    "en": "costing no money",
+    "pat": [
+     "free for somebody",
+     "free of charge",
+     "for free"
+    ],
+    "ex": [
+     "Entry to the museum is free on Sundays.",
+     "The hotel has free wifi.",
+     "Children under five travel free.",
+     "I got these tickets for free."
+    ],
+    "col": [
+     "free wifi",
+     "free ticket",
+     "free of charge",
+     "for free",
+     "free entry"
+    ]
+   },
+   {
+    "sp": "not busy",
+    "gram": [],
+    "en": "not busy, so you have time to do something",
+    "pat": [
+     "free time",
+     "be free (to do something)",
+     "free on/at …"
+    ],
+    "ex": [
+     "Are you free on Saturday evening?",
+     "What do you do in your free time?",
+     "I'm free after three o'clock."
+    ],
+    "col": [
+     "free time",
+     "be free",
+     "free day"
+    ],
+    "syn": [
+     "available"
+    ],
+    "opp": [
+     "busy"
+    ]
+   },
+   {
+    "sp": "not used",
+    "gram": [],
+    "en": "not being used by anybody",
+    "pat": [
+     "Is this seat free?"
+    ],
+    "ex": [
+     "Excuse me, is this seat free?",
+     "There are no free tables, so we'll have to wait."
+    ],
+    "col": [
+     "free seat",
+     "free table",
+     "free room"
+    ],
+    "syn": [
+     "empty"
+    ],
+    "opp": [
+     "taken"
+    ]
+   },
+   {
+    "sp": "able to do what you want",
+    "gram": [],
+    "en": "allowed to do or say what you want, without being stopped",
+    "pat": [
+     "free to do something",
+     "feel free to do something"
+    ],
+    "ex": [
+     "You're free to leave at any time.",
+     "Feel free to ask me questions.",
+     "People should be free to say what they think."
+    ],
+    "col": [
+     "free to choose",
+     "feel free"
+    ]
+   },
+   {
+    "sp": "not in prison",
+    "gram": [],
+    "en": "not kept in a closed place, so you can go where you want",
+    "pat": [
+     "set somebody free",
+     "go free"
+    ],
+    "ex": [
+     "The birds were set free.",
+     "After ten years he was free again."
+    ],
+    "col": [
+     "set somebody free",
+     "go free"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "freedom",
+    "pos": "noun"
+   },
+   {
+    "w": "freely",
+    "pos": "adverb"
+   },
+   {
+    "w": "free",
+    "pos": "verb"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I'm free time on Monday.",
+   "good": "I'm free on Monday.",
+   "why": "say I'm free or I have free time"
+  },
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "front-adj",
+  "hw": "front",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "frʌnt",
+   "us": "frʌnt"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "only before noun"
+    ],
+    "en": "at or near the part of something that faces forward or that you see first",
+    "pat": [
+     "the front door/seat/row",
+     "a front tooth"
+    ],
+    "ex": [
+     "Somebody's knocking at the front door.",
+     "Can I sit in the front seat?",
+     "We had seats in the front row.",
+     "He lost a front tooth playing football."
+    ],
+    "col": [
+     "front door",
+     "front seat",
+     "front row",
+     "front garden",
+     "front page"
+    ],
+    "opp": [
+     "back"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "front",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "full-adj",
+  "hw": "full",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "fʊl",
+   "us": "fʊl"
+  },
+  "forms": [
+   "fuller",
+   "fullest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "no more space",
+    "gram": [],
+    "en": "with no more space inside",
+    "pat": [
+     "full of something",
+     "full up",
+     "half full"
+    ],
+    "ex": [
+     "The bus was full, so we waited for the next one.",
+     "The box is full of old photos.",
+     "Sorry, the hotel is full this weekend.",
+     "Don't fill the glass — half full is fine."
+    ],
+    "col": [
+     "completely full",
+     "half full",
+     "full of",
+     "full bus",
+     "full up"
+    ],
+    "opp": [
+     "empty"
+    ]
+   },
+   {
+    "sp": "having a lot",
+    "gram": [
+     "not before noun"
+    ],
+    "en": "having a lot of something",
+    "pat": [
+     "full of something"
+    ],
+    "ex": [
+     "The streets were full of people.",
+     "Your essay is full of mistakes.",
+     "Children are full of energy in the morning."
+    ],
+    "col": [
+     "full of people",
+     "full of mistakes",
+     "full of energy"
+    ]
+   },
+   {
+    "sp": "after eating",
+    "gram": [
+     "not before noun"
+    ],
+    "en": "having had so much food that you can't eat any more",
+    "pat": [
+     "full up"
+    ],
+    "ex": [
+     "No more rice, thanks — I'm full.",
+     "I'm too full to eat dessert."
+    ],
+    "col": [
+     "I'm full",
+     "full up"
+    ],
+    "opp": [
+     "hungry"
+    ]
+   },
+   {
+    "sp": "complete",
+    "gram": [
+     "only before noun"
+    ],
+    "en": "complete, with nothing missing",
+    "pat": [
+     "full name/address/details",
+     "a full day",
+     "full-time"
+    ],
+    "ex": [
+     "Please write your full name and address.",
+     "We had a full day of lessons.",
+     "She has a full-time job at the hospital."
+    ],
+    "col": [
+     "full name",
+     "full address",
+     "full details",
+     "full-time",
+     "full price"
+    ],
+    "syn": [
+     "complete"
+    ]
+   },
+   {
+    "sp": "highest",
+    "gram": [
+     "only before noun"
+    ],
+    "en": "as much or as fast as possible",
+    "pat": [
+     "at full speed",
+     "full marks"
+    ],
+    "ex": [
+     "The train was going at full speed.",
+     "She got full marks in the test."
+    ],
+    "col": [
+     "full speed",
+     "full marks",
+     "full volume"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "in full",
+    "label": "",
+    "en": "completely, with nothing missing",
+    "ex": [
+     "Please write the date in full."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "fully",
+    "pos": "adverb"
+   },
+   {
+    "w": "fill",
+    "pos": "verb"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "The room was full with people.",
+   "good": "The room was full of people.",
+   "why": "use full of"
+  },
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "fun-adj",
+  "hw": "fun",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "fʌn",
+   "us": "fʌn"
+  },
+  "forms": [],
+  "note": "Fun as an adjective is informal. It is not usually used with very: say really fun or so fun, or a lot of fun with the noun.",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [
+     "informal"
+    ],
+    "en": "nice to do, and making you happy",
+    "pat": [
+     "a fun day/game/place",
+     "fun to do something"
+    ],
+    "ex": [
+     "We had a fun day at the water park.",
+     "Learning English with games is fun.",
+     "It's fun to cook with friends.",
+     "This is a fun place for kids."
+    ],
+    "col": [
+     "really fun",
+     "so fun",
+     "fun day",
+     "fun game",
+     "fun activity"
+    ],
+    "syn": [
+     "enjoyable"
+    ],
+    "opp": [
+     "boring"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "fun",
+    "pos": "noun"
+   },
+   {
+    "w": "funny",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "fun or funny?",
+    "text": "Fun means enjoyable: The party was fun. Funny means making you laugh: The film was very funny. Do not say funny when you mean you enjoyed something."
+   }
+  ],
+  "mistake": {
+   "bad": "The holiday was very funny.",
+   "good": "The holiday was a lot of fun.",
+   "why": "use fun for enjoyable; funny means it makes you laugh"
+  },
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "funny-adj",
+  "hw": "funny",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈfʌni",
+   "us": "ˈfʌni"
+  },
+  "forms": [
+   "funnier",
+   "funniest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "making you laugh",
+    "gram": [],
+    "en": "making you laugh or smile",
+    "pat": [
+     "a funny story/film/joke",
+     "find something funny"
+    ],
+    "ex": [
+     "He told us a really funny story.",
+     "I didn't find the film funny at all.",
+     "She's the funniest person in our class.",
+     "What's so funny?"
+    ],
+    "col": [
+     "really funny",
+     "very funny",
+     "funny story",
+     "funny joke",
+     "find something funny"
+    ],
+    "opp": [
+     "serious"
+    ]
+   },
+   {
+    "sp": "strange",
+    "gram": [],
+    "en": "strange or hard to understand",
+    "pat": [
+     "a funny smell/noise",
+     "it's funny (that) …"
+    ],
+    "ex": [
+     "There's a funny smell in the kitchen.",
+     "It's funny that she didn't call.",
+     "My car is making a funny noise."
+    ],
+    "col": [
+     "funny smell",
+     "funny noise",
+     "funny feeling",
+     "that's funny"
+    ],
+    "syn": [
+     "strange",
+     "odd"
+    ]
+   },
+   {
+    "sp": "a little ill",
+    "gram": [
+     "not before noun",
+     "informal"
+    ],
+    "en": "a little ill",
+    "pat": [
+     "feel funny"
+    ],
+    "ex": [
+     "I feel a bit funny — I think I ate too much.",
+     "My stomach feels funny."
+    ],
+    "col": [
+     "feel funny"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "fun",
+    "pos": "noun"
+   },
+   {
+    "w": "funnily",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "glad-adj",
+  "hw": "glad",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɡlæd",
+   "us": "ɡlæd"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "pleased",
+    "gram": [
+     "not before noun"
+    ],
+    "en": "happy and pleased about something",
+    "pat": [
+     "glad (that) …",
+     "glad to do something",
+     "glad about something"
+    ],
+    "ex": [
+     "I'm glad you came.",
+     "We're so glad that you're feeling better.",
+     "I was glad to hear the good news.",
+     "She was glad about the result."
+    ],
+    "col": [
+     "very glad",
+     "really glad",
+     "so glad",
+     "glad to hear",
+     "glad to see"
+    ],
+    "syn": [
+     "pleased",
+     "happy"
+    ],
+    "opp": [
+     "sorry"
+    ]
+   },
+   {
+    "sp": "willing",
+    "gram": [
+     "not before noun"
+    ],
+    "en": "happy to help or do something",
+    "pat": [
+     "glad to do something"
+    ],
+    "ex": [
+     "I'd be glad to help you with your homework.",
+     "We'll be glad to show you round the school."
+    ],
+    "col": [
+     "glad to help"
+    ],
+    "syn": [
+     "happy",
+     "willing"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "gladly",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "She is a glad girl.",
+   "good": "She is a happy girl.",
+   "why": "glad is not used before a noun"
+  },
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "gold-adj",
+  "hw": "gold",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɡəʊld",
+   "us": "ɡoʊld"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "made of gold",
+    "gram": [],
+    "en": "made of the yellow metal that costs a lot of money",
+    "pat": [
+     "a gold ring/watch/medal"
+    ],
+    "ex": [
+     "She wears a gold ring on her left hand.",
+     "He won a gold medal at the Asian Games.",
+     "My grandmother gave me a gold necklace."
+    ],
+    "col": [
+     "gold ring",
+     "gold medal",
+     "gold watch",
+     "solid gold"
+    ]
+   },
+   {
+    "sp": "colour",
+    "gram": [],
+    "en": "having the deep yellow colour of this metal",
+    "pat": [
+     "gold paint/letters"
+    ],
+    "ex": [
+     "The card had gold letters on it.",
+     "They painted the door gold and red for Tet."
+    ],
+    "col": [
+     "gold colour",
+     "gold paint"
+    ],
+    "syn": [
+     "golden"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "gold",
+    "pos": "noun"
+   },
+   {
+    "w": "golden",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "good-adj",
+  "hw": "good",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɡʊd",
+   "us": "ɡʊd"
+  },
+  "forms": [
+   "better",
+   "best"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "of high quality",
+    "gram": [],
+    "en": "of a high level; nice or useful",
+    "pat": [
+     "a good book/film/idea",
+     "really/very good"
+    ],
+    "ex": [
+     "That's a really good idea.",
+     "Is the food good at this restaurant?",
+     "She got good marks in her exams.",
+     "We had good weather all week."
+    ],
+    "col": [
+     "very good",
+     "really good",
+     "good idea",
+     "good news",
+     "good weather"
+    ],
+    "syn": [
+     "great",
+     "excellent"
+    ],
+    "opp": [
+     "bad",
+     "poor"
+    ]
+   },
+   {
+    "sp": "skilful",
+    "gram": [],
+    "en": "knowing how to do something and doing it in the right way",
+    "pat": [
+     "good at something",
+     "good at doing something",
+     "good with something/somebody"
+    ],
+    "ex": [
+     "He's very good at maths.",
+     "She's good at making people laugh.",
+     "My aunt is good with children.",
+     "Are you a good swimmer?"
+    ],
+    "col": [
+     "good at",
+     "good with",
+     "a good cook",
+     "a good driver"
+    ],
+    "opp": [
+     "bad"
+    ]
+   },
+   {
+    "sp": "kind",
+    "gram": [],
+    "en": "kind, and doing what is right",
+    "pat": [
+     "good to somebody",
+     "good of somebody (to do something)"
+    ],
+    "ex": [
+     "Our neighbours have been very good to us.",
+     "It was good of you to help.",
+     "He's a good man."
+    ],
+    "col": [
+     "good to somebody",
+     "good of you",
+     "good person"
+    ],
+    "syn": [
+     "kind",
+     "nice"
+    ]
+   },
+   {
+    "sp": "helpful",
+    "gram": [],
+    "en": "helpful or making you healthy",
+    "pat": [
+     "good for somebody/something"
+    ],
+    "ex": [
+     "Walking is good for your health.",
+     "Fresh vegetables are good for you.",
+     "This cream is good for dry skin."
+    ],
+    "col": [
+     "good for you",
+     "good for your health"
+    ],
+    "opp": [
+     "bad"
+    ]
+   },
+   {
+    "sp": "behaving well",
+    "gram": [],
+    "en": "if a child is good, they do what they are told and do not make trouble",
+    "pat": [
+     "be good"
+    ],
+    "ex": [
+     "The children were very good today.",
+     "Be good and go to sleep now."
+    ],
+    "col": [
+     "be good",
+     "good boy",
+     "good girl"
+    ],
+    "syn": [
+     "well-behaved"
+    ],
+    "opp": [
+     "naughty"
+    ]
+   },
+   {
+    "sp": "pleasant",
+    "gram": [],
+    "en": "nice and making you happy",
+    "pat": [
+     "have a good time",
+     "a good day"
+    ],
+    "ex": [
+     "Did you have a good time at the party?",
+     "Have a good weekend!",
+     "It's good to see you again."
+    ],
+    "col": [
+     "have a good time",
+     "good to see you",
+     "good weekend"
+    ],
+    "syn": [
+     "nice"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [
+   {
+    "idiom": "good morning/afternoon/evening",
+    "label": "",
+    "en": "what you say to greet somebody at different times of the day",
+    "ex": [
+     "Good morning, class!"
+    ]
+   },
+   {
+    "idiom": "for good",
+    "label": "",
+    "en": "for ever",
+    "ex": [
+     "She's left Hanoi for good."
+    ]
+   }
+  ],
+  "family": [
+   {
+    "w": "goodness",
+    "pos": "noun"
+   },
+   {
+    "w": "goods",
+    "pos": "noun"
+   },
+   {
+    "w": "well",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "grammar",
+    "title": "good or well?",
+    "text": "Good is an adjective and goes with nouns: She is a good singer. Well is usually the adverb: She sings well. But use well, not good, for health: I'm not very well.",
+    "right": [
+     "She speaks English well."
+    ],
+    "wrong": [
+     "She speaks English good."
+    ]
+   }
+  ],
+  "mistake": {
+   "bad": "I am good in English.",
+   "good": "I am good at English.",
+   "why": "use good at"
+  },
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "gray-adj",
+  "hw": "gray",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɡreɪ",
+   "us": "ɡreɪ"
+  },
+  "forms": [
+   "greyer",
+   "greyest"
+  ],
+  "note": "BrE grey; AmE gray. The meaning is the same.",
+  "senses": [
+   {
+    "sp": "colour",
+    "gram": [],
+    "en": "having the colour between black and white, like the sky on a cloudy day",
+    "pat": [
+     "grey clouds/hair",
+     "light/dark grey"
+    ],
+    "ex": [
+     "The sky was grey and it started to rain.",
+     "He was wearing a dark grey suit.",
+     "She has a grey cat with green eyes."
+    ],
+    "col": [
+     "dark grey",
+     "light grey",
+     "grey sky",
+     "grey clouds"
+    ]
+   },
+   {
+    "sp": "hair",
+    "gram": [],
+    "en": "having hair that has become this colour because you are older",
+    "pat": [
+     "go/turn grey"
+    ],
+    "ex": [
+     "My dad is going grey.",
+     "Her hair turned grey in her forties."
+    ],
+    "col": [
+     "go grey",
+     "turn grey",
+     "grey hair"
+    ]
+   },
+   {
+    "sp": "dull",
+    "gram": [],
+    "en": "without colour or interest, and making you feel a little sad",
+    "pat": [
+     "a grey day"
+    ],
+    "ex": [
+     "It was a cold, grey day in November.",
+     "The town looked grey and empty."
+    ],
+    "col": [
+     "grey day"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "gray",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "british-american",
+    "title": "grey or gray?",
+    "text": "British English writes grey; American English writes gray. They sound the same. The examples here use the British spelling."
+   }
+  ],
+  "mistake": null,
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "great-adj",
+  "hw": "great",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɡreɪt",
+   "us": "ɡreɪt"
+  },
+  "forms": [
+   "greater",
+   "greatest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "very good",
+    "gram": [
+     "informal"
+    ],
+    "en": "very good or very nice",
+    "pat": [
+     "a great idea/time",
+     "really great"
+    ],
+    "ex": [
+     "We had a great time in Nha Trang.",
+     "That's a great idea!",
+     "You look great in that colour.",
+     "'I passed my test!' 'Great!'"
+    ],
+    "col": [
+     "great idea",
+     "great time",
+     "really great",
+     "sounds great",
+     "look great"
+    ],
+    "syn": [
+     "excellent",
+     "wonderful"
+    ],
+    "opp": [
+     "terrible",
+     "awful"
+    ]
+   },
+   {
+    "sp": "large",
+    "gram": [
+     "only before noun"
+    ],
+    "en": "very large in size or number",
+    "pat": [
+     "a great number/amount of …",
+     "great care"
+    ],
+    "ex": [
+     "A great number of people came to the festival.",
+     "She took great care with her work.",
+     "The trip was a great success."
+    ],
+    "col": [
+     "a great deal",
+     "a great number",
+     "great care",
+     "great success"
+    ],
+    "syn": [
+     "large"
+    ]
+   },
+   {
+    "sp": "important",
+    "gram": [],
+    "en": "important, very well known and very good at what they do",
+    "pat": [
+     "a great writer/leader",
+     "one of the greatest …"
+    ],
+    "ex": [
+     "He is one of the greatest writers in Vietnamese history.",
+     "She was a great artist and teacher."
+    ],
+    "col": [
+     "great writer",
+     "great leader",
+     "the greatest"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "greatly",
+    "pos": "adverb"
+   },
+   {
+    "w": "greatness",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "We had a very great time.",
+   "good": "We had a really great time.",
+   "why": "great is a strong word; use really, not very, before it"
+  },
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "green-adj",
+  "hw": "green",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɡriːn",
+   "us": "ɡriːn"
+  },
+  "forms": [
+   "greener",
+   "greenest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "colour",
+    "gram": [],
+    "en": "having the colour of grass or leaves",
+    "pat": [
+     "green tea/leaves",
+     "dark/light green"
+    ],
+    "ex": [
+     "The rice fields are bright green in summer.",
+     "I'd like a cup of green tea.",
+     "Her eyes are green.",
+     "Wait until the light turns green."
+    ],
+    "col": [
+     "dark green",
+     "light green",
+     "green tea",
+     "green vegetables",
+     "bright green"
+    ]
+   },
+   {
+    "sp": "fields and trees",
+    "gram": [],
+    "en": "covered with grass, trees and plants",
+    "pat": [
+     "green spaces/areas"
+    ],
+    "ex": [
+     "The city needs more green spaces.",
+     "Hue is a quiet, green city."
+    ],
+    "col": [
+     "green space",
+     "green area",
+     "green park"
+    ]
+   },
+   {
+    "sp": "environment",
+    "gram": [],
+    "en": "trying to help the earth and keep air, water and land clean",
+    "pat": [
+     "green energy",
+     "go green"
+    ],
+    "ex": [
+     "Our school is trying to go green.",
+     "We need more green energy, like wind and sun.",
+     "Taking the bus is a green way to travel."
+    ],
+    "col": [
+     "green energy",
+     "go green",
+     "green products"
+    ],
+    "syn": [
+     "environmentally friendly"
+    ]
+   },
+   {
+    "sp": "not ready to eat",
+    "gram": [],
+    "en": "not ready to eat because it is still young",
+    "pat": [
+     "green bananas/mangoes"
+    ],
+    "ex": [
+     "These bananas are still green.",
+     "In Vietnam, people eat green mango with salt and chilli."
+    ],
+    "col": [
+     "green banana",
+     "green mango"
+    ],
+    "opp": [
+     "ripe"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "green",
+    "pos": "noun"
+   },
+   {
+    "w": "greenery",
+    "pos": "noun"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "handsome-adj",
+  "hw": "handsome",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈhænsəm",
+   "us": "ˈhænsəm"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "good-looking; used especially about men",
+    "pat": [
+     "a handsome man/face"
+    ],
+    "ex": [
+     "Her brother is tall and handsome.",
+     "He has a handsome face and a kind smile.",
+     "You look very handsome in that suit.",
+     "The prince in the story was young and handsome."
+    ],
+    "col": [
+     "very handsome",
+     "handsome man",
+     "handsome face",
+     "tall and handsome"
+    ],
+    "syn": [
+     "good-looking",
+     "attractive"
+    ],
+    "opp": [
+     "ugly"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "handsomely",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "handsome or beautiful?",
+    "text": "Handsome is usually used for men. For women, use beautiful or pretty. Good-looking can be used for both."
+   }
+  ],
+  "mistake": null,
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "happy-adj",
+  "hw": "happy",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈhæpi",
+   "us": "ˈhæpi"
+  },
+  "forms": [
+   "happier",
+   "happiest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "feeling good",
+    "gram": [],
+    "en": "feeling, showing or giving a good, pleased feeling",
+    "pat": [
+     "happy about/with something",
+     "happy to do something",
+     "happy (that) …",
+     "a happy childhood"
+    ],
+    "ex": [
+     "She looks really happy today.",
+     "My parents are happy that I passed the exam.",
+     "We were happy to see our old teacher.",
+     "I had a happy childhood in Da Nang."
+    ],
+    "col": [
+     "very happy",
+     "really happy",
+     "happy ending",
+     "happy childhood",
+     "make somebody happy"
+    ],
+    "syn": [
+     "pleased",
+     "glad"
+    ],
+    "opp": [
+     "sad",
+     "unhappy"
+    ]
+   },
+   {
+    "sp": "satisfied",
+    "gram": [
+     "not before noun"
+    ],
+    "en": "pleased with something and thinking it is good enough",
+    "pat": [
+     "happy with/about something"
+    ],
+    "ex": [
+     "Are you happy with your new phone?",
+     "The teacher wasn't happy about our noise."
+    ],
+    "col": [
+     "happy with",
+     "happy about"
+    ],
+    "syn": [
+     "pleased"
+    ],
+    "opp": [
+     "unhappy"
+    ]
+   },
+   {
+    "sp": "willing",
+    "gram": [
+     "not before noun"
+    ],
+    "en": "willing and pleased to do something",
+    "pat": [
+     "happy to do something"
+    ],
+    "ex": [
+     "I'm happy to help.",
+     "She's happy to work at weekends."
+    ],
+    "col": [
+     "happy to help"
+    ],
+    "syn": [
+     "glad",
+     "willing"
+    ]
+   },
+   {
+    "sp": "greetings",
+    "gram": [
+     "only before noun"
+    ],
+    "en": "used to say good wishes on a special day",
+    "pat": [
+     "Happy birthday/New Year"
+    ],
+    "ex": [
+     "Happy birthday, Mai!",
+     "Happy New Year to you and your family!"
+    ],
+    "col": [
+     "Happy birthday",
+     "Happy New Year"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "happiness",
+    "pos": "noun"
+   },
+   {
+    "w": "happily",
+    "pos": "adverb"
+   },
+   {
+    "w": "unhappy",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I'm happy for the result.",
+   "good": "I'm happy with the result.",
+   "why": "use happy with or happy about"
+  },
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "hard-adj",
+  "hw": "hard",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "hɑːd",
+   "us": "hɑːrd"
+  },
+  "forms": [
+   "harder",
+   "hardest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "not soft",
+    "gram": [],
+    "en": "strong and not easy to bend, cut or break",
+    "pat": [
+     "hard ground/wood",
+     "as hard as rock"
+    ],
+    "ex": [
+     "This bed is too hard.",
+     "The ground was hard after the dry season.",
+     "Diamonds are very hard."
+    ],
+    "col": [
+     "hard ground",
+     "hard floor",
+     "rock hard",
+     "hard seat"
+    ],
+    "syn": [
+     "firm"
+    ],
+    "opp": [
+     "soft"
+    ]
+   },
+   {
+    "sp": "difficult",
+    "gram": [],
+    "en": "difficult to do or understand",
+    "pat": [
+     "hard to do something",
+     "hard for somebody (to do something)"
+    ],
+    "ex": [
+     "The test was really hard.",
+     "It's hard to find a parking space in the centre.",
+     "It's hard for me to wake up early.",
+     "That's a hard question."
+    ],
+    "col": [
+     "very hard",
+     "hard question",
+     "hard to believe",
+     "hard to say",
+     "find something hard"
+    ],
+    "syn": [
+     "difficult"
+    ],
+    "opp": [
+     "easy"
+    ]
+   },
+   {
+    "sp": "with effort",
+    "gram": [],
+    "en": "needing a lot of work from your body or mind",
+    "pat": [
+     "hard work",
+     "a hard worker"
+    ],
+    "ex": [
+     "Building the house was hard work.",
+     "She's a very hard worker."
+    ],
+    "col": [
+     "hard work",
+     "hard worker"
+    ]
+   },
+   {
+    "sp": "full of problems",
+    "gram": [],
+    "en": "full of problems and making you unhappy",
+    "pat": [
+     "a hard time/life/day"
+    ],
+    "ex": [
+     "She had a hard life as a child.",
+     "I've had a hard day at work."
+    ],
+    "col": [
+     "hard time",
+     "hard life",
+     "hard day"
+    ],
+    "syn": [
+     "difficult",
+     "tough"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "hard",
+    "pos": "adverb"
+   },
+   {
+    "w": "harden",
+    "pos": "verb"
+   },
+   {
+    "w": "hardly",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "hard or hardly?",
+    "text": "Hard can be an adjective (a hard test) or an adverb (work hard). Hardly is different: it means almost not. I hardly worked means I did very little work."
+   }
+  ],
+  "mistake": {
+   "bad": "He works very hardly.",
+   "good": "He works very hard.",
+   "why": "the adverb of hard is hard; hardly means almost not"
+  },
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "healthy-adj",
+  "hw": "healthy",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈhelθi",
+   "us": "ˈhelθi"
+  },
+  "forms": [
+   "healthier",
+   "healthiest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "not ill",
+    "gram": [],
+    "en": "physically strong and not ill",
+    "pat": [
+     "a healthy baby/person",
+     "stay/keep healthy"
+    ],
+    "ex": [
+     "She gave birth to a healthy baby girl.",
+     "My grandfather is 90 and still very healthy.",
+     "Exercise helps you stay healthy."
+    ],
+    "col": [
+     "very healthy",
+     "stay healthy",
+     "keep healthy",
+     "healthy baby",
+     "fit and healthy"
+    ],
+    "syn": [
+     "well",
+     "fit"
+    ],
+    "opp": [
+     "ill",
+     "sick",
+     "unhealthy"
+    ]
+   },
+   {
+    "sp": "good for you",
+    "gram": [],
+    "en": "good for your body",
+    "pat": [
+     "a healthy diet/lifestyle",
+     "healthy food"
+    ],
+    "ex": [
+     "Try to eat a healthy breakfast.",
+     "Fruit and vegetables are part of a healthy diet.",
+     "Cycling to work is a healthy habit."
+    ],
+    "col": [
+     "healthy diet",
+     "healthy food",
+     "healthy lifestyle",
+     "healthy eating",
+     "healthy habit"
+    ],
+    "opp": [
+     "unhealthy"
+    ]
+   },
+   {
+    "sp": "strong",
+    "gram": [],
+    "en": "working well and successful",
+    "pat": [
+     "a healthy business/economy"
+    ],
+    "ex": [
+     "The company is in a healthy position.",
+     "Tourism keeps the town's economy healthy."
+    ],
+    "col": [
+     "healthy economy",
+     "healthy business"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "health",
+    "pos": "noun"
+   },
+   {
+    "w": "healthily",
+    "pos": "adverb"
+   },
+   {
+    "w": "unhealthy",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "heavy-adj",
+  "hw": "heavy",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈhevi",
+   "us": "ˈhevi"
+  },
+  "forms": [
+   "heavier",
+   "heaviest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "weighing a lot",
+    "gram": [],
+    "en": "weighing a lot, so it is difficult to pick up or move",
+    "pat": [
+     "a heavy bag/box",
+     "too heavy to carry"
+    ],
+    "ex": [
+     "This suitcase is too heavy for me.",
+     "Can you help me carry this heavy box?",
+     "How heavy is the baby now?"
+    ],
+    "col": [
+     "very heavy",
+     "too heavy",
+     "heavy bag",
+     "heavy box",
+     "heavy load"
+    ],
+    "opp": [
+     "light"
+    ]
+   },
+   {
+    "sp": "more than usual",
+    "gram": [],
+    "en": "bigger in number or stronger than usual",
+    "pat": [
+     "heavy rain/traffic",
+     "a heavy smoker"
+    ],
+    "ex": [
+     "The roads were flooded after heavy rain.",
+     "There's heavy traffic on the way to the airport.",
+     "He used to be a heavy smoker."
+    ],
+    "col": [
+     "heavy rain",
+     "heavy traffic",
+     "heavy snow",
+     "heavy smoker",
+     "heavy drinker"
+    ],
+    "opp": [
+     "light"
+    ]
+   },
+   {
+    "sp": "food",
+    "gram": [],
+    "en": "if food is heavy, it is filling and hard for your stomach",
+    "pat": [
+     "a heavy meal"
+    ],
+    "ex": [
+     "We had a heavy lunch, so I'm not hungry now.",
+     "Fried food is too heavy for dinner."
+    ],
+    "col": [
+     "heavy meal",
+     "heavy food"
+    ],
+    "opp": [
+     "light"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "heavily",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "There was a big rain last night.",
+   "good": "There was heavy rain last night.",
+   "why": "use heavy with rain, snow and traffic"
+  },
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "high-adj",
+  "hw": "high",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "haɪ",
+   "us": "haɪ"
+  },
+  "forms": [
+   "higher",
+   "highest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "from bottom to top",
+    "gram": [],
+    "en": "far from the ground at the top; tall",
+    "pat": [
+     "a high mountain/wall/building",
+     "… metres high"
+    ],
+    "ex": [
+     "Fansipan is the highest mountain in Vietnam.",
+     "The wall is two metres high.",
+     "There's a high fence around the school.",
+     "The shelf is too high for me to reach."
+    ],
+    "col": [
+     "high mountain",
+     "high wall",
+     "high ceiling",
+     "metres high"
+    ],
+    "syn": [
+     "tall"
+    ],
+    "opp": [
+     "low"
+    ]
+   },
+   {
+    "sp": "far above ground",
+    "gram": [],
+    "en": "far above the ground",
+    "pat": [
+     "high up",
+     "high above something"
+    ],
+    "ex": [
+     "The plane was flying very high.",
+     "The bird's nest was high up in the tree."
+    ],
+    "col": [
+     "high up",
+     "high above"
+    ],
+    "opp": [
+     "low"
+    ]
+   },
+   {
+    "sp": "more than usual",
+    "gram": [],
+    "en": "bigger in number or level than usual",
+    "pat": [
+     "high prices/temperatures",
+     "a high level of something"
+    ],
+    "ex": [
+     "Prices are very high in tourist areas.",
+     "She has a high temperature and needs to rest.",
+     "Our school has a high number of foreign students.",
+     "High speeds are dangerous on this road."
+    ],
+    "col": [
+     "high price",
+     "high temperature",
+     "high level",
+     "high speed",
+     "high cost"
+    ],
+    "opp": [
+     "low"
+    ]
+   },
+   {
+    "sp": "important",
+    "gram": [
+     "only before noun"
+    ],
+    "en": "near the top in position or importance",
+    "pat": [
+     "a high position/rank",
+     "high standards"
+    ],
+    "ex": [
+     "She has a high position in the company.",
+     "The school sets high standards for its students."
+    ],
+    "col": [
+     "high position",
+     "high standards",
+     "high rank"
+    ]
+   },
+   {
+    "sp": "sound",
+    "gram": [],
+    "en": "near the top of the range of sounds",
+    "pat": [
+     "a high voice/note"
+    ],
+    "ex": [
+     "She sang the high notes perfectly.",
+     "Children have high voices."
+    ],
+    "col": [
+     "high voice",
+     "high note"
+    ],
+    "opp": [
+     "low",
+     "deep"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "height",
+    "pos": "noun"
+   },
+   {
+    "w": "highly",
+    "pos": "adverb"
+   },
+   {
+    "w": "high",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "high or tall?",
+    "text": "Use tall for people, animals and trees, and for buildings that are narrow: a tall man, a tall tower. Use high for mountains, walls, ceilings and things far from the ground: a high mountain, a high shelf. Do not say a high man."
+   }
+  ],
+  "mistake": null,
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "hot-adj",
+  "hw": "hot",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "hɒt",
+   "us": "hɑːt"
+  },
+  "forms": [
+   "hotter",
+   "hottest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "temperature",
+    "gram": [],
+    "en": "having a high temperature; very warm",
+    "pat": [
+     "hot weather/water/food",
+     "feel hot",
+     "boiling hot"
+    ],
+    "ex": [
+     "It's very hot in Ho Chi Minh City in April.",
+     "Be careful — the soup is hot.",
+     "I'm hot. Can you turn on the fan?",
+     "I need a hot shower."
+    ],
+    "col": [
+     "very hot",
+     "hot weather",
+     "hot water",
+     "hot day",
+     "boiling hot",
+     "feel hot"
+    ],
+    "opp": [
+     "cold"
+    ]
+   },
+   {
+    "sp": "spicy",
+    "gram": [],
+    "en": "if food is hot, it has a strong, burning feeling in your mouth, for example from chilli",
+    "pat": [
+     "hot food/sauce"
+    ],
+    "ex": [
+     "This chilli sauce is really hot.",
+     "Do you like hot food?"
+    ],
+    "col": [
+     "hot sauce",
+     "hot food",
+     "hot chilli"
+    ],
+    "syn": [
+     "spicy"
+    ],
+    "opp": [
+     "mild"
+    ]
+   },
+   {
+    "sp": "popular",
+    "gram": [
+     "informal"
+    ],
+    "en": "very popular or new and exciting",
+    "pat": [
+     "the hottest …",
+     "a hot topic"
+    ],
+    "ex": [
+     "Climate change is a hot topic at the moment.",
+     "This is one of the hottest phones this year."
+    ],
+    "col": [
+     "hot topic",
+     "the hottest"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "heat",
+    "pos": "noun"
+   },
+   {
+    "w": "hotly",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "Today is very hot weather.",
+   "good": "It's very hot today.",
+   "why": "use it or the weather as the subject"
+  },
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "hungry-adj",
+  "hw": "hungry",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈhʌŋɡri",
+   "us": "ˈhʌŋɡri"
+  },
+  "forms": [
+   "hungrier",
+   "hungriest"
+  ],
+  "note": "",
+  "senses": [
+   {
+    "sp": "needing food",
+    "gram": [],
+    "en": "wanting or needing to eat",
+    "pat": [
+     "be/feel/get hungry",
+     "go hungry"
+    ],
+    "ex": [
+     "I'm hungry. What's for dinner?",
+     "We got hungry after the long walk.",
+     "Many children go hungry every day.",
+     "Are you hungry? I can make some noodles."
+    ],
+    "col": [
+     "very hungry",
+     "really hungry",
+     "get hungry",
+     "feel hungry",
+     "go hungry",
+     "hungry children"
+    ],
+    "opp": [
+     "full"
+    ]
+   },
+   {
+    "sp": "wanting very much",
+    "gram": [
+     "not before noun"
+    ],
+    "en": "wanting something very much",
+    "pat": [
+     "hungry for something"
+    ],
+    "ex": [
+     "The team is hungry for success.",
+     "Students are hungry for new ideas."
+    ],
+    "col": [
+     "hungry for success",
+     "hungry for knowledge"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "hunger",
+    "pos": "noun"
+   },
+   {
+    "w": "hungrily",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "I have hungry.",
+   "good": "I'm hungry.",
+   "why": "use be hungry, not have hungry"
+  },
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "ideal-adj",
+  "hw": "ideal",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "aɪˈdiːəl",
+   "us": "aɪˈdiːəl"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "the best possible; just right for something",
+    "pat": [
+     "ideal for somebody/something",
+     "an ideal place/time",
+     "in an ideal world"
+    ],
+    "ex": [
+     "The beach is ideal for families with children.",
+     "This is the ideal time to visit Hue.",
+     "She's the ideal person for the job.",
+     "In an ideal world, everyone would have a home."
+    ],
+    "col": [
+     "ideal place",
+     "ideal time",
+     "ideal for",
+     "ideal solution",
+     "an ideal world"
+    ],
+    "syn": [
+     "perfect"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "ideal",
+    "pos": "noun"
+   },
+   {
+    "w": "ideally",
+    "pos": "adverb"
+   }
+  ],
+  "boxes": [],
+  "mistake": null,
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "important-adj",
+  "hw": "important",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ɪmˈpɔːtnt",
+   "us": "ɪmˈpɔːrtnt"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "mattering a lot",
+    "gram": [],
+    "en": "having a big effect, or needing a lot of attention",
+    "pat": [
+     "important to/for somebody",
+     "it is important to do something",
+     "it is important that …"
+    ],
+    "ex": [
+     "It's important to drink enough water.",
+     "This exam is very important for my future.",
+     "Family is very important to me.",
+     "It's important that you arrive on time."
+    ],
+    "col": [
+     "very important",
+     "really important",
+     "important to",
+     "important for",
+     "important decision",
+     "most important"
+    ],
+    "opp": [
+     "unimportant"
+    ]
+   },
+   {
+    "sp": "powerful",
+    "gram": [],
+    "en": "having a lot of power or a high position",
+    "pat": [
+     "an important person"
+    ],
+    "ex": [
+     "An important visitor is coming to the school today.",
+     "He's an important man in the town."
+    ],
+    "col": [
+     "important person",
+     "important visitor"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "importance",
+    "pos": "noun"
+   },
+   {
+    "w": "importantly",
+    "pos": "adverb"
+   },
+   {
+    "w": "unimportant",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [],
+  "mistake": {
+   "bad": "It's important for me to learning English.",
+   "good": "It's important for me to learn English.",
+   "why": "use important to + the base form of the verb"
+  },
+  "batch": 120,
+  "rev": 2
+ },
+ {
+  "id": "interested-adj",
+  "hw": "interested",
+  "pos": "adjective",
+  "cefr": "A1",
+  "ipa": {
+   "uk": "ˈɪntrəstɪd",
+   "us": "ˈɪntrəstɪd"
+  },
+  "forms": [],
+  "note": "",
+  "senses": [
+   {
+    "sp": "",
+    "gram": [],
+    "en": "wanting to know or learn more about something, or giving it your attention",
+    "pat": [
+     "interested in something",
+     "interested in doing something",
+     "interested to hear/know …"
+    ],
+    "ex": [
+     "I'm very interested in history.",
+     "Are you interested in learning Japanese?",
+     "She was interested to hear about our trip.",
+     "He isn't interested in football at all."
+    ],
+    "col": [
+     "very interested",
+     "really interested",
+     "interested in",
+     "not interested",
+     "become interested"
+    ],
+    "opp": [
+     "bored",
+     "uninterested"
+    ]
+   }
+  ],
+  "phrasal": [],
+  "idioms": [],
+  "family": [
+   {
+    "w": "interest",
+    "pos": "noun"
+   },
+   {
+    "w": "interesting",
+    "pos": "adjective"
+   },
+   {
+    "w": "uninterested",
+    "pos": "adjective"
+   }
+  ],
+  "boxes": [
+   {
+    "type": "which",
+    "title": "interested or interesting?",
+    "text": "Interested describes how you feel: I'm interested in music. Interesting describes the thing that makes you feel this way: Music is interesting."
+   }
+  ],
+  "mistake": {
+   "bad": "I'm interesting in music.",
+   "good": "I'm interested in music.",
+   "why": "use interested for how you feel"
+  },
+  "batch": 120,
+  "rev": 2
+ }
+]
